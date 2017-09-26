@@ -6,8 +6,8 @@
     <li><a href="https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm?hl=en">uBlock Origin</a>
   </ul>
 
-	<h3>Firefox</h3>
-	<ul>
+  <h3>Firefox</h3>
+  <ul>
     <li><a href="https://addons.mozilla.org/en-US/firefox/addon/pagezipper/">PageZipper</a></li>
     <li><a href="https://addons.mozilla.org/en-US/firefox/addon/2108">Stylish</a></li>
     <li><a href="https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/">uBlock Origin</a>
@@ -74,7 +74,6 @@
     <li><a href="http://www.alfredapp.com/">Alfred</a>: A better Spotlight.</li>
     <li><a href="http://www.macbartender.com/">Bartender</a>: Menu bar item control.</li>
     <li><a href="http://www.derlien.com/">Disk Inventory X</a>: Disk usage utility.</li>
-  
     <li><a href="http://iterm2.com/">iTerm2</a>: Replaces Terminal on my Mac.
       <ul>
         <li><a href="https://til-engineering.nulogy.com/posts/bb8d202a84-how-to-see-invisible-text-in-iterm2">How to see invisible text in iTerm2</a></li>
