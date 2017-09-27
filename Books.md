@@ -7,7 +7,7 @@
     <li><a href="http://www.amazon.com/dp/0130086959">Artful Making</a>: "Mistake", "failure", and "experiment" are not useful words to artists.</li>
     <li><a href="http://www.amazon.com/dp/0986046205">B4B</a></li>
     <li><a href="http://www.amazon.com/dp/0321268776">Collaboration Explained</a></li>
-    <li><a href="http://www.amazon.com/dp/9082056909">Commitment</a>: <a href="http://blog.jchunky.com/2014/12/real-options.html">Read my review</a>.</li>
+    <li><a href="http://www.amazon.com/dp/9082056909">Commitment</a>: <a href="http://jchunky.blogspot.com/2014/12/real-options.html">Read my review</a>.</li>
     <li><a href="http://www.amazon.com/dp/1594484805">Drive</a></li>
     <li><a href="http://www.amazon.com/dp/0066620996">Good to Great</a></li>
     <li><a href="http://www.amazon.com/dp/0955683645">Impact Mapping</a></li>
@@ -82,7 +82,7 @@
     <li><a class="favorite" href="http://www.amazon.com/dp/0544279328">How to Raise a Wild Child</a></li>
     <li><a class="favorite" href="http://www.amazon.com/dp/155643880X">In the Realm of Hungry Ghosts</a>: Functional differentiation is the ability to function depending on certain conditions in the environments. Basic differentiation is the ability to function independent of the environmental context. Lack of attunement in the first 3 years of life makes people vulnerable to addiction. Attunement happens when a child feels understood, accepted, mirrored. Bare attention. Counter will: we naturally resist external and internal imposition. Shame destroys motivation.</li>
     <li><a class="favorite" href="http://www.amazon.com/dp/0345472322">Mindset</a></li>
-    <li><a class="favorite" href="http://www.amazon.com/dp/0143037390">The Read-Aloud Handbook</a>: <a href="http://blog.jchunky.com/2007/11/read-aloud-handbook.html">Read my review</a>.</li>
+    <li><a class="favorite" href="http://www.amazon.com/dp/0143037390">The Read-Aloud Handbook</a>: <a href="http://jchunky.blogspot.com/2007/11/read-aloud-handbook.html">Read my review</a>.</li>
     <li><a href="http://www.amazon.com/dp/0312427654">Better</a>: Once birth became a professional service, natural child birth was replaced with cesarians, since they scale better.</li>
     <li><a href="http://www.imdb.com/title/tt2395155">Birth Story (Movie)</a>: Origins of the modern midwifery movement in the United States.</li>
     <li><a href="http://www.amazon.com/dp/0865714487">Dumbing Us Down</a>: Homeschooled kids in New York state are 5 to 10 years ahead of kids who go to public school.</li>
@@ -101,7 +101,7 @@
 
   <h3>Philosophy</h3>
   <ul>
-    <li><a class="favorite" href="http://www.amazon.com/dp/0195374614">A Guide to the Good Life</a>: <a href="http://blog.jchunky.com/2011/01/stoicism.html">Read my review.</li>
+    <li><a class="favorite" href="http://www.amazon.com/dp/0195374614">A Guide to the Good Life</a>: <a href="http://jchunky.blogspot.com/2011/01/stoicism.html">Read my review.</li>
     <li><a href="http://www.amazon.com/dp/0465026567">Godel, Escher, Bach</a></li>
     <li><a href="http://www.amazon.com/dp/125003065X">How to Think More About Sex</a></li>
     <li><a href="http://www.amazon.com/dp/0415212448">Human Nature After Darwin</a>: How to think critically.</li>
