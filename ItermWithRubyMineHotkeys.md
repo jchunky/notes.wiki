@@ -1,4 +1,4 @@
-<h2>Configure iTerm2 with RubyMine Hotkeys</h2>
+<h3>Configure iTerm2 with RubyMine Hotkeys</h3>
 
 <p style=""><strong>1. iTerm2 Preferences -&gt; Profiles -&gt; Keys</strong></p>
 
