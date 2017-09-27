@@ -76,8 +76,8 @@
     <li><a href="http://www.derlien.com/">Disk Inventory X</a>: Disk usage utility.</li>
     <li><a href="http://iterm2.com/">iTerm2</a>: Replaces Terminal on my Mac.
       <ul>
-        <li><a href="https://til-engineering.nulogy.com/posts/bb8d202a84-how-to-see-invisible-text-in-iterm2">How to see invisible text in iTerm2</a></li>
-        <li><a href="http://nateeagle.com/2013/03/08/open-new-tabs-in-iterm-in-the-current-directory/">Open new tabs in iTerm in the current directory</a></li>
+        <li><a href="https://til-engineering.nulogy.com/posts/bb8d202a84-how-to-see-invisible-text-in-iterm2">How to see invisible text in iTerm2</a>: iTerm2 -> Preferences -> Profiles -> Colors -> Minimum contrast -> Move slider about a third of the way.</li>
+        <li><a href="http://nateeagle.com/2013/03/08/open-new-tabs-in-iterm-in-the-current-directory/">Open new tabs in iTerm in the current directory</a>: iTerm2 -> Preferences -> Profiles -> General -> Working Directory -> Reuse previous session's directory.</li>
         <!--
         <li><a href="https://coderwall.com/p/ds2dha/word-line-deletion-and-navigation-shortcuts-in-iterm2">Word/Line deletion and navigation shortcuts in iTerm2</a></li>
         <li><a href="https://coderwall.com/p/h6yfda/use-and-to-jump-forwards-backwards-words-in-iterm-2-on-os-x">Word navigation in iTerm2</a></li>
