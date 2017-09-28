@@ -70,6 +70,7 @@
         <li><a href="http://stackoverflow.com/questions/9536280">Sublime Text 2 - Files not opening a new tab?</a></li>
       </ul>
       -->
+    <li><a href="https://support.apple.com/en-ca/HT204609">Three Finger Drag</a>: System Preferences -> Accessibility -> Mouse & Trackpad -> Trackpad Options -> Enable dragging -> three finger drag.</li>
     </li>
     <!--
     <li><a href="http://lightheadsw.com/caffeine/">Caffeine</a>: Keep Mac awake.</li>
