@@ -4,8 +4,15 @@
     <li><a href="https://chrome.google.com/webstore/detail/animation-policy/ncigbofjfbodhkaffojakplpmnleeoee?hl=en">Animation Policy</a></li>
     <li><a href="https://chrome.google.com/webstore/detail/disable-html5-autoplay/efdhoaajjjgckpbkoglidkeendpkolai?hl=en">Disable HTML5 Autoplay</a></li>
     <li><a href="https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm?hl=en">uBlock Origin</a>
+      <ul>
+        <li>Settings -> Disable 'Make use of context menu where appropriate'.</li>
+        <li>Settings -> Disable 'Show the number of blocked requests on the icon'.</li>
+        <li>3rd-party filters -> Social -> Enable 'Anti-ThirdpartySocial' and "Fanboy's Annoyance List".</li>
+      </ul>
+    </li>
   </ul>
 
+<!--
   <h3>Firefox</h3>
   <ul>
     <li><a href="https://addons.mozilla.org/en-US/firefox/addon/pagezipper/">PageZipper</a></li>
@@ -22,51 +29,8 @@
     <li><a href="http://www.mozilla.org/unix/customizing.html#usercss">Disable marquee tags</a>: Place 'marquee {display:none !important;}' in 'userContent.css' file.</li>
     <li>Stop autoplay videos: Set 'media.autoplay.enabled' to 'false'.</li>
     <li>Stop GIF animation: Set 'image.animation_mode' to 'none'.</li>
-    <!-- 
-    <li>Add-ons:
-      <ul>
-        <li><a href="https://addons.mozilla.org/en-US/firefox/addon/26">Download Statusbar</a></li>
-        <li><a href="https://addons.mozilla.org/en-US/firefox/addon/1843">Firebug</a>: Keep this one disabled when not in use, since it uses a lot of CPU.</li>
-        <li><a href="https://addons.mozilla.org/en-US/firefox/addon/433">Flashblock</a></li>
-        <li><a href="https://addons.mozilla.org/en-US/firefox/addon/globalfindbar/">GlobalFindBar</a>: Single find bar that spans all tabs.</li>
-        <li><a href="https://addons.mozilla.org/en-US/firefox/addon/greasemonkey/">Greasemonkey</a>
-          <ul>
-            <li><a href="http://commons.oreilly.com/wiki/index.php/Greasemonkey_Hacks/Getting_Started">Greasemonkey Hacks</a></li>
-          </ul>
-        </li>
-        <li><a href="https://addons.mozilla.org/en-US/firefox/addon/js-switch/">JS Switch</a></li>
-        <li><a href="http://forums.mozillazine.org/viewtopic.php?t=72994">Keyconfig</a>: Disable keyboard shortcuts. In particular, [Command+Left] and [Command+Right].</li>
-        <li><a href="https://addons.mozilla.org/en-US/firefox/addon/repagination">Re-Pagination</a></li>
-      </ul>
-    </li>
-    -->
-    <!--
-    <li>Configuration:
-      <ul>
-        <li><a href="http://www.wikihow.com/Disable-%22No-Right-Click%22-Scripts-in-Firefox">How to Disable "No Right Click" Scripts in Firefox</a>: Set 'dom.event.contextmenu.enabled' to 'false'.</li>
-        <li>Place tabs on bottom: Set 'browser.tabs.onTop' to 'false'.</li>
-        <li><a href="http://www.itechtalk.com/thread11120.html">Manually Uninstall a Plugin in Firefox</a></li>
-        <li><a href="http://www.tipstrs.com/tip/543/">Disable backspace key on Firefox</a>: Set 'browser.backspace_action' to '2'.</li>
-        <li><a href="http://lifehacker.com/396513/disable-blinking-text-in-firefox">Disable Blinking Text in Firefox</a>: Set 'browser.blink_allowed' to 'false'.</li>
-        <li><a href="http://www.howtogeek.com/howto/internet/firefox/quick-tip-disable-favicons-in-firefox/">Disable Favicons in Firefox</a>: Set 'browser.chrome.favicons' and 'browser.chrome.site_icons' to 'false'.</li>
-        <li><a href="http://www.scotthodson.com/blog/index.php/how-to-get-rid-of-restart-session-window-on-firefox/">How to Get Rid of the Firefox &ldquo;Restore Session&rdquo; Window</a>: Set 'browser.sessionstore.enabled' to 'false'.</li>
-        <li><a href="http://lifehacker.com/software/firefox/stop-web-sites-from-resizing-firefox-windows-247048.php">Stop web sites from resizing Firefox windows</a></li>
-        <li>Set <a href="http://kb.mozillazine.org/Browser.cache.check_doc_frequency">browser.cache.check_doc_frequency</a> to '1' to check for a new version every time a page is loaded.</li>
-      </ul>
-    </li>
-    -->
-    <!--
-		<li>About:config tweaks for low-RAM machine:
-			<ul>
-			  <li>Disable auto-update of search engines via preferences.</li>
-				<li>Disable all caching: set 'browser.cache.*' to false.</li>
-			  <li>Disable session restore: set 'browser.sessionstore.max_tabs_undo' and 'browser.sessionstore.max_windows_undo' to 0.</li>
-				<li>Disable crash protection: set 'dom.ipc.*' to false.</li>
-				<li>Disable prefetching: set 'network.prefetch-next' to false.</li>
-			</ul>
-		</li>
-    -->
-	</ul>
+  </ul>
+-->
 
   <h3>Mac</h3>
   <ul>
