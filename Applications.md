@@ -128,9 +128,9 @@
 
   <h3>Programming</h3>
   <ul>
+    <li>[[GitX]]</li>
     <li><a href="http://navicat.com/store/navicat-essentials#pgsql_essentials">Navicat Essentials for PostgreSQL</a></li>
     <li><a href="http://postgresapp.com/">Postgres.app</a>: Simple Mac Postgres server.</li>
-    <li><a href="https://www.sourcetreeapp.com/">SourceTree</a>: Git client.</li>
     <li><a href="https://www.virtualbox.org/">VirtualBox</a>: Free VM software.
       <ul>
         <li><a href="https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/">Microsoft IE VMs</a>: Test VMs of IE.</li>
@@ -151,7 +151,6 @@
       </ul>
     </li>
     <li><a href="http://colorpeek.com/">Colorpeek</a>: Easy way to share colors.</li>
-    <li><a href="https://github.com/gitx/gitx">GitX</a>: Rowanj's fork of GitX.</li>
     <li><a href="http://www.graphviz.org/">Graphviz</a>: Open source graph drawing software.
       <ul>
         <li>If you have
@@ -166,6 +165,7 @@
     </li>
     <li><a href="http://www.jetbrains.com/ruby/">RubyMine</a>: Ruby IDE.</li>
     <li><a href="http://socrates.io">Socrates</a>: Online Markdown editor.</li>
+    <li><a href="https://www.sourcetreeapp.com/">SourceTree</a>: Git client.</li>
     <li>
       <a href="http://www.umlgraph.org/">UMLGraph</a>: Declarative drawing of UML diagrams.
       <ul>
