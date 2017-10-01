@@ -15,6 +15,7 @@
     </li>
     <li><a href="https://www.recurse.com/manual#sub-sec-social-rules">Hacker School Social Rules</a></li>
     <li><a href="http://agilitrix.com/2013/10/how-to-go-fast-with-sticky-notes/">How to Go Fast With Sticky Notes</a></li>
+    <li><a href="http://agileforall.com/wp-content/uploads/2012/01/Story-Splitting-Flowchart.pdf">How to Split a User Story</a></li>
     <li><a href="http://www.youtube.com/watch?v=5_lUo8u_FcI">James Shore - Kanban, Lean, and Large-Scale</a></li>
     <li><a href="http://www.forbes.com/sites/stevedenning/2011/05/04/innovation-applying-inspect-adapt-to-the-agile-manifesto/">Kent Beck's Beyond Agile Manifesto</a></li>
     <li><a href="http://www.se-radio.net/2011/01/episode-170-large-agile-software-development-with-bas-vodde/">Large Agile Software Development with Bas Vodde</a></li>
