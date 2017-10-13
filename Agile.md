@@ -16,6 +16,7 @@
     <li><a href="https://www.recurse.com/manual#sub-sec-social-rules">Hacker School Social Rules</a></li>
     <li><a href="http://agilitrix.com/2013/10/how-to-go-fast-with-sticky-notes/">How to Go Fast With Sticky Notes</a></li>
     <li><a href="http://agileforall.com/wp-content/uploads/2012/01/Story-Splitting-Flowchart.pdf">How to Split a User Story</a></li>
+    <li><a href="https://cucumber.io/blog/2015/12/08/example-mapping-introduction">Introducing Example Mapping</a></li>
     <li><a href="http://www.youtube.com/watch?v=5_lUo8u_FcI">James Shore - Kanban, Lean, and Large-Scale</a></li>
     <li><a href="http://www.forbes.com/sites/stevedenning/2011/05/04/innovation-applying-inspect-adapt-to-the-agile-manifesto/">Kent Beck's Beyond Agile Manifesto</a></li>
     <li><a href="http://www.se-radio.net/2011/01/episode-170-large-agile-software-development-with-bas-vodde/">Large Agile Software Development with Bas Vodde</a></li>
@@ -26,6 +27,7 @@
     <li><a href="http://www.dc.uba.ar/materias/plp/cursos/material/programmingAsTheoryBuilding">Programming as Theory Building</a></li>
     <li><a href="http://agilitrix.com/2010/04/stickies-and-markers-shopping-list/">Shopping List for Sticky Notes and Markers</a></li>
     <li><a href="https://www.youtube.com/watch?v=yuHuSHoZlmk">The ScrumMaster - How to develop a team</a></li>
+    <li><a href="https://chris.beams.io/posts/git-commit/#seven-rules">The seven rules of a great Git commit message</a></li>
     <li><a href="http://qz.com/197060/to-grow-your-company-and-make-millions-start-working-four-days-a-week/">To grow your company and make millions, start working four days a week</a></li>
     <li><a href="http://www.infoq.com/news/2010/05/what-color-backlog">What Color is your Backlog?</a></li>
     <li><a href="http://martinfowler.com/articles/agileFluency.html">Your Path through Agile Fluency</a></li>
