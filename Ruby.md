@@ -30,6 +30,7 @@
     <li><a class="favorite" href="http://www.databasically.com/2014/06/23/all-the-little-things/">All the Little Things by Sandi Metz</a></li>
     <li><a class="favorite" href="http://www.youtube.com/watch?v=tq5SQ4W3gRI">Functional Principles for OO Development by Jessica Kerr</a></li>
     <li><a class="favorite" href="http://www.youtube.com/watch?v=npOGOmkxuio">Rules by Sandi Metz</a></li>
+    <li><a class="favorite" href="https://www.youtube.com/watch?v=kIKwPNKXaLU">Tackling Complexity in the Heart of Software</a></li>
     <li><a class="favorite" href="http://www.youtube.com/watch?v=URSWYvyc42M">The Magic Tricks of Testing by Sandi Metz</a></li>
     <li><a class="favorite" href="http://kytrinyx.com/talks/therapeutic-refactoring">Therapeutic Refactoring by Katrina Owen</a></li>
     <li><a href="https://www.destroyallsoftware.com/talks/boundaries">Boundaries by Gary Bernhardt</a></li>
