@@ -1,9 +1,9 @@
 <div>
   <h3>Business</h3>
   <ul>
-    <li><a class="favorite" href="http://www.amazon.com/dp/0393324818">Moneyball</a></li>
-    <li><a class="favorite" href="http://www.amazon.com/dp/1422139778">The Opposable Mind</a>: Distinguish between models and reality. Be explicit about models. Refine them based on data. Solicit the models of others.</li>
-    <li><a class="favorite" href="http://www.amazon.com/dp/0465044115">The Responsibility Virus</a>: On the costs of avoiding uncomfortable conversations, and how to hold such conversations well.</li>
+    <li><a href="http://www.amazon.com/dp/0393324818"><strong>Moneyball</strong></a></li>
+    <li><a href="http://www.amazon.com/dp/1422139778"><strong>The Opposable Mind</strong></a>: Distinguish between models and reality. Be explicit about models. Refine them based on data. Solicit the models of others.</li>
+    <li><a href="http://www.amazon.com/dp/0465044115"><strong>The Responsibility Virus</strong></a>: On the costs of avoiding uncomfortable conversations, and how to hold such conversations well.</li>
     <li><a href="http://www.amazon.com/dp/0130086959">Artful Making</a>: "Mistake", "failure", and "experiment" are not useful words to artists.</li>
     <li><a href="http://www.amazon.com/dp/0986046205">B4B</a></li>
     <li><a href="http://www.amazon.com/dp/0321268776">Collaboration Explained</a></li>
@@ -26,9 +26,9 @@
 
   <h3>Communication</h3>
   <ul>
-    <li><a class="favorite" href="https://www.amazon.com/dp/1101980168">Illuminate</a></li>
-    <li><a class="favorite" href="http://www.amazon.com/dp/1400064287">Made to Stick</a>: How to present ideas in a compelling manner.</li>
-    <li><a class="favorite" href="http://www.amazon.com/dp/477002780X">Words in Context</a>: Boundaries in the semantic landscape are, for the most part, arbitrary.</li>
+    <li><a href="https://www.amazon.com/dp/1101980168"><strong>Illuminate</strong></a></li>
+    <li><a href="http://www.amazon.com/dp/1400064287"><strong>Made to Stick</strong></a>: How to present ideas in a compelling manner.</li>
+    <li><a href="http://www.amazon.com/dp/477002780X"><strong>Words in Context</strong></a>: Boundaries in the semantic landscape are, for the most part, arbitrary.</li>
     <li><a href="http://www.amazon.com/dp/0071771328">Crucial Conversations</a></li>
     <li><a href="http://www.amazon.com/dp/189200528X">Nonviolent Communication</a></li>
     <li><a href="http://www.amazon.com/dp/0060891548">On Writing Well</a>: Write for myself.</li>
@@ -40,10 +40,10 @@
 
   <h3>Design</h3>
   <ul>
-    <li><a class="favorite" href="http://www.amazon.com/dp/0195019199">A Pattern Language</a></li>
-    <li><a class="favorite" href="http://www.amazon.com/dp/0385267746">The Design of Everyday Things</a></li>
-    <li><a class="favorite" href="http://www.amazon.com/dp/0133966151">The Non-Designer's Design Book </a></li>
-    <li><a class="favorite" href="http://www.amazon.com/dp/0961392142">The Visual Display of Quantitative Information</a></li>
+    <li><a href="http://www.amazon.com/dp/0195019199"><strong>A Pattern Language</strong></a></li>
+    <li><a href="http://www.amazon.com/dp/0385267746"><strong>The Design of Everyday Things</strong></a></li>
+    <li><a href="http://www.amazon.com/dp/0133966151"><strong>The Non-Designer's Design Book </strong></a></li>
+    <li><a href="http://www.amazon.com/dp/0961392142"><strong>The Visual Display of Quantitative Information</strong></a></li>
     <li><a href="http://www.amazon.com/dp/0961392118">Envisioning Information</a></li>
     <li><a href="http://www.amazon.com/dp/3721201450">Grid Systems in Graphic Design</a></li>
     <li><a href="http://www.amazon.com/dp/0195024028">The Timeless Way of Building</a></li>
@@ -78,11 +78,11 @@
 
   <h3>Parenting</h3>
   <ul>
-    <li><a class="favorite" href="http://www.amazon.com/dp/0143123580">Bringing Up Bebe</a></li>
-    <li><a class="favorite" href="http://www.amazon.com/dp/0544279328">How to Raise a Wild Child</a></li>
-    <li><a class="favorite" href="http://www.amazon.com/dp/155643880X">In the Realm of Hungry Ghosts</a>: Functional differentiation is the ability to function depending on certain conditions in the environments. Basic differentiation is the ability to function independent of the environmental context. Lack of attunement in the first 3 years of life makes people vulnerable to addiction. Attunement happens when a child feels understood, accepted, mirrored. Bare attention. Counter will: we naturally resist external and internal imposition. Shame destroys motivation.</li>
-    <li><a class="favorite" href="http://www.amazon.com/dp/0345472322">Mindset</a></li>
-    <li><a class="favorite" href="http://www.amazon.com/dp/0143037390">The Read-Aloud Handbook</a>: <a href="http://jchunky.blogspot.com/2007/11/read-aloud-handbook.html">Read my review</a>.</li>
+    <li><a href="http://www.amazon.com/dp/0143123580"><strong>Bringing Up Bebe</strong></a></li>
+    <li><a href="http://www.amazon.com/dp/0544279328"><strong>How to Raise a Wild Child</strong></a></li>
+    <li><a href="http://www.amazon.com/dp/155643880X"><strong>In the Realm of Hungry Ghosts</strong></a>: Functional differentiation is the ability to function depending on certain conditions in the environments. Basic differentiation is the ability to function independent of the environmental context. Lack of attunement in the first 3 years of life makes people vulnerable to addiction. Attunement happens when a child feels understood, accepted, mirrored. Bare attention. Counter will: we naturally resist external and internal imposition. Shame destroys motivation.</li>
+    <li><a href="http://www.amazon.com/dp/0345472322"><strong>Mindset</strong></a></li>
+    <li><a href="http://www.amazon.com/dp/0143037390">The Read-Aloud Handbook</a>: <a href="http://jchunky.blogspot.com/2007/11/read-aloud-handbook.html"><strong>Read my review</strong></a>.</li>
     <li><a href="http://www.amazon.com/dp/0312427654">Better</a>: Once birth became a professional service, natural child birth was replaced with cesarians, since they scale better.</li>
     <li><a href="http://www.imdb.com/title/tt2395155">Birth Story (Movie)</a>: Origins of the modern midwifery movement in the United States.</li>
     <li><a href="http://www.amazon.com/dp/0865714487">Dumbing Us Down</a>: Homeschooled kids in New York state are 5 to 10 years ahead of kids who go to public school.</li>
@@ -101,7 +101,7 @@
 
   <h3>Philosophy</h3>
   <ul>
-    <li><a class="favorite" href="http://www.amazon.com/dp/0195374614">A Guide to the Good Life</a>: <a href="http://jchunky.blogspot.com/2011/01/stoicism.html">Read my review.</li>
+    <li><a href="http://www.amazon.com/dp/0195374614"><strong>A Guide to the Good Life</strong></a>: <a href="http://jchunky.blogspot.com/2011/01/stoicism.html">Read my review.</li>
     <li><a href="http://www.amazon.com/dp/0465026567">Godel, Escher, Bach</a></li>
     <li><a href="http://www.amazon.com/dp/125003065X">How to Think More About Sex</a></li>
     <li><a href="http://www.amazon.com/dp/0415212448">Human Nature After Darwin</a>: How to think critically.</li>
@@ -117,7 +117,7 @@
 
   <h3>Productivity</h3>
   <ul>
-    <li><a class="favorite" href="http://www.amazon.com/dp/0671212095">How to Read a Book</a>: How to read non-fiction efficiently.</li>
+    <li><a href="http://www.amazon.com/dp/0671212095"><strong>How to Read a Book</strong></a>: How to read non-fiction efficiently.</li>
     <li><a href="http://www.amazon.com/dp/0142000280">Getting Things Done</a>: The brain is a poor tool for holding to do lists.</li>
     <li><a href="http://www.amazon.com/dp/1576836827">Margin</a>: The amount of genuine leisure available in a society is generally in inverse proportion to the amount of labor-saving machinery it employs. -- E. F. Schumacher</li>
   </ul>
@@ -132,15 +132,15 @@
 
   <h3>Programming - Miscellaneous</h3>
   <ul>
-    <li><a class="favorite" href="https://www.sandimetz.com/99bottles">99 Bottles of OOP</a></li>
-    <li><a class="favorite" href="http://www.amazon.com/dp/0321490452">Design Patterns in Ruby</a></li>
-    <li><a class="favorite" href="http://www.amazon.com/dp/0321125215">Domain-Driven Design</a></li>
-    <li><a class="favorite" href="http://www.amazon.com/dp/0321584104">Eloquent Ruby</a></li>
-    <li><a class="favorite" href="http://www.amazon.com/dp/0321721330">Practical Object-Oriented Design in Ruby</a></li>
-    <li><a class="favorite" href="http://www.amazon.com/dp/0321603508">Refactoring: Ruby Edition</a></li>
-    <li><a class="favorite" href="http://www.amazon.com/dp/0321146530">Test Driven Development</a></li>
-    <li><a class="favorite" href="http://www.amazon.com/dp/0131177052">Working Effectively with Legacy Code</a></li>
-    <li><a class="favorite" href="http://www.amazon.com/dp/0131495054">xUnit Test Patterns</a></li>
+    <li><a href="https://www.sandimetz.com/99bottles"><strong>99 Bottles of OOP</strong></a></li>
+    <li><a href="http://www.amazon.com/dp/0321490452"><strong>Design Patterns in Ruby</strong></a></li>
+    <li><a href="http://www.amazon.com/dp/0321125215"><strong>Domain-Driven Design</strong></a></li>
+    <li><a href="http://www.amazon.com/dp/0321584104"><strong>Eloquent Ruby</strong></a></li>
+    <li><a href="http://www.amazon.com/dp/0321721330"><strong>Practical Object-Oriented Design in Ruby</strong></a></li>
+    <li><a href="http://www.amazon.com/dp/0321603508"><strong>Refactoring: Ruby Edition</strong></a></li>
+    <li><a href="http://www.amazon.com/dp/0321146530"><strong>Test Driven Development</strong></a></li>
+    <li><a href="http://www.amazon.com/dp/0131177052"><strong>Working Effectively with Legacy Code</strong></a></li>
+    <li><a href="http://www.amazon.com/dp/0131495054"><strong>xUnit Test Patterns</strong></a></li>
     <li><a href="http://www.amazon.com/dp/0321514521">Agile Adoption Patterns</a></li>
     <li><a href="http://www.amazon.com/dp/0131479415">Agile Estimating and Planning</a></li>
     <li><a href="http://www.amazon.com/dp/0131424602">Agile Management for Software Engineering</a></li>
@@ -174,8 +174,8 @@
 
   <h3>Psychology - Developmental</h3>
   <ul>
-    <li><a class="favorite" href="http://www.amazon.com/dp/0743236726">Far From the Tree</a></li>
-    <li><a class="favorite" href="http://www.amazon.com/dp/0465028020">The Happiness Hypothesis</a>: Cross-level coherence. Shame. Adversity is essential during teen years, detrimental any other time. Sense making.</li>
+    <li><a href="http://www.amazon.com/dp/0743236726"><strong>Far From the Tree</strong></a></li>
+    <li><a href="http://www.amazon.com/dp/0465028020"><strong>The Happiness Hypothesis</strong></a>: Cross-level coherence. Shame. Adversity is essential during teen years, detrimental any other time. Sense making.</li>
     <li><a href="http://www.amazon.com/dp/0684852667">Crime and Human Nature</a>: The thing that correlates highest with violent criminal behavior is poor parenting.</li>
     <li><a href="http://www.amazon.com/dp/0393700569">Family Evaluation</a>: Systems thinking applied to human behavior.</li>
     <li><a href="http://www.amazon.com/dp/0898620597">Generation to Generation</a>: The role of a leader in the context of systems thinking.</li>
@@ -188,9 +188,9 @@
 
   <h3>Psychology - Evolutionary</h3>
   <ul>
-    <li><a class="favorite" href="http://www.amazon.com/dp/0679763996">The Moral Animal</a>: Humans are built for self-deception.</li>
-    <li><a class="favorite" href="http://www.amazon.com/dp/0060556579">The Red Queen</a>: How to account for sex? Answer: parasites. The cost of the brain is tremendous. The only advantage is the red queen race of sexual selection: humor and fore play. Brains are like peacock's feathers: arbitrary, perverse, and conferring no relative advantage.</li>
-    <li><a class="favorite" href="http://www.amazon.com/dp/0226771253">The Robot's Rebellion</a>: Cognitive dissonance arises from the conflict between the organism and the replicators (genes and memes). Reason is the organism's defense against replicators.</li>
+    <li><a href="http://www.amazon.com/dp/0679763996"><strong>The Moral Animal</strong></a>: Humans are built for self-deception.</li>
+    <li><a href="http://www.amazon.com/dp/0060556579"><strong>The Red Queen</strong></a>: How to account for sex? Answer: parasites. The cost of the brain is tremendous. The only advantage is the red queen race of sexual selection: humor and fore play. Brains are like peacock's feathers: arbitrary, perverse, and conferring no relative advantage.</li>
+    <li><a href="http://www.amazon.com/dp/0226771253"><strong>The Robot's Rebellion</strong></a>: Cognitive dissonance arises from the conflict between the organism and the replicators (genes and memes). Reason is the organism's defense against replicators.</li>
     <li><a href="http://www.amazon.com/dp/1560258489">Sperm Wars</a>: We are built for opportunistic infidelity, and opportunistic rape. Homosexuality receives hostility, since it confers reproductive advantage.</li>
     <li><a href="http://www.amazon.com/dp/0195129148">The Handicap Principle</a>: An explanation of waste in animal behavior. Altruism is a means of expressing social rank.</li>
   </ul>
@@ -210,8 +210,8 @@
 
   <h3>Psychology - Miscellaneous</h3>
   <ul>
-    <li><a class="favorite" href="http://www.amazon.com/dp/0143124986">Give and Take</a></li>
-    <li><a class="favorite" href="http://www.amazon.com/dp/006124189X">Influence</a>: Defense from reciprocation: distinguish between favor and compliance trick. Defense from consistency: follow my gut; tell person the trick they are employing; ask ourselves if we would do the same thing if we could go back in time.</li>
+    <li><a href="http://www.amazon.com/dp/0143124986"><strong>Give and Take</strong></a></li>
+    <li><a href="http://www.amazon.com/dp/006124189X"><strong>Influence</strong></a>: Defense from reciprocation: distinguish between favor and compliance trick. Defense from consistency: follow my gut; tell person the trick they are employing; ask ourselves if we would do the same thing if we could go back in time.</li>
     <li><a href="http://www.amazon.com/dp/0316010669">Blink</a>: Experts and non-experts make high-quality decisions in different ways. Non-experts will actually impair the quality of their decisions if they articulate their reasoning during decision-making.</li>
     <li><a href="http://www.amazon.com/dp/0960522603">Games Criminals Play</a></li>
     <li><a href="http://www.amazon.com/dp/B000VF265Q">How to Be an Assertive Women</a></li>
@@ -228,9 +228,9 @@
 
   <h3>Science</h3>
   <ul>
-    <li><a class="favorite" href="http://www.amazon.com/dp/0062464310">Homo Deus</a></li>
-    <li><a class="favorite" href="http://www.amazon.com/dp/0062316095">Sapiens</a></li>
-    <li><a class="favorite" href="http://www.amazon.com/dp/0307454584">Science Matters</a></li>
+    <li><a href="http://www.amazon.com/dp/0062464310"><strong>Homo Deus</strong></a></li>
+    <li><a href="http://www.amazon.com/dp/0062316095"><strong>Sapiens</strong></a></li>
+    <li><a href="http://www.amazon.com/dp/0307454584"><strong>Science Matters</strong></a></li>
     <li><a href="http://www.amazon.com/dp/0345331354">Cosmos</a>: War correlates with 2 things: the suppression of sexual behavior among adolescents and the absence of physical affection for the young.</li>
     <li><a href="http://www.amazon.com/dp/046502596X">The Pattern on the Stone</a>: Systems that result from design can be understood by studying the parts. Systems that result from evolution cannot be understood by that method.</li>
   </ul>
