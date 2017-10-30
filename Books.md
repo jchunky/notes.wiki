@@ -82,7 +82,7 @@
     <li><a href="http://www.amazon.com/dp/0544279328"><strong>How to Raise a Wild Child</strong></a></li>
     <li><a href="http://www.amazon.com/dp/155643880X"><strong>In the Realm of Hungry Ghosts</strong></a>: Functional differentiation is the ability to function depending on certain conditions in the environments. Basic differentiation is the ability to function independent of the environmental context. Lack of attunement in the first 3 years of life makes people vulnerable to addiction. Attunement happens when a child feels understood, accepted, mirrored. Bare attention. Counter will: we naturally resist external and internal imposition. Shame destroys motivation.</li>
     <li><a href="http://www.amazon.com/dp/0345472322"><strong>Mindset</strong></a></li>
-    <li><a href="http://www.amazon.com/dp/0143037390">The Read-Aloud Handbook</a>: <a href="http://jchunky.blogspot.com/2007/11/read-aloud-handbook.html"><strong>Read my review</strong></a>.</li>
+    <li><a href="http://www.amazon.com/dp/0143037390"><strong>The Read-Aloud Handbook</strong></a>: <a href="http://jchunky.blogspot.com/2007/11/read-aloud-handbook.html">Read my review</a>.</li>
     <li><a href="http://www.amazon.com/dp/0312427654">Better</a>: Once birth became a professional service, natural child birth was replaced with cesarians, since they scale better.</li>
     <li><a href="http://www.imdb.com/title/tt2395155">Birth Story (Movie)</a>: Origins of the modern midwifery movement in the United States.</li>
     <li><a href="http://www.amazon.com/dp/0865714487">Dumbing Us Down</a>: Homeschooled kids in New York state are 5 to 10 years ahead of kids who go to public school.</li>
