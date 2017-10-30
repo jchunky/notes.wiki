@@ -27,12 +27,12 @@
 
   <h3>Study</h3>
   <ul>
-    <li><a class="favorite" href="http://www.databasically.com/2014/06/23/all-the-little-things/">All the Little Things by Sandi Metz</a></li>
-    <li><a class="favorite" href="http://www.youtube.com/watch?v=tq5SQ4W3gRI">Functional Principles for OO Development by Jessica Kerr</a></li>
-    <li><a class="favorite" href="http://www.youtube.com/watch?v=npOGOmkxuio">Rules by Sandi Metz</a></li>
-    <li><a class="favorite" href="https://www.youtube.com/watch?v=kIKwPNKXaLU">Tackling Complexity in the Heart of Software</a></li>
-    <li><a class="favorite" href="http://www.youtube.com/watch?v=URSWYvyc42M">The Magic Tricks of Testing by Sandi Metz</a></li>
-    <li><a class="favorite" href="http://kytrinyx.com/talks/therapeutic-refactoring">Therapeutic Refactoring by Katrina Owen</a></li>
+    <li><a href="http://www.databasically.com/2014/06/23/all-the-little-things/"><strong>All the Little Things by Sandi Metz</strong></a></li>
+    <li><a href="http://www.youtube.com/watch?v=tq5SQ4W3gRI"><strong>Functional Principles for OO Development by Jessica Kerr</strong></a></li>
+    <li><a href="http://www.youtube.com/watch?v=npOGOmkxuio"><strong>Rules by Sandi Metz</strong></a></li>
+    <li><a href="https://www.youtube.com/watch?v=kIKwPNKXaLU"><strong>Tackling Complexity in the Heart of Software</strong></a></li>
+    <li><a href="http://www.youtube.com/watch?v=URSWYvyc42M"><strong>The Magic Tricks of Testing by Sandi Metz</strong></a></li>
+    <li><a href="http://kytrinyx.com/talks/therapeutic-refactoring"><strong>Therapeutic Refactoring by Katrina Owen</strong></a></li>
     <li><a href="https://www.destroyallsoftware.com/talks/boundaries">Boundaries by Gary Bernhardt</a></li>
     <li><a href="http://blog.groupbuddies.com/posts/20-clean-architecture">Clean Architecture</a></li>
     <li><a href="https://www.youtube.com/watch?v=-54SDanDC00">Component-based Architectures in Ruby and Rails by Stephan Hagemann</a></li>
@@ -73,7 +73,7 @@
 
   <h3>Reference</h3>
   <ul>
-    <li><a class="favorite" href="https://github.com/bbatsov/ruby-style-guide">Ruby style guide</a></li>
+    <li><a href="https://github.com/bbatsov/ruby-style-guide"><strong>Ruby style guide</strong></a></li>
     <li><a href="http://www.justinweiss.com/articles/4-simple-memoization-patterns-in-ruby-and-one-gem/">4 Simple Memoization Patterns in Ruby</a></li>
     <li><a href="http://blog.arkency.com/2014/01/ruby-to-enum-for-enumerator/">Stop including Enumerable, return Enumerator instead</a></li>
     <li><a href="http://guides.rubyonrails.org/migrations.html#using-models-in-your-migrations">Using Models in Your Migrations</a></li>
