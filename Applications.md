@@ -1,7 +1,7 @@
 <div>
   <h3>Chrome</h3>
   <ul>
-    <li><a href="https://chrome.google.com/webstore/detail/animation-policy/ncigbofjfbodhkaffojakplpmnleeoee?hl=en">Animation Policy</a>: Disable Auto-play.</li>
+    <li><a href="https://chrome.google.com/webstore/detail/animation-policy/ncigbofjfbodhkaffojakplpmnleeoee?hl=en">Animation Policy</a>: Disable Autoplay.</li>
     <li>Block third-party cookies: Chrome -> Preferences -> Advanced -> Privacy and security -> Content settings -> Cookies -> Block third-party cookies.</li>
     <li><a href="https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm?hl=en">uBlock Origin</a>
       <ul>
@@ -14,7 +14,7 @@
 
   <h3>Safari</h3>
   <ul>
-    <li>Disable Autoplay: Safari Preferences -> Websites -> General -> Auto-Play -> When visiting other websites -> Never Auto-Play.</li>
+    <li>Disable Autoplay: Safari Preferences -> Websites -> General -> Autoplay -> When visiting other websites -> Never Autoplay.</li>
     <li>Prevent cross-site tracking: Safari Preferences -> Privacy -> Website tracking -> Prevent cross-site tracking.</li>
   </ul>
 
