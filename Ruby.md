@@ -17,6 +17,7 @@
     <li><a href="https://github.com/emilybache/GildedRose-Refactoring-Kata">Kata: Gilded Rose</a></li>
     <li><a href="https://github.com/kytrinyx/exos">Kata: Legacy code examples for refactoring</a></li>
     <li><a href="https://github.com/emilybache/KataMedicineClash">Kata: Medicine Clash</a></li>
+    <li><a href="https://github.com/emilybache/Parrot-Refactoring-Kata">Kata: Parrot</a></li>
     <li><a href="https://github.com/emilybache/trivia">Kata: Trivia</a></li>
     <li><a href="https://github.com/emilybache/Yatzy-Refactoring-Kata">Kata: Yatzy</a></li>
     <li><a href="http://rubykoans.com/">Ruby Koans</a></li>
