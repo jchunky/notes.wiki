@@ -12,6 +12,14 @@
     <li><a href="http://codecombat.com">CodeCombat</a></li>
     <li><a href="https://www.codeschool.com/">Code School</a></li>
     <li><a href="https://www.coursera.org/">Coursera</a></li>
+    <li><a href="http://rubykoans.com/">Ruby Koans</a></li>
+    <li><a href="https://rubymonk.com/">RubyMonk</a></li>
+    <li><a href="https://github.com/ryanb/ruby-warrior">Ruby Warrior</a></li>
+    -->
+  </ul>
+
+  <h3>Katas</h3>
+  <ul>
     <li><a href="http://codekata.com/kata/kata04-data-munging/">Kata: Data Munging</a></li>
     <li><a href="https://github.com/emilybache/DiamondKata">Kata: Diamond</a></li>
     <li><a href="https://github.com/emilybache/GildedRose-Refactoring-Kata">Kata: Gilded Rose</a></li>
@@ -20,10 +28,6 @@
     <li><a href="https://github.com/emilybache/Parrot-Refactoring-Kata">Kata: Parrot</a></li>
     <li><a href="https://github.com/emilybache/trivia">Kata: Trivia</a></li>
     <li><a href="https://github.com/emilybache/Yatzy-Refactoring-Kata">Kata: Yatzy</a></li>
-    <li><a href="http://rubykoans.com/">Ruby Koans</a></li>
-    <li><a href="https://rubymonk.com/">RubyMonk</a></li>
-    <li><a href="https://github.com/ryanb/ruby-warrior">Ruby Warrior</a></li>
-    -->
   </ul>
 
   <h3>Study</h3>
