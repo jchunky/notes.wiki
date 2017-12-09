@@ -22,10 +22,12 @@
   <ul>
     <li><a href="http://codekata.com/kata/kata04-data-munging/">Data Munging</a></li>
     <li><a href="https://github.com/emilybache/DiamondKata">Diamond</a></li>
+    <li><a href="https://github.com/jessitron/fp4rd">Functional Principles for the Ruby Developer</a></li>
     <li><a href="https://github.com/emilybache/GildedRose-Refactoring-Kata">Gilded Rose</a></li>
     <li><a href="https://github.com/kytrinyx/exos">Legacy code examples for refactoring</a></li>
     <li><a href="https://github.com/emilybache/KataMedicineClash">Medicine Clash</a></li>
     <li><a href="https://github.com/emilybache/Parrot-Refactoring-Kata">Parrot</a></li>
+    <li><a href="https://github.com/emilybache/Racing-Car-Katas">Racing Car</a></li>
     <li><a href="https://github.com/emilybache/Tennis-Refactoring-Kata">Tennis</a></li>
     <li><a href="https://github.com/emilybache/trivia">Trivia</a></li>
     <li><a href="https://github.com/emilybache/Yatzy-Refactoring-Kata">Yatzy</a></li>
