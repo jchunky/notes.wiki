@@ -216,6 +216,7 @@
     <li><a href="http://www.amazon.com/dp/0316010669">Blink</a>: Experts and non-experts make high-quality decisions in different ways. Non-experts will actually impair the quality of their decisions if they articulate their reasoning during decision-making.</li>
     <li><a href="http://www.amazon.com/dp/0960522603">Games Criminals Play</a></li>
     <li><a href="http://www.amazon.com/dp/B000VF265Q">How to Be an Assertive Women</a></li>
+    <li><a href="https://www.amazon.com/dp/0060753641">Mating in Captivity</a></li>
     <li><a href="http://www.amazon.com/dp/0385662505">Mental Traps</a>: Stress and misery are not caused by what happens to us. They are caused by how we think about what happens to us.</li>
     <li><a href="http://www.amazon.com/dp/0316017922">Outliers</a>: Mastery is ten thousand hours.</li>
     <li><a href="http://www.amazon.com/dp/006135323X">Predictably Irrational</a></li>
