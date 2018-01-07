@@ -28,6 +28,7 @@
   <ul>
     <li><a href="https://www.amazon.com/dp/1101980168"><strong>Illuminate</strong></a></li>
     <li><a href="http://www.amazon.com/dp/1400064287"><strong>Made to Stick</strong></a>: How to present ideas in a compelling manner.</li>
+    <li><a href="https://www.amazon.com/dp/1250103509"><strong>Radical Candor</strong></a></li>
     <li><a href="http://www.amazon.com/dp/477002780X"><strong>Words in Context</strong></a>: Boundaries in the semantic landscape are, for the most part, arbitrary.</li>
     <li><a href="http://www.amazon.com/dp/0071771328">Crucial Conversations</a></li>
     <li><a href="http://www.amazon.com/dp/189200528X">Nonviolent Communication</a></li>
