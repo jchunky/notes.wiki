@@ -2,8 +2,8 @@
   <h3>Chrome</h3>
   <ul>
     <li><a href="https://chrome.google.com/webstore/detail/animation-policy/ncigbofjfbodhkaffojakplpmnleeoee?hl=en">Animation Policy</a>: Disable Autoplay.</li>
-    <li><a href="https://chrome.google.com/webstore/detail/pagezipper/fbbmnbomimdgmecfpbilhoafgmmeagef">PageZipper</a>: Auto-pagination.</li>
     <li>Block third-party cookies: Chrome -> Preferences -> Advanced -> Privacy and security -> Content settings -> Cookies -> Block third-party cookies.</li>
+    <li><a href="https://chrome.google.com/webstore/detail/pagezipper/fbbmnbomimdgmecfpbilhoafgmmeagef">PageZipper</a>: Auto-pagination.</li>
     <li><a href="https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm?hl=en">uBlock Origin</a>
       <ul>
         <li>Settings -> Disable 'Make use of context menu where appropriate'.</li>
