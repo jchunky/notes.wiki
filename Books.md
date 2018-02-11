@@ -28,17 +28,19 @@
 
   <h3>Communication</h3>
   <ul>
-    <li><a href="https://www.amazon.com/dp/1101980168"><strong>Illuminate</strong></a></li>
-    <li><a href="http://www.amazon.com/dp/1400064287"><strong>Made to Stick</strong></a>: How to present ideas in a compelling manner.</li>
-    <li><a href="https://www.amazon.com/dp/1250103509"><strong>Radical Candor</strong></a></li>
-    <li><a href="http://www.amazon.com/dp/477002780X"><strong>Words in Context</strong></a>: Boundaries in the semantic landscape are, for the most part, arbitrary.</li>
-    <li><a href="http://www.amazon.com/dp/0071771328">Crucial Conversations</a></li>
-    <li><a href="http://www.amazon.com/dp/189200528X">Nonviolent Communication</a></li>
+    <li><a href="http://www.amazon.com/dp/189200528X"><strong>Nonviolent Communication</strong></a></li>
     <li><a href="http://www.amazon.com/dp/0060891548">On Writing Well</a>: Write for myself.</li>
-    <li><a href="http://www.amazon.com/dp/0826428584">The Improv Handbook</a></li>
-    <li><a href="http://www.amazon.com/dp/0679772642">True and False: Heresy and Common Sense for the Actor</a>: Belief produces self-deception.</li>
+    <li><a href="https://www.amazon.com/dp/1250103509">Radical Candor</a></li>
     <li><a href="http://www.amazon.com/dp/0883473232">Why Am I Afraid to Tell You Who I Am</a>: Express "gut level" feelings and emotions as they are experienced.</li>
     <li><a href="http://www.amazon.com/dp/0877733759">Writing Down the Bones</a></li>
+<!--
+    <li><a href="https://www.amazon.com/dp/1101980168"><strong>Illuminate</strong></a></li>
+    <li><a href="http://www.amazon.com/dp/1400064287"><strong>Made to Stick</strong></a>: How to present ideas in a compelling manner.</li>
+    <li><a href="http://www.amazon.com/dp/477002780X"><strong>Words in Context</strong></a>: Boundaries in the semantic landscape are, for the most part, arbitrary.</li>
+    <li><a href="http://www.amazon.com/dp/0071771328">Crucial Conversations</a></li>
+    <li><a href="http://www.amazon.com/dp/0826428584">The Improv Handbook</a></li>
+    <li><a href="http://www.amazon.com/dp/0679772642">True and False: Heresy and Common Sense for the Actor</a>: Belief produces self-deception.</li>
+-->
   </ul>
 
   <h3>Design</h3>
