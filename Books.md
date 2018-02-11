@@ -95,22 +95,24 @@
     <li><a href="http://www.amazon.com/dp/0143037390"><strong>The Read-Aloud Handbook</strong></a>: <a href="http://jchunky.blogspot.com/2007/11/read-aloud-handbook.html">Read my review</a>.</li>
     <li><a href="http://www.amazon.com/dp/0393253627"><strong>The Well-Trained Mind</strong></a></li>
     <li><a href="http://www.amazon.com/dp/0312427654">Better</a>: Once birth became a professional service, natural child birth was replaced with cesarians, since they scale better.</li>
-    <li><a href="http://www.imdb.com/title/tt2395155">Birth Story (Movie)</a>: Origins of the modern midwifery movement in the United States.</li>
-    <li><a href="http://www.amazon.com/dp/0143123580">Bringing Up Bebe</a></li>
     <li><a href="http://www.amazon.com/dp/0865714487">Dumbing Us Down</a>: Homeschooled kids in New York state are 5 to 10 years ahead of kids who go to public school.</li>
     <li><a href="http://www.amazon.com/dp/0375760288">Hold On to Your Kids</a></li>
-    <li><a href="http://www.amazon.com/dp/0544279328">How to Raise a Wild Child</a></li>
     <li><a href="http://www.amazon.com/dp/0380811960">How to Talk So Kids Will Listen</a>: Ostensibly, a guide for parents on how to talk with their children. Really, it's about how to talk with human beings.</li>
-    <li><a href="http://www.amazon.com/dp/1561459151">Little Rabbit's New Baby</a>: A children's book to help the first child prepare for the arrival of the second child.</li>
     <li><a href="http://www.amazon.com/dp/0345472322">Mindset</a></li>
-    <li><a href="http://www.amazon.com/dp/1594205558">Reclaiming Conversation</a></li>
     <li><a href="http://www.amazon.com/dp/1594206090">Self-Reg</a></li>
     <li><a href="http://www.amazon.com/dp/0966836774">Sign With Your Baby</a>: Babies can learn sign language before their vocal cords are ready for speech.</li>
     <li><a href="http://www.amazon.com/dp/B002LLRDS8">Simplicity Parenting</a>: Children need lots of unstructured time. When is comes to toys, books, and structured activites, less is more. Children benefit from ritual.</li>
     <li><a href="http://www.amazon.com/dp/1930775342">Sleeping with Your Baby</a></li>
-    <li><a href="http://www.imdb.com/title/tt0995061">The Business of Being Born (Movie)</a>: Shows the escalation of intervention in the modern medical system in the United States.</li>
     <li><a href="http://www.amazon.com/dp/0201050714">The Continuum Concept</a>: An account of how the Yequana South American Indians raise their children. The Yequana hold their children continuously for the first year. They don't protect their children, and they don't coerce or make decisions for their children. The impact of these behaviors on the children is remarkable.</li>
+<!--
+    <li><a href="http://www.imdb.com/title/tt2395155">Birth Story (Movie)</a>: Origins of the modern midwifery movement in the United States.</li>
+    <li><a href="http://www.amazon.com/dp/0143123580">Bringing Up Bebe</a></li>
+    <li><a href="http://www.amazon.com/dp/0544279328">How to Raise a Wild Child</a></li>
+    <li><a href="http://www.amazon.com/dp/1561459151">Little Rabbit's New Baby</a>: A children's book to help the first child prepare for the arrival of the second child.</li>
+    <li><a href="http://www.amazon.com/dp/1594205558">Reclaiming Conversation</a></li>
+    <li><a href="http://www.imdb.com/title/tt0995061">The Business of Being Born (Movie)</a>: Shows the escalation of intervention in the modern medical system in the United States.</li>
     <li><a href="http://www.amazon.com/dp/1401029736">When Your Doctor is Wrong: Hepatitis B Vaccine and Autism</a></li>
+-->
   </ul>
 
   <h3>Philosophy</h3>
