@@ -79,11 +79,13 @@
     <li><a href="http://www.amazon.com/dp/0345528581">You Are Your Own Gym</a></li>
   </ul>
 
+<!--
   <h3>Money</h3>
   <ul>
     <li><a href="http://www.amazon.com/dp/0761513116">The Wealthy Barber</a></li>
     <li><a href="http://www.amazon.com/dp/0143115766">Your Money or Your Life</a></li>
   </ul>
+-->
 
   <h3>Parenting</h3>
   <ul>
