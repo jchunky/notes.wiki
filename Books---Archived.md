@@ -124,9 +124,9 @@
 
   <h3>Psychology - Evolutionary</h3>
   <ul>
+    <li><a href="http://www.amazon.com/dp/0226771253"><strong>The Robot's Rebellion</strong></a>: Cognitive dissonance arises from the conflict between the organism and the replicators (genes and memes). Reason is the organism's defense against replicators.</li>
     <li><a href="http://www.amazon.com/dp/1560258489">Sperm Wars</a>: We are built for opportunistic infidelity, and opportunistic rape. Homosexuality receives hostility, since it confers reproductive advantage.</li>
     <li><a href="http://www.amazon.com/dp/0195129148">The Handicap Principle</a>: An explanation of waste in animal behavior. Altruism is a means of expressing social rank.</li>
-    <li><a href="http://www.amazon.com/dp/0226771253"><strong>The Robot's Rebellion</strong></a>: Cognitive dissonance arises from the conflict between the organism and the replicators (genes and memes). Reason is the organism's defense against replicators.</li>
   </ul>
 
   <h3>Psychology - Mindfulness</h3>
