@@ -153,43 +153,45 @@
   <h3>Programming - Miscellaneous</h3>
   <ul>
     <li><a href="https://www.sandimetz.com/99bottles"><strong>99 Bottles of OOP</strong></a></li>
+    <li><a href="http://www.confidentruby.com/"><strong>Confident Ruby</strong></a></li>
     <li><a href="http://www.amazon.com/dp/0321584104"><strong>Eloquent Ruby</strong></a></li>
     <li><a href="http://www.amazon.com/dp/0321721330"><strong>Practical Object-Oriented Design in Ruby</strong></a></li>
-    <li><a href="http://www.amazon.com/dp/0321514521">Agile Adoption Patterns</a></li>
     <li><a href="http://www.amazon.com/dp/0131479415">Agile Estimating and Planning</a></li>
-    <li><a href="http://www.amazon.com/dp/0131424602">Agile Management for Software Engineering</a></li>
-    <li><a href="http://www.amazon.com/dp/0977616649">Agile Retrospectives</a></li>
-    <li><a href="http://www.amazon.com/dp/0321482751">Agile Software Development</a></li>
-    <li><a href="http://www.confidentruby.com/">Confident Ruby</a></li>
     <li><a href="http://www.amazon.com/dp/0321601912">Continuous Delivery</a></li>
     <li><a href="http://www.amazon.com/dp/0321490452">Design Patterns in Ruby</a></li>
     <li><a href="http://www.amazon.com/dp/0321125215">Domain-Driven Design</a></li>
-    <li><a href="http://pragprog.com/book/ager/exceptional-ruby">Exceptional Ruby</a></li>
     <li><a href="http://www.amazon.com/dp/0321278658">Extreme Programming Explained</a></li>
     <li><a href="http://www.amazon.com/dp/0321503627">Growing Object-Oriented Software</a></li>
-    <li><a href="https://leanpub.com/growing-rails">Growing Rails Applications in Practice</a></li>
     <li><a href="http://www.amazon.com/dp/1449389554">Hackers and Painters</a></li>
     <li><a href="http://www.amazon.com/dp/0596007124">Head First Design Patterns</a></li>
     <li><a href="http://www.amazon.com/dp/0321834577">Implementing Domain-Driven Design</a></li>
     <li><a href="http://www.amazon.com/dp/0321437381">Implementing Lean Software Development</a></li>
-    <li><a href="http://www.amazon.com/dp/0321413091">Implementation Patterns</a></li>
     <li><a href="http://objectsonrails.com/">Objects on Rails</a></li>
-    <li><a href="http://www.amazon.com/dp/0201844575">Questioning Extreme Programming</a></li>
-    <li><a href="http://www.amazon.com/dp/0321604814">Rails AntiPatterns</a></li>
-    <li><a href="http://railsoopbook.com/">Rails As She Is Spoke</a></li>
-    <li><a href="https://rebuilding-rails.com/">Rebuilding Rails</a></li>
     <li><a href="http://www.amazon.com/dp/0201485672">Refactoring</a></li>
     <li><a href="http://www.amazon.com/dp/0321603508">Refactoring: Ruby Edition</a></li>
     <li><a href="http://www.amazon.com/dp/0321213351">Refactoring to Patterns</a></li>
     <li><a href="http://www.amazon.com/dp/0978739213">Release It</a></li>
     <li><a href="http://www.amazon.com/dp/1617290084">Specification by Example</a></li>
-    <li><a href="http://www.amazon.com/dp/0130668397">Streamlined Object Modeling</a></li>
     <li><a href="http://mitpress.mit.edu/sicp/full-text/book/book.html">Structure and Interpretation of Computer Programs</a></li>
     <li><a href="http://www.amazon.com/dp/0321146530">Test Driven Development</a></li>
-    <li><a href="http://www.amazon.com/dp/0596527675">The Art of Agile Development</a></li>
     <li><a href="http://www.amazon.com/dp/0131177052">Working Effectively with Legacy Code</a></li>
     <li><a href="http://www.amazon.com/dp/0978638751">Workplace Management</a></li>
+<!--
+    <li><a href="http://www.amazon.com/dp/0321514521">Agile Adoption Patterns</a></li>
+    <li><a href="http://www.amazon.com/dp/0131424602">Agile Management for Software Engineering</a></li>
+    <li><a href="http://www.amazon.com/dp/0977616649">Agile Retrospectives</a></li>
+    <li><a href="http://www.amazon.com/dp/0321482751">Agile Software Development</a></li>
+    <li><a href="http://pragprog.com/book/ager/exceptional-ruby">Exceptional Ruby</a></li>
+    <li><a href="https://leanpub.com/growing-rails">Growing Rails Applications in Practice</a></li>
+    <li><a href="http://www.amazon.com/dp/0321413091">Implementation Patterns</a></li>
+    <li><a href="http://www.amazon.com/dp/0201844575">Questioning Extreme Programming</a></li>
+    <li><a href="http://www.amazon.com/dp/0321604814">Rails AntiPatterns</a></li>
+    <li><a href="http://railsoopbook.com/">Rails As She Is Spoke</a></li>
+    <li><a href="https://rebuilding-rails.com/">Rebuilding Rails</a></li>
+    <li><a href="http://www.amazon.com/dp/0130668397">Streamlined Object Modeling</a></li>
+    <li><a href="http://www.amazon.com/dp/0596527675">The Art of Agile Development</a></li>
     <li><a href="http://www.amazon.com/dp/0131495054">xUnit Test Patterns</a></li>
+-->
   </ul>
 
   <h3>Psychology - Developmental</h3>
