@@ -87,7 +87,6 @@
     <li><a href="http://mitpress.mit.edu/sicp/full-text/book/book.html">Structure and Interpretation of Computer Programs</a></li>
     <li><a href="http://www.amazon.com/dp/0321146530">Test Driven Development</a></li>
     <li><a href="http://www.amazon.com/dp/0131177052">Working Effectively with Legacy Code</a></li>
-    <li><a href="http://www.amazon.com/dp/0978638751">Workplace Management</a></li>
   </ul>
 
   <h3>Psychology - Developmental</h3>
