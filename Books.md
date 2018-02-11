@@ -52,8 +52,10 @@
     <li><a href="http://www.amazon.com/dp/0385267746">The Design of Everyday Things</a></li>
     <li><a href="http://www.amazon.com/dp/0133966151">The Non-Designer's Design Book </strong></li>
     <li><a href="http://www.amazon.com/dp/0195024028">The Timeless Way of Building</a></li>
-    <li><a href="http://www.amazon.com/dp/006097625X">Understanding Comics</a></li>
     <li><a href="http://www.amazon.com/dp/0961392126">Visual Explanations</a></li>
+<!--
+    <li><a href="http://www.amazon.com/dp/006097625X">Understanding Comics</a></li>
+-->
   </ul>
 
 <!--
