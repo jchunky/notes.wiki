@@ -199,20 +199,24 @@
     <li><a href="http://www.amazon.com/dp/0684852667">Crime and Human Nature</a>: The thing that correlates highest with violent criminal behavior is poor parenting.</li>
     <li><a href="http://www.amazon.com/dp/0393700569">Family Evaluation</a>: Systems thinking applied to human behavior.</li>
     <li><a href="http://www.amazon.com/dp/0898620597">Generation to Generation</a>: The role of a leader in the context of systems thinking.</li>
-    <li><a href="http://www.amazon.com/dp/1400077427">Stumbling on Happiness</a>: On the futility of pursuing happiness.</li>
     <li><a href="http://www.amazon.com/dp/1572307404">The Developing Mind</a>: The brain is principally a tool for social navigation. Consequently, the most influential stimulus in the development of a child is the quality of the emotional interaction the child has with adults.</li>
     <li><a href="http://www.amazon.com/dp/097634551X">The Eight Concepts of Bowen Theory</a></li>
     <li><a href="http://www.amazon.com/dp/0743243153">The Road Less Traveled</a>: On infatuation, love, and the development of ego boundaries.</li>
     <li><a href="http://www.amazon.com/dp/0470923350">When the Body Says No</a></li>
+<!--
+    <li><a href="http://www.amazon.com/dp/1400077427">Stumbling on Happiness</a>: On the futility of pursuing happiness.</li>
+-->
   </ul>
 
   <h3>Psychology - Evolutionary</h3>
   <ul>
-    <li><a href="http://www.amazon.com/dp/0679763996"><strong>The Moral Animal</strong></a>: Humans are built for self-deception.</li>
-    <li><a href="http://www.amazon.com/dp/0060556579"><strong>The Red Queen</strong></a>: How to account for sex? Answer: parasites. The cost of the brain is tremendous. The only advantage is the red queen race of sexual selection: humor and fore play. Brains are like peacock's feathers: arbitrary, perverse, and conferring no relative advantage.</li>
-    <li><a href="http://www.amazon.com/dp/0226771253"><strong>The Robot's Rebellion</strong></a>: Cognitive dissonance arises from the conflict between the organism and the replicators (genes and memes). Reason is the organism's defense against replicators.</li>
-    <li><a href="http://www.amazon.com/dp/1560258489">Sperm Wars</a>: We are built for opportunistic infidelity, and opportunistic rape. Homosexuality receives hostility, since it confers reproductive advantage.</li>
     <li><a href="http://www.amazon.com/dp/0195129148">The Handicap Principle</a>: An explanation of waste in animal behavior. Altruism is a means of expressing social rank.</li>
+    <li><a href="http://www.amazon.com/dp/0679763996">The Moral Animal</a>: Humans are built for self-deception.</li>
+    <li><a href="http://www.amazon.com/dp/0060556579">The Red Queen</a>: How to account for sex? Answer: parasites. The cost of the brain is tremendous. The only advantage is the red queen race of sexual selection: humor and fore play. Brains are like peacock's feathers: arbitrary, perverse, and conferring no relative advantage.</li>
+    <li><a href="http://www.amazon.com/dp/0226771253">The Robot's Rebellion</a>: Cognitive dissonance arises from the conflict between the organism and the replicators (genes and memes). Reason is the organism's defense against replicators.</li>
+<!--
+    <li><a href="http://www.amazon.com/dp/1560258489">Sperm Wars</a>: We are built for opportunistic infidelity, and opportunistic rape. Homosexuality receives hostility, since it confers reproductive advantage.</li>
+-->
   </ul>
 
   <h3>Psychology - Mindfulness</h3>
