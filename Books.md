@@ -1,13 +1,13 @@
 <div>
   <h3>Business</h3>
   <ul>
-    <li><a href="http://www.amazon.com/dp/0393324818"><strong>Moneyball</strong></a></li>
+    <li><a href="http://www.amazon.com/dp/0787960756"><strong>The Five Dysfunctions of a Team</strong></a></li>
     <li><a href="http://www.amazon.com/dp/0321268776">Collaboration Explained</a></li>
     <li><a href="http://www.amazon.com/dp/9082056909">Commitment</a>: <a href="http://jchunky.blogspot.com/2014/12/real-options.html">Read my review</a>.</li>
     <li><a href="http://www.amazon.com/dp/0066620996">Good to Great</a></li>
     <li><a href="http://www.amazon.com/dp/0955683645">Impact Mapping</a></li>
+    <li><a href="http://www.amazon.com/dp/0393324818">Moneyball</a></li>
     <li><a href="http://www.amazon.com/dp/150112174X">Sprint</a></li>
-    <li><a href="http://www.amazon.com/dp/0787960756">The Five Dysfunctions of a Team</a></li>
     <li><a href="http://www.amazon.com/dp/0787947237">The Skilled Facilitator</a>: The best way to improve how people make decisions is to serve as a model. Publicly declare observations and reasoning, and solicit feedback. It is essential for creating an environment that does not avoid conflict to name people specifically and publicly when undesirable behavior is observed. The only strategies that should be employed to influence others are those that can be publicly declared before using them, and they should be declared.</li>
 <!--
     <li><a href="http://www.amazon.com/dp/1422139778">The Opposable Mind</a>: Distinguish between models and reality. Be explicit about models. Refine them based on data. Solicit the models of others.</li>
