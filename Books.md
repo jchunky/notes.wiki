@@ -69,14 +69,16 @@
 
   <h3>Health</h3>
   <ul>
+    <li><a href="http://www.amazon.com/dp/1628600837"><strong>Becoming a Supple Leopard</strong></a></li>
     <li><a href="http://www.amazon.com/dp/1554682223">Anticancer</a></li>
-    <li><a href="http://www.amazon.com/dp/1628600837">Becoming a Supple Leopard</a></li>
     <li><a href="http://www.amazon.com/dp/1628600586">Deskbound</a></li>
-    <li><a href="http://www.amazon.com/dp/1594203083">Food Rules</a></li>
     <li><a href="http://www.amazon.com/dp/1628600098">Ready to Run</a></li>
+<!--
+    <li><a href="http://www.amazon.com/dp/1594203083">Food Rules</a></li>
     <li><a href="http://www.amazon.com/dp/0446678678">The Protein Power Lifeplan</a></li>
     <li><a href="http://www.amazon.com/dp/1609614798">Wheat Belly</a></li>
     <li><a href="http://www.amazon.com/dp/0345528581">You Are Your Own Gym</a></li>
+-->
   </ul>
 
 <!--
