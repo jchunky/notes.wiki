@@ -1,8 +1,12 @@
 <div>
   <h3>Business</h3>
   <ul>
+    <li><a href="http://www.amazon.com/dp/0321268776">Collaboration Explained</a></li>
+    <li><a href="http://www.amazon.com/dp/9082056909">Commitment</a>: <a href="http://jchunky.blogspot.com/2014/12/real-options.html">Read my review</a>.</li>
+    <li><a href="http://www.amazon.com/dp/0955683645">Impact Mapping</a></li>
     <li><a href="http://www.amazon.com/dp/1422139778">The Opposable Mind</a>: Distinguish between models and reality. Be explicit about models. Refine them based on data. Solicit the models of others.</li>
     <li><a href="http://www.amazon.com/dp/0465044115">The Responsibility Virus</a>: On the costs of avoiding uncomfortable conversations, and how to hold such conversations well.</li>
+    <li><a href="http://www.amazon.com/dp/0787947237">The Skilled Facilitator</a>: The best way to improve how people make decisions is to serve as a model. Publicly declare observations and reasoning, and solicit feedback. It is essential for creating an environment that does not avoid conflict to name people specifically and publicly when undesirable behavior is observed. The only strategies that should be employed to influence others are those that can be publicly declared before using them, and they should be declared.</li>
     <li><a href="http://www.amazon.com/dp/0130086959">Artful Making</a>: "Mistake", "failure", and "experiment" are not useful words to artists.</li>
     <li><a href="http://www.amazon.com/dp/0986046205">B4B</a></li>
     <li><a href="http://www.amazon.com/dp/1594484805">Drive</a></li>
@@ -40,6 +44,7 @@
 
   <h3>Health</h3>
   <ul>
+    <li><a href="http://www.amazon.com/dp/1628600586">Deskbound</a></li>
     <li><a href="http://www.amazon.com/dp/1594203083">Food Rules</a></li>
     <li><a href="http://www.amazon.com/dp/0446678678">The Protein Power Lifeplan</a></li>
     <li><a href="http://www.amazon.com/dp/1609614798">Wheat Belly</a></li>
@@ -59,6 +64,9 @@
     <li><a href="http://www.amazon.com/dp/0544279328">How to Raise a Wild Child</a></li>
     <li><a href="http://www.amazon.com/dp/1561459151">Little Rabbit's New Baby</a>: A children's book to help the first child prepare for the arrival of the second child.</li>
     <li><a href="http://www.amazon.com/dp/1594205558">Reclaiming Conversation</a></li>
+    <li><a href="http://www.amazon.com/dp/1594206090">Self-Reg</a></li>
+    <li><a href="http://www.amazon.com/dp/0966836774">Sign With Your Baby</a>: Babies can learn sign language before their vocal cords are ready for speech.</li>
+    <li><a href="http://www.amazon.com/dp/1930775342">Sleeping with Your Baby</a></li>
     <li><a href="http://www.imdb.com/title/tt0995061">The Business of Being Born (Movie)</a>: Shows the escalation of intervention in the modern medical system in the United States.</li>
     <li><a href="http://www.amazon.com/dp/1401029736">When Your Doctor is Wrong: Hepatitis B Vaccine and Autism</a></li>
   </ul>
@@ -69,6 +77,7 @@
     <li><a href="http://www.amazon.com/dp/0415212448">Human Nature After Darwin</a>: How to think critically.</li>
     <li><a href="http://www.amazon.com/dp/0465030785">I Am a Strange Loop</a>: Self-consciousness arises in the species as soon as individuals start to model the internal states of others. At this point, individuals begin to model themselves. Godel's Incompleteness Theorem, which applies to all artificial models that support self-reference, applies to self-definition. Consequently, our description of ourselves cannot be both complete and consistent.</li>
     <li><a href="http://www.amazon.com/dp/0155013084">Morality and the Meaning of Life</a>: The question 'What is the meaning of life?' is meaningless in any objective sense.</li>
+    <li><a href="http://www.amazon.com/dp/0198249926">Morals by Agreement</a>: We have very good reasons to confer moral regard on those for which there is potential for mutual cooperative gain. This single factor (potential for mutual cooperative gain) is the strongest general predictor for whether one person actually confers moral regard on another.</li>
     <li><a href="http://www.amazon.com/dp/0141018941">On the Suffering of the World</a>: We are born on a prison planet. The best we can hope for is compassion towards those who are not aware of this fact.</li>
     <li><a href="http://www.amazon.com/dp/0679779175">The Consolations of Philosophy</a></li>
     <li><a href="http://www.amazon.com/dp/0199988781">The Self Illusion</a></li>
@@ -86,13 +95,19 @@
     <li><a href="http://www.amazon.com/dp/0131424602">Agile Management for Software Engineering</a></li>
     <li><a href="http://www.amazon.com/dp/0977616649">Agile Retrospectives</a></li>
     <li><a href="http://www.amazon.com/dp/0321482751">Agile Software Development</a></li>
+    <li><a href="http://www.amazon.com/dp/0321490452">Design Patterns in Ruby</a></li>
     <li><a href="http://pragprog.com/book/ager/exceptional-ruby">Exceptional Ruby</a></li>
     <li><a href="https://leanpub.com/growing-rails">Growing Rails Applications in Practice</a></li>
     <li><a href="http://www.amazon.com/dp/0321413091">Implementation Patterns</a></li>
+    <li><a href="http://www.amazon.com/dp/0321834577">Implementing Domain-Driven Design</a></li>
+    <li><a href="http://www.amazon.com/dp/0321437381">Implementing Lean Software Development</a></li>
+    <li><a href="http://objectsonrails.com/">Objects on Rails</a></li>
     <li><a href="http://www.amazon.com/dp/0201844575">Questioning Extreme Programming</a></li>
     <li><a href="http://www.amazon.com/dp/0321604814">Rails AntiPatterns</a></li>
     <li><a href="http://railsoopbook.com/">Rails As She Is Spoke</a></li>
     <li><a href="https://rebuilding-rails.com/">Rebuilding Rails</a></li>
+    <li><a href="http://www.amazon.com/dp/0321603508">Refactoring: Ruby Edition</a></li>
+    <li><a href="http://www.amazon.com/dp/1617290084">Specification by Example</a></li>
     <li><a href="http://www.amazon.com/dp/0130668397">Streamlined Object Modeling</a></li>
     <li><a href="http://www.amazon.com/dp/0596527675">The Art of Agile Development</a></li>
     <li><a href="http://www.amazon.com/dp/0131495054">xUnit Test Patterns</a></li>
@@ -100,17 +115,24 @@
 
   <h3>Psychology - Developmental</h3>
   <ul>
+    <li><a href="http://www.amazon.com/dp/0684852667">Crime and Human Nature</a>: The thing that correlates highest with violent criminal behavior is poor parenting.</li>
+    <li><a href="http://www.amazon.com/dp/0393700569">Family Evaluation</a>: Systems thinking applied to human behavior.</li>
+    <li><a href="http://www.amazon.com/dp/0898620597">Generation to Generation</a>: The role of a leader in the context of systems thinking.</li>
     <li><a href="http://www.amazon.com/dp/1400077427">Stumbling on Happiness</a>: On the futility of pursuing happiness.</li>
+    <li><a href="http://www.amazon.com/dp/097634551X">The Eight Concepts of Bowen Theory</a></li>
   </ul>
 
   <h3>Psychology - Evolutionary</h3>
   <ul>
     <li><a href="http://www.amazon.com/dp/1560258489">Sperm Wars</a>: We are built for opportunistic infidelity, and opportunistic rape. Homosexuality receives hostility, since it confers reproductive advantage.</li>
+    <li><a href="http://www.amazon.com/dp/0195129148">The Handicap Principle</a>: An explanation of waste in animal behavior. Altruism is a means of expressing social rank.</li>
+    <li><a href="http://www.amazon.com/dp/0226771253"><strong>The Robot's Rebellion</strong></a>: Cognitive dissonance arises from the conflict between the organism and the replicators (genes and memes). Reason is the organism's defense against replicators.</li>
   </ul>
 
   <h3>Psychology - Mindfulness</h3>
   <ul>
     <li><a href="http://www.amazon.com/dp/1600940064">How You Stand, How You Move, How You Live</a>: People have a great capacity to endure discomfort, but this capacity can diminish through avoidance.</li>
+    <li><a href="http://www.amazon.com/dp/039370470X">The Mindful Brain</a></li>
     <li><a href="http://www.amazon.com/dp/1451636024">Waking Up</a>: 5 minutes of daily meditation for 5 weeks results in measurable differences in brain behavior.</li>
   </ul>
 
@@ -126,5 +148,6 @@
   <h3>Science</h3>
   <ul>
     <li><a href="http://www.amazon.com/dp/046502596X">The Pattern on the Stone</a>: Systems that result from design can be understood by studying the parts. Systems that result from evolution cannot be understood by that method.</li>
+    <li><a href="http://www.amazon.com/dp/0307454584">Science Matters</a></li>
   </ul>
 </div>
