@@ -221,26 +221,24 @@
 
   <h3>Psychology - Mindfulness</h3>
   <ul>
-    <li><a href="http://www.amazon.com/dp/1600940064">How You Stand, How You Move, How You Live</a>: People have a great capacity to endure discomfort, but this capacity can diminish through avoidance.</li>
     <li><a href="http://www.amazon.com/dp/0861713214">Mindfulness in Plain English</a>: An introduction to the practice of meditation.</li>
     <li><a href="http://www.amazon.com/dp/0062116932">Search Inside Yourself</a></li>
     <li><a href="http://www.amazon.com/dp/B005H7UGFA">The Art of Happiness</a></li>
     <li><a href="http://www.amazon.com/dp/159285849X">The Gifts of Imperfection</a></li>
     <li><a href="http://www.amazon.com/dp/0679778314">The Inner Game of Tennis</a>: Conscious control will impede performance.</li>
     <li><a href="http://www.amazon.com/dp/039370470X">The Mindful Brain</a></li>
-    <li><a href="http://www.amazon.com/dp/1451636024">Waking Up</a>: 5 minutes of daily meditation for 5 weeks results in measurable differences in brain behavior.</li>
     <li><a href="http://www.amazon.com/dp/0375705090">Zen in the Art of Archery</a>: On the value of experience, and the limits of what is knowable through intellect alone.</li>
+<!--
+    <li><a href="http://www.amazon.com/dp/1600940064">How You Stand, How You Move, How You Live</a>: People have a great capacity to endure discomfort, but this capacity can diminish through avoidance.</li>
+    <li><a href="http://www.amazon.com/dp/1451636024">Waking Up</a>: 5 minutes of daily meditation for 5 weeks results in measurable differences in brain behavior.</li>
+-->
   </ul>
 
   <h3>Psychology - Miscellaneous</h3>
   <ul>
     <li><a href="http://www.amazon.com/dp/0143124986"><strong>Give and Take</strong></a></li>
     <li><a href="http://www.amazon.com/dp/006124189X"><strong>Influence</strong></a>: Defense from reciprocation: distinguish between favor and compliance trick. Defense from consistency: follow my gut; tell person the trick they are employing; ask ourselves if we would do the same thing if we could go back in time.</li>
-    <li><a href="http://www.amazon.com/dp/0316010669">Blink</a>: Experts and non-experts make high-quality decisions in different ways. Non-experts will actually impair the quality of their decisions if they articulate their reasoning during decision-making.</li>
-    <li><a href="http://www.amazon.com/dp/0960522603">Games Criminals Play</a></li>
-    <li><a href="http://www.amazon.com/dp/B000VF265Q">How to Be an Assertive Woman</a></li>
     <li><a href="https://www.amazon.com/dp/0060753641">Mating in Captivity</a></li>
-    <li><a href="http://www.amazon.com/dp/0385662505">Mental Traps</a>: Stress and misery are not caused by what happens to us. They are caused by how we think about what happens to us.</li>
     <li><a href="http://www.amazon.com/dp/0316017922">Outliers</a>: Mastery is ten thousand hours.</li>
     <li><a href="http://www.amazon.com/dp/006135323X">Predictably Irrational</a></li>
     <li><a href="http://www.amazon.com/dp/0385528752">Switch</a></li>
@@ -248,7 +246,13 @@
     <li><a href="http://www.amazon.com/dp/1861977697">The Art of Seduction</a>: People are starved for theater and play.</li>
     <li><a href="http://www.amazon.com/dp/1591792576">The Way of the Superior Man</a></li>
     <li><a href="http://www.amazon.com/dp/0061995037">The Upside of Irrationality</a>: Ignoring someone's work is equally demotivating as destroying their work.</li>
+<!--
+    <li><a href="http://www.amazon.com/dp/0316010669">Blink</a>: Experts and non-experts make high-quality decisions in different ways. Non-experts will actually impair the quality of their decisions if they articulate their reasoning during decision-making.</li>
+    <li><a href="http://www.amazon.com/dp/0960522603">Games Criminals Play</a></li>
+    <li><a href="http://www.amazon.com/dp/B000VF265Q">How to Be an Assertive Woman</a></li>
+    <li><a href="http://www.amazon.com/dp/0385662505">Mental Traps</a>: Stress and misery are not caused by what happens to us. They are caused by how we think about what happens to us.</li>
     <li><a href="http://www.amazon.com/dp/0143122231">Willpower</a></li>
+-->
   </ul>
 
   <h3>Science</h3>
