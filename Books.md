@@ -42,11 +42,11 @@
   <h3>Design</h3>
   <ul>
     <li><a href="http://www.amazon.com/dp/0195019199"><strong>A Pattern Language</strong></a></li>
-    <li><a href="http://www.amazon.com/dp/0385267746"><strong>The Design of Everyday Things</strong></a></li>
-    <li><a href="http://www.amazon.com/dp/0133966151"><strong>The Non-Designer's Design Book </strong></a></li>
     <li><a href="http://www.amazon.com/dp/0961392142"><strong>The Visual Display of Quantitative Information</strong></a></li>
     <li><a href="http://www.amazon.com/dp/0961392118">Envisioning Information</a></li>
     <li><a href="http://www.amazon.com/dp/3721201450">Grid Systems in Graphic Design</a></li>
+    <li><a href="http://www.amazon.com/dp/0385267746">The Design of Everyday Things</a></li>
+    <li><a href="http://www.amazon.com/dp/0133966151">The Non-Designer's Design Book </strong></li>
     <li><a href="http://www.amazon.com/dp/0195024028">The Timeless Way of Building</a></li>
     <li><a href="http://www.amazon.com/dp/006097625X">Understanding Comics</a></li>
     <li><a href="http://www.amazon.com/dp/0961392126">Visual Explanations</a></li>
@@ -79,18 +79,18 @@
 
   <h3>Parenting</h3>
   <ul>
-    <li><a href="http://www.amazon.com/dp/0143123580"><strong>Bringing Up Bebe</strong></a></li>
-    <li><a href="http://www.amazon.com/dp/0544279328"><strong>How to Raise a Wild Child</strong></a></li>
     <li><a href="http://www.amazon.com/dp/155643880X"><strong>In the Realm of Hungry Ghosts</strong></a>: Functional differentiation is the ability to function depending on certain conditions in the environments. Basic differentiation is the ability to function independent of the environmental context. Lack of attunement in the first 3 years of life makes people vulnerable to addiction. Attunement happens when a child feels understood, accepted, mirrored. Bare attention. Counter will: we naturally resist external and internal imposition. Shame destroys motivation.</li>
-    <li><a href="http://www.amazon.com/dp/0345472322"><strong>Mindset</strong></a></li>
     <li><a href="http://www.amazon.com/dp/0143037390"><strong>The Read-Aloud Handbook</strong></a>: <a href="http://jchunky.blogspot.com/2007/11/read-aloud-handbook.html">Read my review</a>.</li>
     <li><a href="http://www.amazon.com/dp/0393253627"><strong>The Well-Trained Mind</strong></a></li>
     <li><a href="http://www.amazon.com/dp/0312427654">Better</a>: Once birth became a professional service, natural child birth was replaced with cesarians, since they scale better.</li>
     <li><a href="http://www.imdb.com/title/tt2395155">Birth Story (Movie)</a>: Origins of the modern midwifery movement in the United States.</li>
+    <li><a href="http://www.amazon.com/dp/0143123580">Bringing Up Bebe</a></li>
     <li><a href="http://www.amazon.com/dp/0865714487">Dumbing Us Down</a>: Homeschooled kids in New York state are 5 to 10 years ahead of kids who go to public school.</li>
     <li><a href="http://www.amazon.com/dp/0375760288">Hold On to Your Kids</a></li>
+    <li><a href="http://www.amazon.com/dp/0544279328">How to Raise a Wild Child</a></li>
     <li><a href="http://www.amazon.com/dp/0380811960">How to Talk So Kids Will Listen</a>: Ostensibly, a guide for parents on how to talk with their children. Really, it's about how to talk with human beings.</li>
     <li><a href="http://www.amazon.com/dp/1561459151">Little Rabbit's New Baby</a>: A children's book to help the first child prepare for the arrival of the second child.</li>
+    <li><a href="http://www.amazon.com/dp/0345472322">Mindset</a></li>
     <li><a href="http://www.amazon.com/dp/1594205558">Reclaiming Conversation</a></li>
     <li><a href="http://www.amazon.com/dp/1594206090">Self-Reg</a></li>
     <li><a href="http://www.amazon.com/dp/0966836774">Sign With Your Baby</a>: Babies can learn sign language before their vocal cords are ready for speech.</li>
@@ -135,14 +135,8 @@
   <h3>Programming - Miscellaneous</h3>
   <ul>
     <li><a href="https://www.sandimetz.com/99bottles"><strong>99 Bottles of OOP</strong></a></li>
-    <li><a href="http://www.amazon.com/dp/0321490452"><strong>Design Patterns in Ruby</strong></a></li>
-    <li><a href="http://www.amazon.com/dp/0321125215"><strong>Domain-Driven Design</strong></a></li>
     <li><a href="http://www.amazon.com/dp/0321584104"><strong>Eloquent Ruby</strong></a></li>
     <li><a href="http://www.amazon.com/dp/0321721330"><strong>Practical Object-Oriented Design in Ruby</strong></a></li>
-    <li><a href="http://www.amazon.com/dp/0321603508"><strong>Refactoring: Ruby Edition</strong></a></li>
-    <li><a href="http://www.amazon.com/dp/0321146530"><strong>Test Driven Development</strong></a></li>
-    <li><a href="http://www.amazon.com/dp/0131177052"><strong>Working Effectively with Legacy Code</strong></a></li>
-    <li><a href="http://www.amazon.com/dp/0131495054"><strong>xUnit Test Patterns</strong></a></li>
     <li><a href="http://www.amazon.com/dp/0321514521">Agile Adoption Patterns</a></li>
     <li><a href="http://www.amazon.com/dp/0131479415">Agile Estimating and Planning</a></li>
     <li><a href="http://www.amazon.com/dp/0131424602">Agile Management for Software Engineering</a></li>
@@ -150,6 +144,8 @@
     <li><a href="http://www.amazon.com/dp/0321482751">Agile Software Development</a></li>
     <li><a href="http://www.confidentruby.com/">Confident Ruby</a></li>
     <li><a href="http://www.amazon.com/dp/0321601912">Continuous Delivery</a></li>
+    <li><a href="http://www.amazon.com/dp/0321490452">Design Patterns in Ruby</a></li>
+    <li><a href="http://www.amazon.com/dp/0321125215">Domain-Driven Design</a></li>
     <li><a href="http://pragprog.com/book/ager/exceptional-ruby">Exceptional Ruby</a></li>
     <li><a href="http://www.amazon.com/dp/0321278658">Extreme Programming Explained</a></li>
     <li><a href="http://www.amazon.com/dp/0321503627">Growing Object-Oriented Software</a></li>
@@ -165,13 +161,17 @@
     <li><a href="http://railsoopbook.com/">Rails As She Is Spoke</a></li>
     <li><a href="https://rebuilding-rails.com/">Rebuilding Rails</a></li>
     <li><a href="http://www.amazon.com/dp/0201485672">Refactoring</a></li>
+    <li><a href="http://www.amazon.com/dp/0321603508">Refactoring: Ruby Edition</a></li>
     <li><a href="http://www.amazon.com/dp/0321213351">Refactoring to Patterns</a></li>
     <li><a href="http://www.amazon.com/dp/0978739213">Release It</a></li>
     <li><a href="http://www.amazon.com/dp/1617290084">Specification by Example</a></li>
     <li><a href="http://www.amazon.com/dp/0130668397">Streamlined Object Modeling</a></li>
     <li><a href="http://mitpress.mit.edu/sicp/full-text/book/book.html">Structure and Interpretation of Computer Programs</a></li>
+    <li><a href="http://www.amazon.com/dp/0321146530">Test Driven Development</a></li>
     <li><a href="http://www.amazon.com/dp/0596527675">The Art of Agile Development</a></li>
+    <li><a href="http://www.amazon.com/dp/0131177052">Working Effectively with Legacy Code</a></li>
     <li><a href="http://www.amazon.com/dp/0978638751">Workplace Management</a></li>
+    <li><a href="http://www.amazon.com/dp/0131495054">xUnit Test Patterns</a></li>
   </ul>
 
   <h3>Psychology - Developmental</h3>
@@ -233,8 +233,8 @@
   <ul>
     <li><a href="http://www.amazon.com/dp/0062464310"><strong>Homo Deus</strong></a></li>
     <li><a href="http://www.amazon.com/dp/0062316095"><strong>Sapiens</strong></a></li>
-    <li><a href="http://www.amazon.com/dp/0307454584"><strong>Science Matters</strong></a></li>
     <li><a href="http://www.amazon.com/dp/0345331354">Cosmos</a>: War correlates with 2 things: the suppression of sexual behavior among adolescents and the absence of physical affection for the young.</li>
+    <li><a href="http://www.amazon.com/dp/0307454584">Science Matters</a></li>
     <li><a href="http://www.amazon.com/dp/046502596X">The Pattern on the Stone</a>: Systems that result from design can be understood by studying the parts. Systems that result from evolution cannot be understood by that method.</li>
   </ul>
 </div>
