@@ -210,10 +210,10 @@
 
   <h3>Psychology - Evolutionary</h3>
   <ul>
+    <li><a href="http://www.amazon.com/dp/0679763996"><strong>The Moral Animal</strong></a>: Humans are built for self-deception.</li>
+    <li><a href="http://www.amazon.com/dp/0060556579"><strong>The Red Queen</strong></a>: How to account for sex? Answer: parasites. The cost of the brain is tremendous. The only advantage is the red queen race of sexual selection: humor and fore play. Brains are like peacock's feathers: arbitrary, perverse, and conferring no relative advantage.</li>
+    <li><a href="http://www.amazon.com/dp/0226771253"><strong>The Robot's Rebellion</strong></a>: Cognitive dissonance arises from the conflict between the organism and the replicators (genes and memes). Reason is the organism's defense against replicators.</li>
     <li><a href="http://www.amazon.com/dp/0195129148">The Handicap Principle</a>: An explanation of waste in animal behavior. Altruism is a means of expressing social rank.</li>
-    <li><a href="http://www.amazon.com/dp/0679763996">The Moral Animal</a>: Humans are built for self-deception.</li>
-    <li><a href="http://www.amazon.com/dp/0060556579">The Red Queen</a>: How to account for sex? Answer: parasites. The cost of the brain is tremendous. The only advantage is the red queen race of sexual selection: humor and fore play. Brains are like peacock's feathers: arbitrary, perverse, and conferring no relative advantage.</li>
-    <li><a href="http://www.amazon.com/dp/0226771253">The Robot's Rebellion</a>: Cognitive dissonance arises from the conflict between the organism and the replicators (genes and memes). Reason is the organism's defense against replicators.</li>
 <!--
     <li><a href="http://www.amazon.com/dp/1560258489">Sperm Wars</a>: We are built for opportunistic infidelity, and opportunistic rape. Homosexuality receives hostility, since it confers reproductive advantage.</li>
 -->
