@@ -56,12 +56,14 @@
     <li><a href="http://www.amazon.com/dp/0961392126">Visual Explanations</a></li>
   </ul>
 
+<!--
   <h3>Fiction</h3>
   <ul>
     <li><a href="http://www.amazon.com/dp/0061694940">Anathem</a></li>
     <li><a href="http://www.amazon.com/dp/0375703713">More Than Human</a></li>
     <li><a href="http://www.amazon.com/dp/0879516283">The Gormenghast Novels</a></li>
   </ul>
+-->
 
   <h3>Health</h3>
   <ul>
