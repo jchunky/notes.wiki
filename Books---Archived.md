@@ -18,6 +18,7 @@
     <li><a href="http://www.amazon.com/dp/1591845815">The Effortless Experience</a></li>
     <li><a href="http://www.amazon.com/dp/0385517254">The Fifth Discipline</a>: An introduction to systems thinking (i.e. how to manage middle-number systems effectively).</li>
     <li><a href="http://www.amazon.com/dp/0062060244">The Innovator's Dilemma</a></li>
+    <li><a href="http://www.amazon.com/dp/0978638751">Workplace Management</a></li>
   </ul>
 
   <h3>Communication</h3>
