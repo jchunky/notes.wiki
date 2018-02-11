@@ -119,12 +119,12 @@
   <ul>
     <li><a href="http://www.amazon.com/dp/0195374614"><strong>A Guide to the Good Life</strong></a>: <a href="http://jchunky.blogspot.com/2011/01/stoicism.html">Read my review.</li>
     <li><a href="http://www.amazon.com/dp/0465026567">Godel, Escher, Bach</a></li>
-    <li><a href="http://www.amazon.com/dp/0415212448">Human Nature After Darwin</a>: How to think critically.</li>
     <li><a href="http://www.amazon.com/dp/0198249926">Morals by Agreement</a>: We have very good reasons to confer moral regard on those for which there is potential for mutual cooperative gain. This single factor (potential for mutual cooperative gain) is the strongest general predictor for whether one person actually confers moral regard on another.</li>
     <li><a href="http://www.amazon.com/dp/1591846358">The Obstacle Is The Way</a></li>
     <li><a href="http://www.amazon.com/dp/0141023996">The Myth of Sisyphus</a>: Life is meaningful to the extent it is lived with intention.</li>
 <!--
     <li><a href="http://www.amazon.com/dp/125003065X">How to Think More About Sex</a></li>
+    <li><a href="http://www.amazon.com/dp/0415212448">Human Nature After Darwin</a>: How to think critically.</li>
     <li><a href="http://www.amazon.com/dp/0465030785">I Am a Strange Loop</a>: Self-consciousness arises in the species as soon as individuals start to model the internal states of others. At this point, individuals begin to model themselves. Godel's Incompleteness Theorem, which applies to all artificial models that support self-reference, applies to self-definition. Consequently, our description of ourselves cannot be both complete and consistent.</li>
     <li><a href="http://www.amazon.com/dp/0155013084">Morality and the Meaning of Life</a>: The question 'What is the meaning of life?' is meaningless in any objective sense.</li>
     <li><a href="http://www.amazon.com/dp/0141018941">On the Suffering of the World</a>: We are born on a prison planet. The best we can hope for is compassion towards those who are not aware of this fact.</li>
