@@ -253,6 +253,8 @@
     <li><a href="http://www.amazon.com/dp/0062316095"><strong>Sapiens</strong></a></li>
     <li><a href="http://www.amazon.com/dp/0345331354">Cosmos</a>: War correlates with 2 things: the suppression of sexual behavior among adolescents and the absence of physical affection for the young.</li>
     <li><a href="http://www.amazon.com/dp/0307454584">Science Matters</a></li>
+<!--
     <li><a href="http://www.amazon.com/dp/046502596X">The Pattern on the Stone</a>: Systems that result from design can be understood by studying the parts. Systems that result from evolution cannot be understood by that method.</li>
+-->
   </ul>
 </div>
