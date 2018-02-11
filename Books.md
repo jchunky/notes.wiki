@@ -134,8 +134,10 @@
   <h3>Productivity</h3>
   <ul>
     <li><a href="http://www.amazon.com/dp/0671212095"><strong>How to Read a Book</strong></a>: How to read non-fiction efficiently.</li>
+<!--
     <li><a href="http://www.amazon.com/dp/0142000280">Getting Things Done</a>: The brain is a poor tool for holding to do lists.</li>
     <li><a href="http://www.amazon.com/dp/1576836827">Margin</a>: The amount of genuine leisure available in a society is generally in inverse proportion to the amount of labor-saving machinery it employs. -- E. F. Schumacher</li>
+-->
   </ul>
 
   <h3>Programming - Javascript</h3>
