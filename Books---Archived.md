@@ -29,6 +29,8 @@
     <li><a href="http://www.amazon.com/dp/0071771328">Crucial Conversations</a></li>
     <li><a href="http://www.amazon.com/dp/0826428584">The Improv Handbook</a></li>
     <li><a href="http://www.amazon.com/dp/0679772642">True and False: Heresy and Common Sense for the Actor</a>: Belief produces self-deception.</li>
+    <li><a href="http://www.amazon.com/dp/1892005018">Words That Work In Business</a></li>
+    
   </ul>
 
   <h3>Design</h3>
