@@ -1,6 +1,7 @@
 <div>
   <h3>Business</h3>
   <ul>
+    <li><a href="http://www.amazon.com/dp/0465044115"><strong>The Responsibility Virus</strong></a>: On the costs of avoiding uncomfortable conversations, and how to hold such conversations well.</li>
     <li><a href="http://www.amazon.com/dp/0130086959">Artful Making</a>: "Mistake", "failure", and "experiment" are not useful words to artists.</li>
     <li><a href="http://www.amazon.com/dp/0986046205">B4B</a></li>
     <li><a href="http://www.amazon.com/dp/0321268776">Collaboration Explained</a></li>
@@ -16,7 +17,6 @@
     <li><a href="http://www.amazon.com/dp/0385517254">The Fifth Discipline</a>: An introduction to systems thinking (i.e. how to manage middle-number systems effectively).</li>
     <li><a href="http://www.amazon.com/dp/0062060244">The Innovator's Dilemma</a></li>
     <li><a href="http://www.amazon.com/dp/1422139778">The Opposable Mind</a>: Distinguish between models and reality. Be explicit about models. Refine them based on data. Solicit the models of others.</li>
-    <li><a href="http://www.amazon.com/dp/0465044115">The Responsibility Virus</a>: On the costs of avoiding uncomfortable conversations, and how to hold such conversations well.</li>
     <li><a href="http://www.amazon.com/dp/0787947237">The Skilled Facilitator</a>: The best way to improve how people make decisions is to serve as a model. Publicly declare observations and reasoning, and solicit feedback. It is essential for creating an environment that does not avoid conflict to name people specifically and publicly when undesirable behavior is observed. The only strategies that should be employed to influence others are those that can be publicly declared before using them, and they should be declared.</li>
     <li><a href="http://www.amazon.com/dp/0978638751">Workplace Management</a></li>
   </ul>
