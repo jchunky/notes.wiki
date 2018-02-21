@@ -91,11 +91,11 @@
 
   <h3>Psychology - Developmental</h3>
   <ul>
-    <li><a href="http://www.amazon.com/dp/0743236726"><strong>Far From the Tree</strong></a></li>
     <li><a href="http://www.amazon.com/dp/1501111108"><strong>Grit</strong></a></li>
     <li><a href="http://www.amazon.com/dp/155643880X"><strong>In the Realm of Hungry Ghosts</strong></a>: Functional differentiation is the ability to function depending on certain conditions in the environments. Basic differentiation is the ability to function independent of the environmental context. Lack of attunement in the first 3 years of life makes people vulnerable to addiction. Attunement happens when a child feels understood, accepted, mirrored. Bare attention. Counter will: we naturally resist external and internal imposition. Shame destroys motivation.</li>
-    <li><a href="http://www.amazon.com/dp/0465028020"><strong>The Happiness Hypothesis</strong></a>: Cross-level coherence. Shame. Adversity is essential during teen years, detrimental any other time. Sense making.</li>
+    <li><a href="http://www.amazon.com/dp/0743236726">Far From the Tree</a></li>
     <li><a href="http://www.amazon.com/dp/1572307404">The Developing Mind</a>: The brain is principally a tool for social navigation. Consequently, the most influential stimulus in the development of a child is the quality of the emotional interaction the child has with adults.</li>
+    <li><a href="http://www.amazon.com/dp/0465028020">The Happiness Hypothesis</a>: Cross-level coherence. Shame. Adversity is essential during teen years, detrimental any other time. Sense making.</li>
     <li><a href="http://www.amazon.com/dp/0743243153">The Road Less Traveled</a>: On infatuation, love, and the development of ego boundaries.</li>
     <li><a href="http://www.amazon.com/dp/0470923350">When the Body Says No</a></li>
   </ul>
