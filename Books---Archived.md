@@ -1,15 +1,12 @@
 <div>
   <h3>Business</h3>
   <ul>
-    <li><a href="http://www.amazon.com/dp/0321268776">Collaboration Explained</a></li>
-    <li><a href="http://www.amazon.com/dp/9082056909">Commitment</a>: <a href="http://jchunky.blogspot.com/2014/12/real-options.html">Read my review</a>.</li>
-    <li><a href="http://www.amazon.com/dp/0955683645">Impact Mapping</a></li>
-    <li><a href="http://www.amazon.com/dp/1422139778">The Opposable Mind</a>: Distinguish between models and reality. Be explicit about models. Refine them based on data. Solicit the models of others.</li>
-    <li><a href="http://www.amazon.com/dp/0465044115">The Responsibility Virus</a>: On the costs of avoiding uncomfortable conversations, and how to hold such conversations well.</li>
-    <li><a href="http://www.amazon.com/dp/0787947237">The Skilled Facilitator</a>: The best way to improve how people make decisions is to serve as a model. Publicly declare observations and reasoning, and solicit feedback. It is essential for creating an environment that does not avoid conflict to name people specifically and publicly when undesirable behavior is observed. The only strategies that should be employed to influence others are those that can be publicly declared before using them, and they should be declared.</li>
     <li><a href="http://www.amazon.com/dp/0130086959">Artful Making</a>: "Mistake", "failure", and "experiment" are not useful words to artists.</li>
     <li><a href="http://www.amazon.com/dp/0986046205">B4B</a></li>
+    <li><a href="http://www.amazon.com/dp/0321268776">Collaboration Explained</a></li>
+    <li><a href="http://www.amazon.com/dp/9082056909">Commitment</a>: <a href="http://jchunky.blogspot.com/2014/12/real-options.html">Read my review</a>.</li>
     <li><a href="http://www.amazon.com/dp/1594484805">Drive</a></li>
+    <li><a href="http://www.amazon.com/dp/0955683645">Impact Mapping</a></li>
     <li><a href="http://www.amazon.com/dp/0996006028">Radical Focus</a></li>
     <li><a href="http://www.amazon.com/dp/1449305172">Running Lean</a></li>
     <li><a href="http://www.amazon.com/dp/044669519X">Strategic Selling</a>: Identify Economic Buyer. Identify Win-Results. Identify Coach for sale. Can't sell to Even Keel or Overconfident. Only Growth or Problem. Don't bother talking about results that do not support people's wins. The most valuable thing you can give an economic buyer is knowledge to help him predict the future. For economic buyers, you sell the concept. Other buyers, you sell the product.</li>
@@ -18,6 +15,9 @@
     <li><a href="http://www.amazon.com/dp/1591845815">The Effortless Experience</a></li>
     <li><a href="http://www.amazon.com/dp/0385517254">The Fifth Discipline</a>: An introduction to systems thinking (i.e. how to manage middle-number systems effectively).</li>
     <li><a href="http://www.amazon.com/dp/0062060244">The Innovator's Dilemma</a></li>
+    <li><a href="http://www.amazon.com/dp/1422139778">The Opposable Mind</a>: Distinguish between models and reality. Be explicit about models. Refine them based on data. Solicit the models of others.</li>
+    <li><a href="http://www.amazon.com/dp/0465044115">The Responsibility Virus</a>: On the costs of avoiding uncomfortable conversations, and how to hold such conversations well.</li>
+    <li><a href="http://www.amazon.com/dp/0787947237">The Skilled Facilitator</a>: The best way to improve how people make decisions is to serve as a model. Publicly declare observations and reasoning, and solicit feedback. It is essential for creating an environment that does not avoid conflict to name people specifically and publicly when undesirable behavior is observed. The only strategies that should be employed to influence others are those that can be publicly declared before using them, and they should be declared.</li>
     <li><a href="http://www.amazon.com/dp/0978638751">Workplace Management</a></li>
   </ul>
 
