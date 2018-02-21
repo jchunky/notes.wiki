@@ -95,6 +95,8 @@
 
   <h3>Programming - Miscellaneous</h3>
   <ul>
+    <li><a href="http://www.amazon.com/dp/0130668397"><strong>Streamlined Object Modeling</strong></a></li>
+    <li><a href="http://www.amazon.com/dp/0131495054"><strong>xUnit Test Patterns</strong></a></li>
     <li><a href="http://www.amazon.com/dp/0321514521">Agile Adoption Patterns</a></li>
     <li><a href="http://www.amazon.com/dp/0131424602">Agile Management for Software Engineering</a></li>
     <li><a href="http://www.amazon.com/dp/0977616649">Agile Retrospectives</a></li>
@@ -112,9 +114,7 @@
     <li><a href="https://rebuilding-rails.com/">Rebuilding Rails</a></li>
     <li><a href="http://www.amazon.com/dp/0321603508">Refactoring: Ruby Edition</a></li>
     <li><a href="http://www.amazon.com/dp/1617290084">Specification by Example</a></li>
-    <li><a href="http://www.amazon.com/dp/0130668397">Streamlined Object Modeling</a></li>
     <li><a href="http://www.amazon.com/dp/0596527675">The Art of Agile Development</a></li>
-    <li><a href="http://www.amazon.com/dp/0131495054">xUnit Test Patterns</a></li>
   </ul>
 
   <h3>Psychology - Developmental</h3>
