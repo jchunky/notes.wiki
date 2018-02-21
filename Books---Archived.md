@@ -36,6 +36,7 @@
 
   <h3>Design</h3>
   <ul>
+    <li><a href="http://www.amazon.com/dp/0262134721">The Laws of Simplicity</a></li>
     <li><a href="http://www.amazon.com/dp/006097625X">Understanding Comics</a></li>
   </ul>
 
