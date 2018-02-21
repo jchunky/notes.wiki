@@ -63,9 +63,9 @@
 
   <h3>Parenting</h3>
   <ul>
+    <li><a href="http://www.amazon.com/dp/0143123580"><strong>Bringing Up Bebe</strong></a></li>
+    <li><a href="http://www.amazon.com/dp/0544279328"><strong>How to Raise a Wild Child</strong></a></li>
     <li><a href="http://www.imdb.com/title/tt2395155">Birth Story (Movie)</a>: Origins of the modern midwifery movement in the United States.</li>
-    <li><a href="http://www.amazon.com/dp/0143123580">Bringing Up Bebe</a></li>
-    <li><a href="http://www.amazon.com/dp/0544279328">How to Raise a Wild Child</a></li>
     <li><a href="http://www.amazon.com/dp/1561459151">Little Rabbit's New Baby</a>: A children's book to help the first child prepare for the arrival of the second child.</li>
     <li><a href="http://www.amazon.com/dp/1594205558">Reclaiming Conversation</a></li>
     <li><a href="http://www.amazon.com/dp/1594206090">Self-Reg</a></li>
