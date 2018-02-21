@@ -1,6 +1,7 @@
 <div>
   <h3>Business</h3>
   <ul>
+    <li><a href="http://www.amazon.com/dp/044669519X"><strong>Strategic Selling</strong></a>: Identify Economic Buyer. Identify Win-Results. Identify Coach for sale. Can't sell to Even Keel or Overconfident. Only Growth or Problem. Don't bother talking about results that do not support people's wins. The most valuable thing you can give an economic buyer is knowledge to help him predict the future. For economic buyers, you sell the concept. Other buyers, you sell the product.</li>
     <li><a href="http://www.amazon.com/dp/0465044115"><strong>The Responsibility Virus</strong></a>: On the costs of avoiding uncomfortable conversations, and how to hold such conversations well.</li>
     <li><a href="http://www.amazon.com/dp/0130086959">Artful Making</a>: "Mistake", "failure", and "experiment" are not useful words to artists.</li>
     <li><a href="http://www.amazon.com/dp/0986046205">B4B</a></li>
@@ -10,7 +11,6 @@
     <li><a href="http://www.amazon.com/dp/0955683645">Impact Mapping</a></li>
     <li><a href="http://www.amazon.com/dp/0996006028">Radical Focus</a></li>
     <li><a href="http://www.amazon.com/dp/1449305172">Running Lean</a></li>
-    <li><a href="http://www.amazon.com/dp/044669519X">Strategic Selling</a>: Identify Economic Buyer. Identify Win-Results. Identify Coach for sale. Can't sell to Even Keel or Overconfident. Only Growth or Problem. Don't bother talking about results that do not support people's wins. The most valuable thing you can give an economic buyer is knowledge to help him predict the future. For economic buyers, you sell the concept. Other buyers, you sell the product.</li>
     <li><a href="http://www.amazon.com/dp/1591841992">The Back of the Napkin</a></li>
     <li><a href="http://www.amazon.com/dp/1422177807">The Design of Business</a>: The Knowledge Funnel. Abductive reasoning.</li>
     <li><a href="http://www.amazon.com/dp/1591845815">The Effortless Experience</a></li>
