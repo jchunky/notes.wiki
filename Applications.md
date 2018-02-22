@@ -151,21 +151,21 @@
   </ul>
   
   <h3>Web Apps</h3>
-	<ul>
-	  <li><a href="http://anonymouse.org/anonwww.html">Anonymouse</a>: Surf anonymously. Good for checking domain name registration.</li>
-    <li><a href="http://www.clipconverter.cc">ClipConverter.cc</a>: Convert YouTube video to MP3.</li>
-    <li><a href="http://doodle.com/">Doodle</a>: Poll a group for a meeting date.</li>
-    <li>
-      <a href="https://www.inoreader.com/">InoReader</a>: RSS reader.
+    <ul>
+      <li><a href="https://www.beachbodyondemand.com">Beachbody on Demand</a></li>
+      <li><a href="http://doodle.com/">Doodle</a>: Poll a group for a meeting date.</li>
+      <li><a href="https://www.goodreads.com/">Goodreads</a></li>
+      <li><a href="https://trello.com/">Trello</a>: Online taskboards.</li>
+      <li><a href="https://www.wealthsimple.com">Wealthsimple</a></li>
       <!--
+      <li><a href="http://anonymouse.org/anonwww.html">Anonymouse</a>: Surf anonymously. Good for checking domain name registration.</li>
+      <li><a href="http://www.clipconverter.cc">ClipConverter.cc</a>: Convert YouTube video to MP3.</li>
+      <li><a href="https://www.inoreader.com/">InoReader</a>: RSS reader.
       <ul>
         <li><a href="http://page2rss.com/">Page2RSS</a>: Create a feed from web page changes.</li>
         <li><a href="http://re.rephrase.net/filter/">ReFilter</a>: RSS filtering.</li>
       </ul>
-      -->
-    </li>
-    <li><a href="https://trello.com/">Trello</a>: Online taskboards.</li>
-    <!--
+      </li>
 		<li>
 			<a href="http://www.gmail.com">Gmail</a>
 			<ul>
@@ -175,8 +175,6 @@
 				<li><a href="http://lifehacker.com/software/gmail/get-rid-of-gmails-unread-spam-count-323944.php">Get rid of Gmail's unread spam count</a></li>
 			</ul>
 		</li>
-    -->
-    <!--
     <li><a href="http://curdbee.com/">CurdBee</a>: Invoicing.</li>
     <li><a href="http://www.freephoneline.ca/">Free Phone Line</a>
       <ul>
