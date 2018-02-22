@@ -152,7 +152,11 @@
   
   <h3>Web Apps</h3>
     <ul>
-      <li><a href="https://www.beachbodyondemand.com">Beachbody on Demand</a></li>
+      <li><a href="https://www.beachbodyondemand.com">Beachbody on Demand</a>
+        <ul>
+          <li><a href="https://www.lifestyleupdated.com/focus-t25-review/">The Focus T25 Review</a></li>
+        </ul>
+      </li>
       <li><a href="http://doodle.com/">Doodle</a>: Poll a group for a meeting date.</li>
       <li><a href="https://www.goodreads.com/">Goodreads</a></li>
       <li><a href="https://trello.com/">Trello</a>: Online taskboards.</li>
