@@ -43,7 +43,7 @@
     <li><a href="http://www.amazon.com/dp/0375760288">Hold On to Your Kids</a></li>
     <li><a href="http://www.amazon.com/dp/0380811960">How to Talk So Kids Will Listen</a>: Ostensibly, a guide for parents on how to talk with their children. Really, it's about how to talk with human beings.</li>
     <li><a href="http://www.amazon.com/dp/0345472322">Mindset</a></li>
-    <li><a href="http://www.amazon.com/dp/B002LLRDS8">Simplicity Parenting</a>: Children need lots of unstructured time. When is comes to toys, books, and structured activites, less is more. Children benefit from ritual.</li>
+    <li><a href="http://www.amazon.com/dp/B002LLRDS8">Simplicity Parenting</a>: Children need lots of unstructured time. When it comes to toys, books, and structured activites, less is more. Children benefit from ritual.</li>
     <li><a href="http://www.amazon.com/dp/0201050714">The Continuum Concept</a>: An account of how the Yequana South American Indians raise their children. The Yequana hold their children continuously for the first year. They don't protect their children, and they don't coerce or make decisions for their children. The impact of these behaviors on the children is remarkable.</li>
   </ul>
 
