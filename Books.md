@@ -10,7 +10,7 @@
   <h3>Communication</h3>
   <ul>
     <li><a href="http://www.amazon.com/dp/1892005018"><strong>Words That Work In Business</strong></a>
-    <li><a href="https://www.amazon.com/dp/1101980168">>Illuminate</a></li>
+    <li><a href="https://www.amazon.com/dp/1101980168">Illuminate</a></li>
     <li><a href="http://www.amazon.com/dp/1400064287">Made to Stick</a>: How to present ideas in a compelling manner.</li>
   </ul>
 
