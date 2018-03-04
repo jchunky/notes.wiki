@@ -25,7 +25,7 @@
   <ul>
     <li><a href="https://www.amazon.com/dp/1101980168"><strong>Illuminate</strong></a></li>
     <li><a href="http://www.amazon.com/dp/1400064287"><strong>Made to Stick</strong></a>: How to present ideas in a compelling manner.</li>
-    <li><a href="http://www.amazon.com/dp/1892005018"><strong>Words That Work In Business</strong></a>
+    <li><a href="http://www.amazon.com/dp/189200528X"><strong>Nonviolent Communication</strong></a></li>
     <li><a href="http://www.amazon.com/dp/0071771328">Crucial Conversations</a></li>
     <li><a href="http://www.amazon.com/dp/0826428584">The Improv Handbook</a></li>
     <li><a href="http://www.amazon.com/dp/0679772642">True and False: Heresy and Common Sense for the Actor</a>: Belief produces self-deception.</li>
