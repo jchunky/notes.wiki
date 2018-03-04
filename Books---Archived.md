@@ -156,8 +156,4 @@
     <li><a href="http://www.amazon.com/dp/0061995037">The Upside of Irrationality</a>: Ignoring someone's work is equally demotivating as destroying their work.</li>
     <li><a href="http://www.amazon.com/dp/0143122231">Willpower</a></li>
   </ul>
-
-  <h3>Science</h3>
-  <ul>
-  </ul>
 </div>
