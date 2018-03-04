@@ -9,9 +9,9 @@
 
   <h3>Communication</h3>
   <ul>
-    <li><a href="https://www.amazon.com/dp/1101980168"><strong>Illuminate</strong></a></li>
-    <li><a href="http://www.amazon.com/dp/1400064287"><strong>Made to Stick</strong></a>: How to present ideas in a compelling manner.</li>
     <li><a href="http://www.amazon.com/dp/1892005018"><strong>Words That Work In Business</strong></a>
+    <li><a href="https://www.amazon.com/dp/1101980168">>Illuminate</a></li>
+    <li><a href="http://www.amazon.com/dp/1400064287">Made to Stick</a>: How to present ideas in a compelling manner.</li>
   </ul>
 
   <h3>Design</h3>
@@ -101,9 +101,9 @@
 
   <h3>Psychology - Evolutionary</h3>
   <ul>
+    <li><a href="http://www.amazon.com/dp/0226771253"><strong>The Robot's Rebellion</strong></a>: Cognitive dissonance arises from the conflict between the organism and the replicators (genes and memes). Reason is the organism's defense against replicators.</li>
     <li><a href="http://www.amazon.com/dp/0679763996">The Moral Animal</a>: Humans are built for self-deception.</li>
     <li><a href="http://www.amazon.com/dp/0060556579">The Red Queen</a>: How to account for sex? Answer: parasites. The cost of the brain is tremendous. The only advantage is the red queen race of sexual selection: humor and fore play. Brains are like peacock's feathers: arbitrary, perverse, and conferring no relative advantage.</li>
-    <li><a href="http://www.amazon.com/dp/0226771253"><strong>The Robot's Rebellion</strong></a>: Cognitive dissonance arises from the conflict between the organism and the replicators (genes and memes). Reason is the organism's defense against replicators.</li>
   </ul>
 
   <h3>Psychology - Mindfulness</h3>
