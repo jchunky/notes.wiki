@@ -12,8 +12,6 @@
 
   <h3>Business</h3>
   <ul>
-    <li><a href="http://www.amazon.com/dp/044669519X"><strong>Strategic Selling</strong></a>: Identify Economic Buyer. Identify Win-Results. Identify Coach for sale. Can't sell to Even Keel or Overconfident. Only Growth or Problem. Don't bother talking about results that do not support people's wins. The most valuable thing you can give an economic buyer is knowledge to help him predict the future. For economic buyers, you sell the concept. Other buyers, you sell the product.</li>
-    <li><a href="http://www.amazon.com/dp/0465044115"><strong>The Responsibility Virus</strong></a>: On the costs of avoiding uncomfortable conversations, and how to hold such conversations well.</li>
     <li><a href="http://www.amazon.com/dp/0130086959">Artful Making</a>: "Mistake", "failure", and "experiment" are not useful words to artists.</li>
     <li><a href="http://www.amazon.com/dp/0986046205">B4B</a></li>
     <li><a href="http://www.amazon.com/dp/0321268776">Collaboration Explained</a></li>
@@ -108,11 +106,10 @@
 
   <h3>Programming - Miscellaneous</h3>
   <ul>
-    <li><a href="http://www.amazon.com/dp/0130668397"><strong>Streamlined Object Modeling</strong></a></li>
-    <li><a href="http://www.amazon.com/dp/0131495054"><strong>xUnit Test Patterns</strong></a></li>
     <li><a href="http://www.amazon.com/dp/0321490452">Design Patterns in Ruby</a></li>
     <li><a href="http://pragprog.com/book/ager/exceptional-ruby">Exceptional Ruby</a></li>
     <li><a href="https://leanpub.com/growing-rails">Growing Rails Applications in Practice</a></li>
+    <li><a href="http://www.amazon.com/dp/1449389554">Hackers and Painters</a></li>
     <li><a href="http://www.amazon.com/dp/0321413091">Implementation Patterns</a></li>
     <li><a href="http://www.amazon.com/dp/0321834577">Implementing Domain-Driven Design</a></li>
     <li><a href="http://www.amazon.com/dp/0321437381">Implementing Lean Software Development</a></li>
