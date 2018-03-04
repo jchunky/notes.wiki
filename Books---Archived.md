@@ -6,7 +6,7 @@
     <li><a href="http://www.amazon.com/dp/0977616649">Agile Retrospectives</a></li>
     <li><a href="http://www.amazon.com/dp/0321482751">Agile Software Development</a></li>
     <li><a href="http://www.amazon.com/dp/0321278658">Extreme Programming Explained</a></li>
-    <li><a href="http://www.amazon.com/dp/0978739213">Release It</a></li>
+    <li><a href="http://www.amazon.com/dp/0201844575">Questioning Extreme Programming</a></li>
     <li><a href="http://www.amazon.com/dp/0596527675">The Art of Agile Development</a></li>
   </ul>
 
@@ -114,11 +114,11 @@
     <li><a href="http://www.amazon.com/dp/0321834577">Implementing Domain-Driven Design</a></li>
     <li><a href="http://www.amazon.com/dp/0321437381">Implementing Lean Software Development</a></li>
     <li><a href="http://objectsonrails.com/">Objects on Rails</a></li>
-    <li><a href="http://www.amazon.com/dp/0201844575">Questioning Extreme Programming</a></li>
     <li><a href="http://www.amazon.com/dp/0321604814">Rails AntiPatterns</a></li>
     <li><a href="http://railsoopbook.com/">Rails As She Is Spoke</a></li>
     <li><a href="https://rebuilding-rails.com/">Rebuilding Rails</a></li>
     <li><a href="http://www.amazon.com/dp/0321603508">Refactoring: Ruby Edition</a></li>
+    <li><a href="http://www.amazon.com/dp/0978739213">Release It</a></li>
     <li><a href="http://www.amazon.com/dp/1617290084">Specification by Example</a></li>
   </ul>
 
