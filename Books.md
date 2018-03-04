@@ -121,9 +121,9 @@
 
   <h3>Psychology - Miscellaneous</h3>
   <ul>
+    <li><a href="http://www.amazon.com/dp/0960522603"><strong>Games Criminals Play</strong></a></li>
     <li><a href="http://www.amazon.com/dp/0143124986"><strong>Give and Take</strong></a></li>
     <li><a href="http://www.amazon.com/dp/006124189X"><strong>Influence</strong></a>: Defense from reciprocation: distinguish between favor and compliance trick. Defense from consistency: follow my gut; tell person the trick they are employing; ask ourselves if we would do the same thing if we could go back in time.</li>
-    <li><a href="http://www.amazon.com/dp/0960522603"><strong>Games Criminals Play</strong></a></li>
     <li><a href="https://www.amazon.com/dp/0060753641">Mating in Captivity</a></li>
     <li><a href="http://www.amazon.com/dp/0385528752">Switch</a></li>
     <li><a href="http://www.amazon.com/dp/0140280197">The 48 Laws of Power</a>: What history teaches us about power in human relationships.</li>
