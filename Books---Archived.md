@@ -16,7 +16,6 @@
     <li><a href="http://www.amazon.com/dp/0986046205">B4B</a></li>
     <li><a href="http://www.amazon.com/dp/0321268776">Collaboration Explained</a></li>
     <li><a href="http://www.amazon.com/dp/9082056909">Commitment</a>: <a href="http://jchunky.blogspot.com/2014/12/real-options.html">Read my review</a>.</li>
-    <li><a href="http://www.amazon.com/dp/1594484805">Drive</a></li>
     <li><a href="http://www.amazon.com/dp/0066620996">Good to Great</a></li>
     <li><a href="http://www.amazon.com/dp/0955683645">Impact Mapping</a></li>
     <li><a href="http://www.amazon.com/dp/0393324818">Moneyball</a></li>
@@ -26,7 +25,6 @@
     <li><a href="http://www.amazon.com/dp/1591841992">The Back of the Napkin</a></li>
     <li><a href="http://www.amazon.com/dp/1422177807">The Design of Business</a>: The Knowledge Funnel. Abductive reasoning.</li>
     <li><a href="http://www.amazon.com/dp/1591845815">The Effortless Experience</a></li>
-    <li><a href="http://www.amazon.com/dp/0385517254">The Fifth Discipline</a>: An introduction to systems thinking (i.e. how to manage middle-number systems effectively).</li>
     <li><a href="http://www.amazon.com/dp/0062060244">The Innovator's Dilemma</a></li>
     <li><a href="http://www.amazon.com/dp/1422139778">The Opposable Mind</a>: Distinguish between models and reality. Be explicit about models. Refine them based on data. Solicit the models of others.</li>
     <li><a href="http://www.amazon.com/dp/0787947237">The Skilled Facilitator</a>: The best way to improve how people make decisions is to serve as a model. Publicly declare observations and reasoning, and solicit feedback. It is essential for creating an environment that does not avoid conflict to name people specifically and publicly when undesirable behavior is observed. The only strategies that should be employed to influence others are those that can be publicly declared before using them, and they should be declared.</li>
