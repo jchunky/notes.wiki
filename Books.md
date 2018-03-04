@@ -9,7 +9,7 @@
 
   <h3>Communication</h3>
   <ul>
-    <li><a href="http://www.amazon.com/dp/189200528X"><strong>Nonviolent Communication</strong></a></li>
+    <li><a href="http://www.amazon.com/dp/1892005018"><strong>Words That Work In Business</strong></a>
     <li><a href="http://www.amazon.com/dp/0060891548">On Writing Well</a>: Write for myself.</li>
     <li><a href="https://www.amazon.com/dp/1250103509">Radical Candor</a></li>
     <li><a href="http://www.amazon.com/dp/0883473232">Why Am I Afraid to Tell You Who I Am</a>: Express "gut level" feelings and emotions as they are experienced.</li>
