@@ -135,6 +135,8 @@
   <ul>
     <li><a href="http://www.amazon.com/dp/1560258489">Sperm Wars</a>: We are built for opportunistic infidelity, and opportunistic rape. Homosexuality receives hostility, since it confers reproductive advantage.</li>
     <li><a href="http://www.amazon.com/dp/0195129148">The Handicap Principle</a>: An explanation of waste in animal behavior. Altruism is a means of expressing social rank.</li>
+    <li><a href="http://www.amazon.com/dp/0679763996">The Moral Animal</a>: Humans are built for self-deception.</li>
+    <li><a href="http://www.amazon.com/dp/0060556579">The Red Queen</a>: How to account for sex? Answer: parasites. The cost of the brain is tremendous. The only advantage is the red queen race of sexual selection: humor and fore play. Brains are like peacock's feathers: arbitrary, perverse, and conferring no relative advantage.</li>
   </ul>
 
   <h3>Psychology - Mindfulness</h3>
@@ -148,6 +150,7 @@
   <ul>
     <li><a href="http://www.amazon.com/dp/0316010669">Blink</a>: Experts and non-experts make high-quality decisions in different ways. Non-experts will actually impair the quality of their decisions if they articulate their reasoning during decision-making.</li>
     <li><a href="http://www.amazon.com/dp/B000VF265Q">How to Be an Assertive Woman</a></li>
+    <li><a href="https://www.amazon.com/dp/0060753641">Mating in Captivity</a></li>
     <li><a href="http://www.amazon.com/dp/0385662505">Mental Traps</a>: Stress and misery are not caused by what happens to us. They are caused by how we think about what happens to us.</li>
     <li><a href="http://www.amazon.com/dp/0316017922">Outliers</a>: Mastery is ten thousand hours.</li>
     <li><a href="http://www.amazon.com/dp/006135323X">Predictably Irrational</a></li>
