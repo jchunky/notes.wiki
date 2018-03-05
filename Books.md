@@ -101,13 +101,6 @@
     <li><a href="http://www.amazon.com/dp/0470923350">When the Body Says No</a></li>
   </ul>
 
-  <h3>Psychology - Evolutionary</h3>
-  <ul>
-    <li><a href="http://www.amazon.com/dp/0226771253"><strong>The Robot's Rebellion</strong></a>: Cognitive dissonance arises from the conflict between the organism and the replicators (genes and memes). Reason is the organism's defense against replicators.</li>
-    <li><a href="http://www.amazon.com/dp/0679763996">The Moral Animal</a>: Humans are built for self-deception.</li>
-    <li><a href="http://www.amazon.com/dp/0060556579">The Red Queen</a>: How to account for sex? Answer: parasites. The cost of the brain is tremendous. The only advantage is the red queen race of sexual selection: humor and fore play. Brains are like peacock's feathers: arbitrary, perverse, and conferring no relative advantage.</li>
-  </ul>
-
   <h3>Psychology - Mindfulness</h3>
   <ul>
     <li><a href="http://www.amazon.com/dp/0861713214">Mindfulness in Plain English</a>: An introduction to the practice of meditation.</li>
@@ -123,7 +116,7 @@
     <li><a href="http://www.amazon.com/dp/0960522603"><strong>Games Criminals Play</strong></a></li>
     <li><a href="http://www.amazon.com/dp/0143124986"><strong>Give and Take</strong></a></li>
     <li><a href="http://www.amazon.com/dp/006124189X"><strong>Influence</strong></a>: Defense from reciprocation: distinguish between favor and compliance trick. Defense from consistency: follow my gut; tell person the trick they are employing; ask ourselves if we would do the same thing if we could go back in time.</li>
-    <li><a href="https://www.amazon.com/dp/0060753641">Mating in Captivity</a></li>
+    <li><a href="http://www.amazon.com/dp/0226771253"><strong>The Robot's Rebellion</strong></a>: Cognitive dissonance arises from the conflict between the organism and the replicators (genes and memes). Reason is the organism's defense against replicators.</li>
     <li><a href="http://www.amazon.com/dp/0385528752">Switch</a></li>
     <li><a href="http://www.amazon.com/dp/0140280197">The 48 Laws of Power</a>: What history teaches us about power in human relationships.</li>
   </ul>
