@@ -39,14 +39,13 @@
   <h3>Parenting</h3>
   <ul>
     <li><a href="http://www.amazon.com/dp/0143123580"><strong>Bringing Up Bebe</strong></a></li>
+    <li><a href="http://www.amazon.com/dp/1501111108"><strong>Grit</strong></a></li>
     <li><a href="http://www.amazon.com/dp/0544279328"><strong>How to Raise a Wild Child</strong></a></li>
     <li><a href="http://www.amazon.com/dp/0143037390"><strong>The Read-Aloud Handbook</strong></a>: <a href="http://jchunky.blogspot.com/2007/11/read-aloud-handbook.html">Read my review</a>.</li>
     <li><a href="http://www.amazon.com/dp/0393253627"><strong>The Well-Trained Mind</strong></a></li>
     <li><a href="http://www.amazon.com/dp/0865714487">Dumbing Us Down</a>: Homeschooled kids in New York state are 5 to 10 years ahead of kids who go to public school.</li>
-    <li><a href="http://www.amazon.com/dp/0375760288">Hold On to Your Kids</a></li>
     <li><a href="http://www.amazon.com/dp/0380811960">How to Talk So Kids Will Listen</a>: Ostensibly, a guide for parents on how to talk with their children. Really, it's about how to talk with human beings.</li>
     <li><a href="http://www.amazon.com/dp/0345472322">Mindset</a></li>
-    <li><a href="http://www.amazon.com/dp/1594206090">Self-Reg</a></li>
     <li><a href="http://www.amazon.com/dp/B002LLRDS8">Simplicity Parenting</a>: Children need lots of unstructured time. When it comes to toys, books, and structured activites, less is more. Children benefit from ritual.</li>
     <li><a href="http://www.amazon.com/dp/0201050714">The Continuum Concept</a>: An account of how the Yequana South American Indians raise their children. The Yequana hold their children continuously for the first year. They don't protect their children, and they don't coerce or make decisions for their children. The impact of these behaviors on the children is remarkable.</li>
   </ul>
@@ -93,7 +92,6 @@
 
   <h3>Psychology - Developmental</h3>
   <ul>
-    <li><a href="http://www.amazon.com/dp/1501111108"><strong>Grit</strong></a></li>
     <li><a href="http://www.amazon.com/dp/155643880X"><strong>In the Realm of Hungry Ghosts</strong></a>: Functional differentiation is the ability to function depending on certain conditions in the environments. Basic differentiation is the ability to function independent of the environmental context. Lack of attunement in the first 3 years of life makes people vulnerable to addiction. Attunement happens when a child feels understood, accepted, mirrored. Bare attention. Counter will: we naturally resist external and internal imposition. Shame destroys motivation.</li>
     <li><a href="http://www.amazon.com/dp/0743236726">Far From the Tree</a></li>
     <li><a href="http://www.amazon.com/dp/1572307404">The Developing Mind</a>: The brain is principally a tool for social navigation. Consequently, the most influential stimulus in the development of a child is the quality of the emotional interaction the child has with adults.</li>
