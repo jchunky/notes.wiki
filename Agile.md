@@ -5,6 +5,7 @@
     <li><a href="https://www.recurse.com/manual#sub-sec-social-rules">Hacker School Social Rules</a></li>
     <li><a href="http://agileforall.com/wp-content/uploads/2012/01/Story-Splitting-Flowchart.pdf">How to Split a User Story</a></li>
     <li><a href="https://cucumber.io/blog/2015/12/08/example-mapping-introduction">Introducing Example Mapping</a></li>
+    <li><a href="https://martinfowler.com/articles/lean-inception/">Lean Inception</a></li>
 <!--
     <li><a href="http://blog.crisp.se/2012/10/25/henrikkniberg/agile-product-ownership-in-a-nutshell">Agile Product Ownership in a nutshell</a></li>
     <li><a href="http://trustartist.com/2014/02/19/beyond-roles-in-scrum/">Beyond Roles in Scrum</a></li>
