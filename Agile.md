@@ -8,6 +8,7 @@
     <li><a href="http://agileforall.com/wp-content/uploads/2012/01/Story-Splitting-Flowchart.pdf">How to Split a User Story</a></li>
     <li><a href="https://cucumber.io/blog/2015/12/08/example-mapping-introduction">Introducing Example Mapping</a></li>
     <li><a href="https://martinfowler.com/articles/lean-inception/">Lean Inception</a></li>
+    <li><a href="https://www.slideshare.net/agilebydesign/scaling-agile-without-the-scaling-framework">Scaling agile without the scaling framework</a></li>
     <li><a href="https://www.amazon.com/dp/1491904909">User Story Mapping</a></li>
 <!--
     <li><a href="http://blog.crisp.se/2012/10/25/henrikkniberg/agile-product-ownership-in-a-nutshell">Agile Product Ownership in a nutshell</a></li>
