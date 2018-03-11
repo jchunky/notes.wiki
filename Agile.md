@@ -3,6 +3,7 @@
     <li><a href="https://hackernoon.com/44a5b938d6a2">12 Signs You’re Working in a Feature Factory</a></li>
     <li><a href="http://www.43folders.com/2010/10/06/broken-meetings">Broken Meetings</a></li>
     <li><a href="http://www.youtube.com/watch?v=IyNPeTn8fpo&t=40m20s">Design Dead Core</a>: Watch 40:20 to 45:06.</li>
+    <li><a href="https://www.mironov.com/4laws1/">Four Laws Of Software Economics</a></li>
     <li><a href="https://www.recurse.com/manual#sub-sec-social-rules">Hacker School Social Rules</a></li>
     <li><a href="https://www.slideshare.net/ssuser6cf9c3/how-spotifybuildsproducts">How Spotify builds products</a></li>
     <li><a href="https://www.youtube.com/watch?v=ZwvqD8Dpk68">How to Create a Culture of Self-Management</a></li>
@@ -11,7 +12,11 @@
     <li><a href="https://martinfowler.com/articles/lean-inception/">Lean Inception</a></li>
     <li><a href="http://futureofwork.nobl.io/future-of-work/start-with-a-skateboard-how-spotify-builds-products">Minimum Loveable Product</a></li>
     <li><a href="https://www.youtube.com/watch?v=CKu8vjnlaCk">Modern Agile</a></li>
+    <li><a href="https://medium.com/@NielsPflaeging/org-physics-the-3-faces-of-every-company-df16025f65f8">Org Physics: The 3 faces of every company</a></li>
+    <li><a href="https://www.youtube.com/watch?v=3ew3CTAq4P4">SaaS Cautionary Tale</a></li>
     <li><a href="https://www.slideshare.net/agilebydesign/scaling-agile-without-the-scaling-framework">Scaling agile without the scaling framework</a></li>
+    <li><a href="https://hbr.org/2011/04/strategies-for-learning-from-failure">Strategies for Learning from Failure</a></li>
+    <li><a href="https://www.youtube.com/watch?v=w4IncnNVzMA">The Return of the Waterfall</a></li>
     <li><a href="https://www.amazon.com/dp/1491904909">User Story Mapping</a></li>
     <li><a href="https://www.slideshare.net/jchyip/agile-toronto-2016-what-do-you-mean-when-you-say-leadership">What do you mean when you say "leadership"?</a></li>
 
