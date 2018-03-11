@@ -4,6 +4,7 @@
     <li><a href="http://www.43folders.com/2010/10/06/broken-meetings">Broken Meetings</a></li>
     <li><a href="http://www.youtube.com/watch?v=IyNPeTn8fpo&t=40m20s">Design Dead Core</a>: Watch 40:20 to 45:06.</li>
     <li><a href="https://www.recurse.com/manual#sub-sec-social-rules">Hacker School Social Rules</a></li>
+    <li><a href="https://www.slideshare.net/ssuser6cf9c3/how-spotifybuildsproducts">How Spotify builds products</a></li>
     <li><a href="https://www.youtube.com/watch?v=ZwvqD8Dpk68">How to Create a Culture of Self-Management</a></li>
     <li><a href="http://agileforall.com/wp-content/uploads/2012/01/Story-Splitting-Flowchart.pdf">How to Split a User Story</a></li>
     <li><a href="https://cucumber.io/blog/2015/12/08/example-mapping-introduction">Introducing Example Mapping</a></li>
