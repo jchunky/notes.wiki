@@ -88,6 +88,7 @@
     <li><a href="http://blog.arkency.com/2014/01/ruby-to-enum-for-enumerator/">Stop including Enumerable, return Enumerator instead</a></li>
     <li><a href="http://guides.rubyonrails.org/migrations.html#using-models-in-your-migrations">Using Models in Your Migrations</a></li>
     <li>Speed up gem installs. Add this to '~/.gemrc':
+    <li><a href="https://chris.beams.io/posts/git-commit/#seven-rules">The seven rules of a great Git commit message</a></li>
 <pre>
 gem: --no-ri --no-rdoc
 </pre>
