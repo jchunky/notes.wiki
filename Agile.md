@@ -1,5 +1,6 @@
 <div>
-  <ul>
+  <ul>    
+    <li><a href="https://hackernoon.com/44a5b938d6a2">12 Signs You’re Working in a Feature Factory</a></li>
     <li><a href="http://www.43folders.com/2010/10/06/broken-meetings">Broken Meetings</a></li>
     <li><a href="http://www.youtube.com/watch?v=IyNPeTn8fpo&t=40m20s">Design Dead Core</a>: Watch 40:20 to 45:06.</li>
     <li><a href="https://www.recurse.com/manual#sub-sec-social-rules">Hacker School Social Rules</a></li>
