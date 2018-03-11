@@ -12,6 +12,7 @@
     <li><a href="http://futureofwork.nobl.io/future-of-work/start-with-a-skateboard-how-spotify-builds-products">Minimum Loveable Product</a></li>
     <li><a href="https://www.slideshare.net/agilebydesign/scaling-agile-without-the-scaling-framework">Scaling agile without the scaling framework</a></li>
     <li><a href="https://www.amazon.com/dp/1491904909">User Story Mapping</a></li>
+    <li><a href="https://www.slideshare.net/jchyip/agile-toronto-2016-what-do-you-mean-when-you-say-leadership">What do you mean when you say "leadership"?</a></li>
 
 <!--
     <li><a href="http://blog.crisp.se/2012/10/25/henrikkniberg/agile-product-ownership-in-a-nutshell">Agile Product Ownership in a nutshell</a></li>
