@@ -101,7 +101,6 @@
   <h3>Programming</h3>
   <ul>
     <li>[[GitX]]</li>
-    <li><a href="http://navicat.com/store/navicat-essentials#pgsql_essentials">Navicat Essentials for PostgreSQL</a></li>
     <li><a href="https://www.pgadmin.org/">pgAdmin</a></li>
     <li><a href="http://postgresapp.com/">Postgres.app</a>: Simple Mac Postgres server.</li>
     <li><a href="https://www.virtualbox.org/">VirtualBox</a>: Free VM software.
@@ -136,6 +135,7 @@
     <li><a href="http://www.imagemagick.org/index.php">ImageMagick</a>
       (<a href="http://gist.github.com/326156">sample</a>)
     </li>
+    <li><a href="http://navicat.com/store/navicat-essentials#pgsql_essentials">Navicat Essentials for PostgreSQL</a></li>
     <li><a href="http://www.jetbrains.com/ruby/">RubyMine</a>: Ruby IDE.</li>
     <li><a href="http://socrates.io">Socrates</a>: Online Markdown editor.</li>
     <li><a href="https://www.sourcetreeapp.com/">SourceTree</a>: Git client.</li>
