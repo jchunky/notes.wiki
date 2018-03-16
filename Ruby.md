@@ -4,12 +4,12 @@
   <ul>
     <li><a href="https://codefights.com/"><strong>CodeFights</strong></a></li>
     <li><a href="http://exercism.io/"><strong>Exercism</strong></a></li>
+    <li><a href="http://www.rubeque.com/problems"><strong>Rubeque</strong></a></li>
     <li><a href="http://www.codecademy.com">Codecademy</a></li>
     <li><a href="http://www.codewars.com">Codewars</a></li>
     <li><a href="https://www.freecodecamp.com">Free Code Camp</a></li>
     <li><a href="https://www.hackerrank.com/">HackerRank</a></li>
     <li><a href="https://projecteuler.net/">Project Euler</a></li>
-    <li><a href="http://www.rubeque.com/problems">Rubeque</a></li>
     <!--
     <li><a href="http://codecombat.com">CodeCombat</a></li>
     <li><a href="https://www.codeschool.com/">Code School</a></li>
