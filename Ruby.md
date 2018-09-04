@@ -38,6 +38,7 @@
   <h3>Study</h3>
   <ul>
     <li><a href="http://www.databasically.com/2014/06/23/all-the-little-things/"><strong>All the Little Things by Sandi Metz</strong></a></li>
+    <li><a href="https://www.youtube.com/channel/UC8butISFwT-Wl7EV0hUK0BQ/playlists?view=50&shelf_id=14&sort=dd"><strong>Computer Fundamentals</strong></a></li>
     <li><a href="http://www.youtube.com/watch?v=tq5SQ4W3gRI"><strong>Functional Principles for OO Development by Jessica Kerr</strong></a></li>
     <li><a href="http://www.youtube.com/watch?v=npOGOmkxuio"><strong>Rules by Sandi Metz</strong></a></li>
     <li><a href="https://www.youtube.com/watch?v=kIKwPNKXaLU"><strong>Tackling Complexity in the Heart of Software</strong></a></li>
@@ -66,6 +67,7 @@
     <li><a href="https://www.youtube.com/watch?v=ABIvpz50cKU">Modeling on the Right Side of the Brain by Nicholas Henry</a></li>
     <li><a href="http://everydayrails.com/2014/01/15/outside-in-example-ruby-tapas.html">Outside-In by Avdi Grimm</a></li>
     <li><a href="http://ustwo.com/ppp/">Pixel Perfect Precision Handbook</a></li>
+    <li><a href="https://www.railstutorial.org/book">Rails Tutorial by Michael Hartl</a></li>
     <li><a href="http://claysnow.co.uk/recycling-tests-in-tdd/">Recycling Tests in TDD</a></li>
     <li><a href="https://www.youtube.com/watch?v=DC-pQPq0acs">Refactoring from Good to Great by Ben Orenstein</a></li>
     <li><a href="http://www.sandimetz.com/blog/">Sandi Metz's Blog</a></li>
