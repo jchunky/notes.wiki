@@ -2,7 +2,6 @@
   <h3>Chrome</h3>
   <ul>
     <li><a href="https://chrome.google.com/webstore/detail/animation-policy/ncigbofjfbodhkaffojakplpmnleeoee?hl=en">Animation Policy</a>: Disable Autoplay.</li>
-    <li>Block third-party cookies: Chrome -> Preferences -> Advanced -> Privacy and security -> Content settings -> Cookies -> Block third-party cookies.</li>
     <li><a href="https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm?hl=en">uBlock Origin</a>
       <ul>
         <li>Settings -> Disable 'Make use of context menu where appropriate'.</li>
@@ -11,6 +10,7 @@
       </ul>
     </li>
 <!--
+    <li>Block third-party cookies: Chrome -> Preferences -> Advanced -> Privacy and security -> Content settings -> Cookies -> Block third-party cookies.</li>
     <li><a href="https://chrome.google.com/webstore/detail/pagezipper/fbbmnbomimdgmecfpbilhoafgmmeagef">PageZipper</a>: Auto-pagination.</li>
 -->
   </ul>
@@ -18,7 +18,10 @@
   <h3>Safari</h3>
   <ul>
     <li>Disable Autoplay: Safari Preferences -> Websites -> General -> Autoplay -> When visiting other websites -> Never Autoplay.</li>
+    <li><a href="https://safari-extensions.apple.com/details/?id=com.giorgiocalderolla.wipr-desktop-4449XA862Y">Wipr</a>: Ad blocker.</li>
+<!--
     <li>Prevent cross-site tracking: Safari Preferences -> Privacy -> Website tracking -> Prevent cross-site tracking.</li>
+-->
   </ul>
 
 <!--
