@@ -158,20 +158,14 @@
   
   <h3>Web Apps</h3>
     <ul>
-      <li><a href="https://www.beachbodyondemand.com">Beachbody on Demand</a>
-        <ul>
-          <li><a href="https://www.lifestyleupdated.com/focus-t25-review/">The Focus T25 Review</a></li>
-        </ul>
-      </li>
+      <li><a href="https://www.beachbodyondemand.com/programs/focus-t25">Focus T25</a></li>
       <li><a href="http://doodle.com/">Doodle</a>: Poll a group for a meeting date.</li>
       <li><a href="https://www.goodreads.com/">Goodreads</a></li>
       <li><a href="https://trello.com/">Trello</a>: Online taskboards.</li>
-      <li><a href="https://www.wealthsimple.com">Wealthsimple</a>
-        <ul>
-          <li><a href="http://canadiancouchpotato.com/couch-potato-faq/">Couch Potato FAQ</a></li>
-        </ul>
-      </li>
+      <li><a href="https://www.wealthsimple.com">Wealthsimple</a></li>
       <!--
+      <li><a href="https://www.lifestyleupdated.com/focus-t25-review/">Focus T25 Review</a></li>
+      <li><a href="http://canadiancouchpotato.com/couch-potato-faq/">Couch Potato FAQ</a></li>
       <li><a href="http://anonymouse.org/anonwww.html">Anonymouse</a>: Surf anonymously. Good for checking domain name registration.</li>
       <li><a href="http://www.clipconverter.cc">ClipConverter.cc</a>: Convert YouTube video to MP3.</li>
       <li><a href="https://www.inoreader.com/">InoReader</a>: RSS reader.
