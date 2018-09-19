@@ -158,8 +158,8 @@
   
   <h3>Web Apps</h3>
     <ul>
-      <li><a href="https://www.beachbodyondemand.com/programs/focus-t25">Focus T25</a></li>
       <li><a href="http://doodle.com/">Doodle</a>: Poll a group for a meeting date.</li>
+      <li><a href="https://www.beachbodyondemand.com/programs/focus-t25">Focus T25</a></li>
       <li><a href="https://www.goodreads.com/">Goodreads</a></li>
       <li><a href="https://trello.com/">Trello</a>: Online taskboards.</li>
       <li><a href="https://www.wealthsimple.com">Wealthsimple</a></li>
