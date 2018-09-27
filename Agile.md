@@ -8,6 +8,7 @@
     <li><a href="https://www.slideshare.net/ssuser6cf9c3/how-spotifybuildsproducts">How Spotify builds products</a></li>
     <li><a href="https://www.youtube.com/watch?v=ZwvqD8Dpk68">How to Create a Culture of Self-Management</a></li>
     <li><a href="http://agileforall.com/wp-content/uploads/2012/01/Story-Splitting-Flowchart.pdf">How to Split a User Story</a></li>
+    <li><a href="https://www.slideshare.net/psobocinski/intention-driven-pairing-a-daily-workflow-for-effective-pairing">Intention Driven Pairing</a></li>
     <li><a href="https://cucumber.io/blog/2015/12/08/example-mapping-introduction">Introducing Example Mapping</a></li>
     <li><a href="https://martinfowler.com/articles/lean-inception/">Lean Inception</a></li>
     <li><a href="http://futureofwork.nobl.io/future-of-work/start-with-a-skateboard-how-spotify-builds-products">Minimum Loveable Product</a></li>
