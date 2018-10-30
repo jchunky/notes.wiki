@@ -105,7 +105,7 @@
 
   <h3>Programming</h3>
   <ul>
-    <li>[[GitX]]</li>
+    <li><a href="https://github.com/rowanj/gitx">GitX</a>: brew cask install rowanj-gitx</li>
     <li><a href="https://www.pgadmin.org/">pgAdmin</a></li>
     <li><a href="http://postgresapp.com/">Postgres.app</a>: Simple Mac Postgres server.</li>
     <li><a href="https://www.virtualbox.org/">VirtualBox</a>: Free VM software.
