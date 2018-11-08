@@ -46,7 +46,7 @@
 
   <h3>Mac</h3>
   <ul>
-    <li><a href="https://itunes.apple.com/ca/app/amphetamine/id937984704?mt=12">Amphetamine</a>: Keep Mac awake.</li>
+    <li><a href="https://github.com/newmarcel/KeepingYouAwake#keepingyouawake">KeepingYouAwake</a>: Keep Mac awake.</li>
     <li><a href="http://www.alfredapp.com/">Alfred</a>: A better Spotlight.</li>
     <li><a href="http://www.macbartender.com/">Bartender</a>: Menu bar item control.</li>
     <li><a href="http://www.derlien.com/">Disk Inventory X</a>: Disk usage utility.</li>
@@ -82,9 +82,11 @@
         <li><a href="http://stackoverflow.com/questions/9536280">Sublime Text 2 - Files not opening a new tab?</a></li>
       </ul>
       -->
+    </li>
     <li><a href="https://support.apple.com/en-ca/HT204609">Three Finger Drag</a>: System Preferences -> Accessibility -> Mouse & Trackpad -> Trackpad Options -> Enable dragging -> three finger drag.</li>
     </li>
     <!--
+    <li><a href="https://itunes.apple.com/ca/app/amphetamine/id937984704?mt=12">Amphetamine</a>: Keep Mac awake.</li>
     <li><a href="http://lightheadsw.com/caffeine/">Caffeine</a>: Keep Mac awake.</li>
     <li><a href="http://www.clamxav.com/">ClamXav</a>: Free Anti-Virus Solution for Mac OS X.</li>
     <li><a href="http://www.gimp.org/">Gimp</a>: Image editor.</li>
