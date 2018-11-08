@@ -48,7 +48,7 @@
   <ul>
     <li><a href="http://www.alfredapp.com/">Alfred</a>: A better Spotlight.</li>
     <li><a href="http://www.macbartender.com/">Bartender</a>: Menu bar item control.</li>
-    <li><a href="https://github.com/matryer/bitbar">BitBar</a></li>
+    <li><a href="https://github.com/matryer/bitbar">BitBar</a>: Put the output from any script or program in your Mac OS X Menu Bar.</li>
     <li><a href="http://www.derlien.com/">Disk Inventory X</a>: Disk usage utility.</li>
     <li><a href="http://iterm2.com/">iTerm2</a>: Replaces Terminal on my Mac.
       <ul>
