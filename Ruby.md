@@ -91,6 +91,7 @@
     <li><a href="https://www.macobserver.com/tips/how-to/disable-tailspind-spindump-macos-cpu-speed/">Disable tailspind and spindump to Speed Up your Mac</a></li>
     <li><a href="http://blog.arkency.com/2014/01/ruby-to-enum-for-enumerator/">Stop including Enumerable, return Enumerator instead</a></li>
     <li><a href="https://github.com/ankane/strong_migrations">Strong Migrations</a></li>
+    <li><a href="http://danilenko.org/2012/7/6/rails_timezones/">The Exhaustive Guide to Rails Time Zones</a></li>
     <li><a href="https://chris.beams.io/posts/git-commit/#seven-rules">The seven rules of a great Git commit message</a></li>
     <li><a href="http://guides.rubyonrails.org/migrations.html#using-models-in-your-migrations">Using Models in Your Migrations</a></li>
     <li>Speed up gem installs. Add this to '~/.gemrc':
