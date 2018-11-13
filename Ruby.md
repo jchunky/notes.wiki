@@ -2,9 +2,8 @@
 
   <h3>Practice</h3>
   <ul>
-    <li><a href="https://codefights.com/"><strong>CodeFights</strong></a></li>
-    <li><a href="http://www.rubeque.com/problems"><strong>Rubeque</strong></a></li>
     <li><a href="http://www.codecademy.com">Codecademy</a></li>
+    <li><a href="https://codesignal.com/">CodeSignal</a></li>
     <li><a href="http://www.codewars.com">Codewars</a></li>
     <li><a href="http://exercism.io/">Exercism</a></li>
     <li><a href="https://www.freecodecamp.com">Free Code Camp</a></li>
@@ -14,6 +13,7 @@
     <li><a href="http://codecombat.com">CodeCombat</a></li>
     <li><a href="https://www.codeschool.com/">Code School</a></li>
     <li><a href="https://www.coursera.org/">Coursera</a></li>
+    <li><a href="http://www.rubeque.com/problems"><strong>Rubeque</strong></a></li>
     <li><a href="http://rubykoans.com/">Ruby Koans</a></li>
     <li><a href="https://rubymonk.com/">RubyMonk</a></li>
     <li><a href="https://github.com/ryanb/ruby-warrior">Ruby Warrior</a></li>
