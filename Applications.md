@@ -33,6 +33,7 @@
         <li>3rd-party filters -> Social -> Enable 'Anti-ThirdpartySocial' and "Fanboy's Annoyance List".</li>
       </ul>
     </li>
+    <li><a href="http://www.mozilla.org/unix/customizing.html#usercss">Disable marquee tags</a>: Place 'marquee {display:none !important;}' in 'userContent.css' file.</li>
     <li>Stop autoplay videos: Set 'media.autoplay.enabled' to 'false'.</li>
     <li>Stop GIF animation: Set 'image.animation_mode' to 'none'.</li>
 <!--
@@ -40,7 +41,6 @@
     <li><a href="https://addons.mozilla.org/en-US/firefox/addon/2108">Stylish</a></li>
     <li><a href="http://kb.mozillazine.org/Browser.bookmarks.autoExportHTML">Automatically save bookmarks to bookmarks.html when Firefox closes</a>: Set 'browser.bookmarks.autoExportHTML' to 'true'.</li>
     <li>Disable close multiple tabs confirm dialog box: Set 'browser.tabs.warnOnCloseOtherTabs' to 'none'.</li>
-    <li><a href="http://www.mozilla.org/unix/customizing.html#usercss">Disable marquee tags</a>: Place 'marquee {display:none !important;}' in 'userContent.css' file.</li>
 -->
   </ul>
 
