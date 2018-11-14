@@ -24,7 +24,6 @@
 -->
   </ul>
 
-<!--
   <h3>Firefox</h3>
   <ul>
     <li><a href="https://addons.mozilla.org/en-US/firefox/addon/pagezipper/">PageZipper</a></li>
@@ -42,7 +41,6 @@
     <li>Stop autoplay videos: Set 'media.autoplay.enabled' to 'false'.</li>
     <li>Stop GIF animation: Set 'image.animation_mode' to 'none'.</li>
   </ul>
--->
 
   <h3>Mac</h3>
   <ul>
