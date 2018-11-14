@@ -26,8 +26,6 @@
 
   <h3>Firefox</h3>
   <ul>
-    <li><a href="https://addons.mozilla.org/en-US/firefox/addon/pagezipper/">PageZipper</a></li>
-    <li><a href="https://addons.mozilla.org/en-US/firefox/addon/2108">Stylish</a></li>
     <li><a href="https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/">uBlock Origin</a>
       <ul>
         <li>Settings -> Disable 'Make use of context menu where appropriate'.</li>
@@ -35,11 +33,15 @@
         <li>3rd-party filters -> Social -> Enable 'Anti-ThirdpartySocial' and "Fanboy's Annoyance List".</li>
       </ul>
     </li>
+    <li>Stop autoplay videos: Set 'media.autoplay.enabled' to 'false'.</li>
+    <li>Stop GIF animation: Set 'image.animation_mode' to 'none'.</li>
+<!--
+    <li><a href="https://addons.mozilla.org/en-US/firefox/addon/pagezipper/">PageZipper</a></li>
+    <li><a href="https://addons.mozilla.org/en-US/firefox/addon/2108">Stylish</a></li>
     <li><a href="http://kb.mozillazine.org/Browser.bookmarks.autoExportHTML">Automatically save bookmarks to bookmarks.html when Firefox closes</a>: Set 'browser.bookmarks.autoExportHTML' to 'true'.</li>
     <li>Disable close multiple tabs confirm dialog box: Set 'browser.tabs.warnOnCloseOtherTabs' to 'none'.</li>
     <li><a href="http://www.mozilla.org/unix/customizing.html#usercss">Disable marquee tags</a>: Place 'marquee {display:none !important;}' in 'userContent.css' file.</li>
-    <li>Stop autoplay videos: Set 'media.autoplay.enabled' to 'false'.</li>
-    <li>Stop GIF animation: Set 'image.animation_mode' to 'none'.</li>
+-->
   </ul>
 
   <h3>Mac</h3>
