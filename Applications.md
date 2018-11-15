@@ -6,8 +6,11 @@
       <ul>
         <li>Settings -> Disable 'Make use of context menu where appropriate'.</li>
         <li>Settings -> Disable 'Show the number of blocked requests on the icon'.</li>
+<!--
         <li>3rd-party filters -> Social -> Enable 'Anti-ThirdpartySocial' and "Fanboy's Annoyance List".</li>
+-->
       </ul>
+    <li><a href="https://superuser.com/a/1267620">How to Block JW Player</a>
     </li>
 <!--
     <li>Block third-party cookies: Chrome -> Preferences -> Advanced -> Privacy and security -> Content settings -> Cookies -> Block third-party cookies.</li>
