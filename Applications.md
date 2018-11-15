@@ -10,8 +10,8 @@
         <li>3rd-party filters -> Social -> Enable 'Anti-ThirdpartySocial' and "Fanboy's Annoyance List".</li>
 -->
       </ul>
-    <li><a href="https://superuser.com/a/1267620">How to Block JW Player</a>
     </li>
+    <li><a href="https://superuser.com/a/1267620">How to Block JW Player</a>
 <!--
     <li>Block third-party cookies: Chrome -> Preferences -> Advanced -> Privacy and security -> Content settings -> Cookies -> Block third-party cookies.</li>
     <li><a href="https://chrome.google.com/webstore/detail/pagezipper/fbbmnbomimdgmecfpbilhoafgmmeagef">PageZipper</a>: Auto-pagination.</li>
