@@ -15,15 +15,15 @@
 -->
   </ul>
 
+<!--
   <h3>Safari</h3>
   <ul>
     <li>Disable Autoplay: Safari Preferences -> Websites -> General -> Autoplay -> When visiting other websites -> Never Autoplay.</li>
     <li><a href="https://safari-extensions.apple.com/details/?id=com.giorgiocalderolla.wipr-desktop-4449XA862Y">Wipr</a>: Ad blocker.</li>
-<!--
-    <li>Prevent cross-site tracking: Safari Preferences -> Privacy -> Website tracking -> Prevent cross-site tracking.</li>
--->
   </ul>
+-->
 
+<!--
   <h3>Firefox</h3>
   <ul>
     <li><a href="https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/">uBlock Origin</a>
@@ -36,13 +36,8 @@
     <li><a href="http://www.mozilla.org/unix/customizing.html#usercss">Disable marquee tags</a>: Place 'marquee {display:none !important;}' in 'userContent.css' file.</li>
     <li>Stop autoplay videos: Set 'media.autoplay.default' to '1'.</li>
     <li>Stop GIF animation: Set 'image.animation_mode' to 'none'.</li>
-<!--
-    <li><a href="https://addons.mozilla.org/en-US/firefox/addon/pagezipper/">PageZipper</a></li>
-    <li><a href="https://addons.mozilla.org/en-US/firefox/addon/2108">Stylish</a></li>
-    <li><a href="http://kb.mozillazine.org/Browser.bookmarks.autoExportHTML">Automatically save bookmarks to bookmarks.html when Firefox closes</a>: Set 'browser.bookmarks.autoExportHTML' to 'true'.</li>
-    <li>Disable close multiple tabs confirm dialog box: Set 'browser.tabs.warnOnCloseOtherTabs' to 'none'.</li>
--->
   </ul>
+-->
 
   <h3>Mac</h3>
   <ul>
