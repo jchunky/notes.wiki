@@ -34,7 +34,7 @@
       </ul>
     </li>
     <li><a href="http://www.mozilla.org/unix/customizing.html#usercss">Disable marquee tags</a>: Place 'marquee {display:none !important;}' in 'userContent.css' file.</li>
-    <li>Stop autoplay videos: Set 'media.autoplay.enabled' to 'false'.</li>
+    <li>Stop autoplay videos: Set 'media.autoplay.default' to '1'.</li>
     <li>Stop GIF animation: Set 'image.animation_mode' to 'none'.</li>
 <!--
     <li><a href="https://addons.mozilla.org/en-US/firefox/addon/pagezipper/">PageZipper</a></li>
