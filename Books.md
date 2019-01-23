@@ -55,6 +55,7 @@
   <h3>Philosophy</h3>
   <ul>
     <li><a href="http://www.amazon.com/dp/0195374614"><strong>A Guide to the Good Life</strong></a>: <a href="http://jchunky.blogspot.com/2011/01/stoicism.html">Read my review.</li>
+    <li><a href="http://www.amazon.com/dp/0345816021">12 Rules for Life</a></li>
     <li><a href="http://www.amazon.com/dp/0465026567">Godel, Escher, Bach</a></li>
     <li><a href="http://www.amazon.com/dp/0415212448">Human Nature After Darwin</a>: How to think critically.</li>
   </ul>
