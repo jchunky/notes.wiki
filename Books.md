@@ -64,6 +64,7 @@
     <li><a href="http://www.amazon.com/dp/0671212095"><strong>How to Read a Book</strong></a>: How to read non-fiction efficiently.</li>
     <li><a href="http://www.amazon.com/dp/0142000280">Getting Things Done</a>: The brain is a poor tool for holding to do lists.</li>
     <li><a href="http://www.amazon.com/dp/B00AKKS278">The Miracle Morning</a></li>
+    <li><a href="http://www.amazon.com/dp/B07DWBQSY3">The Miracle Morning for Addiction Recovery</a></li>
   </ul>
 
   <h3>Programming - Javascript</h3>
