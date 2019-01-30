@@ -34,6 +34,7 @@
     <li><a href="http://www.amazon.com/dp/1628600837"><strong>Becoming a Supple Leopard</strong></a></li>
     <li><a href="http://www.amazon.com/dp/1594203083"><strong>Food Rules</strong></a></li>
     <li><a href="http://www.amazon.com/dp/1554682223">Anticancer</a></li>
+    <li><a href="http://www.amazon.com/dp/0316338869">Food: What the Heck Should I Eat?</a></li>
   </ul>
 
   <h3>Parenting</h3>
