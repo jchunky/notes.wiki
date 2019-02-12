@@ -45,6 +45,7 @@
     <li><a href="http://www.youtube.com/watch?v=URSWYvyc42M"><strong>The Magic Tricks of Testing by Sandi Metz</strong></a></li>
     <li><a href="http://kytrinyx.com/talks/therapeutic-refactoring"><strong>Therapeutic Refactoring by Katrina Owen</strong></a></li>
     <li><a href="https://www.destroyallsoftware.com/talks/boundaries">Boundaries by Gary Bernhardt</a></li>
+    <li><a href="https://www.youtube.com/watch?v=ty7sV6Zp790">Building Models Quickly + Carefully by George Fairbanks</a></li>
     <li><a href="http://blog.groupbuddies.com/posts/20-clean-architecture">Clean Architecture</a></li>
     <li><a href="https://www.youtube.com/watch?v=-54SDanDC00">Component-based Architectures in Ruby and Rails by Stephan Hagemann</a></li>
     <li><a href="https://github.com/emilybache">Emily Bache: Refactoring Repositories</a></li>
