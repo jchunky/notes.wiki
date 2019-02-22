@@ -73,6 +73,7 @@
     <li><a href="https://www.youtube.com/watch?v=DC-pQPq0acs">Refactoring from Good to Great by Ben Orenstein</a></li>
     <li><a href="http://www.sandimetz.com/blog/">Sandi Metz's Blog</a></li>
     <li><a href="https://plus.google.com/+RipRowan/posts/eVeouesvaVX">Stevey's Google Platforms Rant</a></li>
+    <li><a href="https://www.youtube.com/watch?v=-ovkkvvTiRM">Taming Monoliths Without Microservices</a></li>
     <li><a href="https://8thlight.com/blog/doug-bradbury/2016/07/18/not-a-decorator-ruby.html">That's Not a Decorator</a></li>
     <li><a href="https://www.reddit.com/r/learnprogramming/comments/2eh35a/piece_of_trivia_about_your_favorite_programming/cjzjkcf/">The magic behind `map(&:to_s)`</a></li>
     <li><a href="http://butunclebob.com/ArticleS.UncleBob.PrinciplesOfOod">The Principles of OOD</a></li>
