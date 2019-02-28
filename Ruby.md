@@ -79,6 +79,7 @@
     <li><a href="https://www.reddit.com/r/learnprogramming/comments/2eh35a/piece_of_trivia_about_your_favorite_programming/cjzjkcf/">The magic behind `map(&:to_s)`</a></li>
     <li><a href="http://butunclebob.com/ArticleS.UncleBob.PrinciplesOfOod">The Principles of OOD</a></li>
     <li><a href="https://github.com/thoughtbot/trail-map">Trail Map</a></li>
+    <li><a href="https://www.youtube.com/watch?v=SWEts0rlezA">Turbolinks 5: I Can’t Believe It’s Not Native! by Sam Stephenson</a></li>
     <li><a href="https://practicingruby.com/articles/unobtrusive-ruby-in-practice">"Unobtrusive Ruby" in Practice</a></li>
     <li><a href="https://www.youtube.com/watch?v=rbWUxRNawIw">What it Means to Have Good Test Covearage, and why it Matters by Arjun Sharma</a></li>
     <li><a href="http://us2.campaign-archive1.com/?u=80ca60ec48ef77dfaa1f38943&id=42f9a0b66f&e=048b4b6c09">Your Tests are Dragging You Down</a></li>
