@@ -15,6 +15,7 @@
     <li><a href="https://www.youtube.com/watch?v=CKu8vjnlaCk">Modern Agile</a></li>
     <li><a href="https://medium.com/@NielsPflaeging/org-physics-the-3-faces-of-every-company-df16025f65f8">Org Physics: The 3 faces of every company</a></li>
     <li><a href="https://medium.com/@johnpcutler/pm-responsibilities-75c4ac9dbb95">PM Responsibilities</a></li>
+    <li><a href="http://www.se-radio.net/2018/10/se-radio-episode-340">Revitalizing a Cross-Functional Product Organization</a></li>
     <li><a href="https://www.youtube.com/watch?v=3ew3CTAq4P4">SaaS Cautionary Tale</a></li>
     <li><a href="https://www.slideshare.net/agilebydesign/scaling-agile-without-the-scaling-framework">Scaling agile without the scaling framework</a></li>
     <li><a href="https://hbr.org/2011/04/strategies-for-learning-from-failure">Strategies for Learning from Failure</a></li>
