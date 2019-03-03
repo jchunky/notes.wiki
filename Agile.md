@@ -13,6 +13,7 @@
     <li><a href="https://www.slideshare.net/psobocinski/intention-driven-pairing-a-daily-workflow-for-effective-pairing">Intention Driven Pairing</a></li>
     <li><a href="https://cucumber.io/blog/2015/12/08/example-mapping-introduction">Introducing Example Mapping</a></li>
     <li><a href="https://martinfowler.com/articles/lean-inception/">Lean Inception</a></li>
+    <li><a href="https://medium.com/@herbcaudill/635e4c8f7c22">Lessons from 6 software rewrite stories</a></li>
     <li><a href="http://futureofwork.nobl.io/future-of-work/start-with-a-skateboard-how-spotify-builds-products">Minimum Loveable Product</a></li>
     <li><a href="https://www.youtube.com/watch?v=CKu8vjnlaCk">Modern Agile</a></li>
     <li><a href="https://medium.com/@NielsPflaeging/org-physics-the-3-faces-of-every-company-df16025f65f8">Org Physics: The 3 faces of every company</a></li>
