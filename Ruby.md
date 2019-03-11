@@ -60,6 +60,7 @@
     <li><a href="http://blog.jessitron.com/2013/03/passing-functions-in-ruby-harder-than.html">Jessica Kerr: Passing functions in Ruby: harder than it looks</a></li>
     <li><a href="http://blog.jessitron.com/2016/05/tradeoffs-in-coordination-among-teams.html">Jessica Kerr: Tradeoffs in Coordination Among Teams</a></li>
     <li><a href="https://www.youtube.com/watch?reload=9&v=GWEEPt8VvmU">Katrina Owen - Overkill</a></li>
+    <li><a href="https://www.youtube.com/watch?v=59YClXmkCVM">Katrina Owen - Succession</a></li>
     <li><a href="http://kytrinyx.com/talks/">Katrina Owen's Blog</a></li>
     <li><a href="http://moleseyhill.com/blog/2009/05/18/kent-becks-four-hats/">Kent Beck's Four Hats</a></li>
     <li><a href="http://www.youtube.com/watch?v=m3svKOdZijA">Hey Underscore, You're Doing It Wrong by Brian Lonsdorf</a></li>
