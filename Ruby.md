@@ -101,7 +101,7 @@
     <li><a href="http://guides.rubyonrails.org/migrations.html#using-models-in-your-migrations">Using Models in Your Migrations</a></li>
     <li>Speed up gem installs. Add this to '~/.gemrc':
 <pre>
-gem: --no-ri --no-rdoc
+gem: --no-document
 </pre>
     </li>
     <!--
