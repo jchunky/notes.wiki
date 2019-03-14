@@ -3,12 +3,11 @@
 <p style=""><strong>1. iTerm2 Preferences -&gt; Profiles -&gt; Keys</strong></p>
 
 <ol style="">
-	<li><span style="line-height: 19.6px;">Remove entry for &lt;Alt + Left&gt;</span></li>
-	<li>Remove entry for &lt;Alt + Right&gt;</li>
-	<li>Set 'Left option key acts as' to '+Esc'</li>
+	<li><span style="line-height: 19.6px;">Remove entry for &lt;Option + Left&gt;</span></li>
+	<li>Remove entry for &lt;Option + Right&gt;</li>
 </ol>
 
-<p style="">NOTE: The above&nbsp;steps&nbsp;are necessary to allow the &lt;Alt + Left/Right&gt; shortcuts to work.</p>
+<p style="">NOTE: The above&nbsp;steps&nbsp;are necessary to allow the &lt;Option + Left/Right&gt; shortcuts to work.</p>
 
 <p style=""><strong>2. iTerm2&nbsp;Preferences -&gt; Keys -&gt;&nbsp;Global Shortcut Keys&nbsp;</strong></p>
 
@@ -30,7 +29,7 @@
 		</tr>
 		<tr>
 			<td>Delete word</td>
-			<td>Alt + Delete</td>
+			<td>Option + Delete</td>
 			<td>Send Hex Code</td>
 			<td>0x17</td>
 		</tr>
@@ -48,13 +47,13 @@
 		</tr>
 		<tr>
 			<td>Move one word left</td>
-			<td>Alt + Left</td>
+			<td>Option + Left</td>
 			<td>Send Escape Sequence</td>
 			<td>b</td>
 		</tr>
 		<tr>
 			<td>Move one word right</td>
-			<td>Alt + Right</td>
+			<td>Option + Right</td>
 			<td>Send Escape Sequence</td>
 			<td>f<br>
 			&nbsp;</td>
