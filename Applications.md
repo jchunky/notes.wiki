@@ -48,19 +48,6 @@
     <li><a href="http://www.macbartender.com/">Bartender</a>: Menu bar item control.</li>
     <li><a href="https://github.com/matryer/bitbar">BitBar</a>: Put the output from any script or program in your Mac OS X Menu Bar.</li>
     <li><a href="http://www.derlien.com/">Disk Inventory X</a>: Disk usage utility.</li>
-    <li><a href="http://iterm2.com/">iTerm2</a>: Replaces Terminal on my Mac.
-      <ul>
-        <li><a href="https://til-engineering.nulogy.com/posts/bb8d202a84-how-to-see-invisible-text-in-iterm2">How to see invisible text in iTerm2</a>: iTerm2 -> Preferences -> Profiles -> Colors -> Minimum contrast -> Move slider about a third of the way.</li>
-        <li><a href="http://nateeagle.com/2013/03/08/open-new-tabs-in-iterm-in-the-current-directory/">Open new tabs in iTerm in the current directory</a>: iTerm2 -> Preferences -> Profiles -> General -> Working Directory -> Reuse previous session's directory.</li>
-        <li>[[ItermWithRubyMineHotkeys]]</li>
-        <!--
-        <li><a href="https://coderwall.com/p/ds2dha/word-line-deletion-and-navigation-shortcuts-in-iterm2">Word/Line deletion and navigation shortcuts in iTerm2</a></li>
-        <li><a href="https://coderwall.com/p/h6yfda/use-and-to-jump-forwards-backwards-words-in-iterm-2-on-os-x">Word navigation in iTerm2</a></li>
-        <li><a href="https://github.com/altercation/solarized/tree/master/iterm2-colors-solarized">Install Solarized for iTerm2</a></li>
-        <li><a href="http://iterm2.com/features.html">iTerm2 Features</a></li>
-        -->
-      </ul>
-    </li>
     <li><a href="https://github.com/newmarcel/KeepingYouAwake#keepingyouawake">KeepingYouAwake</a>: Keep Mac awake.</li>
     <li><a href="http://www.netspotapp.com/">NetSpot</a>: Detect signal strength to optimize placement of network range extenders.</li>
     <li><a href="https://pilotmoon.com/scrollreverser/">Scroll Reverser</a>: Quickly toggle scroll direction.</li>
@@ -81,8 +68,6 @@
         <li><a href="http://stackoverflow.com/questions/9536280">Sublime Text 2 - Files not opening a new tab?</a></li>
       </ul>
       -->
-    </li>
-    <li><a href="https://support.apple.com/en-ca/HT204609">Three Finger Drag</a>: System Preferences -> Accessibility -> Mouse & Trackpad -> Trackpad Options -> Enable dragging -> three finger drag.</li>
     </li>
     <!--
     <li><a href="https://itunes.apple.com/ca/app/amphetamine/id937984704?mt=12">Amphetamine</a>: Keep Mac awake.</li>
@@ -204,7 +189,39 @@
 	  <li><a href="http://teksavvy.com">TekSavvy</a>: ISP.</li>
 		<li><a href="http://tinyurl.com/">TinyURL</a>: Create shorter alternative for any URL.</li>
     -->
-	</ul>
+  </ul>
+
+  <h3>Developer Setup</h3>
+  <ul>
+    <li><a href="https://www.macobserver.com/tips/how-to/disable-tailspind-spindump-macos-cpu-speed/">Disable tailspind and spindump to Speed Up your Mac</a></li>
+    <li><a href="http://iterm2.com/">iTerm2</a>: Replaces Terminal on my Mac.
+      <ul>
+        <li><a href="https://til-engineering.nulogy.com/posts/bb8d202a84-how-to-see-invisible-text-in-iterm2">How to see invisible text in iTerm2</a>: iTerm2 -> Preferences -> Profiles -> Colors -> Minimum contrast -> Move slider about a third of the way.</li>
+        <li><a href="http://nateeagle.com/2013/03/08/open-new-tabs-in-iterm-in-the-current-directory/">Open new tabs in iTerm in the current directory</a>: iTerm2 -> Preferences -> Profiles -> General -> Working Directory -> Reuse previous session's directory.</li>
+        <li>[[ItermWithRubyMineHotkeys]]</li>
+        <!--
+        <li><a href="https://coderwall.com/p/ds2dha/word-line-deletion-and-navigation-shortcuts-in-iterm2">Word/Line deletion and navigation shortcuts in iTerm2</a></li>
+        <li><a href="https://coderwall.com/p/h6yfda/use-and-to-jump-forwards-backwards-words-in-iterm-2-on-os-x">Word navigation in iTerm2</a></li>
+        <li><a href="https://github.com/altercation/solarized/tree/master/iterm2-colors-solarized">Install Solarized for iTerm2</a></li>
+        <li><a href="http://iterm2.com/features.html">iTerm2 Features</a></li>
+        -->
+      </ul>
+    </li>
+    <li><a href="https://stackoverflow.com/questions/107701#6701239">Remove .DS_Store files from a Git repository</a>:
+<pre>
+echo .DS_Store >> ~/.gitignore
+</pre>
+    <li>Remove the 'Last login' Message from the Terminal:
+<pre>
+touch ~/.hushlogin
+</pre>
+    <li>Speed up gem installs. Add this to '~/.gemrc':
+<pre>
+gem: --no-document
+</pre>
+    <li><a href="https://support.apple.com/en-ca/HT204609">Three Finger Drag</a>: System Preferences -> Accessibility -> Mouse & Trackpad -> Trackpad Options -> Enable dragging -> three finger drag.</li>
+    </li>
+  </ul>
 
   <!--
 	<h3>Startup Tools</h3>
