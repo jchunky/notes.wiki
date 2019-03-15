@@ -200,7 +200,7 @@
 <pre>
 echo .DS_Store >> ~/.gitignore
 </pre>
-    <li>Remove the 'Last login' Message from the Terminal:
+    <li>Remove the 'Last login' message from the Terminal:
 <pre>
 touch ~/.hushlogin
 </pre>
