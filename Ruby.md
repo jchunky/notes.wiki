@@ -186,6 +186,10 @@
   <h3>Developer Setup</h3>
   <ul>
     <li><a href="https://www.macobserver.com/tips/how-to/disable-tailspind-spindump-macos-cpu-speed/">Disable tailspind and spindump to Speed Up your Mac</a></li>
+    <li><a href="https://stackoverflow.com/questions/107701#6701239">Remove .DS_Store files from a Git repository</a>:
+<pre>
+echo .DS_Store >> ~/.gitignore
+</pre>
     <li>Remove the 'Last login' Message from the Terminal:
 <pre>
 touch ~/.hushlogin
