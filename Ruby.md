@@ -96,16 +96,11 @@
   <ul>
     <li><a href="https://github.com/bbatsov/ruby-style-guide"><strong>Ruby style guide</strong></a></li>
     <li><a href="http://www.justinweiss.com/articles/4-simple-memoization-patterns-in-ruby-and-one-gem/">4 Simple Memoization Patterns in Ruby</a></li>
-    <li><a href="https://www.macobserver.com/tips/how-to/disable-tailspind-spindump-macos-cpu-speed/">Disable tailspind and spindump to Speed Up your Mac</a></li>
     <li><a href="http://blog.arkency.com/2014/01/ruby-to-enum-for-enumerator/">Stop including Enumerable, return Enumerator instead</a></li>
     <li><a href="https://github.com/ankane/strong_migrations">Strong Migrations</a></li>
     <li><a href="http://danilenko.org/2012/7/6/rails_timezones/">The Exhaustive Guide to Rails Time Zones</a></li>
     <li><a href="https://chris.beams.io/posts/git-commit/#seven-rules">The seven rules of a great Git commit message</a></li>
     <li><a href="http://guides.rubyonrails.org/migrations.html#using-models-in-your-migrations">Using Models in Your Migrations</a></li>
-    <li>Speed up gem installs. Add this to '~/.gemrc':
-<pre>
-gem: --no-document
-</pre>
     </li>
     <!--
     <li><a href="https://gist.github.com/jugyo/2624955">How to use ActiveSupport::Dependencies.autoload_paths</a></li>
@@ -186,6 +181,20 @@ gem: --no-document
     <li><a href="http://ca3.php.net/strftime">strftime</a> (<a href="http://gist.github.com/326257">sample</a>)</li>
     <li><a href="http://tinyurl.com/4fbs6g">Gem Dependencies</a> (<a href="http://gist.github.com/326258">sample</a>)</li>
     -->
+  </ul>
+
+  <h3>Developer Setup</h3>
+  <ul>
+    <li><a href="https://www.macobserver.com/tips/how-to/disable-tailspind-spindump-macos-cpu-speed/">Disable tailspind and spindump to Speed Up your Mac</a></li>
+    <li>Remove the 'Last login' Message from the Terminal:
+<pre>
+touch ~/.hushlogin
+</pre>
+    <li>Speed up gem installs. Add this to '~/.gemrc':
+<pre>
+gem: --no-document
+</pre>
+    </li>
   </ul>
 
   <!--
