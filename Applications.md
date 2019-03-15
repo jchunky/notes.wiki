@@ -204,9 +204,9 @@ echo .DS_Store >> ~/.gitignore
 <pre>
 touch ~/.hushlogin
 </pre>
-    <li>Speed up gem installs. Add this to '~/.gemrc':
+    <li>Speed up gem installs:
 <pre>
-gem: --no-document
+echo "gem: --no-document" >> ~/.gemrc
 </pre>
     <li><a href="http://iterm2.com/">iTerm2</a>: Replaces Terminal on my Mac.
       <ul>
