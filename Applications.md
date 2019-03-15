@@ -51,6 +51,7 @@
     <li><a href="https://github.com/newmarcel/KeepingYouAwake#keepingyouawake">KeepingYouAwake</a>: Keep Mac awake.</li>
     <li><a href="http://www.netspotapp.com/">NetSpot</a>: Detect signal strength to optimize placement of network range extenders.</li>
     <li><a href="https://pilotmoon.com/scrollreverser/">Scroll Reverser</a>: Quickly toggle scroll direction.</li>
+    <li><a href="https://www.sans.org/security-awareness-training/ouch-newsletter">OUCH! Newsletter</a>: Security awareness newsletter.</li>
     <li><a href="https://www.spectacleapp.com/">Spectacle</a>: Move and resize windows with keyboard shortcuts.</li>
     <li><a href="http://www.sublimetext.com/">Sublime Text</a>: My preferred text editor.
       <!--
