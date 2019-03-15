@@ -194,18 +194,7 @@
   <h3>Developer Setup</h3>
   <ul>
     <li><a href="https://www.macobserver.com/tips/how-to/disable-tailspind-spindump-macos-cpu-speed/">Disable tailspind and spindump to Speed Up your Mac</a></li>
-    <li><a href="http://iterm2.com/">iTerm2</a>: Replaces Terminal on my Mac.
-      <ul>
-        <li><a href="https://til-engineering.nulogy.com/posts/bb8d202a84-how-to-see-invisible-text-in-iterm2">How to see invisible text in iTerm2</a>: iTerm2 -> Preferences -> Profiles -> Colors -> Minimum contrast -> Move slider about a third of the way.</li>
-        <li><a href="http://nateeagle.com/2013/03/08/open-new-tabs-in-iterm-in-the-current-directory/">Open new tabs in iTerm in the current directory</a>: iTerm2 -> Preferences -> Profiles -> General -> Working Directory -> Reuse previous session's directory.</li>
-        <li>[[ItermWithRubyMineHotkeys]]</li>
-        <!--
-        <li><a href="https://coderwall.com/p/ds2dha/word-line-deletion-and-navigation-shortcuts-in-iterm2">Word/Line deletion and navigation shortcuts in iTerm2</a></li>
-        <li><a href="https://coderwall.com/p/h6yfda/use-and-to-jump-forwards-backwards-words-in-iterm-2-on-os-x">Word navigation in iTerm2</a></li>
-        <li><a href="https://github.com/altercation/solarized/tree/master/iterm2-colors-solarized">Install Solarized for iTerm2</a></li>
-        <li><a href="http://iterm2.com/features.html">iTerm2 Features</a></li>
-        -->
-      </ul>
+    <li><a href="https://support.apple.com/en-ca/HT204609">Three Finger Drag</a>: System Preferences -> Accessibility -> Mouse & Trackpad -> Trackpad Options -> Enable dragging -> three finger drag.</li>
     </li>
     <li><a href="https://stackoverflow.com/questions/107701#6701239">Remove .DS_Store files from a Git repository</a>:
 <pre>
@@ -219,7 +208,18 @@ touch ~/.hushlogin
 <pre>
 gem: --no-document
 </pre>
-    <li><a href="https://support.apple.com/en-ca/HT204609">Three Finger Drag</a>: System Preferences -> Accessibility -> Mouse & Trackpad -> Trackpad Options -> Enable dragging -> three finger drag.</li>
+    <li><a href="http://iterm2.com/">iTerm2</a>: Replaces Terminal on my Mac.
+      <ul>
+        <li><a href="https://til-engineering.nulogy.com/posts/bb8d202a84-how-to-see-invisible-text-in-iterm2">How to see invisible text in iTerm2</a>: iTerm2 -> Preferences -> Profiles -> Colors -> Minimum contrast -> Move slider about a third of the way.</li>
+        <li><a href="http://nateeagle.com/2013/03/08/open-new-tabs-in-iterm-in-the-current-directory/">Open new tabs in iTerm in the current directory</a>: iTerm2 -> Preferences -> Profiles -> General -> Working Directory -> Reuse previous session's directory.</li>
+        <li>[[ItermWithRubyMineHotkeys]]</li>
+        <!--
+        <li><a href="https://coderwall.com/p/ds2dha/word-line-deletion-and-navigation-shortcuts-in-iterm2">Word/Line deletion and navigation shortcuts in iTerm2</a></li>
+        <li><a href="https://coderwall.com/p/h6yfda/use-and-to-jump-forwards-backwards-words-in-iterm-2-on-os-x">Word navigation in iTerm2</a></li>
+        <li><a href="https://github.com/altercation/solarized/tree/master/iterm2-colors-solarized">Install Solarized for iTerm2</a></li>
+        <li><a href="http://iterm2.com/features.html">iTerm2 Features</a></li>
+        -->
+      </ul>
     </li>
   </ul>
 
