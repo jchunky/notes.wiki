@@ -198,9 +198,9 @@
     <li><a href="https://github.com/Homebrew/homebrew-bundle">Homebrew Bundle</a></li>
     <li>Stow:
       <ul>
-        <li><a href="https://github.com/dghubble/dotfiles/blob/master/git/.stow-local-ignore">Using Stow to manage .gitignore</a></li>
         <li><a href="http://brandon.invergo.net/news/2012-05-26-using-gnu-stow-to-manage-your-dotfiles.html">Using GNU Stow to manage your dotfiles</a></li>
         <li><a href="https://alexpearce.me/2016/02/managing-dotfiles-with-stow/">Managing dotfiles with GNU stow</a></li>
+        <li><a href="https://github.com/dghubble/dotfiles/blob/master/git/.stow-local-ignore">Using Stow to manage .gitignore</a></li>
       </ul>
     </li>
     <li><a href="https://support.apple.com/en-ca/HT204609">Three Finger Drag</a>: System Preferences -> Accessibility -> Mouse & Trackpad -> Trackpad Options -> Enable dragging -> three finger drag.</li>
