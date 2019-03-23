@@ -65,10 +65,10 @@
   <h3>Productivity</h3>
   <ul>
     <li><a href="https://www.amazon.com/dp/1607747308"><strong>The Life-Changing Magic of Tidying Up</strong></a></li>
+    <li><a href="http://www.amazon.com/dp/B00AKKS278"><strong>The Miracle Morning</strong></a></li>
     <li><a href="http://www.amazon.com/dp/0142000280">Getting Things Done</a>: The brain is a poor tool for holding to do lists.</li>
     <li><a href="http://www.amazon.com/dp/0671212095">How to Read a Book</a>: How to read non-fiction efficiently.</li>
     <li><a href="http://www.amazon.com/dp/1607749726">Spark Joy</a></li>
-    <li><a href="http://www.amazon.com/dp/B00AKKS278">The Miracle Morning</a></li>
     <li><a href="http://www.amazon.com/dp/B07DWBQSY3">The Miracle Morning for Addiction Recovery</a></li>
   </ul>
 
