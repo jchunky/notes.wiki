@@ -23,6 +23,7 @@
     <li><a href="https://www.youtube.com/watch?v=3ew3CTAq4P4">SaaS Cautionary Tale</a></li>
     <li><a href="https://www.slideshare.net/agilebydesign/scaling-agile-without-the-scaling-framework">Scaling agile without the scaling framework</a></li>
     <li><a href="https://hbr.org/2011/04/strategies-for-learning-from-failure">Strategies for Learning from Failure</a></li>
+    <li><a href="https://hbr.org/1998/03/the-set-up-to-fail-syndrome">The Set-Up-To-Fail Syndrome</a></li>
     <li><a href="https://hbr.org/2017/05/the-talent-curse">The Talent Curse</a></li>
     <li><a href="https://www.youtube.com/watch?v=w4IncnNVzMA">The Return of the Waterfall</a></li>
     <li><a href="https://www.amazon.com/dp/1491904909">User Story Mapping</a></li>
