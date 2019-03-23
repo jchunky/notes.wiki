@@ -1,11 +1,11 @@
 <div>
   <h3>Business</h3>
   <ul>
-    <li><a href="https://www.amazon.com/dp/1250103509"><strong>Radical Candor</strong></a></li>
-    <li><a href="http://www.amazon.com/dp/0787960756"><strong>The Five Dysfunctions of a Team</strong></a></li>
     <li><a href="http://www.amazon.com/dp/1594484805">Drive</a></li>
+    <li><a href="https://www.amazon.com/dp/1250103509">Radical Candor</a></li>
     <li><a href="http://www.amazon.com/dp/044669519X">Strategic Selling</a>: Identify Economic Buyer. Identify Win-Results. Identify Coach for sale. Can't sell to Even Keel or Overconfident. Only Growth or Problem. Don't bother talking about results that do not support people's wins. The most valuable thing you can give an economic buyer is knowledge to help him predict the future. For economic buyers, you sell the concept. Other buyers, you sell the product.</li>
     <li><a href="http://www.amazon.com/dp/0385517254">The Fifth Discipline</a>: An introduction to systems thinking (i.e. how to manage middle-number systems effectively).</li>
+    <li><a href="http://www.amazon.com/dp/0787960756">The Five Dysfunctions of a Team</a></li>
     <li><a href="https://www.amazon.com/dp/8172234996">The One Minute Manager</a></li>
     <li><a href="http://www.amazon.com/dp/0465044115">The Responsibility Virus</a>: On the costs of avoiding uncomfortable conversations, and how to hold such conversations well.</li>
   </ul>
