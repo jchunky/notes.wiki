@@ -93,7 +93,7 @@
 
   <h3>Reference</h3>
   <ul>
-    <li><a href="https://github.com/bbatsov/ruby-style-guide"><strong>Ruby style guide</strong></a></li>
+    <li><a href="https://github.com/bbatsov/ruby-style-guide"><strong>The Ruby Style Guide</strong></a></li>
     <li><a href="http://www.justinweiss.com/articles/4-simple-memoization-patterns-in-ruby-and-one-gem/">4 Simple Memoization Patterns in Ruby</a></li>
     <li><a href="http://blog.arkency.com/2014/01/ruby-to-enum-for-enumerator/">Stop including Enumerable, return Enumerator instead</a></li>
     <li><a href="https://github.com/ankane/strong_migrations">Strong Migrations</a></li>
