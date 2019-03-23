@@ -131,13 +131,13 @@
 
   <h3>Science</h3>
   <ul>
-    <li><a href="http://www.amazon.com/dp/1250118360"><strong>Algorithms to Live By</strong></a></li>
-    <li><a href="http://www.amazon.com/dp/0062316095"><strong>Sapiens</strong></a></li>
+    <li><a href="http://www.amazon.com/dp/1451654979">Who Owns the Future?</a></li>
+    <li><a href="http://www.amazon.com/dp/1250118360">Algorithms to Live By</a></li>
     <li><a href="http://www.amazon.com/dp/0312427654">Better</a>: Once birth became a professional service, natural child birth was replaced with cesarians, since they scale better.</li>
     <li><a href="http://www.amazon.com/dp/0345331354">Cosmos</a>: War correlates with 2 things: the suppression of sexual behavior among adolescents and the absence of physical affection for the young.</li>
     <li><a href="http://www.amazon.com/dp/0062464310">Homo Deus</a></li>
+    <li><a href="http://www.amazon.com/dp/0062316095">Sapiens</a></li>
     <li><a href="http://www.amazon.com/dp/0307454584">Science Matters</a></li>
     <li><a href="http://www.amazon.com/dp/046502596X">The Pattern on the Stone</a>: Systems that result from design can be understood by studying the parts. Systems that result from evolution cannot be understood by that method.</li>
-    <li><a href="http://www.amazon.com/dp/1451654979">Who Owns the Future?</a></li>
   </ul>
 </div>
