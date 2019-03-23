@@ -56,8 +56,8 @@
   <h3>Philosophy</h3>
   <ul>
     <li><a href="http://www.amazon.com/dp/0345816021"><strong>12 Rules for Life</strong></a></li>
+    <li><a href="http://www.amazon.com/dp/1591847818"><strong>Ego Is the Enemy</strong></a></li>
     <li><a href="http://www.amazon.com/dp/0195374614">A Guide to the Good Life</a></li>
-    <li><a href="http://www.amazon.com/dp/1591847818">Ego Is the Enemy</a></li>
     <li><a href="http://www.amazon.com/dp/0465026567">Godel, Escher, Bach</a></li>
     <li><a href="http://www.amazon.com/dp/0415212448">Human Nature After Darwin</a>: How to think critically.</li>
   </ul>
