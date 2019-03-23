@@ -1,16 +1,17 @@
 <div>
   <ul>    
+    <li><a href="https://www.youtube.com/watch?v=ty7sV6Zp790"><strong>Building Models Quickly and Carefully by George Fairbanks</strong></a></li>
+    <li><a href="https://www.recurse.com/manual#sub-sec-social-rules"><strong>Hacker School Social Rules</strong></a></li>
+    <li><a href="http://agileforall.com/wp-content/uploads/2012/01/Story-Splitting-Flowchart.pdf"><strong>How to Split a User Story</strong></a></li>
+    <li><a href="http://www.se-radio.net/2018/10/se-radio-episode-340"><strong>Revitalizing a Cross-Functional Product Organization</strong></a></li>
     <li><a href="https://hackernoon.com/44a5b938d6a2">12 Signs You’re Working in a Feature Factory</a></li>
     <li><a href="https://www.youtube.com/watch?v=a-BOSpxYJ9M">Agile is Dead - Pragmatic Dave Thomas</a></li>
     <li><a href="http://www.43folders.com/2010/10/06/broken-meetings">Broken Meetings</a></li>
-    <li><a href="https://www.youtube.com/watch?v=ty7sV6Zp790">Building Models Quickly and Carefully by George Fairbanks</a></li>
     <li><a href="https://tim.blog/2018/06/19/the-tim-ferriss-show-transcripts-david-heinemeier-hansson">David Heinemeier Hansson on Digital Security, Company Culture, and the Value of Schooling</a></li>
     <li><a href="http://www.youtube.com/watch?v=IyNPeTn8fpo&t=40m20s">Design Dead Core</a>: Watch 40:20 to 45:06.</li>
     <li><a href="https://www.mironov.com/4laws1/">Four Laws Of Software Economics</a></li>
-    <li><a href="https://www.recurse.com/manual#sub-sec-social-rules">Hacker School Social Rules</a></li>
     <li><a href="https://www.slideshare.net/ssuser6cf9c3/how-spotifybuildsproducts">How Spotify builds products</a></li>
     <li><a href="https://www.youtube.com/watch?v=ZwvqD8Dpk68">How to Create a Culture of Self-Management</a></li>
-    <li><a href="http://agileforall.com/wp-content/uploads/2012/01/Story-Splitting-Flowchart.pdf">How to Split a User Story</a></li>
     <li><a href="https://www.slideshare.net/psobocinski/intention-driven-pairing-a-daily-workflow-for-effective-pairing">Intention Driven Pairing</a></li>
     <li><a href="https://cucumber.io/blog/2015/12/08/example-mapping-introduction">Introducing Example Mapping</a></li>
     <li><a href="https://martinfowler.com/articles/lean-inception/">Lean Inception</a></li>
@@ -19,7 +20,6 @@
     <li><a href="https://www.youtube.com/watch?v=CKu8vjnlaCk">Modern Agile</a></li>
     <li><a href="https://medium.com/@NielsPflaeging/org-physics-the-3-faces-of-every-company-df16025f65f8">Org Physics: The 3 faces of every company</a></li>
     <li><a href="https://medium.com/@johnpcutler/pm-responsibilities-75c4ac9dbb95">PM Responsibilities</a></li>
-    <li><a href="http://www.se-radio.net/2018/10/se-radio-episode-340">Revitalizing a Cross-Functional Product Organization</a></li>
     <li><a href="https://www.youtube.com/watch?v=3ew3CTAq4P4">SaaS Cautionary Tale</a></li>
     <li><a href="https://www.slideshare.net/agilebydesign/scaling-agile-without-the-scaling-framework">Scaling agile without the scaling framework</a></li>
     <li><a href="https://hbr.org/2011/04/strategies-for-learning-from-failure">Strategies for Learning from Failure</a></li>
