@@ -3,6 +3,7 @@
     <li><a href="https://hackernoon.com/44a5b938d6a2">12 Signs You’re Working in a Feature Factory</a></li>
     <li><a href="https://www.youtube.com/watch?v=a-BOSpxYJ9M">Agile is Dead - Pragmatic Dave Thomas</a></li>
     <li><a href="http://www.43folders.com/2010/10/06/broken-meetings">Broken Meetings</a></li>
+    <li><a href="https://www.youtube.com/watch?v=ty7sV6Zp790">Building Models Quickly + Carefully by George Fairbanks</a></li>
     <li><a href="https://tim.blog/2018/06/19/the-tim-ferriss-show-transcripts-david-heinemeier-hansson">David Heinemeier Hansson on Digital Security, Company Culture, and the Value of Schooling</a></li>
     <li><a href="http://www.youtube.com/watch?v=IyNPeTn8fpo&t=40m20s">Design Dead Core</a>: Watch 40:20 to 45:06.</li>
     <li><a href="https://www.mironov.com/4laws1/">Four Laws Of Software Economics</a></li>
