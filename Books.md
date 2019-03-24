@@ -83,14 +83,14 @@
   <h3>Programming - Miscellaneous</h3>
   <ul>
     <li><a href="https://www.sandimetz.com/99bottles"><strong>99 Bottles of OOP</strong></a></li>
-    <li><a href="http://www.confidentruby.com/"><strong>Confident Ruby</strong></a></li>
-    <li><a href="http://www.amazon.com/dp/0321584104"><strong>Eloquent Ruby</strong></a></li>
-    <li><a href="http://www.amazon.com/dp/0321721330"><strong>Practical Object-Oriented Design in Ruby</strong></a></li>
+    <li><a href="https://www.amazon.com/dp/0134757599"><strong>Refactoring</strong></a></li>
+    <li><a href="http://www.confidentruby.com/">Confident Ruby</a></li>
     <li><a href="http://www.amazon.com/dp/0321601912">Continuous Delivery</a></li>
     <li><a href="http://www.amazon.com/dp/0321125215">Domain-Driven Design</a></li>
+    <li><a href="http://www.amazon.com/dp/0321584104">Eloquent Ruby</a></li>
     <li><a href="http://www.amazon.com/dp/0321503627">Growing Object-Oriented Software</a></li>
     <li><a href="http://www.amazon.com/dp/0596007124">Head First Design Patterns</a></li>
-    <li><a href="http://www.amazon.com/dp/0201485672">Refactoring</a></li>
+    <li><a href="http://www.amazon.com/dp/0321721330">Practical Object-Oriented Design in Ruby</a></li>
     <li><a href="http://www.amazon.com/dp/0321213351">Refactoring to Patterns</a></li>
     <li><a href="http://mitpress.mit.edu/sicp/full-text/book/book.html">Structure and Interpretation of Computer Programs</a></li>
     <li><a href="http://www.amazon.com/dp/0130668397">Streamlined Object Modeling</a></li>
