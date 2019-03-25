@@ -203,7 +203,12 @@
 <pre>
 echo .DS_Store >> ~/.gitignore
 </pre>
+    </li>
     <li>Remove the 'Last login' message from the Terminal:
+<pre>
+touch ~/.hushlogin
+</pre>
+    </li>
     <li>Stow:
       <ul>
         <li><a href="http://brandon.invergo.net/news/2012-05-26-using-gnu-stow-to-manage-your-dotfiles.html">Using GNU Stow to manage your dotfiles</a></li>
@@ -212,15 +217,12 @@ echo .DS_Store >> ~/.gitignore
       </ul>
     </li>
     <li><a href="https://support.apple.com/en-ca/HT204609">Three Finger Drag</a>: System Preferences -> Accessibility -> Mouse & Trackpad -> Trackpad Options -> Enable dragging -> three finger drag.</li>
-    </li>
     <li><a href="https://github.com/zsh-users/zsh-autosuggestions">zsh-autosuggestions</a></li>
-<pre>
-touch ~/.hushlogin
-</pre>
     <li>Speed up gem installs:
 <pre>
 echo "gem: --no-document" >> ~/.gemrc
 </pre>
+    </li>
     <li><a href="http://iterm2.com/">iTerm2</a>: Replaces Terminal on my Mac.
       <ul>
         <li><a href="https://til-engineering.nulogy.com/posts/bb8d202a84-how-to-see-invisible-text-in-iterm2">How to see invisible text in iTerm2</a>: iTerm2 -> Preferences -> Profiles -> Colors -> Minimum contrast -> Move slider about a third of the way.</li>
