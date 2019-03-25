@@ -198,6 +198,8 @@
   <ul>
     <li><a href="https://www.macobserver.com/tips/how-to/disable-tailspind-spindump-macos-cpu-speed/">Disable tailspind and spindump to Speed Up your Mac</a></li>
     <li><a href="https://github.com/Homebrew/homebrew-bundle">Homebrew Bundle</a></li>
+    <li><a href="https://github.com/rbenv/rbenv-default-gems">rbenv-default-gems</a></li>
+    <li><a href="https://github.com/zsh-users/zsh-autosuggestions">zsh-autosuggestions</a></li>
     <li>Stow:
       <ul>
         <li><a href="http://brandon.invergo.net/news/2012-05-26-using-gnu-stow-to-manage-your-dotfiles.html">Using GNU Stow to manage your dotfiles</a></li>
