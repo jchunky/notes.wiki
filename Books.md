@@ -64,6 +64,7 @@
 
   <h3>Productivity</h3>
   <ul>
+    <li><a href="https://www.amazon.com/dp/0385348630"><strong>Better Than Before</strong></a></li>
     <li><a href="https://www.amazon.com/dp/1607747308"><strong>The Life-Changing Magic of Tidying Up</strong></a></li>
     <li><a href="http://www.amazon.com/dp/B00AKKS278"><strong>The Miracle Morning</strong></a></li>
     <li><a href="http://www.amazon.com/dp/0142000280">Getting Things Done</a>: The brain is a poor tool for holding to do lists.</li>
