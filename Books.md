@@ -33,6 +33,7 @@
   <ul>
     <li><a href="http://www.amazon.com/dp/1628600837"><strong>Becoming a Supple Leopard</strong></a></li>
     <li><a href="http://www.amazon.com/dp/1594203083"><strong>Food Rules</strong></a></li>
+    <li><a href="http://www.amazon.com/dp/0307474259"><strong>Why We Get Fat</strong></a></li>
     <li><a href="http://www.amazon.com/dp/1554682223">Anticancer</a></li>
     <li><a href="http://www.amazon.com/dp/0316338869">Food: What the Heck Should I Eat?</a></li>
   </ul>
@@ -45,6 +46,7 @@
     <li><a href="http://www.amazon.com/dp/0865714487">Dumbing Us Down</a>: Homeschooled kids in New York state are 5 to 10 years ahead of kids who go to public school.</li>
     <li><a href="http://www.amazon.com/dp/0544279328">How to Raise a Wild Child</a></li>
     <li><a href="http://www.amazon.com/dp/0380811960">How to Talk So Kids Will Listen</a>: Ostensibly, a guide for parents on how to talk with their children. Really, it's about how to talk with human beings.</li>
+    <li><a href="https://www.amazon.com/dp/1616207388">Let Them Eat Dirt</a></li>
     <li><a href="http://www.amazon.com/dp/0345472322">Mindset</a></li>
     <li><a href="http://www.amazon.com/dp/B002LLRDS8">Simplicity Parenting</a>: Children need lots of unstructured time. When it comes to toys, books, and structured activites, less is more. Children benefit from ritual.</li>
     <li><a href="http://www.amazon.com/dp/0201050714">The Continuum Concept</a>: An account of how the Yequana South American Indians raise their children. The Yequana hold their children continuously for the first year. They don't protect their children, and they don't coerce or make decisions for their children. The impact of these behaviors on the children is remarkable.</li>
@@ -67,6 +69,7 @@
     <li><a href="https://www.amazon.com/dp/0385348630"><strong>Better Than Before</strong></a></li>
     <li><a href="https://www.amazon.com/dp/1607747308"><strong>The Life-Changing Magic of Tidying Up</strong></a></li>
     <li><a href="http://www.amazon.com/dp/B00AKKS278"><strong>The Miracle Morning</strong></a></li>
+    <li><a href="http://www.amazon.com/dp/0593150848"><strong>The Miracle Equation</strong></a></li>
     <li><a href="http://www.amazon.com/dp/0142000280">Getting Things Done</a>: The brain is a poor tool for holding to do lists.</li>
     <li><a href="http://www.amazon.com/dp/0671212095">How to Read a Book</a>: How to read non-fiction efficiently.</li>
     <li><a href="http://www.amazon.com/dp/1607749726">Spark Joy</a></li>
