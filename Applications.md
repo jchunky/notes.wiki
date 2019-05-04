@@ -241,13 +241,13 @@ echo "gem: --no-document" >> ~/.gemrc
 
   <h3>Security</h3>
   <ul>
-    <li>Use an ad blocker</li>
-    <li>Use a password manager</li>
-    <li>Enable two-factor authentication</li>
-    <li>Encrypt hard drives</li>
-    <li>Setup non-admin accounts for family and children</li>
-    <li>Turn on Safe Search in Google</li>
-    <li>Use AdGuard DNS for family computers</li>
+    <li>Use an ad blocker.</li>
+    <li>Use a password manager.</li>
+    <li>Enable two-factor authentication.</li>
+    <li>Encrypt hard drives.</li>
+    <li>Setup non-admin accounts for family and children.</li>
+    <li>Turn on Safe Search in Google.</li>
+    <li>Use AdGuard DNS for family computers.</li>
   </ul>
 
   <!--
