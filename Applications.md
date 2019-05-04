@@ -239,6 +239,14 @@ echo "gem: --no-document" >> ~/.gemrc
     </li>
   </ul>
 
+  <h3>Security</h3>
+  <ul>
+    <li>Use an ad blocker</li>
+    <li>Use a password manager</li>
+    <li>Enable two-factor authentication</li>
+    <li>Encrypt hard drives</li>
+  </ul>
+
   <!--
 	<h3>Startup Tools</h3>
 	<ul>
