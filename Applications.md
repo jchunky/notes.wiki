@@ -1,286 +1,233 @@
-<div>
-  <h3>Chrome</h3>
-  <ul>
-    <li><a href="https://chrome.google.com/webstore/detail/animation-policy/ncigbofjfbodhkaffojakplpmnleeoee?hl=en">Animation Policy</a>: Disable Autoplay.</li>
-    <li><a href="https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm?hl=en">uBlock Origin</a>
-      <ul>
-        <li>Settings -> Disable 'Make use of context menu where appropriate'.</li>
-        <li>Settings -> Disable 'Show the number of blocked requests on the icon'.</li>
+### Chrome
+- [Animation Policy](https://chrome.google.com/webstore/detail/animation-policy/ncigbofjfbodhkaffojakplpmnleeoee?hl=en"): Disable Autoplay.
+- [uBlock Origin](https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm?hl=en")
+    - Settings -> Disable 'Make use of context menu where appropriate'.
+    - Settings -> Disable 'Show the number of blocked requests on the icon'.
 <!--
-        <li>3rd-party filters -> Social -> Enable 'Anti-ThirdpartySocial' and "Fanboy's Annoyance List".</li>
+    - 3rd-party filters -> Social -> Enable 'Anti-ThirdpartySocial' and "Fanboy's Annoyance List".
 -->
-      </ul>
-    </li>
-    <li><a href="https://superuser.com/a/1267620">How to Block JW Player</a>
-<!--
-    <li>Block third-party cookies: Chrome -> Preferences -> Advanced -> Privacy and security -> Content settings -> Cookies -> Block third-party cookies.</li>
-    <li><a href="https://chrome.google.com/webstore/detail/pagezipper/fbbmnbomimdgmecfpbilhoafgmmeagef">PageZipper</a>: Auto-pagination.</li>
--->
-  </ul>
 
+- [How to Block JW Player](https://superuser.com/a/1267620")
 <!--
-  <h3>Safari</h3>
-  <ul>
-    <li>Disable Autoplay: Safari Preferences -> Websites -> General -> Autoplay -> When visiting other websites -> Never Autoplay.</li>
-    <li><a href="https://safari-extensions.apple.com/details/?id=com.giorgiocalderolla.wipr-desktop-4449XA862Y">Wipr</a>: Ad blocker.</li>
-  </ul>
+- Block third-party cookies: Chrome -> Preferences -> Advanced -> Privacy and security -> Content settings -> Cookies -> Block third-party cookies.
+- [PageZipper](https://chrome.google.com/webstore/detail/pagezipper/fbbmnbomimdgmecfpbilhoafgmmeagef"): Auto-pagination.
 -->
 
 <!--
-  <h3>Firefox</h3>
-  <ul>
-    <li><a href="https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/">uBlock Origin</a>
-      <ul>
-        <li>Settings -> Disable 'Make use of context menu where appropriate'.</li>
-        <li>Settings -> Disable 'Show the number of blocked requests on the icon'.</li>
-        <li>3rd-party filters -> Social -> Enable 'Anti-ThirdpartySocial' and "Fanboy's Annoyance List".</li>
-      </ul>
-    </li>
-    <li><a href="http://www.mozilla.org/unix/customizing.html#usercss">Disable marquee tags</a>: Place 'marquee {display:none !important;}' in 'userContent.css' file.</li>
-    <li>Stop autoplay videos: Set 'media.autoplay.default' to '1'.</li>
-    <li>Stop GIF animation: Set 'image.animation_mode' to 'none'.</li>
-  </ul>
+### Safari
+- Disable Autoplay: Safari Preferences -> Websites -> General -> Autoplay -> When visiting other websites -> Never Autoplay.
+- [Wipr](https://safari-extensions.apple.com/details/?id=com.giorgiocalderolla.wipr-desktop-4449XA862Y"): Ad blocker.
 -->
 
-  <h3>Mac</h3>
-  <ul>
-    <li><a href="http://www.alfredapp.com/">Alfred</a>: A better Spotlight.</li>
-    <li><a href="http://www.macbartender.com/">Bartender</a>: Menu bar item control.</li>
-    <li><a href="https://github.com/matryer/bitbar">BitBar</a>: Put the output from any script or program in your Mac OS X Menu Bar.</li>
-    <li><a href="http://www.derlien.com/">Disk Inventory X</a>: Disk usage utility.</li>
-    <li><a href="https://github.com/newmarcel/KeepingYouAwake#keepingyouawake">KeepingYouAwake</a>: Keep Mac awake.</li>
-    <li><a href="http://www.netspotapp.com/">NetSpot</a>: Detect signal strength to optimize placement of network range extenders.</li>
-    <li><a href="https://pilotmoon.com/scrollreverser/">Scroll Reverser</a>: Quickly toggle scroll direction.</li>
-    <li><a href="https://www.sans.org/security-awareness-training/ouch-newsletter">Security Awareness Newsletter</a>: Use a password manager. Use two-factor authentication. Encrypt hard drives.</li>
-    <li><a href="https://www.spectacleapp.com/">Spectacle</a>: Move and resize windows with keyboard shortcuts.</li>
-    <li><a href="http://www.sublimetext.com/">Sublime Text</a>: My preferred text editor.
-      <!--
-      <ul>
-        <li><a href="https://www.sublimetext.com/forum/viewtopic.php?f=3&t=2691">Highlight current line</a></li>
-        <li><a href="https://github.com/vasilyvlasov/sublime-text-darcula-theme">Darcula Sublime color scheme</a></li>
-        <li><a href="http://www.sublimetext.com/docs/2/projects.html">folder_exclude_patterns</a></li>
-        <li><a href="http://www.sublimetext.com/forum/viewtopic.php?p=37229#p37229">Can only exclude file patterns in the user settings file</a></li>
-        <li><a href="http://www.sublimetext.com/docs/2/osx_command_line.html">OS X Command Line</a></li>
-        <li>Reveal file in Side Bar: Right-click on file, and select option from menu.</li>
-        <li>Create html tags: Contrl+Shift+W</li>
-        <li><a href="https://gist.github.com/4133348">Sublime Configuration (gist)</a></li>
-        <li><a href="http://kennethreitz.com/sublime-text-2-love.html">Sublime Text 2 Love</a></li>
-        <li><a href="http://tagsoup.github.com/blog/2012/03/04/textmate-vs-sublime-2/">Textmate vs Sublime 2</a></li>
-        <li><a href="http://stackoverflow.com/questions/9536280">Sublime Text 2 - Files not opening a new tab?</a></li>
-      </ul>
-      -->
-    </li>
-    <!--
-    <li><a href="https://itunes.apple.com/ca/app/amphetamine/id937984704?mt=12">Amphetamine</a>: Keep Mac awake.</li>
-    <li><a href="http://lightheadsw.com/caffeine/">Caffeine</a>: Keep Mac awake.</li>
-    <li><a href="http://www.clamxav.com/">ClamXav</a>: Free Anti-Virus Solution for Mac OS X.</li>
-    <li><a href="http://www.gimp.org/">Gimp</a>: Image editor.</li>
-    <li><a href="http://www.ifixit.com/Info/ID-your-Mac/608">iFixit</a>: Mac parts and repair manuals.</li>
-    <li><a href="http://www.libreoffice.org/">LibreOffice</a>: Free office suite.</li>
-    <li><a href="http://posterazor.sourceforge.net/">PosteRazor</a>: Posterize an image (i.e. convert an image into a multi-page PDF).</li>
-    <li><a href="https://github.com/fikovnik/ShiftIt/releases">ShiftIt</a>: Size and position windows with the keyboard.</li>
-    <li><a href="http://coppertino.com/vox/mac">VOX</a>: Music player.</li>
-    <li><a href="http://www.xmind.net/">XMind</a>: Mind mapping software.</li>
-    <li><a href="http://www.yworks.com/en/products_yed_about.html">yEd</a>: Graph editor. Good for creating UML diagrams.
-      <ul>
-        <li>Prefer 'Tree' layout to 'Hierarchical' layout.</li>
-        <li>If using 'Hierarchical' layout, set 'Edges|Routing Style: Polyline'.</li>
-      </ul>
-    </li>
-    -->
-  </ul>
+<!--
+### Firefox
+- [uBlock Origin](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/")
+    - Settings -> Disable 'Make use of context menu where appropriate'.
+    - Settings -> Disable 'Show the number of blocked requests on the icon'.
+    - 3rd-party filters -> Social -> Enable 'Anti-ThirdpartySocial' and "Fanboy's Annoyance List".
 
-  <h3>Programming</h3>
-  <ul>
-    <li><a href="https://github.com/rowanj/gitx">GitX</a>: brew cask install rowanj-gitx</li>
-    <li><a href="https://www.pgadmin.org/">pgAdmin</a></li>
-    <li><a href="http://postgresapp.com/">Postgres.app</a>: Simple Mac Postgres server.</li>
-    <li><a href="https://www.virtualbox.org/">VirtualBox</a>: Free VM software.
-      <ul>
-        <li><a href="https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/">Microsoft IE VMs</a>: Test VMs of IE.</li>
-      </ul>
-    </li>
-    <li><a href="https://www.sparklabs.com/viscosity/">Viscosity</a>: A better Tunnelblick.</li>
-    <!--
-    <li><a href="http://www.vectorsite.net/tsawk_1.html#m2">Awk command-line examples</a></li>
-    <li><a href="http://www.vectorsite.net/tsawk_2.html#m12">Awk output redirection and pipes</a></li>
-    <li><a href="http://curl.haxx.se/docs/manual.html">curl</a>
-      (<a href="http://gist.github.com/326154">sample</a>)
-    </li>
-    <li><a href="http://www.google.com/chrome">Chrome</a>
-      <ul>
-        <li><a href="http://www.youtube.com/watch?v=BaneWEqNcpE">Wait, Chrome Dev Tools could do THAT?</a></li>
-        <li><a href="http://ericduran.github.com/chromeHAR/">Chrome HAR Viewer</a></li>
-        <li><a href="https://developers.google.com/speed/pagespeed/insights_extensions">PageSpeed Insights</a></li>
-      </ul>
-    </li>
-    <li><a href="http://colorpeek.com/">Colorpeek</a>: Easy way to share colors.</li>
-    <li><a href="http://www.graphviz.org/">Graphviz</a>: Open source graph drawing software.
-      <ul>
-        <li>If you have
-          <a href="http://blog.grogmaster.com/2008/12/installing-graphziv-on-mac-os-x.html">problems running Graphviz on Mac OS X</a>,
-          install version 2.20.2, instead of 2.20.3.</li>
-        <li>If you <a href="http://www.ryandesign.com/graphviz/faq.php#xrender">get an error about xrender</a>,
-          go to your Mac OS X installation media and install X11User.pkg.</li>
-      </ul>
-    </li>
-    <li><a href="http://www.imagemagick.org/index.php">ImageMagick</a>
-      (<a href="http://gist.github.com/326156">sample</a>)
-    </li>
-    <li><a href="http://navicat.com/store/navicat-essentials#pgsql_essentials">Navicat Essentials for PostgreSQL</a></li>
-    <li><a href="http://www.jetbrains.com/ruby/">RubyMine</a>: Ruby IDE.</li>
-    <li><a href="http://socrates.io">Socrates</a>: Online Markdown editor.</li>
-    <li><a href="https://www.sourcetreeapp.com/">SourceTree</a>: Git client.</li>
-    <li>
-      <a href="http://www.umlgraph.org/">UMLGraph</a>: Declarative drawing of UML diagrams.
-      <ul>
-        <li><a href="http://gist.github.com/326158">Ant build file for UMLGraph</a></li>
-        <li>UMLGraph recognizes <a href="http://cubit.sandia.gov/help-version8.1/Appendix/X-Windows_Colors.html">X-Windows Colors</a>.</li>
-      </ul>
-    </li>
-    <li><a href="http://user-agent-string.info/">user-agent-string.info</a>: UA string analysis.</li>
-    <li><a href="http://ss64.com/bash/xargs.html">xargs</a></li>
-    -->
-  </ul>
+- [Disable marquee tags](http://www.mozilla.org/unix/customizing.html#usercss"): Place 'marquee {display:none !important;}' in 'userContent.css' file.
+- Stop autoplay videos: Set 'media.autoplay.default' to '1'.
+- Stop GIF animation: Set 'image.animation_mode' to 'none'.
+-->
+
+### Mac
+- [Alfred](http://www.alfredapp.com/"): A better Spotlight.
+- [Bartender](http://www.macbartender.com/"): Menu bar item control.
+- [BitBar](https://github.com/matryer/bitbar"): Put the output from any script or program in your Mac OS X Menu Bar.
+- [Disk Inventory X](http://www.derlien.com/"): Disk usage utility.
+- [KeepingYouAwake](https://github.com/newmarcel/KeepingYouAwake#keepingyouawake"): Keep Mac awake.
+- [NetSpot](http://www.netspotapp.com/"): Detect signal strength to optimize placement of network range extenders.
+- [Scroll Reverser](https://pilotmoon.com/scrollreverser/"): Quickly toggle scroll direction.
+- [Security Awareness Newsletter](https://www.sans.org/security-awareness-training/ouch-newsletter"): Use a password manager. Use two-factor authentication. Encrypt hard drives.
+- [Spectacle](https://www.spectacleapp.com/"): Move and resize windows with keyboard shortcuts.
+- [Sublime Text](http://www.sublimetext.com/"): My preferred text editor.
+  <!--
+    - [Highlight current line](https://www.sublimetext.com/forum/viewtopic.php?f=3&t=2691")
+    - [Darcula Sublime color scheme](https://github.com/vasilyvlasov/sublime-text-darcula-theme")
+    - [folder_exclude_patterns](http://www.sublimetext.com/docs/2/projects.html")
+    - [Can only exclude file patterns in the user settings file](http://www.sublimetext.com/forum/viewtopic.php?p=37229#p37229")
+    - [OS X Command Line](http://www.sublimetext.com/docs/2/osx_command_line.html")
+    - Reveal file in Side Bar: Right-click on file, and select option from menu.
+    - Create html tags: Contrl+Shift+W
+    - [Sublime Configuration (gist)](https://gist.github.com/4133348")
+    - [Sublime Text 2 Love](http://kennethreitz.com/sublime-text-2-love.html")
+    - [Textmate vs Sublime 2](http://tagsoup.github.com/blog/2012/03/04/textmate-vs-sublime-2/")
+    - [Sublime Text 2 - Files not opening a new tab?](http://stackoverflow.com/questions/9536280")
+  -->
+
+<!--
+- [Amphetamine](https://itunes.apple.com/ca/app/amphetamine/id937984704?mt=12"): Keep Mac awake.
+- [Caffeine](http://lightheadsw.com/caffeine/"): Keep Mac awake.
+- [ClamXav](http://www.clamxav.com/"): Free Anti-Virus Solution for Mac OS X.
+- [Gimp](http://www.gimp.org/"): Image editor.
+- [iFixit](http://www.ifixit.com/Info/ID-your-Mac/608"): Mac parts and repair manuals.
+- [LibreOffice](http://www.libreoffice.org/"): Free office suite.
+- [PosteRazor](http://posterazor.sourceforge.net/"): Posterize an image (i.e. convert an image into a multi-page PDF).
+- [ShiftIt](https://github.com/fikovnik/ShiftIt/releases"): Size and position windows with the keyboard.
+- [VOX](http://coppertino.com/vox/mac"): Music player.
+- [XMind](http://www.xmind.net/"): Mind mapping software.
+- [yEd](http://www.yworks.com/en/products_yed_about.html"): Graph editor. Good for creating UML diagrams.
+    - Prefer 'Tree' layout to 'Hierarchical' layout.
+    - If using 'Hierarchical' layout, set 'Edges|Routing Style: Polyline'.
+
+-->
+
+### Programming
+- [GitX](https://github.com/rowanj/gitx"): brew cask install rowanj-gitx
+- [pgAdmin](https://www.pgadmin.org/")
+- [Postgres.app](http://postgresapp.com/"): Simple Mac Postgres server.
+- [VirtualBox](https://www.virtualbox.org/"): Free VM software.
+    - [Microsoft IE VMs](https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/"): Test VMs of IE.
+
+- [Viscosity](https://www.sparklabs.com/viscosity/"): A better Tunnelblick.
+<!--
+- [Awk command-line examples](http://www.vectorsite.net/tsawk_1.html#m2")
+- [Awk output redirection and pipes](http://www.vectorsite.net/tsawk_2.html#m12")
+- [curl](http://curl.haxx.se/docs/manual.html")
+  ([sample](http://gist.github.com/326154"))
+
+- [Chrome](http://www.google.com/chrome")
+    - [Wait, Chrome Dev Tools could do THAT?](http://www.youtube.com/watch?v=BaneWEqNcpE")
+    - [Chrome HAR Viewer](http://ericduran.github.com/chromeHAR/")
+    - [PageSpeed Insights](https://developers.google.com/speed/pagespeed/insights_extensions")
+
+- [Colorpeek](http://colorpeek.com/"): Easy way to share colors.
+- [Graphviz](http://www.graphviz.org/"): Open source graph drawing software.
+    - If you have
+      [problems running Graphviz on Mac OS X](http://blog.grogmaster.com/2008/12/installing-graphziv-on-mac-os-x.html"),
+      install version 2.20.2, instead of 2.20.3.
+    - If you [get an error about xrender](http://www.ryandesign.com/graphviz/faq.php#xrender"),
+      go to your Mac OS X installation media and install X11User.pkg.
+
+- [ImageMagick](http://www.imagemagick.org/index.php")
+  ([sample](http://gist.github.com/326156"))
+
+- [Navicat Essentials for PostgreSQL](http://navicat.com/store/navicat-essentials#pgsql_essentials")
+- [RubyMine](http://www.jetbrains.com/ruby/"): Ruby IDE.
+- [Socrates](http://socrates.io"): Online Markdown editor.
+- [SourceTree](https://www.sourcetreeapp.com/"): Git client.
+- 
+  [UMLGraph](http://www.umlgraph.org/"): Declarative drawing of UML diagrams.
+    - [Ant build file for UMLGraph](http://gist.github.com/326158")
+    - UMLGraph recognizes [X-Windows Colors](http://cubit.sandia.gov/help-version8.1/Appendix/X-Windows_Colors.html").
+
+- [user-agent-string.info](http://user-agent-string.info/"): UA string analysis.
+- [xargs](http://ss64.com/bash/xargs.html")
+-->
+
+### Web Apps
+  - [AdGuard DNS](https://adguard.com/en/adguard-dns/overview.html")
+  - [Doodle](http://doodle.com/"): Poll a group for a meeting date.
+  - [Focus T25](https://www.beachbodyondemand.com/programs/focus-t25")
+  - [Goodreads](https://www.goodreads.com/")
+  - [Strong Password Generator](https://1password.com/password-generator/")
+  - [Trello](https://trello.com/"): Online taskboards.
+  - [Wealthsimple](https://www.wealthsimple.com")
+  <!--
+  - [Focus T25 Review](https://www.lifestyleupdated.com/focus-t25-review/")
+  - [Couch Potato FAQ](http://canadiancouchpotato.com/couch-potato-faq/")
+  - [Anonymouse](http://anonymouse.org/anonwww.html"): Surf anonymously. Good for checking domain name registration.
+  - [ClipConverter.cc](http://www.clipconverter.cc"): Convert YouTube video to MP3.
+  - [InoReader](https://www.inoreader.com/"): RSS reader.
+    - [Page2RSS](http://page2rss.com/"): Create a feed from web page changes.
+    - [ReFilter](http://re.rephrase.net/filter/"): RSS filtering.
   
-  <h3>Web Apps</h3>
-    <ul>
-      <li><a href="https://adguard.com/en/adguard-dns/overview.html">AdGuard DNS</a></li>
-      <li><a href="http://doodle.com/">Doodle</a>: Poll a group for a meeting date.</li>
-      <li><a href="https://www.beachbodyondemand.com/programs/focus-t25">Focus T25</a></li>
-      <li><a href="https://www.goodreads.com/">Goodreads</a></li>
-      <li><a href="https://1password.com/password-generator/">Strong Password Generator</a></li>
-      <li><a href="https://trello.com/">Trello</a>: Online taskboards.</li>
-      <li><a href="https://www.wealthsimple.com">Wealthsimple</a></li>
-      <!--
-      <li><a href="https://www.lifestyleupdated.com/focus-t25-review/">Focus T25 Review</a></li>
-      <li><a href="http://canadiancouchpotato.com/couch-potato-faq/">Couch Potato FAQ</a></li>
-      <li><a href="http://anonymouse.org/anonwww.html">Anonymouse</a>: Surf anonymously. Good for checking domain name registration.</li>
-      <li><a href="http://www.clipconverter.cc">ClipConverter.cc</a>: Convert YouTube video to MP3.</li>
-      <li><a href="https://www.inoreader.com/">InoReader</a>: RSS reader.
-      <ul>
-        <li><a href="http://page2rss.com/">Page2RSS</a>: Create a feed from web page changes.</li>
-        <li><a href="http://re.rephrase.net/filter/">ReFilter</a>: RSS filtering.</li>
-      </ul>
-      </li>
-		<li>
-			<a href="http://www.gmail.com">Gmail</a>
-			<ul>
-        <li><a href="http://www.lifehacker.com.au/2012/11/find-the-large-attachments-eating-up-your-gmail-space-with-a-simple-search/">Find The Large Attachments Eating Up Your Gmail Space With A Simple Search</a></li>
-			  <li><a href="http://jasoncrawford.org/2012/04/how-to-cope-with-the-gmail-redesign/">Change button labels from icons to text</a></li>
-			  <li><a href="http://mail.google.com/support/bin/answer.py?answer=7190">Using advanced search</a></li>
-				<li><a href="http://lifehacker.com/software/gmail/get-rid-of-gmails-unread-spam-count-323944.php">Get rid of Gmail's unread spam count</a></li>
-			</ul>
-		</li>
-    <li><a href="http://curdbee.com/">CurdBee</a>: Invoicing.</li>
-    <li><a href="http://www.freephoneline.ca/">Free Phone Line</a>
-      <ul>
-        <li>Obtain phone IP address: ***, 02.</li>
-        <li>When entering IP address into browser to configure phone adapter, remove leading zeroes.</li>
-        <li>
-          <a href="http://fonality.com/trixbox/forums/vendor-specific-unmoderated/grandstream/daylight-saving-time-fix">Daylight saving time fix</a>:
-          Find 'Daylight Savings Time', change it to 'Yes', and the 'Optional rule' to '3,2,7,2,0;11,1,7,2,0;60'.
-        </li>
-      </ul>
-    </li>
-    <li><a href="http://gist.github.com/">Gist</a>: Pasties via GitHub.</li>
-    <li><a href="http://jsfiddle.net/">jsFiddle</a>: Quickly publish and test snippets of JavaScript.</li>
-    <li><a href="http://www.mediafire.com/">MediaFire</a>: Free online storage.</li>
-		<li><a href="https://www.mint.com/">Mint</a>: Personal finance.</li>
-		<li><a href="http://picasaweb.google.com">Picasa</a>: Free photo sharing.</li>
-    <li><a href="http://smallpdf.com/compress-pdf">smallpdf</a>: Compress PDFs.</li>
-	  <li><a href="http://teksavvy.com">TekSavvy</a>: ISP.</li>
-		<li><a href="http://tinyurl.com/">TinyURL</a>: Create shorter alternative for any URL.</li>
+- 
+  [Gmail](http://www.gmail.com")
+    - [Find The Large Attachments Eating Up Your Gmail Space With A Simple Search](http://www.lifehacker.com.au/2012/11/find-the-large-attachments-eating-up-your-gmail-space-with-a-simple-search/")
+    - [Change button labels from icons to text](http://jasoncrawford.org/2012/04/how-to-cope-with-the-gmail-redesign/")
+    - [Using advanced search](http://mail.google.com/support/bin/answer.py?answer=7190")
+    - [Get rid of Gmail's unread spam count](http://lifehacker.com/software/gmail/get-rid-of-gmails-unread-spam-count-323944.php")
+
+- [CurdBee](http://curdbee.com/"): Invoicing.
+- [Free Phone Line](http://www.freephoneline.ca/")
+    - Obtain phone IP address: ***, 02.
+    - When entering IP address into browser to configure phone adapter, remove leading zeroes.
+    - 
+      [Daylight saving time fix](http://fonality.com/trixbox/forums/vendor-specific-unmoderated/grandstream/daylight-saving-time-fix"):
+      Find 'Daylight Savings Time', change it to 'Yes', and the 'Optional rule' to '3,2,7,2,0;11,1,7,2,0;60'.
+    
+
+- [Gist](http://gist.github.com/"): Pasties via GitHub.
+- [jsFiddle](http://jsfiddle.net/"): Quickly publish and test snippets of JavaScript.
+- [MediaFire](http://www.mediafire.com/"): Free online storage.
+- [Mint](https://www.mint.com/"): Personal finance.
+- [Picasa](http://picasaweb.google.com"): Free photo sharing.
+- [smallpdf](http://smallpdf.com/compress-pdf"): Compress PDFs.
+- [TekSavvy](http://teksavvy.com"): ISP.
+- [TinyURL](http://tinyurl.com/"): Create shorter alternative for any URL.
+-->
+
+### Developer Setup
+- [Disable tailspind and spindump to Speed Up your Mac](https://www.macobserver.com/tips/how-to/disable-tailspind-spindump-macos-cpu-speed/")
+- [entr](http://entrproject.org/")
+- [Homebrew Bundle](https://github.com/Homebrew/homebrew-bundle")
+- [rbenv-default-gems](https://github.com/rbenv/rbenv-default-gems")
+- [Remove .DS_Store files from a Git repository](https://stackoverflow.com/questions/107701#6701239"):
+
+      echo .DS_Store >> ~/.gitignore
+
+- Remove the 'Last login' message from the Terminal:
+      
+      touch ~/.hushlogin
+
+- Stow:
+    - [Using GNU Stow to manage your dotfiles](http://brandon.invergo.net/news/2012-05-26-using-gnu-stow-to-manage-your-dotfiles.html")
+    - [Managing dotfiles with GNU stow](https://alexpearce.me/2016/02/managing-dotfiles-with-stow/")
+    - [Using Stow to manage .gitignore](https://github.com/dghubble/dotfiles/blob/master/git/.stow-local-ignore")
+
+- [Three Finger Drag](https://support.apple.com/en-ca/HT204609"): System Preferences -> Accessibility -> Mouse & Trackpad -> Trackpad Options -> Enable dragging -> three finger drag.
+- [zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions")
+- Speed up gem installs:
+
+      echo "gem: --no-document" >> ~/.gemrc
+
+- [iTerm2](http://iterm2.com/"): Replaces Terminal on my Mac.
+    - [How to see invisible text in iTerm2](https://til-engineering.nulogy.com/posts/bb8d202a84-how-to-see-invisible-text-in-iterm2"): iTerm2 -> Preferences -> Profiles -> Colors -> Minimum contrast -> Move slider about a third of the way.
+    - [Open new tabs in iTerm in the current directory](http://nateeagle.com/2013/03/08/open-new-tabs-in-iterm-in-the-current-directory/"): iTerm2 -> Preferences -> Profiles -> General -> Working Directory -> Reuse previous session's directory.
+    - [[ItermWithRubyMineHotkeys]]
+    <!--
+    - [Word/Line deletion and navigation shortcuts in iTerm2](https://coderwall.com/p/ds2dha/word-line-deletion-and-navigation-shortcuts-in-iterm2")
+    - [Word navigation in iTerm2](https://coderwall.com/p/h6yfda/use-and-to-jump-forwards-backwards-words-in-iterm-2-on-os-x")
+    - [Install Solarized for iTerm2](https://github.com/altercation/solarized/tree/master/iterm2-colors-solarized")
+    - [iTerm2 Features](http://iterm2.com/features.html")
     -->
-  </ul>
 
-  <h3>Developer Setup</h3>
-  <ul>
-    <li><a href="https://www.macobserver.com/tips/how-to/disable-tailspind-spindump-macos-cpu-speed/">Disable tailspind and spindump to Speed Up your Mac</a></li>
-    <li><a href="http://entrproject.org/">entr</a></li>
-    <li><a href="https://github.com/Homebrew/homebrew-bundle">Homebrew Bundle</a></li>
-    <li><a href="https://github.com/rbenv/rbenv-default-gems">rbenv-default-gems</a></li>
-    <li><a href="https://stackoverflow.com/questions/107701#6701239">Remove .DS_Store files from a Git repository</a>:
-<pre>
-echo .DS_Store >> ~/.gitignore
-</pre>
-    </li>
-    <li>Remove the 'Last login' message from the Terminal:
-<pre>
-touch ~/.hushlogin
-</pre>
-    </li>
-    <li>Stow:
-      <ul>
-        <li><a href="http://brandon.invergo.net/news/2012-05-26-using-gnu-stow-to-manage-your-dotfiles.html">Using GNU Stow to manage your dotfiles</a></li>
-        <li><a href="https://alexpearce.me/2016/02/managing-dotfiles-with-stow/">Managing dotfiles with GNU stow</a></li>
-        <li><a href="https://github.com/dghubble/dotfiles/blob/master/git/.stow-local-ignore">Using Stow to manage .gitignore</a></li>
-      </ul>
-    </li>
-    <li><a href="https://support.apple.com/en-ca/HT204609">Three Finger Drag</a>: System Preferences -> Accessibility -> Mouse & Trackpad -> Trackpad Options -> Enable dragging -> three finger drag.</li>
-    <li><a href="https://github.com/zsh-users/zsh-autosuggestions">zsh-autosuggestions</a></li>
-    <li>Speed up gem installs:
-<pre>
-echo "gem: --no-document" >> ~/.gemrc
-</pre>
-    </li>
-    <li><a href="http://iterm2.com/">iTerm2</a>: Replaces Terminal on my Mac.
-      <ul>
-        <li><a href="https://til-engineering.nulogy.com/posts/bb8d202a84-how-to-see-invisible-text-in-iterm2">How to see invisible text in iTerm2</a>: iTerm2 -> Preferences -> Profiles -> Colors -> Minimum contrast -> Move slider about a third of the way.</li>
-        <li><a href="http://nateeagle.com/2013/03/08/open-new-tabs-in-iterm-in-the-current-directory/">Open new tabs in iTerm in the current directory</a>: iTerm2 -> Preferences -> Profiles -> General -> Working Directory -> Reuse previous session's directory.</li>
-        <li>[[ItermWithRubyMineHotkeys]]</li>
-        <!--
-        <li><a href="https://coderwall.com/p/ds2dha/word-line-deletion-and-navigation-shortcuts-in-iterm2">Word/Line deletion and navigation shortcuts in iTerm2</a></li>
-        <li><a href="https://coderwall.com/p/h6yfda/use-and-to-jump-forwards-backwards-words-in-iterm-2-on-os-x">Word navigation in iTerm2</a></li>
-        <li><a href="https://github.com/altercation/solarized/tree/master/iterm2-colors-solarized">Install Solarized for iTerm2</a></li>
-        <li><a href="http://iterm2.com/features.html">iTerm2 Features</a></li>
-        -->
-      </ul>
-    </li>
-  </ul>
 
-  <h3>Security</h3>
-  <ul>
-    <li>Use an ad blocker.</li>
-    <li>Use a password manager.</li>
-    <li>Enable two-factor authentication.</li>
-    <li>Encrypt hard drives.</li>
-    <li>Setup non-admin accounts for family and children.</li>
-    <li>Turn on Safe Search in Google.</li>
-    <li>Use AdGuard DNS for family computers.</li>
-  </ul>
+### Security
+- Use an ad blocker.
+- Use a password manager.
+- Enable two-factor authentication.
+- Encrypt hard drives.
+- Setup non-admin accounts for family and children.
+- Turn on Safe Search in Google.
+- Use AdGuard DNS for family computers.
 
-  <!--
-	<h3>Startup Tools</h3>
-	<ul>
-   <li><a href="http://balsamiq.com/">Balsamiq</a></li>
-	 <li><a href="http://www.typeform.com/">Typeform</a></li>
-	 <li><a href="http://unassumer.com/">Unassumer</a></li>
-	 <li><a href="http://unbounce.com/">Unbounce</a></li>
-	 <li><a href="http://wufoo.com/">Wufoo</a></li>
-	</ul>
-  -->
+<!--
+### Startup Tools
+- [Balsamiq](http://balsamiq.com/")
+- [Typeform](http://www.typeform.com/")
+- [Unassumer](http://unassumer.com/")
+- [Unbounce](http://unbounce.com/")
+- [Wufoo](http://wufoo.com/")
+-->
 
-  <!--
-	<h3>Collaborative Tools</h3>
-	<ul>
-    <li><a href="http://adium.im/">Adium</a>: Instant messaging.</li>
-	  <li><a href="http://www.atlassian.com/software/confluence/">Confluence</a>: Wiki.</li>
-	  <li><a href="http://www.dropbox.com/">Dropbox</a>: File sharing and online backup.</li>
-	  <li><a href="http://min.us/">Minus</a>: Simple file sharing.</li>
-	  <li><a href="http://en.linoit.com/">Lino</a>: Online stickies.</li>
-		<li><a href="http://www.skype.com/">Skype</a>: Free video calls.</li>
-	  <li><a href="http://tinychat.com/">Tinychat</a>: Free online video chat rooms.</li>
-		<li><a href="http://www.yuuguu.com/home">Yuuguu</a>: Easy screen sharing.</li>
-	</ul>
-  -->
+<!--
+### Collaborative Tools
+- [Adium](http://adium.im/"): Instant messaging.
+- [Confluence](http://www.atlassian.com/software/confluence/"): Wiki.
+- [Dropbox](http://www.dropbox.com/"): File sharing and online backup.
+- [Minus](http://min.us/"): Simple file sharing.
+- [Lino](http://en.linoit.com/"): Online stickies.
+- [Skype](http://www.skype.com/"): Free video calls.
+- [Tinychat](http://tinychat.com/"): Free online video chat rooms.
+- [Yuuguu](http://www.yuuguu.com/home"): Easy screen sharing.
+-->
 
-  <!--
-	<h3>Conference Services</h3>
-	<ul>
-	 <li><a href="http://absolute.to/">Absolute Tent and Event Services</a>: Rented tables and chairs.</li>
-	 <li><a href="http://www.long-mcquade.com/location/1/">Long &amp; McQuade</a>: Rented audio equipment.</li>
-	 <li><a href="http://www.rightsleeve.com">Right Sleeve</a>: Printed American Apparel t-shirts.</li>
-	</ul>
-  -->
-</div>
+<!--
+### Conference Services
+- [Absolute Tent and Event Services](http://absolute.to/"): Rented tables and chairs.
+- [Long &amp; McQuade](http://www.long-mcquade.com/location/1/"): Rented audio equipment.
+- [Right Sleeve](http://www.rightsleeve.com"): Printed American Apparel t-shirts.
+-->
