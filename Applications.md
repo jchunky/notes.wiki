@@ -40,20 +40,19 @@
 - [Security Awareness Newsletter](https://www.sans.org/security-awareness-training/ouch-newsletter"): Use a password manager. Use two-factor authentication. Encrypt hard drives.
 - [Spectacle](https://www.spectacleapp.com/"): Move and resize windows with keyboard shortcuts.
 - [Sublime Text](http://www.sublimetext.com/"): My preferred text editor.
-  <!--
-    - [Highlight current line](https://www.sublimetext.com/forum/viewtopic.php?f=3&t=2691")
-    - [Darcula Sublime color scheme](https://github.com/vasilyvlasov/sublime-text-darcula-theme")
-    - [folder_exclude_patterns](http://www.sublimetext.com/docs/2/projects.html")
-    - [Can only exclude file patterns in the user settings file](http://www.sublimetext.com/forum/viewtopic.php?p=37229#p37229")
-    - [OS X Command Line](http://www.sublimetext.com/docs/2/osx_command_line.html")
-    - Reveal file in Side Bar: Right-click on file, and select option from menu.
-    - Create html tags: Contrl+Shift+W
-    - [Sublime Configuration (gist)](https://gist.github.com/4133348")
-    - [Sublime Text 2 Love](http://kennethreitz.com/sublime-text-2-love.html")
-    - [Textmate vs Sublime 2](http://tagsoup.github.com/blog/2012/03/04/textmate-vs-sublime-2/")
-    - [Sublime Text 2 - Files not opening a new tab?](http://stackoverflow.com/questions/9536280")
-  -->
-
+<!--
+  - [Highlight current line](https://www.sublimetext.com/forum/viewtopic.php?f=3&t=2691")
+  - [Darcula Sublime color scheme](https://github.com/vasilyvlasov/sublime-text-darcula-theme")
+  - [folder_exclude_patterns](http://www.sublimetext.com/docs/2/projects.html")
+  - [Can only exclude file patterns in the user settings file](http://www.sublimetext.com/forum/viewtopic.php?p=37229#p37229")
+  - [OS X Command Line](http://www.sublimetext.com/docs/2/osx_command_line.html")
+  - Reveal file in Side Bar: Right-click on file, and select option from menu.
+  - Create html tags: Contrl+Shift+W
+  - [Sublime Configuration (gist)](https://gist.github.com/4133348")
+  - [Sublime Text 2 Love](http://kennethreitz.com/sublime-text-2-love.html")
+  - [Textmate vs Sublime 2](http://tagsoup.github.com/blog/2012/03/04/textmate-vs-sublime-2/")
+  - [Sublime Text 2 - Files not opening a new tab?](http://stackoverflow.com/questions/9536280")
+-->
 <!--
 - [Amphetamine](https://itunes.apple.com/ca/app/amphetamine/id937984704?mt=12"): Keep Mac awake.
 - [Caffeine](http://lightheadsw.com/caffeine/"): Keep Mac awake.
@@ -66,9 +65,8 @@
 - [VOX](http://coppertino.com/vox/mac"): Music player.
 - [XMind](http://www.xmind.net/"): Mind mapping software.
 - [yEd](http://www.yworks.com/en/products_yed_about.html"): Graph editor. Good for creating UML diagrams.
-    - Prefer 'Tree' layout to 'Hierarchical' layout.
-    - If using 'Hierarchical' layout, set 'Edges|Routing Style: Polyline'.
-
+  - Prefer 'Tree' layout to 'Hierarchical' layout.
+  - If using 'Hierarchical' layout, set 'Edges|Routing Style: Polyline'.
 -->
 
 ### Programming
@@ -76,77 +74,64 @@
 - [pgAdmin](https://www.pgadmin.org/")
 - [Postgres.app](http://postgresapp.com/"): Simple Mac Postgres server.
 - [VirtualBox](https://www.virtualbox.org/"): Free VM software.
-    - [Microsoft IE VMs](https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/"): Test VMs of IE.
-
+  - [Microsoft IE VMs](https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/"): Test VMs of IE.
 - [Viscosity](https://www.sparklabs.com/viscosity/"): A better Tunnelblick.
 <!--
 - [Awk command-line examples](http://www.vectorsite.net/tsawk_1.html#m2")
 - [Awk output redirection and pipes](http://www.vectorsite.net/tsawk_2.html#m12")
 - [curl](http://curl.haxx.se/docs/manual.html")
   ([sample](http://gist.github.com/326154"))
-
 - [Chrome](http://www.google.com/chrome")
-    - [Wait, Chrome Dev Tools could do THAT?](http://www.youtube.com/watch?v=BaneWEqNcpE")
-    - [Chrome HAR Viewer](http://ericduran.github.com/chromeHAR/")
-    - [PageSpeed Insights](https://developers.google.com/speed/pagespeed/insights_extensions")
-
+  - [Wait, Chrome Dev Tools could do THAT?](http://www.youtube.com/watch?v=BaneWEqNcpE")
+  - [Chrome HAR Viewer](http://ericduran.github.com/chromeHAR/")
+  - [PageSpeed Insights](https://developers.google.com/speed/pagespeed/insights_extensions")
 - [Colorpeek](http://colorpeek.com/"): Easy way to share colors.
 - [Graphviz](http://www.graphviz.org/"): Open source graph drawing software.
-    - If you have
-      [problems running Graphviz on Mac OS X](http://blog.grogmaster.com/2008/12/installing-graphziv-on-mac-os-x.html"),
-      install version 2.20.2, instead of 2.20.3.
-    - If you [get an error about xrender](http://www.ryandesign.com/graphviz/faq.php#xrender"),
-      go to your Mac OS X installation media and install X11User.pkg.
-
+  - If you have
+    [problems running Graphviz on Mac OS X](http://blog.grogmaster.com/2008/12/installing-graphziv-on-mac-os-x.html"),
+    install version 2.20.2, instead of 2.20.3.
+  - If you [get an error about xrender](http://www.ryandesign.com/graphviz/faq.php#xrender"),
+    go to your Mac OS X installation media and install X11User.pkg.
 - [ImageMagick](http://www.imagemagick.org/index.php")
   ([sample](http://gist.github.com/326156"))
-
 - [Navicat Essentials for PostgreSQL](http://navicat.com/store/navicat-essentials#pgsql_essentials")
 - [RubyMine](http://www.jetbrains.com/ruby/"): Ruby IDE.
 - [Socrates](http://socrates.io"): Online Markdown editor.
 - [SourceTree](https://www.sourcetreeapp.com/"): Git client.
-- 
-  [UMLGraph](http://www.umlgraph.org/"): Declarative drawing of UML diagrams.
-    - [Ant build file for UMLGraph](http://gist.github.com/326158")
-    - UMLGraph recognizes [X-Windows Colors](http://cubit.sandia.gov/help-version8.1/Appendix/X-Windows_Colors.html").
-
+- [UMLGraph](http://www.umlgraph.org/"): Declarative drawing of UML diagrams.
+  - [Ant build file for UMLGraph](http://gist.github.com/326158")
+  - UMLGraph recognizes [X-Windows Colors](http://cubit.sandia.gov/help-version8.1/Appendix/X-Windows_Colors.html").
 - [user-agent-string.info](http://user-agent-string.info/"): UA string analysis.
 - [xargs](http://ss64.com/bash/xargs.html")
 -->
 
 ### Web Apps
-  - [AdGuard DNS](https://adguard.com/en/adguard-dns/overview.html")
-  - [Doodle](http://doodle.com/"): Poll a group for a meeting date.
-  - [Focus T25](https://www.beachbodyondemand.com/programs/focus-t25")
-  - [Goodreads](https://www.goodreads.com/")
-  - [Strong Password Generator](https://1password.com/password-generator/")
-  - [Trello](https://trello.com/"): Online taskboards.
-  - [Wealthsimple](https://www.wealthsimple.com")
-  <!--
-  - [Focus T25 Review](https://www.lifestyleupdated.com/focus-t25-review/")
-  - [Couch Potato FAQ](http://canadiancouchpotato.com/couch-potato-faq/")
-  - [Anonymouse](http://anonymouse.org/anonwww.html"): Surf anonymously. Good for checking domain name registration.
-  - [ClipConverter.cc](http://www.clipconverter.cc"): Convert YouTube video to MP3.
-  - [InoReader](https://www.inoreader.com/"): RSS reader.
-    - [Page2RSS](http://page2rss.com/"): Create a feed from web page changes.
-    - [ReFilter](http://re.rephrase.net/filter/"): RSS filtering.
-  
-- 
-  [Gmail](http://www.gmail.com")
-    - [Find The Large Attachments Eating Up Your Gmail Space With A Simple Search](http://www.lifehacker.com.au/2012/11/find-the-large-attachments-eating-up-your-gmail-space-with-a-simple-search/")
-    - [Change button labels from icons to text](http://jasoncrawford.org/2012/04/how-to-cope-with-the-gmail-redesign/")
-    - [Using advanced search](http://mail.google.com/support/bin/answer.py?answer=7190")
-    - [Get rid of Gmail's unread spam count](http://lifehacker.com/software/gmail/get-rid-of-gmails-unread-spam-count-323944.php")
-
+- [AdGuard DNS](https://adguard.com/en/adguard-dns/overview.html")
+- [Doodle](http://doodle.com/"): Poll a group for a meeting date.
+- [Focus T25](https://www.beachbodyondemand.com/programs/focus-t25")
+- [Goodreads](https://www.goodreads.com/")
+- [Strong Password Generator](https://1password.com/password-generator/")
+- [Trello](https://trello.com/"): Online taskboards.
+- [Wealthsimple](https://www.wealthsimple.com")
+<!--
+- [Focus T25 Review](https://www.lifestyleupdated.com/focus-t25-review/")
+- [Couch Potato FAQ](http://canadiancouchpotato.com/couch-potato-faq/")
+- [Anonymouse](http://anonymouse.org/anonwww.html"): Surf anonymously. Good for checking domain name registration.
+- [ClipConverter.cc](http://www.clipconverter.cc"): Convert YouTube video to MP3.
+- [InoReader](https://www.inoreader.com/"): RSS reader.
+  - [Page2RSS](http://page2rss.com/"): Create a feed from web page changes.
+  - [ReFilter](http://re.rephrase.net/filter/"): RSS filtering.
+- [Gmail](http://www.gmail.com")
+  - [Find The Large Attachments Eating Up Your Gmail Space With A Simple Search](http://www.lifehacker.com.au/2012/11/find-the-large-attachments-eating-up-your-gmail-space-with-a-simple-search/")
+  - [Change button labels from icons to text](http://jasoncrawford.org/2012/04/how-to-cope-with-the-gmail-redesign/")
+  - [Using advanced search](http://mail.google.com/support/bin/answer.py?answer=7190")
+  - [Get rid of Gmail's unread spam count](http://lifehacker.com/software/gmail/get-rid-of-gmails-unread-spam-count-323944.php")
 - [CurdBee](http://curdbee.com/"): Invoicing.
 - [Free Phone Line](http://www.freephoneline.ca/")
-    - Obtain phone IP address: ***, 02.
-    - When entering IP address into browser to configure phone adapter, remove leading zeroes.
-    - 
-      [Daylight saving time fix](http://fonality.com/trixbox/forums/vendor-specific-unmoderated/grandstream/daylight-saving-time-fix"):
-      Find 'Daylight Savings Time', change it to 'Yes', and the 'Optional rule' to '3,2,7,2,0;11,1,7,2,0;60'.
-    
-
+  - Obtain phone IP address: ***, 02.
+  - When entering IP address into browser to configure phone adapter, remove leading zeroes.
+  - [Daylight saving time fix](http://fonality.com/trixbox/forums/vendor-specific-unmoderated/grandstream/daylight-saving-time-fix"):
+    Find 'Daylight Savings Time', change it to 'Yes', and the 'Optional rule' to '3,2,7,2,0;11,1,7,2,0;60'.
 - [Gist](http://gist.github.com/"): Pasties via GitHub.
 - [jsFiddle](http://jsfiddle.net/"): Quickly publish and test snippets of JavaScript.
 - [MediaFire](http://www.mediafire.com/"): Free online storage.
@@ -171,10 +156,9 @@
       touch ~/.hushlogin
 
 - Stow:
-    - [Using GNU Stow to manage your dotfiles](http://brandon.invergo.net/news/2012-05-26-using-gnu-stow-to-manage-your-dotfiles.html")
-    - [Managing dotfiles with GNU stow](https://alexpearce.me/2016/02/managing-dotfiles-with-stow/")
-    - [Using Stow to manage .gitignore](https://github.com/dghubble/dotfiles/blob/master/git/.stow-local-ignore")
-
+  - [Using GNU Stow to manage your dotfiles](http://brandon.invergo.net/news/2012-05-26-using-gnu-stow-to-manage-your-dotfiles.html")
+  - [Managing dotfiles with GNU stow](https://alexpearce.me/2016/02/managing-dotfiles-with-stow/")
+  - [Using Stow to manage .gitignore](https://github.com/dghubble/dotfiles/blob/master/git/.stow-local-ignore")
 - [Three Finger Drag](https://support.apple.com/en-ca/HT204609"): System Preferences -> Accessibility -> Mouse & Trackpad -> Trackpad Options -> Enable dragging -> three finger drag.
 - [zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions")
 - Speed up gem installs:
@@ -182,16 +166,15 @@
       echo "gem: --no-document" >> ~/.gemrc
 
 - [iTerm2](http://iterm2.com/"): Replaces Terminal on my Mac.
-    - [How to see invisible text in iTerm2](https://til-engineering.nulogy.com/posts/bb8d202a84-how-to-see-invisible-text-in-iterm2"): iTerm2 -> Preferences -> Profiles -> Colors -> Minimum contrast -> Move slider about a third of the way.
-    - [Open new tabs in iTerm in the current directory](http://nateeagle.com/2013/03/08/open-new-tabs-in-iterm-in-the-current-directory/"): iTerm2 -> Preferences -> Profiles -> General -> Working Directory -> Reuse previous session's directory.
-    - [[ItermWithRubyMineHotkeys]]
-    <!--
-    - [Word/Line deletion and navigation shortcuts in iTerm2](https://coderwall.com/p/ds2dha/word-line-deletion-and-navigation-shortcuts-in-iterm2")
-    - [Word navigation in iTerm2](https://coderwall.com/p/h6yfda/use-and-to-jump-forwards-backwards-words-in-iterm-2-on-os-x")
-    - [Install Solarized for iTerm2](https://github.com/altercation/solarized/tree/master/iterm2-colors-solarized")
-    - [iTerm2 Features](http://iterm2.com/features.html")
-    -->
-
+  - [How to see invisible text in iTerm2](https://til-engineering.nulogy.com/posts/bb8d202a84-how-to-see-invisible-text-in-iterm2"): iTerm2 -> Preferences -> Profiles -> Colors -> Minimum contrast -> Move slider about a third of the way.
+  - [Open new tabs in iTerm in the current directory](http://nateeagle.com/2013/03/08/open-new-tabs-in-iterm-in-the-current-directory/"): iTerm2 -> Preferences -> Profiles -> General -> Working Directory -> Reuse previous session's directory.
+  - [[ItermWithRubyMineHotkeys]]
+<!--
+  - [Word/Line deletion and navigation shortcuts in iTerm2](https://coderwall.com/p/ds2dha/word-line-deletion-and-navigation-shortcuts-in-iterm2")
+  - [Word navigation in iTerm2](https://coderwall.com/p/h6yfda/use-and-to-jump-forwards-backwards-words-in-iterm-2-on-os-x")
+  - [Install Solarized for iTerm2](https://github.com/altercation/solarized/tree/master/iterm2-colors-solarized")
+  - [iTerm2 Features](http://iterm2.com/features.html")
+-->
 
 ### Security
 - Use an ad blocker.
