@@ -147,7 +147,6 @@
 - [entr](http://entrproject.org/")
 - [Homebrew Bundle](https://github.com/Homebrew/homebrew-bundle")
 - [rbenv-default-gems](https://github.com/rbenv/rbenv-default-gems")
-
 - [Remove .DS_Store files from a Git repository](https://stackoverflow.com/questions/107701#6701239"):
 
       echo .DS_Store >> ~/.gitignore
