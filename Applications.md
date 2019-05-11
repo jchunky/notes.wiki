@@ -1,12 +1,11 @@
 ### Chrome
 - [Animation Policy](https://chrome.google.com/webstore/detail/animation-policy/ncigbofjfbodhkaffojakplpmnleeoee?hl=en"): Disable Autoplay.
 - [uBlock Origin](https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm?hl=en")
-    - Settings -> Disable 'Make use of context menu where appropriate'.
-    - Settings -> Disable 'Show the number of blocked requests on the icon'.
+  - Settings -> Disable 'Make use of context menu where appropriate'.
+  - Settings -> Disable 'Show the number of blocked requests on the icon'.
 <!--
-    - 3rd-party filters -> Social -> Enable 'Anti-ThirdpartySocial' and "Fanboy's Annoyance List".
+  - 3rd-party filters -> Social -> Enable 'Anti-ThirdpartySocial' and "Fanboy's Annoyance List".
 -->
-
 - [How to Block JW Player](https://superuser.com/a/1267620")
 <!--
 - Block third-party cookies: Chrome -> Preferences -> Advanced -> Privacy and security -> Content settings -> Cookies -> Block third-party cookies.
@@ -22,10 +21,9 @@
 <!--
 ### Firefox
 - [uBlock Origin](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/")
-    - Settings -> Disable 'Make use of context menu where appropriate'.
-    - Settings -> Disable 'Show the number of blocked requests on the icon'.
-    - 3rd-party filters -> Social -> Enable 'Anti-ThirdpartySocial' and "Fanboy's Annoyance List".
-
+  - Settings -> Disable 'Make use of context menu where appropriate'.
+  - Settings -> Disable 'Show the number of blocked requests on the icon'.
+  - 3rd-party filters -> Social -> Enable 'Anti-ThirdpartySocial' and "Fanboy's Annoyance List".
 - [Disable marquee tags](http://www.mozilla.org/unix/customizing.html#usercss"): Place 'marquee {display:none !important;}' in 'userContent.css' file.
 - Stop autoplay videos: Set 'media.autoplay.default' to '1'.
 - Stop GIF animation: Set 'image.animation_mode' to 'none'.
