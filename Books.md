@@ -18,7 +18,7 @@
 - [Envisioning Information](http://www.amazon.com/dp/0961392118)
 - [Grid Systems in Graphic Design](http://www.amazon.com/dp/3721201450)
 - [The Design of Everyday Things](http://www.amazon.com/dp/0385267746)
-- <a href="http://www.amazon.com/dp/0133966151">The Non-Designer's Design Book **
+- [The Non-Designer's Design Book](http://www.amazon.com/dp/0133966151)
 - [The Timeless Way of Building](http://www.amazon.com/dp/0195024028)
 - [Visual Explanations](http://www.amazon.com/dp/0961392126)
 
