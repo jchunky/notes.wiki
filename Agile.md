@@ -6,7 +6,7 @@
 - [Agile is Dead - Pragmatic Dave Thomas](https://www.youtube.com/watch?v=a-BOSpxYJ9M)
 - [Broken Meetings](http://www.43folders.com/2010/10/06/broken-meetings)
 - [David Heinemeier Hansson on Digital Security, Company Culture, and the Value of Schooling](https://tim.blog/2018/06/19/the-tim-ferriss-show-transcripts-david-heinemeier-hansson)
-- [Design Dead Core</a>: Watch 40:20 to 45:06](http://www.youtube.com/watch?v=IyNPeTn8fpo&t=40m20s)
+- [Design Dead Core](http://www.youtube.com/watch?v=IyNPeTn8fpo&t=40m20s): Watch 40:20 to 45:06.
 - [Four Laws Of Software Economics](https://www.mironov.com/4laws1/)
 - [How Spotify builds products](https://www.slideshare.net/ssuser6cf9c3/how-spotifybuildsproducts)
 - [How to Create a Culture of Self-Management](https://www.youtube.com/watch?v=ZwvqD8Dpk68)
