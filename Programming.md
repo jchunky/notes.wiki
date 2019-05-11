@@ -3,69 +3,23 @@
 1. Write test: Arrange, Act, Assert
 1. Write code
 1. Refactor code
-    <table class="data_table">
-      <tr>
-        <th>Smell</th>
-        <th>Refactoring</th>
-      </tr>
-      <tr>
-        <td>Large class</td>
-        <td>
-          Extract Class<br/>
-          Apply Single Responsibility
-        </td>
-      </tr>
-      <tr>
-        <td>Long method</td>
-        <td>
-          Extract Method<br/>
-          Make Composed Method
-        </td>
-      </tr>
-      <tr>
-        <td>Code not self-explanatory</td>
-        <td>
-          Rename<br/>
-          Make Composed Method<br/>
-          Apply Ubiquitous Language<br/>
-          Apply Single Responsibility
-        </td>
-      </tr>
-      <tr>
-        <td>Duplication</td>
-        <td>
-          Extract Method<br/>
-          Extract Class
-        </td>
-      </tr>
-    </table>
+
+    | Smell | Refactoring |
+    | --- | --- |
+    | Large class | Extract Class<br/> Apply Single Responsibility |
+    | Long method | Extract Method<br/> Make Composed Method |
+    | Code not self-explanatory | Rename<br/> Make Composed Method<br/> Apply Ubiquitous Language<br/> Apply Single Responsibility |
+    | Duplication | Extract Method<br/> Extract Class |
+
 1. Refactor test
-    <table class="data_table">
-      <tr>
-        <th>Smell</th>
-        <th>Refactoring</th>
-      </tr>
-      <tr>
-        <td>Test method name says "what", not "why"</td>
-        <td>Rename to communicate "why"</td>
-      </tr>
-      <tr>
-        <td>Multiple asserts in test method</td>
-        <td>1 assert per test method</td>
-      </tr>
-      <tr>
-        <td>Long data setup</td>
-        <td>Create Test Data Builders</td>
-      </tr>
-      <tr>
-        <td>Complicated setup of collaborators</td>
-        <td>Use mocks</td>
-      </tr>
-      <tr>
-        <td>Fragile shared fixtures</td>
-        <td>No shared fixtures between test classes</td>
-      </tr>
-    </table>
+
+    | Smell | Refactoring |
+    | --- | --- |
+    | Test method name says "what", not "why" | Rename to communicate "why" |
+    | Multiple asserts in test method | 1 assert per test method |
+    | Long data setup | Create Test Data Builders |
+    | Complicated setup of collaborators | Use mocks |
+    | Fragile shared fixtures | No shared fixtures between test classes |
 
 ### References
 - [Refactoring](http://www.amazon.com/dp/0201485672)
@@ -119,31 +73,12 @@
 - [Therapeutic Refactoring by Katrina Owen](http://kytrinyx.com/presentations/therapeutic-refactoring)
 
 ## What and How to Test
-<table class="data_table">
-  <tr>
-    <th rowspan="2">Message</th>
-    <th colspan="2">Type</th>
-  </tr>
-  <tr>
-    <th>Query</th>
-    <th>Command</th>
-  </tr>
-  <tr>
-    <td>Incoming</td>
-    <td>Assert return value</td>
-    <td>Assert public side effects</td>
-  </tr>
-  <tr>
-    <td>Sent to Self</td>
-    <td>Don't test</td>
-    <td>Don't test</td>
-  </tr>
-  <tr>
-    <td>Outgoing</td>
-    <td>Don't test</td>
-    <td>Use mock</td>
-  </tr>
-</table>
+
+| Message | Query | Command |
+| --- | --- | --- |
+| Incoming | Assert return value | Assert public side effects |
+| Sent to Self | Don't test | Don't test |
+| Outgoing | Don't test | Use mock |
 
 ### References
 - [The Magic Tricks of Testing by Sandi Metz](http://www.youtube.com/watch?v=URSWYvyc42M)
