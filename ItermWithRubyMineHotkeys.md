@@ -1,62 +1,21 @@
-<h3>Configure iTerm2 with RubyMine Hotkeys</h3>
+## Configure iTerm2 with RubyMine Hotkeys
 
-<p style=""><strong>1. iTerm2 Preferences -&gt; Profiles -&gt; Keys</strong></p>
+### 1. iTerm2 Preferences -> Profiles -> Keys
 
-<ol style="">
-	<li><span style="line-height: 19.6px;">Remove entry for &lt;Option + Left&gt;</span></li>
-	<li>Remove entry for &lt;Option + Right&gt;</li>
-</ol>
+  1. Remove entry for <Option + Left>
+  1. Remove entry for <Option + Right>
 
-<p style="">NOTE: The above&nbsp;steps&nbsp;are necessary to allow the &lt;Option + Left/Right&gt; shortcuts to work.</p>
+  NOTE: The above steps are necessary to allow the <Option + Left/Right> shortcuts to work.
 
-<p style=""><strong>2. iTerm2&nbsp;Preferences -&gt; Keys -&gt;&nbsp;Global Shortcut Keys&nbsp;</strong></p>
+### 2. iTerm2 Preferences -> Keys -> Global Shortcut Keys
 
-<p style="">Add the following shortcuts:</p>
+  Add the following shortcuts:
 
-<table style="">
-	<tbody>
-		<tr>
-			<td><strong>Description</strong></td>
-			<td><strong>Keyboard Shortcut</strong></td>
-			<td><strong>Action</strong></td>
-			<td><strong>Code</strong></td>
-		</tr>
-		<tr>
-			<td>Delete line</td>
-			<td>Cmd + Delete</td>
-			<td>Send Hex Code</td>
-			<td>0x15</td>
-		</tr>
-		<tr>
-			<td>Delete word</td>
-			<td>Option + Delete</td>
-			<td>Send Hex Code</td>
-			<td>0x17</td>
-		</tr>
-		<tr>
-			<td>Move to beginning of line</td>
-			<td>Cmd + Left</td>
-			<td>Send Hex Code</td>
-			<td>0x01</td>
-		</tr>
-		<tr>
-			<td>Move to end of line</td>
-			<td>Cmd + Right</td>
-			<td>Send Hex Code</td>
-			<td>0x05</td>
-		</tr>
-		<tr>
-			<td>Move one word left</td>
-			<td>Option + Left</td>
-			<td>Send Escape Sequence</td>
-			<td>b</td>
-		</tr>
-		<tr>
-			<td>Move one word right</td>
-			<td>Option + Right</td>
-			<td>Send Escape Sequence</td>
-			<td>f<br>
-			&nbsp;</td>
-		</tr>
-	</tbody>
-</table>
+  | Description | Keyboard Shortcut | Action | Code |
+  | --- | --- | --- | --- |
+  | Delete line | Cmd + Delete | Send Hex Code | 0x15 |
+  | Delete word | Option + Delete | Send Hex Code | 0x17 |
+  | Move to beginning of line | Cmd + Left | Send Hex Code | 0x01 |
+  | Move to end of line | Cmd + Right | Send Hex Code | 0x05 |
+  | Move one word left | Option + Left | Send Escape Sequence | b |
+  | Move one word right | Option + Right | Send Escape Sequence | f |
