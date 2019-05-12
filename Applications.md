@@ -1,5 +1,6 @@
 ### Chrome
 - [Animation Policy](https://chrome.google.com/webstore/detail/animation-policy/ncigbofjfbodhkaffojakplpmnleeoee?hl=en"): Disable Autoplay.
+- [Stylus](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)
 - [uBlock Origin](https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm?hl=en")
   - Settings -> Disable 'Make use of context menu where appropriate'.
   - Settings -> Disable 'Show the number of blocked requests on the icon'.
