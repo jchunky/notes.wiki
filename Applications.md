@@ -42,6 +42,8 @@
 - [Security Awareness Newsletter](https://www.sans.org/security-awareness-training/ouch-newsletter"): Use a password manager. Use two-factor authentication. Encrypt hard drives.
 - [Spectacle](https://www.spectacleapp.com/"): Move and resize windows with keyboard shortcuts.
 - [Sublime Text](http://www.sublimetext.com/"): My preferred text editor.
+- [Turn Power Chime Off](https://apple.stackexchange.com/a/309947)
+
 <!--
   - [Highlight current line](https://www.sublimetext.com/forum/viewtopic.php?f=3&t=2691")
   - [Darcula Sublime color scheme](https://github.com/vasilyvlasov/sublime-text-darcula-theme")
