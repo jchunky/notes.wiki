@@ -42,7 +42,6 @@
 - [Security Awareness Newsletter](https://www.sans.org/security-awareness-training/ouch-newsletter): Use a password manager. Use two-factor authentication. Encrypt hard drives.
 - [Spectacle](https://www.spectacleapp.com/): Move and resize windows with keyboard shortcuts.
 - [Sublime Text](http://www.sublimetext.com/): My preferred text editor.
-- [Turn Power Chime Off](https://apple.stackexchange.com/a/309947)
 
 <!--
   - [Highlight current line](https://www.sublimetext.com/forum/viewtopic.php?f=3&t=2691)
@@ -102,6 +101,7 @@
 - [RubyMine](http://www.jetbrains.com/ruby/): Ruby IDE.
 - [Socrates](http://socrates.io): Online Markdown editor.
 - [SourceTree](https://www.sourcetreeapp.com/): Git client.
+- [Turn Power Chime Off](https://apple.stackexchange.com/a/309947)
 - [UMLGraph](http://www.umlgraph.org/): Declarative drawing of UML diagrams.
   - [Ant build file for UMLGraph](http://gist.github.com/326158)
   - UMLGraph recognizes [X-Windows Colors](http://cubit.sandia.gov/help-version8.1/Appendix/X-Windows_Colors.html).
