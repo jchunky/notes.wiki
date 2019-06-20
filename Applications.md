@@ -101,7 +101,6 @@
 - [RubyMine](http://www.jetbrains.com/ruby/): Ruby IDE.
 - [Socrates](http://socrates.io): Online Markdown editor.
 - [SourceTree](https://www.sourcetreeapp.com/): Git client.
-- [Turn Power Chime Off](https://apple.stackexchange.com/a/309947)
 - [UMLGraph](http://www.umlgraph.org/): Declarative drawing of UML diagrams.
   - [Ant build file for UMLGraph](http://gist.github.com/326158)
   - UMLGraph recognizes [X-Windows Colors](http://cubit.sandia.gov/help-version8.1/Appendix/X-Windows_Colors.html).
@@ -156,6 +155,7 @@
   - [Managing dotfiles with GNU stow](https://alexpearce.me/2016/02/managing-dotfiles-with-stow/)
   - [Using Stow to manage .gitignore](https://github.com/dghubble/dotfiles/blob/master/git/.stow-local-ignore)
 - [Three Finger Drag](https://support.apple.com/en-ca/HT204609): System Preferences -> Accessibility -> Mouse & Trackpad -> Trackpad Options -> Enable dragging -> three finger drag.
+- [Turn Power Chime Off](https://apple.stackexchange.com/a/309947)
 - [zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions)
 - [iTerm2](http://iterm2.com/): Replaces Terminal on my Mac.
   - [How to see invisible text in iTerm2](https://til-engineering.nulogy.com/posts/bb8d202a84-how-to-see-invisible-text-in-iterm2): iTerm2 -> Preferences -> Profiles -> Colors -> Minimum contrast -> Move slider about a third of the way.
