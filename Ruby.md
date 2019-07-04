@@ -36,6 +36,7 @@
 - [**All the Little Things by Sandi Metz**](http://www.databasically.com/2014/06/23/all-the-little-things/)
 - [**Computer Fundamentals**](https://www.youtube.com/channel/UC8butISFwT-Wl7EV0hUK0BQ/playlists?view=50&shelf_id=14&sort=dd)
 - [**Functional Principles for OO Development by Jessica Kerr**](http://www.youtube.com/watch?v=tq5SQ4W3gRI)
+- [**How To Write Unmaintainable Code**](https://github.com/Droogans/unmaintainable-code)
 - [**Rules by Sandi Metz**](http://www.youtube.com/watch?v=npOGOmkxuio)
 - [**Tackling Complexity in the Heart of Software**](https://www.youtube.com/watch?v=kIKwPNKXaLU)
 - [**The Magic Tricks of Testing by Sandi Metz**](http://www.youtube.com/watch?v=URSWYvyc42M)
