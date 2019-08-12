@@ -53,6 +53,9 @@
 - [Wheat Belly](http://www.amazon.com/dp/1609614798)
 - [You Are Your Own Gym](http://www.amazon.com/dp/0345528581)
 
+### History
+- [The Lessons of History](http://www.amazon.com/dp/143914995X)
+
 ### Money
 - [The Wealthy Barber](http://www.amazon.com/dp/0761513116)
 - [Your Money or Your Life](http://www.amazon.com/dp/0143115766)
