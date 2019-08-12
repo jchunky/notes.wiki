@@ -22,6 +22,9 @@
 - [The Timeless Way of Building](http://www.amazon.com/dp/0195024028)
 - [Visual Explanations](http://www.amazon.com/dp/0961392126)
 
+### Finance
+- [**Pound Foolish**](http://www.amazon.com/dp/159184679X)
+
 ### Health
 - [**Becoming a Supple Leopard**](http://www.amazon.com/dp/1628600837)
 - [**Food Rules**](http://www.amazon.com/dp/1594203083)
