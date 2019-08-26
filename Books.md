@@ -39,6 +39,7 @@
 - [Dumbing Us Down](http://www.amazon.com/dp/0865714487): Homeschooled kids in New York state are 5 to 10 years ahead of kids who go to public school.
 - [How to Raise a Wild Child](http://www.amazon.com/dp/0544279328)
 - [How to Talk So Kids Will Listen](http://www.amazon.com/dp/0380811960): Ostensibly, a guide for parents on how to talk with their children. Really, it's about how to talk with human beings.
+- [Igniting a Passion for Reading](http://www.amazon.com/dp/1571103856)
 - [Let Them Eat Dirt](https://www.amazon.com/dp/1616207388)
 - [Mindset](http://www.amazon.com/dp/0345472322)
 - [Simplicity Parenting](http://www.amazon.com/dp/B002LLRDS8): Children need lots of unstructured time. When it comes to toys, books, and structured activites, less is more. Children benefit from ritual.
