@@ -32,6 +32,9 @@
 - [Anticancer](http://www.amazon.com/dp/1554682223)
 - [Food: What the Heck Should I Eat?](http://www.amazon.com/dp/0316338869)
 
+### History
+- [Zealot](http://www.amazon.com/dp/0812981480)
+
 ### Parenting
 - [**Grit**](http://www.amazon.com/dp/1501111108)
 - [1-2-3 Magic](https://www.amazon.com/dp/0963386190)
