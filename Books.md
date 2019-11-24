@@ -134,12 +134,12 @@
 - [The Robot's Rebellion](http://www.amazon.com/dp/0226771253): Cognitive dissonance arises from the conflict between the organism and the replicators (genes and memes). Reason is the organism's defense against replicators.
 
 ### Science
-- [**Who Owns the Future?**](http://www.amazon.com/dp/1451654979)
+- [**Origin Story**](http://www.amazon.com/dp/0316392006)
 - [Algorithms to Live By](http://www.amazon.com/dp/1250118360)
 - [Better](http://www.amazon.com/dp/0312427654): Once birth became a professional service, natural child birth was replaced with cesarians, since they scale better.
 - [Cosmos](http://www.amazon.com/dp/0345331354): War correlates with 2 things: the suppression of sexual behavior among adolescents and the absence of physical affection for the young.
 - [Homo Deus](http://www.amazon.com/dp/0062464310)
-- [Origin Story](http://www.amazon.com/dp/0316392006)
 - [Sapiens](http://www.amazon.com/dp/0062316095)
 - [Science Matters](http://www.amazon.com/dp/0307454584)
 - [The Pattern on the Stone](http://www.amazon.com/dp/046502596X): Systems that result from design can be understood by studying the parts. Systems that result from evolution cannot be understood by that method.
+- [Who Owns the Future?](http://www.amazon.com/dp/1451654979)
