@@ -17,13 +17,13 @@
 - [Made to Stick](http://www.amazon.com/dp/1400064287): How to present ideas in a compelling manner.
 
 ### Design
-- [**A Pattern Language**](http://www.amazon.com/dp/0195019199)
-- [**The Visual Display of Quantitative Information**](http://www.amazon.com/dp/0961392142)
+- [**The Non-Designer's Design Book**](http://www.amazon.com/dp/0133966151)
+- [A Pattern Language](http://www.amazon.com/dp/0195019199)
 - [Envisioning Information](http://www.amazon.com/dp/0961392118)
 - [Grid Systems in Graphic Design](http://www.amazon.com/dp/3721201450)
 - [The Design of Everyday Things](http://www.amazon.com/dp/0385267746)
-- [The Non-Designer's Design Book](http://www.amazon.com/dp/0133966151)
 - [The Timeless Way of Building](http://www.amazon.com/dp/0195024028)
+- [The Visual Display of Quantitative Information](http://www.amazon.com/dp/0961392142)
 - [Visual Explanations](http://www.amazon.com/dp/0961392126)
 
 ### Finance
