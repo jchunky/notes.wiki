@@ -2,6 +2,7 @@
 - [How to Draw Fantasy Art and RPG Maps](https://www.amazon.com/dp/1440340242)
 
 ### Business
+- [**Lean Enterprise**](http://www.amazon.com/dp/1449368425)
 - [**Radical Candor**](https://www.amazon.com/dp/1250103509)
 - [**The Five Dysfunctions of a Team**](http://www.amazon.com/dp/0787960756)
 - [Drive](http://www.amazon.com/dp/1594484805)
