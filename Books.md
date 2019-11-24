@@ -69,8 +69,8 @@
 
 ### Philosophy
 - [**12 Rules for Life**](http://www.amazon.com/dp/0345816021)
-- [**Ego Is the Enemy**](http://www.amazon.com/dp/1591847818)
 - [A Guide to the Good Life](http://www.amazon.com/dp/0195374614)
+- [Ego Is the Enemy](http://www.amazon.com/dp/1591847818)
 - [Godel, Escher, Bach](http://www.amazon.com/dp/0465026567)
 - [Human Nature After Darwin](http://www.amazon.com/dp/0415212448): How to think critically.
 
