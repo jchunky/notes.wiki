@@ -75,15 +75,15 @@
 - [Human Nature After Darwin](http://www.amazon.com/dp/0415212448): How to think critically.
 
 ### Productivity
-- [**Better Than Before**](https://www.amazon.com/dp/0385348630)
 - [**Digital Minimalism**](https://www.amazon.com/dp/0525536515)
-- [**The Miracle Morning**](http://www.amazon.com/dp/B00AKKS278)
+- [Better Than Before](https://www.amazon.com/dp/0385348630)
 - [Getting Things Done](http://www.amazon.com/dp/0142000280): The brain is a poor tool for holding to do lists.
 - [How to Read a Book](http://www.amazon.com/dp/0671212095): How to read non-fiction efficiently.
 - [Mini Habits](https://www.amazon.com/dp/1494882272)
 - [Spark Joy](http://www.amazon.com/dp/1607749726)
 - [The Life-Changing Magic of Tidying Up](https://www.amazon.com/dp/1607747308)
 - [The Miracle Equation](http://www.amazon.com/dp/0593150848)
+- [The Miracle Morning](http://www.amazon.com/dp/B00AKKS278)
 - [The Miracle Morning for Addiction Recovery](http://www.amazon.com/dp/B07DWBQSY3)
 
 ### Programming - Javascript
