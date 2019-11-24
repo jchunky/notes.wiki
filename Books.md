@@ -29,6 +29,7 @@
 - [**Pound Foolish**](http://www.amazon.com/dp/159184679X)
 
 ### Games
+- [**The Art of Game Design**](https://www.amazon.com/dp/1138632058)
 - [Blood, Sweat, and Pixels](https://www.amazon.com/dp/0062651234)
 - [Designing Games](https://www.amazon.com/dp/1449337937)
 - [Dungeon Hacks](https://www.amazon.com/dp/069250186X)
@@ -37,16 +38,15 @@
 - [Rise of the Dungeon Master](https://www.amazon.com/dp/1568585594)
 - [Rules of Play](https://www.amazon.com/dp/0262240459)
 - [Stay Awhile and Listen](https://www.amazon.com/dp/0988409917)
-- [The Art of Game Design](https://www.amazon.com/dp/1138632058)
 - [The Civilized Guide to Tabletop Gaming](https://www.amazon.com/dp/1440597960)
 - [Ultimate Book of Card Games](https://www.amazon.com/dp/0811866424)
 
 ### Health
-- [**Becoming a Supple Leopard**](http://www.amazon.com/dp/1628600837)
-- [**Food Rules**](http://www.amazon.com/dp/1594203083)
 - [**Why We Get Fat**](http://www.amazon.com/dp/0307474259)
 - [Anticancer](http://www.amazon.com/dp/1554682223)
+- [Becoming a Supple Leopard](http://www.amazon.com/dp/1628600837)
 - [Food: What the Heck Should I Eat?](http://www.amazon.com/dp/0316338869)
+- [Food Rules](http://www.amazon.com/dp/1594203083)
 
 ### History
 - [Zealot](http://www.amazon.com/dp/0812981480)
