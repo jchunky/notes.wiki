@@ -126,9 +126,9 @@
 - [Zen in the Art of Archery](http://www.amazon.com/dp/0375705090): On the value of experience, and the limits of what is knowable through intellect alone.
 
 ### Psychology - Miscellaneous
-- [**Games Criminals Play**](http://www.amazon.com/dp/0960522603)
 - [**Give and Take**](http://www.amazon.com/dp/0143124986)
-- [**Influence**](http://www.amazon.com/dp/006124189X): Defense from reciprocation: distinguish between favor and compliance trick. Defense from consistency: follow my gut; tell person the trick they are employing; ask ourselves if we would do the same thing if we could go back in time.
+- [Games Criminals Play](http://www.amazon.com/dp/0960522603)
+- [Influence](http://www.amazon.com/dp/006124189X): Defense from reciprocation: distinguish between favor and compliance trick. Defense from consistency: follow my gut; tell person the trick they are employing; ask ourselves if we would do the same thing if we could go back in time.
 - [Switch](http://www.amazon.com/dp/0385528752)
 - [The 48 Laws of Power](http://www.amazon.com/dp/0140280197): What history teaches us about power in human relationships.
 - [The Robot's Rebellion](http://www.amazon.com/dp/0226771253): Cognitive dissonance arises from the conflict between the organism and the replicators (genes and memes). Reason is the organism's defense against replicators.
