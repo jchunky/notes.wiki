@@ -53,6 +53,15 @@
 ### History
 - [Zealot](http://www.amazon.com/dp/0812981480)
 
+### Home Schooling
+- [Susan Wise Bauer](https://susanwisebauer.com/books/)
+  - Writing with Ease (Grades 1-4)
+  - First Language Lessons Well-Trained Mind (Grades 1-4)
+  - Story of the World (Grades 1-6)
+  - Grammar for the Well-Trained Mind (Grades 5-8) 
+  - Writing with Skill (Grades 8-12)
+  - History of the World (Grades 9-12)
+
 ### Parenting
 - [**Grit**](http://www.amazon.com/dp/1501111108)
 - [1-2-3 Magic](https://www.amazon.com/dp/0963386190)
