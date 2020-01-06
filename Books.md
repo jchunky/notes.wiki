@@ -31,6 +31,7 @@
 
 ### Games
 - [**The Art of Game Design**](https://www.amazon.com/dp/1138632058)
+- [**Theory of Fun for Game Design**](https://www.amazon.com/dp/1449363210)
 - [Blood, Sweat, and Pixels](https://www.amazon.com/dp/0062651234)
 - [Designing Games](https://www.amazon.com/dp/1449337937)
 - [Dungeon Hacks](https://www.amazon.com/dp/069250186X)
@@ -77,6 +78,7 @@
 
 ### Productivity
 - [**Digital Minimalism**](https://www.amazon.com/dp/0525536515)
+- [**The Well-Educated Mind**](https://www.amazon.com/dp/039308096X)
 - [Better Than Before](https://www.amazon.com/dp/0385348630)
 - [Getting Things Done](http://www.amazon.com/dp/0142000280): The brain is a poor tool for holding to do lists.
 - [How to Read a Book](http://www.amazon.com/dp/0671212095): How to read non-fiction efficiently.
