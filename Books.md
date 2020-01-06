@@ -54,6 +54,7 @@
 - [Zealot](http://www.amazon.com/dp/0812981480)
 
 ### Home Schooling
+- [What Your Child Needs to Know](https://www.amazon.ca/s?i=stripbooks&rh=p_27%3AE.D.+Hirsch+Jr.&ref=dp_byline_sr_book_1) (Preschool to Grade 6)
 - [Singapore Math](https://www.amazon.ca/s?i=stripbooks&rh=p_27%3ASingapore+Asian+Publishers&ref=dp_byline_sr_book_1) (Grades 1-6)
 - [Susan Wise Bauer](https://susanwisebauer.com/books/)
   - Writing with Ease (Grades 1-4)
