@@ -30,7 +30,6 @@
 - [**Pound Foolish**](http://www.amazon.com/dp/159184679X)
 
 ### Games
-- [**The Art of Game Design**](https://www.amazon.com/dp/1138632058)
 - [**Theory of Fun for Game Design**](https://www.amazon.com/dp/1449363210)
 - [Blood, Sweat, and Pixels](https://www.amazon.com/dp/0062651234)
 - [Designing Games](https://www.amazon.com/dp/1449337937)
@@ -40,6 +39,7 @@
 - [Rise of the Dungeon Master](https://www.amazon.com/dp/1568585594)
 - [Rules of Play](https://www.amazon.com/dp/0262240459)
 - [Stay Awhile and Listen](https://www.amazon.com/dp/0988409917)
+- [The Art of Game Design](https://www.amazon.com/dp/1138632058)
 - [The Civilized Guide to Tabletop Gaming](https://www.amazon.com/dp/1440597960)
 - [Ultimate Book of Card Games](https://www.amazon.com/dp/0811866424)
 
