@@ -60,7 +60,7 @@
 - [Singapore Math](https://www.amazon.ca/s?i=stripbooks&rh=p_27%3ASingapore+Asian+Publishers&ref=dp_byline_sr_book_1) (Grades 1-6)
 - [Susan Wise Bauer](https://susanwisebauer.com/books/)
   - Writing with Ease (Grades 1-4)
-  - First Language Lessons Well-Trained Mind (Grades 1-4)
+  - First Language Lessons for the Well-Trained Mind (Grades 1-4)
   - Story of the World (Grades 1-6)
   - Grammar for the Well-Trained Mind (Grades 5-8) 
   - Writing with Skill (Grades 8-12)
