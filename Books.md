@@ -81,7 +81,6 @@
 - [The Continuum Concept](http://www.amazon.com/dp/0201050714): An account of how the Yequana South American Indians raise their children. The Yequana hold their children continuously for the first year. They don't protect their children, and they don't coerce or make decisions for their children. The impact of these behaviors on the children is remarkable.
 - [The New Basics](https://www.amazon.com/dp/0060535482)
 - [The Read-Aloud Handbook](http://www.amazon.com/dp/0143037390)
-- [The Well-Trained Mind](http://www.amazon.com/dp/0393253627)
 
 ### Philosophy
 - [**12 Rules for Life**](http://www.amazon.com/dp/0345816021)
