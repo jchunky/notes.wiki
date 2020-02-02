@@ -34,6 +34,7 @@
 - [Blood, Sweat, and Pixels](https://www.amazon.com/dp/0062651234)
 - [Designing Games](https://www.amazon.com/dp/1449337937)
 - [Dungeon Hacks](https://www.amazon.com/dp/069250186X)
+- [Dungeons & Dragons Art & Arcana](https://www.amazon.com/dp/0399580948)
 - [Eurogames](https://www.amazon.com/dp/0786467975)
 - [Hoyle's Rules of Games](https://www.amazon.com/dp/B01FODE2DI)
 - [Rise of the Dungeon Master](https://www.amazon.com/dp/1568585594)
