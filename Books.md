@@ -32,17 +32,19 @@
 ### Games
 - [**Theory of Fun for Game Design**](https://www.amazon.com/dp/1449363210)
 - [Blood, Sweat, and Pixels](https://www.amazon.com/dp/0062651234)
-- [Designing Games](https://www.amazon.com/dp/1449337937)
 - [Dungeon Hacks](https://www.amazon.com/dp/069250186X)
 - [Dungeons & Dragons Art & Arcana](https://www.amazon.com/dp/0399580948)
 - [Eurogames](https://www.amazon.com/dp/0786467975)
 - [Hoyle's Rules of Games](https://www.amazon.com/dp/B01FODE2DI)
 - [Rise of the Dungeon Master](https://www.amazon.com/dp/1568585594)
-- [Rules of Play](https://www.amazon.com/dp/0262240459)
 - [Stay Awhile and Listen](https://www.amazon.com/dp/0988409917)
 - [The Art of Game Design](https://www.amazon.com/dp/1138632058)
 - [The Civilized Guide to Tabletop Gaming](https://www.amazon.com/dp/1440597960)
 - [Ultimate Book of Card Games](https://www.amazon.com/dp/0811866424)
+<!---
+- [Designing Games](https://www.amazon.com/dp/1449337937)
+- [Rules of Play](https://www.amazon.com/dp/0262240459)
+-->
 
 ### Health
 - [**Why We Get Fat**](http://www.amazon.com/dp/0307474259)
