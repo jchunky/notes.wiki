@@ -17,6 +17,7 @@
 - [Made to Stick](http://www.amazon.com/dp/1400064287): How to present ideas in a compelling manner.
 
 ### Design
+- [**Don't Make Me Think**](https://www.amazon.com/dp/0321965515)
 - [**The Non-Designer's Design Book**](http://www.amazon.com/dp/0133966151)
 - [A Pattern Language](http://www.amazon.com/dp/0195019199)
 - [Envisioning Information](http://www.amazon.com/dp/0961392118)
