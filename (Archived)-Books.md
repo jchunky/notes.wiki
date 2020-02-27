@@ -8,72 +8,118 @@
 - [Questioning Extreme Programming](http://www.amazon.com/dp/0201844575)
 - [The Art of Agile Development](http://www.amazon.com/dp/0596527675)
 
+### Art
+- [How to Draw Fantasy Art and RPG Maps](https://www.amazon.com/dp/1440340242)
+
 ### Business
-- [**Good to Great**](http://www.amazon.com/dp/0066620996)
-- [**The Innovator's Dilemma**](http://www.amazon.com/dp/0062060244)
 - [Artful Making](http://www.amazon.com/dp/0130086959): "Mistake", "failure", and "experiment" are not useful words to artists.
 - [B4B](http://www.amazon.com/dp/0986046205)
 - [Collaboration Explained](http://www.amazon.com/dp/0321268776)
 - [Commitment](http://www.amazon.com/dp/9082056909): [Read my review](http://jchunky.blogspot.com/2014/12/real-options.html).
 - [Impact Mapping](http://www.amazon.com/dp/0955683645)
+- [Lean Enterprise](http://www.amazon.com/dp/1449368425)
 - [Moneyball](http://www.amazon.com/dp/0393324818)
 - [Radical Focus](http://www.amazon.com/dp/0996006028)
 - [Running Lean](http://www.amazon.com/dp/1449305172)
 - [Sprint](http://www.amazon.com/dp/150112174X)
+- [Strategic Selling](http://www.amazon.com/dp/044669519X): Identify Economic Buyer. Identify Win-Results. Identify Coach for sale. Can't sell to Even Keel or Overconfident. Only Growth or Problem. Don't bother talking about results that do not support people's wins. The most valuable thing you can give an economic buyer is knowledge to help him predict the future. For economic buyers, you sell the concept. Other buyers, you sell the product.
 - [The Back of the Napkin](http://www.amazon.com/dp/1591841992)
 - [The Design of Business](http://www.amazon.com/dp/1422177807): The Knowledge Funnel. Abductive reasoning.
 - [The Effortless Experience](http://www.amazon.com/dp/1591845815)
+- [The Fifth Discipline](http://www.amazon.com/dp/0385517254): An introduction to systems thinking (i.e. how to manage middle-number systems effectively).
+- [The Five Dysfunctions of a Team](http://www.amazon.com/dp/0787960756)
+- [The One Minute Manager](https://www.amazon.com/dp/8172234996)
 - [The Opposable Mind](http://www.amazon.com/dp/1422139778): Distinguish between models and reality. Be explicit about models. Refine them based on data. Solicit the models of others.
+- [The Responsibility Virus](http://www.amazon.com/dp/0465044115): On the costs of avoiding uncomfortable conversations, and how to hold such conversations well.
 - [The Skilled Facilitator](http://www.amazon.com/dp/0787947237): The best way to improve how people make decisions is to serve as a model. Publicly declare observations and reasoning, and solicit feedback. It is essential for creating an environment that does not avoid conflict to name people specifically and publicly when undesirable behavior is observed. The only strategies that should be employed to influence others are those that can be publicly declared before using them, and they should be declared.
 - [Workplace Management](http://www.amazon.com/dp/0978638751)
 
 ### Communication
-- [**Crucial Conversations**](http://www.amazon.com/dp/0071771328)
-- [**Nonviolent Communication**](http://www.amazon.com/dp/189200528X)
-- [**On Writing Well**](http://www.amazon.com/dp/0060891548): Write for myself.
+- [Illuminate](https://www.amazon.com/dp/1101980168)
 - [The Improv Handbook](http://www.amazon.com/dp/0826428584)
 - [True and False: Heresy and Common Sense for the Actor](http://www.amazon.com/dp/0679772642): Belief produces self-deception.
 - [Why Am I Afraid to Tell You Who I Am](http://www.amazon.com/dp/0883473232): Express "gut level" feelings and emotions as they are experienced.
 - [Words in Context](http://www.amazon.com/dp/477002780X): Boundaries in the semantic landscape are, for the most part, arbitrary.
+- [Words That Work In Business](http://www.amazon.com/dp/1892005018)
 - [Writing Down the Bones](http://www.amazon.com/dp/0877733759)
 
 ### Design
-- [**Understanding Comics**](http://www.amazon.com/dp/006097625X)
+- [Envisioning Information](http://www.amazon.com/dp/0961392118)
+- [Grid Systems in Graphic Design](http://www.amazon.com/dp/3721201450)
 - [The Laws of Simplicity](http://www.amazon.com/dp/0262134721)
+- [The Non-Designer's Design Book](http://www.amazon.com/dp/0133966151)
+- [The Timeless Way of Building](http://www.amazon.com/dp/0195024028)
+- [The Visual Display of Quantitative Information](http://www.amazon.com/dp/0961392142)
+- [Visual Explanations](http://www.amazon.com/dp/0961392126)
 
 ### Fiction
 - [Anathem](http://www.amazon.com/dp/0061694940)
 - [More Than Human](http://www.amazon.com/dp/0375703713)
 - [The Gormenghast Novels](http://www.amazon.com/dp/0879516283)
 
+### Finance
+- [Pound Foolish](http://www.amazon.com/dp/159184679X)
+
+### Games
+- [Blood, Sweat, and Pixels](https://www.amazon.com/dp/0062651234)
+- [Dungeon Hacks](https://www.amazon.com/dp/069250186X)
+- [Dungeons & Dragons Art & Arcana](https://www.amazon.com/dp/0399580948)
+- [Eurogames](https://www.amazon.com/dp/0786467975)
+- [Hoyle's Rules of Games](https://www.amazon.com/dp/B01FODE2DI)
+- [Rise of the Dungeon Master](https://www.amazon.com/dp/1568585594)
+- [Stay Awhile and Listen](https://www.amazon.com/dp/0988409917)
+- [The Art of Game Design](https://www.amazon.com/dp/1138632058)
+- [The Civilized Guide to Tabletop Gaming](https://www.amazon.com/dp/1440597960)
+- [Theory of Fun for Game Design](https://www.amazon.com/dp/1449363210)
+- [Ultimate Book of Card Games](https://www.amazon.com/dp/0811866424)
+<!---
+- [Designing Games](https://www.amazon.com/dp/1449337937)
+- [Rules of Play](https://www.amazon.com/dp/0262240459)
+-->
+
 ### Health
+- [Anticancer](http://www.amazon.com/dp/1554682223)
 - [Deskbound](http://www.amazon.com/dp/1628600586)
+- [Food Rules](http://www.amazon.com/dp/1594203083)
 - [Ready to Run](http://www.amazon.com/dp/1628600098)
 - [The Protein Power Lifeplan](http://www.amazon.com/dp/0446678678)
 - [Wheat Belly](http://www.amazon.com/dp/1609614798)
+- [Why We Get Fat](http://www.amazon.com/dp/0307474259)
 - [You Are Your Own Gym](http://www.amazon.com/dp/0345528581)
 
 ### History
 - [**The Lessons of History**](http://www.amazon.com/dp/143914995X)
+- [Zealot](http://www.amazon.com/dp/0812981480)
 
 ### Money
 - [**The Wealthy Barber**](http://www.amazon.com/dp/0761513116)
 - [**Your Money or Your Life**](http://www.amazon.com/dp/0143115766)
 
 ### Parenting
+- [1-2-3 Magic](https://www.amazon.com/dp/0963386190)
 - [Birth Story (Movie)](http://www.imdb.com/title/tt2395155): Origins of the modern midwifery movement in the United States.
+- [Bringing Up Bebe](http://www.amazon.com/dp/0143123580)
+- [Dumbing Us Down](http://www.amazon.com/dp/0865714487): Homeschooled kids in New York state are 5 to 10 years ahead of kids who go to public school.
 - [Hold On to Your Kids](http://www.amazon.com/dp/0375760288)
+- [How to Raise a Wild Child](http://www.amazon.com/dp/0544279328)
+- [Igniting a Passion for Reading](http://www.amazon.com/dp/1571103856)
+- [Let Them Eat Dirt](https://www.amazon.com/dp/1616207388)
 - [Little Rabbit's New Baby](http://www.amazon.com/dp/1561459151): A children's book to help the first child prepare for the arrival of the second child.
 - [Reclaiming Conversation](http://www.amazon.com/dp/1594205558)
 - [Self-Reg](http://www.amazon.com/dp/1594206090)
 - [Sign With Your Baby](http://www.amazon.com/dp/0966836774): Babies can learn sign language before their vocal cords are ready for speech.
+- [Simplicity Parenting](http://www.amazon.com/dp/B002LLRDS8): Children need lots of unstructured time. When it comes to toys, books, and structured activites, less is more. Children benefit from ritual.
 - [Sleeping with Your Baby](http://www.amazon.com/dp/1930775342)
 - [The Business of Being Born (Movie)](http://www.imdb.com/title/tt0995061): Shows the escalation of intervention in the modern medical system in the United States.
+- [The Continuum Concept](http://www.amazon.com/dp/0201050714): An account of how the Yequana South American Indians raise their children. The Yequana hold their children continuously for the first year. They don't protect their children, and they don't coerce or make decisions for their children. The impact of these behaviors on the children is remarkable.
+- [The New Basics](https://www.amazon.com/dp/0060535482)
+- [The Read-Aloud Handbook](http://www.amazon.com/dp/0143037390)
 - [When Your Doctor is Wrong: Hepatitis B Vaccine and Autism](http://www.amazon.com/dp/1401029736)
 
 ### Philosophy
-- [**The Obstacle Is The Way**](http://www.amazon.com/dp/1591846358)
+- [A Guide to the Good Life](http://www.amazon.com/dp/0195374614)
 - [How to Think More About Sex](http://www.amazon.com/dp/125003065X)
+- [Human Nature After Darwin](http://www.amazon.com/dp/0415212448): How to think critically.
 - [I Am a Strange Loop](http://www.amazon.com/dp/0465030785): Self-consciousness arises in the species as soon as individuals start to model the internal states of others. At this point, individuals begin to model themselves. Godel's Incompleteness Theorem, which applies to all artificial models that support self-reference, applies to self-definition. Consequently, our description of ourselves cannot be both complete and consistent.
 - [Morality and the Meaning of Life](http://www.amazon.com/dp/0155013084): The question 'What is the meaning of life?' is meaningless in any objective sense.
 - [Morals by Agreement](http://www.amazon.com/dp/0198249926): We have very good reasons to confer moral regard on those for which there is potential for mutual cooperative gain. This single factor (potential for mutual cooperative gain) is the strongest general predictor for whether one person actually confers moral regard on another.
@@ -84,6 +130,10 @@
 
 ### Productivity
 - [Margin](http://www.amazon.com/dp/1576836827): The amount of genuine leisure available in a society is generally in inverse proportion to the amount of labor-saving machinery it employs. -- E. F. Schumacher
+- [Mini Habits](https://www.amazon.com/dp/1494882272)
+- [The Miracle Equation](http://www.amazon.com/dp/0593150848)
+- [The Miracle Morning for Addiction Recovery](http://www.amazon.com/dp/B07DWBQSY3)
+- [The Well-Educated Mind](https://www.amazon.com/dp/039308096X)
 
 ### Programming - Miscellaneous
 - [Design Patterns in Ruby](http://www.amazon.com/dp/0321490452)
@@ -102,11 +152,12 @@
 - [Specification by Example](http://www.amazon.com/dp/1617290084)
 
 ### Psychology - Developmental
-- [**Stumbling on Happiness**](http://www.amazon.com/dp/1400077427): On the futility of pursuing happiness.
 - [Crime and Human Nature](http://www.amazon.com/dp/0684852667): The thing that correlates highest with violent criminal behavior is poor parenting.
 - [Family Evaluation](http://www.amazon.com/dp/0393700569): Systems thinking applied to human behavior.
 - [Generation to Generation](http://www.amazon.com/dp/0898620597): The role of a leader in the context of systems thinking.
+- [The Developing Mind](http://www.amazon.com/dp/1572307404): The brain is principally a tool for social navigation. Consequently, the most influential stimulus in the development of a child is the quality of the emotional interaction the child has with adults.
 - [The Eight Concepts of Bowen Theory](http://www.amazon.com/dp/097634551X)
+- [The Road Less Traveled](http://www.amazon.com/dp/0743243153): On infatuation, love, and the development of ego boundaries.
 
 ### Psychology - Evolutionary
 - [Sperm Wars](http://www.amazon.com/dp/1560258489): We are built for opportunistic infidelity, and opportunistic rape. Homosexuality receives hostility, since it confers reproductive advantage.
@@ -115,18 +166,27 @@
 - [The Red Queen](http://www.amazon.com/dp/0060556579): How to account for sex? Answer: parasites. The cost of the brain is tremendous. The only advantage is the red queen race of sexual selection: humor and fore play. Brains are like peacock's feathers: arbitrary, perverse, and conferring no relative advantage.
 
 ### Psychology - Mindfulness
-- [**Waking Up**](http://www.amazon.com/dp/1451636024): 5 minutes of daily meditation for 5 weeks results in measurable differences in brain behavior.
 - [How You Stand, How You Move, How You Live](http://www.amazon.com/dp/1600940064): People have a great capacity to endure discomfort, but this capacity can diminish through avoidance.
+- [Mindfulness in Plain English](http://www.amazon.com/dp/0861713214): An introduction to the practice of meditation.
+- [Search Inside Yourself](http://www.amazon.com/dp/0062116932)
+- [The Art of Happiness](http://www.amazon.com/dp/B005H7UGFA)
 - [The Mindful Brain](http://www.amazon.com/dp/039370470X)
+- [Zen in the Art of Archery](http://www.amazon.com/dp/0375705090): On the value of experience, and the limits of what is knowable through intellect alone.
 
 ### Psychology - Miscellaneous
-- [**Blink**](http://www.amazon.com/dp/0316010669): Experts and non-experts make high-quality decisions in different ways. Non-experts will actually impair the quality of their decisions if they articulate their reasoning during decision-making.
 - [**Mating in Captivity**](https://www.amazon.com/dp/0060753641)
-- [**Outliers**](http://www.amazon.com/dp/0316017922): Mastery is ten thousand hours.
-- [**Predictably Irrational**](http://www.amazon.com/dp/006135323X)
 - [**The Way of the Superior Man**](http://www.amazon.com/dp/1591792576)
+- [Games Criminals Play](http://www.amazon.com/dp/0960522603)
 - [How to Be an Assertive Woman](http://www.amazon.com/dp/B000VF265Q)
 - [Mental Traps](http://www.amazon.com/dp/0385662505): Stress and misery are not caused by what happens to us. They are caused by how we think about what happens to us.
 - [The Art of Seduction](http://www.amazon.com/dp/1861977697): People are starved for theater and play.
+- [The Robot's Rebellion](http://www.amazon.com/dp/0226771253): Cognitive dissonance arises from the conflict between the organism and the replicators (genes and memes). Reason is the organism's defense against replicators.
 - [The Upside of Irrationality](http://www.amazon.com/dp/0061995037): Ignoring someone's work is equally demotivating as destroying their work.
 - [Willpower](http://www.amazon.com/dp/0143122231)
+
+### Science
+- [Better](http://www.amazon.com/dp/0312427654): Once birth became a professional service, natural child birth was replaced with cesarians, since they scale better.
+- [Cosmos](http://www.amazon.com/dp/0345331354): War correlates with 2 things: the suppression of sexual behavior among adolescents and the absence of physical affection for the young.
+- [Science Matters](http://www.amazon.com/dp/0307454584)
+- [The Pattern on the Stone](http://www.amazon.com/dp/046502596X): Systems that result from design can be understood by studying the parts. Systems that result from evolution cannot be understood by that method.
+- [Who Owns the Future?](http://www.amazon.com/dp/1451654979)
