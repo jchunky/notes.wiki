@@ -152,7 +152,6 @@
 - [Implementation Patterns](http://www.amazon.com/dp/0321413091)
 - [Implementing Lean Software Development](http://www.amazon.com/dp/0321437381)
 - [Objects on Rails](http://objectsonrails.com/)
-- [Practical Object-Oriented Design in Ruby](http://www.amazon.com/dp/0321721330)
 - [Rails AntiPatterns](http://www.amazon.com/dp/0321604814)
 - [Rails As She Is Spoke](http://railsoopbook.com/)
 - [Rebuilding Rails](https://rebuilding-rails.com/)
