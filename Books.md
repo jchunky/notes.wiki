@@ -12,9 +12,9 @@
 - [The Responsibility Virus](http://www.amazon.com/dp/0465044115): On the costs of avoiding uncomfortable conversations, and how to hold such conversations well.
 
 ### Communication
-- [**Words That Work In Business**](http://www.amazon.com/dp/1892005018)
+- [**Made to Stick**](http://www.amazon.com/dp/1400064287): How to present ideas in a compelling manner.
 - [Illuminate](https://www.amazon.com/dp/1101980168)
-- [Made to Stick](http://www.amazon.com/dp/1400064287): How to present ideas in a compelling manner.
+- [Words That Work In Business](http://www.amazon.com/dp/1892005018)
 
 ### Design
 - [**Don't Make Me Think, Revisited**](https://www.amazon.com/dp/0321965515)
