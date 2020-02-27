@@ -57,28 +57,14 @@
 ### Programming - Javascript
 - [Async JavaScript](http://www.amazon.com/dp/1937785270)
 - [Functional JavaScript](http://www.amazon.com/dp/1449360726)
-- [JavaScript: The Good Parts](http://www.amazon.com/dp/0596517742)
 - [Secrets of the JavaScript Ninja](http://www.amazon.com/dp/193398869X)
 
 ### Programming - Miscellaneous
 - [99 Bottles of OOP](https://www.sandimetz.com/99bottles)
-- [Confident Ruby](http://www.confidentruby.com/)
-- [Continuous Delivery](http://www.amazon.com/dp/0321601912)
-- [Domain-Driven Design](http://www.amazon.com/dp/0321125215)
 - [Effective Testing with RSpec 3](https://www.amazon.com/dp/1680501984)
-- [Eloquent Ruby](http://www.amazon.com/dp/0321584104)
-- [Growing Object-Oriented Software](http://www.amazon.com/dp/0321503627)
-- [Head First Design Patterns](http://www.amazon.com/dp/0596007124)
 - [Metaprogramming Ruby 2](https://www.amazon.com/dp/1941222129)
-- [Practical Object-Oriented Design in Ruby](http://www.amazon.com/dp/0321721330)
 - [Rails 5 Test Prescriptions](https://www.amazon.com/dp/B07BGHF1XY)
 - [Refactoring](https://www.amazon.com/dp/0134757599)
-- [Refactoring to Patterns](http://www.amazon.com/dp/0321213351)
-- [Streamlined Object Modeling](http://www.amazon.com/dp/0130668397)
-- [Structure and Interpretation of Computer Programs](http://mitpress.mit.edu/sicp/full-text/book/book.html)
-- [Test Driven Development](http://www.amazon.com/dp/0321146530)
-- [Working Effectively with Legacy Code](http://www.amazon.com/dp/0131177052)
-- [xUnit Test Patterns](http://www.amazon.com/dp/0131495054)
 
 ### Psychology - Developmental
 - [Far From the Tree](http://www.amazon.com/dp/0743236726)
