@@ -1,51 +1,20 @@
-### Art
-- [How to Draw Fantasy Art and RPG Maps](https://www.amazon.com/dp/1440340242)
-
 ### Business
-- [**Drive**](http://www.amazon.com/dp/1594484805)
-- [**Radical Candor**](https://www.amazon.com/dp/1250103509)
-- [Lean Enterprise](http://www.amazon.com/dp/1449368425)
-- [Strategic Selling](http://www.amazon.com/dp/044669519X): Identify Economic Buyer. Identify Win-Results. Identify Coach for sale. Can't sell to Even Keel or Overconfident. Only Growth or Problem. Don't bother talking about results that do not support people's wins. The most valuable thing you can give an economic buyer is knowledge to help him predict the future. For economic buyers, you sell the concept. Other buyers, you sell the product.
-- [The Fifth Discipline](http://www.amazon.com/dp/0385517254): An introduction to systems thinking (i.e. how to manage middle-number systems effectively).
-- [The Five Dysfunctions of a Team](http://www.amazon.com/dp/0787960756)
-- [The One Minute Manager](https://www.amazon.com/dp/8172234996)
-- [The Responsibility Virus](http://www.amazon.com/dp/0465044115): On the costs of avoiding uncomfortable conversations, and how to hold such conversations well.
+- [Drive](http://www.amazon.com/dp/1594484805)
+- [Good to Great](http://www.amazon.com/dp/0066620996)
+- [Radical Candor](https://www.amazon.com/dp/1250103509)
+- [The Innovator's Dilemma](http://www.amazon.com/dp/0062060244)
 
 ### Communication
-- [**Made to Stick**](http://www.amazon.com/dp/1400064287): How to present ideas in a compelling manner.
-- [Illuminate](https://www.amazon.com/dp/1101980168)
-- [Words That Work In Business](http://www.amazon.com/dp/1892005018)
+- [Crucial Conversations](http://www.amazon.com/dp/0071771328)
+- [Made to Stick](http://www.amazon.com/dp/1400064287): How to present ideas in a compelling manner.
+- [Nonviolent Communication](http://www.amazon.com/dp/189200528X)
+- [On Writing Well](http://www.amazon.com/dp/0060891548): Write for myself.
 
 ### Design
-- [**A Pattern Language**](http://www.amazon.com/dp/0195019199)
-- [**Don't Make Me Think, Revisited**](https://www.amazon.com/dp/0321965515)
-- [**The Design of Everyday Things**](http://www.amazon.com/dp/0385267746)
-- [Envisioning Information](http://www.amazon.com/dp/0961392118)
-- [Grid Systems in Graphic Design](http://www.amazon.com/dp/3721201450)
-- [The Non-Designer's Design Book](http://www.amazon.com/dp/0133966151)
-- [The Timeless Way of Building](http://www.amazon.com/dp/0195024028)
-- [The Visual Display of Quantitative Information](http://www.amazon.com/dp/0961392142)
-- [Visual Explanations](http://www.amazon.com/dp/0961392126)
-
-### Finance
-- [Pound Foolish](http://www.amazon.com/dp/159184679X)
-
-### Games
-- [Blood, Sweat, and Pixels](https://www.amazon.com/dp/0062651234)
-- [Dungeon Hacks](https://www.amazon.com/dp/069250186X)
-- [Dungeons & Dragons Art & Arcana](https://www.amazon.com/dp/0399580948)
-- [Eurogames](https://www.amazon.com/dp/0786467975)
-- [Hoyle's Rules of Games](https://www.amazon.com/dp/B01FODE2DI)
-- [Rise of the Dungeon Master](https://www.amazon.com/dp/1568585594)
-- [Stay Awhile and Listen](https://www.amazon.com/dp/0988409917)
-- [The Art of Game Design](https://www.amazon.com/dp/1138632058)
-- [The Civilized Guide to Tabletop Gaming](https://www.amazon.com/dp/1440597960)
-- [Theory of Fun for Game Design](https://www.amazon.com/dp/1449363210)
-- [Ultimate Book of Card Games](https://www.amazon.com/dp/0811866424)
-<!---
-- [Designing Games](https://www.amazon.com/dp/1449337937)
-- [Rules of Play](https://www.amazon.com/dp/0262240459)
--->
+- [A Pattern Language](http://www.amazon.com/dp/0195019199)
+- [Don't Make Me Think, Revisited](https://www.amazon.com/dp/0321965515)
+- [The Design of Everyday Things](http://www.amazon.com/dp/0385267746)
+- [Understanding Comics](http://www.amazon.com/dp/006097625X)
 
 ### Health
 - [**Becoming a Supple Leopard**](http://www.amazon.com/dp/1628600837)
@@ -72,39 +41,24 @@
   - History of the World (Grades 9-12)
 
 ### Parenting
-- [**Grit**](http://www.amazon.com/dp/1501111108)
-- [**How to Talk So Kids Will Listen**](http://www.amazon.com/dp/0380811960): Ostensibly, a guide for parents on how to talk with their children. Really, it's about how to talk with human beings.
-- [**Mindset**](http://www.amazon.com/dp/0345472322)
-- [1-2-3 Magic](https://www.amazon.com/dp/0963386190)
-- [Bringing Up Bebe](http://www.amazon.com/dp/0143123580)
-- [Dumbing Us Down](http://www.amazon.com/dp/0865714487): Homeschooled kids in New York state are 5 to 10 years ahead of kids who go to public school.
-- [How to Raise a Wild Child](http://www.amazon.com/dp/0544279328)
-- [Igniting a Passion for Reading](http://www.amazon.com/dp/1571103856)
-- [Let Them Eat Dirt](https://www.amazon.com/dp/1616207388)
-- [Simplicity Parenting](http://www.amazon.com/dp/B002LLRDS8): Children need lots of unstructured time. When it comes to toys, books, and structured activites, less is more. Children benefit from ritual.
-- [The Continuum Concept](http://www.amazon.com/dp/0201050714): An account of how the Yequana South American Indians raise their children. The Yequana hold their children continuously for the first year. They don't protect their children, and they don't coerce or make decisions for their children. The impact of these behaviors on the children is remarkable.
-- [The New Basics](https://www.amazon.com/dp/0060535482)
-- [The Read-Aloud Handbook](http://www.amazon.com/dp/0143037390)
+- [Grit](http://www.amazon.com/dp/1501111108)
+- [How to Talk So Kids Will Listen](http://www.amazon.com/dp/0380811960): Ostensibly, a guide for parents on how to talk with their children. Really, it's about how to talk with human beings.
+- [Mindset](http://www.amazon.com/dp/0345472322)
 
 ### Philosophy
-- [**12 Rules for Life**](http://www.amazon.com/dp/0345816021)
-- [**Ego Is the Enemy**](http://www.amazon.com/dp/1591847818)
-- [**Godel, Escher, Bach**](http://www.amazon.com/dp/0465026567)
-- [A Guide to the Good Life](http://www.amazon.com/dp/0195374614)
-- [Human Nature After Darwin](http://www.amazon.com/dp/0415212448): How to think critically.
+- [12 Rules for Life](http://www.amazon.com/dp/0345816021)
+- [Ego Is the Enemy](http://www.amazon.com/dp/1591847818)
+- [Godel, Escher, Bach](http://www.amazon.com/dp/0465026567)
+- [The Obstacle Is The Way](http://www.amazon.com/dp/1591846358)
 
 ### Productivity
-- [**Better Than Before**](https://www.amazon.com/dp/0385348630)
-- [**Digital Minimalism**](https://www.amazon.com/dp/0525536515)
-- [**Getting Things Done**](http://www.amazon.com/dp/0142000280): The brain is a poor tool for holding to do lists.
-- [**How to Read a Book**](http://www.amazon.com/dp/0671212095): How to read non-fiction efficiently.
-- [**Spark Joy**](http://www.amazon.com/dp/1607749726)
-- [**The Life-Changing Magic of Tidying Up**](https://www.amazon.com/dp/1607747308)
-- [**The Miracle Morning**](http://www.amazon.com/dp/B00AKKS278)
-- [Mini Habits](https://www.amazon.com/dp/1494882272)
-- [The Miracle Equation](http://www.amazon.com/dp/0593150848)
-- [The Miracle Morning for Addiction Recovery](http://www.amazon.com/dp/B07DWBQSY3)
-- [The Well-Educated Mind](https://www.amazon.com/dp/039308096X)
+- [Better Than Before](https://www.amazon.com/dp/0385348630)
+- [Digital Minimalism](https://www.amazon.com/dp/0525536515)
+- [Getting Things Done](http://www.amazon.com/dp/0142000280): The brain is a poor tool for holding to do lists.
+- [How to Read a Book](http://www.amazon.com/dp/0671212095): How to read non-fiction efficiently.
+- [Spark Joy](http://www.amazon.com/dp/1607749726)
+- [The Life-Changing Magic of Tidying Up](https://www.amazon.com/dp/1607747308)
+- [The Miracle Morning](http://www.amazon.com/dp/B00AKKS278)
 
 ### Programming - Javascript
 - [Async JavaScript](http://www.amazon.com/dp/1937785270)
@@ -133,36 +87,28 @@
 - [xUnit Test Patterns](http://www.amazon.com/dp/0131495054)
 
 ### Psychology - Developmental
-- [**Far From the Tree**](http://www.amazon.com/dp/0743236726)
-- [**In the Realm of Hungry Ghosts**](http://www.amazon.com/dp/155643880X): Functional differentiation is the ability to function depending on certain conditions in the environments. Basic differentiation is the ability to function independent of the environmental context. Lack of attunement in the first 3 years of life makes people vulnerable to addiction. Attunement happens when a child feels understood, accepted, mirrored. Bare attention. Counter will: we naturally resist external and internal imposition. Shame destroys motivation.
-- [**The Happiness Hypothesis**](http://www.amazon.com/dp/0465028020): Cross-level coherence. Shame. Adversity is essential during teen years, detrimental any other time. Sense making.
-- [**When the Body Says No**](http://www.amazon.com/dp/0470923350)
-- [The Developing Mind](http://www.amazon.com/dp/1572307404): The brain is principally a tool for social navigation. Consequently, the most influential stimulus in the development of a child is the quality of the emotional interaction the child has with adults.
-- [The Road Less Traveled](http://www.amazon.com/dp/0743243153): On infatuation, love, and the development of ego boundaries.
+- [Far From the Tree](http://www.amazon.com/dp/0743236726)
+- [In the Realm of Hungry Ghosts](http://www.amazon.com/dp/155643880X): Functional differentiation is the ability to function depending on certain conditions in the environments. Basic differentiation is the ability to function independent of the environmental context. Lack of attunement in the first 3 years of life makes people vulnerable to addiction. Attunement happens when a child feels understood, accepted, mirrored. Bare attention. Counter will: we naturally resist external and internal imposition. Shame destroys motivation.
+- [Stumbling on Happiness](http://www.amazon.com/dp/1400077427): On the futility of pursuing happiness.
+- [The Happiness Hypothesis](http://www.amazon.com/dp/0465028020): Cross-level coherence. Shame. Adversity is essential during teen years, detrimental any other time. Sense making.
+- [When the Body Says No](http://www.amazon.com/dp/0470923350)
 
 ### Psychology - Mindfulness
-- [**The Gifts of Imperfection**](http://www.amazon.com/dp/159285849X)
-- [**The Inner Game of Tennis**](http://www.amazon.com/dp/0679778314): Conscious control will impede performance.
-- [Mindfulness in Plain English](http://www.amazon.com/dp/0861713214): An introduction to the practice of meditation.
-- [Search Inside Yourself](http://www.amazon.com/dp/0062116932)
-- [The Art of Happiness](http://www.amazon.com/dp/B005H7UGFA)
-- [Zen in the Art of Archery](http://www.amazon.com/dp/0375705090): On the value of experience, and the limits of what is knowable through intellect alone.
+- [The Gifts of Imperfection](http://www.amazon.com/dp/159285849X)
+- [The Inner Game of Tennis](http://www.amazon.com/dp/0679778314): Conscious control will impede performance.
+- [Waking Up](http://www.amazon.com/dp/1451636024): 5 minutes of daily meditation for 5 weeks results in measurable differences in brain behavior.
 
 ### Psychology - Miscellaneous
-- [**Give and Take**](http://www.amazon.com/dp/0143124986)
-- [**Influence**](http://www.amazon.com/dp/006124189X): Defense from reciprocation: distinguish between favor and compliance trick. Defense from consistency: follow my gut; tell person the trick they are employing; ask ourselves if we would do the same thing if we could go back in time.
-- [**Switch**](http://www.amazon.com/dp/0385528752)
-- [**The 48 Laws of Power**](http://www.amazon.com/dp/0140280197): What history teaches us about power in human relationships.
-- [Games Criminals Play](http://www.amazon.com/dp/0960522603)
-- [The Robot's Rebellion](http://www.amazon.com/dp/0226771253): Cognitive dissonance arises from the conflict between the organism and the replicators (genes and memes). Reason is the organism's defense against replicators.
+- [Blink](http://www.amazon.com/dp/0316010669): Experts and non-experts make high-quality decisions in different ways. Non-experts will actually impair the quality of their decisions if they articulate their reasoning during decision-making.
+- [Give and Take](http://www.amazon.com/dp/0143124986)
+- [Influence](http://www.amazon.com/dp/006124189X): Defense from reciprocation: distinguish between favor and compliance trick. Defense from consistency: follow my gut; tell person the trick they are employing; ask ourselves if we would do the same thing if we could go back in time.
+- [Outliers](http://www.amazon.com/dp/0316017922): Mastery is ten thousand hours.
+- [Predictably Irrational](http://www.amazon.com/dp/006135323X)
+- [Switch](http://www.amazon.com/dp/0385528752)
+- [The 48 Laws of Power](http://www.amazon.com/dp/0140280197): What history teaches us about power in human relationships.
 
 ### Science
-- [**Algorithms to Live By**](http://www.amazon.com/dp/1250118360)
-- [**Homo Deus**](http://www.amazon.com/dp/0062464310)
-- [**Origin Story**](http://www.amazon.com/dp/0316392006)
-- [**Sapiens**](http://www.amazon.com/dp/0062316095)
-- [Better](http://www.amazon.com/dp/0312427654): Once birth became a professional service, natural child birth was replaced with cesarians, since they scale better.
-- [Cosmos](http://www.amazon.com/dp/0345331354): War correlates with 2 things: the suppression of sexual behavior among adolescents and the absence of physical affection for the young.
-- [Science Matters](http://www.amazon.com/dp/0307454584)
-- [The Pattern on the Stone](http://www.amazon.com/dp/046502596X): Systems that result from design can be understood by studying the parts. Systems that result from evolution cannot be understood by that method.
-- [Who Owns the Future?](http://www.amazon.com/dp/1451654979)
+- [Algorithms to Live By](http://www.amazon.com/dp/1250118360)
+- [Homo Deus](http://www.amazon.com/dp/0062464310)
+- [Origin Story](http://www.amazon.com/dp/0316392006)
+- [Sapiens](http://www.amazon.com/dp/0062316095)
