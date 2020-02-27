@@ -139,6 +139,8 @@
 - [JavaScript: The Good Parts](http://www.amazon.com/dp/0596517742)
 
 ### Programming - Miscellaneous
+- [**Implementing Domain-Driven Design**](http://www.amazon.com/dp/0321834577)
+- [**Release It**](http://www.amazon.com/dp/0978739213)
 - [Confident Ruby](http://www.confidentruby.com/)
 - [Continuous Delivery](http://www.amazon.com/dp/0321601912)
 - [Design Patterns in Ruby](http://www.amazon.com/dp/0321490452)
@@ -150,7 +152,6 @@
 - [Hackers and Painters](http://www.amazon.com/dp/1449389554)
 - [Head First Design Patterns](http://www.amazon.com/dp/0596007124)
 - [Implementation Patterns](http://www.amazon.com/dp/0321413091)
-- [Implementing Domain-Driven Design](http://www.amazon.com/dp/0321834577)
 - [Implementing Lean Software Development](http://www.amazon.com/dp/0321437381)
 - [Objects on Rails](http://objectsonrails.com/)
 - [Practical Object-Oriented Design in Ruby](http://www.amazon.com/dp/0321721330)
@@ -159,7 +160,6 @@
 - [Rebuilding Rails](https://rebuilding-rails.com/)
 - [Refactoring to Patterns](http://www.amazon.com/dp/0321213351)
 - [Refactoring: Ruby Edition](http://www.amazon.com/dp/0321603508)
-- [Release It](http://www.amazon.com/dp/0978739213)
 - [Specification by Example](http://www.amazon.com/dp/1617290084)
 - [Streamlined Object Modeling](http://www.amazon.com/dp/0130668397)
 - [Structure and Interpretation of Computer Programs](http://mitpress.mit.edu/sicp/full-text/book/book.html)
