@@ -12,13 +12,13 @@
 
 ### Design
 - [A Pattern Language](http://www.amazon.com/dp/0195019199)
-- [Don't Make Me Think, Revisited](https://www.amazon.com/dp/0321965515)
+- [Don't Make Me Think](https://www.amazon.com/dp/0321965515)
 - [The Design of Everyday Things](http://www.amazon.com/dp/0385267746)
 - [Understanding Comics](http://www.amazon.com/dp/006097625X)
 
 ### Health
 - [Becoming a Supple Leopard](http://www.amazon.com/dp/1628600837)
-- [Food: What the Heck Should I Eat?](http://www.amazon.com/dp/0316338869)
+- [Food: What the Heck Should I Eat](http://www.amazon.com/dp/0316338869)
 
 ### Home Schooling
 - [**A Little History of the World**](https://www.amazon.com/dp/0300197187)
