@@ -17,8 +17,8 @@
 - [Words That Work In Business](http://www.amazon.com/dp/1892005018)
 
 ### Design
-- [**Don't Make Me Think, Revisited**](https://www.amazon.com/dp/0321965515)
 - [**A Pattern Language**](http://www.amazon.com/dp/0195019199)
+- [**Don't Make Me Think, Revisited**](https://www.amazon.com/dp/0321965515)
 - [**The Design of Everyday Things**](http://www.amazon.com/dp/0385267746)
 - [Envisioning Information](http://www.amazon.com/dp/0961392118)
 - [Grid Systems in Graphic Design](http://www.amazon.com/dp/3721201450)
@@ -133,8 +133,8 @@
 - [xUnit Test Patterns](http://www.amazon.com/dp/0131495054)
 
 ### Psychology - Developmental
-- [**In the Realm of Hungry Ghosts**](http://www.amazon.com/dp/155643880X): Functional differentiation is the ability to function depending on certain conditions in the environments. Basic differentiation is the ability to function independent of the environmental context. Lack of attunement in the first 3 years of life makes people vulnerable to addiction. Attunement happens when a child feels understood, accepted, mirrored. Bare attention. Counter will: we naturally resist external and internal imposition. Shame destroys motivation.
 - [**Far From the Tree**](http://www.amazon.com/dp/0743236726)
+- [**In the Realm of Hungry Ghosts**](http://www.amazon.com/dp/155643880X): Functional differentiation is the ability to function depending on certain conditions in the environments. Basic differentiation is the ability to function independent of the environmental context. Lack of attunement in the first 3 years of life makes people vulnerable to addiction. Attunement happens when a child feels understood, accepted, mirrored. Bare attention. Counter will: we naturally resist external and internal imposition. Shame destroys motivation.
 - [**The Happiness Hypothesis**](http://www.amazon.com/dp/0465028020): Cross-level coherence. Shame. Adversity is essential during teen years, detrimental any other time. Sense making.
 - [**When the Body Says No**](http://www.amazon.com/dp/0470923350)
 - [The Developing Mind](http://www.amazon.com/dp/1572307404): The brain is principally a tool for social navigation. Consequently, the most influential stimulus in the development of a child is the quality of the emotional interaction the child has with adults.
