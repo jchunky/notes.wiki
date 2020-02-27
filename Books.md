@@ -17,14 +17,8 @@
 - [Understanding Comics](http://www.amazon.com/dp/006097625X)
 
 ### Health
-- [**Becoming a Supple Leopard**](http://www.amazon.com/dp/1628600837)
-- [**Food: What the Heck Should I Eat?**](http://www.amazon.com/dp/0316338869)
-- [Anticancer](http://www.amazon.com/dp/1554682223)
-- [Food Rules](http://www.amazon.com/dp/1594203083)
-- [Why We Get Fat](http://www.amazon.com/dp/0307474259)
-
-### History
-- [Zealot](http://www.amazon.com/dp/0812981480)
+- [Becoming a Supple Leopard](http://www.amazon.com/dp/1628600837)
+- [Food: What the Heck Should I Eat?](http://www.amazon.com/dp/0316338869)
 
 ### Home Schooling
 - [**A Little History of the World**](https://www.amazon.com/dp/0300197187)
