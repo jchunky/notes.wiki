@@ -124,9 +124,9 @@
 - [**Mating in Captivity**](https://www.amazon.com/dp/0060753641)
 - [**Outliers**](http://www.amazon.com/dp/0316017922): Mastery is ten thousand hours.
 - [**Predictably Irrational**](http://www.amazon.com/dp/006135323X)
+- [**The Way of the Superior Man**](http://www.amazon.com/dp/1591792576)
 - [How to Be an Assertive Woman](http://www.amazon.com/dp/B000VF265Q)
 - [Mental Traps](http://www.amazon.com/dp/0385662505): Stress and misery are not caused by what happens to us. They are caused by how we think about what happens to us.
 - [The Art of Seduction](http://www.amazon.com/dp/1861977697): People are starved for theater and play.
-- [The Way of the Superior Man](http://www.amazon.com/dp/1591792576)
 - [The Upside of Irrationality](http://www.amazon.com/dp/0061995037): Ignoring someone's work is equally demotivating as destroying their work.
 - [Willpower](http://www.amazon.com/dp/0143122231)
