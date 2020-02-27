@@ -135,21 +135,37 @@
 - [The Miracle Morning for Addiction Recovery](http://www.amazon.com/dp/B07DWBQSY3)
 - [The Well-Educated Mind](https://www.amazon.com/dp/039308096X)
 
+### Programming - Javascript
+- [JavaScript: The Good Parts](http://www.amazon.com/dp/0596517742)
+
 ### Programming - Miscellaneous
+- [Confident Ruby](http://www.confidentruby.com/)
+- [Continuous Delivery](http://www.amazon.com/dp/0321601912)
 - [Design Patterns in Ruby](http://www.amazon.com/dp/0321490452)
+- [Domain-Driven Design](http://www.amazon.com/dp/0321125215)
+- [Eloquent Ruby](http://www.amazon.com/dp/0321584104)
 - [Exceptional Ruby](http://pragprog.com/book/ager/exceptional-ruby)
+- [Growing Object-Oriented Software](http://www.amazon.com/dp/0321503627)
 - [Growing Rails Applications in Practice](https://leanpub.com/growing-rails)
 - [Hackers and Painters](http://www.amazon.com/dp/1449389554)
+- [Head First Design Patterns](http://www.amazon.com/dp/0596007124)
 - [Implementation Patterns](http://www.amazon.com/dp/0321413091)
 - [Implementing Domain-Driven Design](http://www.amazon.com/dp/0321834577)
 - [Implementing Lean Software Development](http://www.amazon.com/dp/0321437381)
 - [Objects on Rails](http://objectsonrails.com/)
+- [Practical Object-Oriented Design in Ruby](http://www.amazon.com/dp/0321721330)
 - [Rails AntiPatterns](http://www.amazon.com/dp/0321604814)
 - [Rails As She Is Spoke](http://railsoopbook.com/)
 - [Rebuilding Rails](https://rebuilding-rails.com/)
+- [Refactoring to Patterns](http://www.amazon.com/dp/0321213351)
 - [Refactoring: Ruby Edition](http://www.amazon.com/dp/0321603508)
 - [Release It](http://www.amazon.com/dp/0978739213)
 - [Specification by Example](http://www.amazon.com/dp/1617290084)
+- [Streamlined Object Modeling](http://www.amazon.com/dp/0130668397)
+- [Structure and Interpretation of Computer Programs](http://mitpress.mit.edu/sicp/full-text/book/book.html)
+- [Test Driven Development](http://www.amazon.com/dp/0321146530)
+- [Working Effectively with Legacy Code](http://www.amazon.com/dp/0131177052)
+- [xUnit Test Patterns](http://www.amazon.com/dp/0131495054)
 
 ### Psychology - Developmental
 - [Crime and Human Nature](http://www.amazon.com/dp/0684852667): The thing that correlates highest with violent criminal behavior is poor parenting.
