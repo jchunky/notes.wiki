@@ -2,9 +2,9 @@
 - [How to Draw Fantasy Art and RPG Maps](https://www.amazon.com/dp/1440340242)
 
 ### Business
-- [**Lean Enterprise**](http://www.amazon.com/dp/1449368425)
-- [Drive](http://www.amazon.com/dp/1594484805)
-- [Radical Candor](https://www.amazon.com/dp/1250103509)
+- [**Drive**](http://www.amazon.com/dp/1594484805)
+- [**Radical Candor**](https://www.amazon.com/dp/1250103509)
+- [Lean Enterprise](http://www.amazon.com/dp/1449368425)
 - [Strategic Selling](http://www.amazon.com/dp/044669519X): Identify Economic Buyer. Identify Win-Results. Identify Coach for sale. Can't sell to Even Keel or Overconfident. Only Growth or Problem. Don't bother talking about results that do not support people's wins. The most valuable thing you can give an economic buyer is knowledge to help him predict the future. For economic buyers, you sell the concept. Other buyers, you sell the product.
 - [The Fifth Discipline](http://www.amazon.com/dp/0385517254): An introduction to systems thinking (i.e. how to manage middle-number systems effectively).
 - [The Five Dysfunctions of a Team](http://www.amazon.com/dp/0787960756)
