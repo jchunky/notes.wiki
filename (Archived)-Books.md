@@ -57,9 +57,6 @@
 - [More Than Human](http://www.amazon.com/dp/0375703713)
 - [The Gormenghast Novels](http://www.amazon.com/dp/0879516283)
 
-### Finance
-- [Pound Foolish](http://www.amazon.com/dp/159184679X)
-
 ### Games
 - [Blood, Sweat, and Pixels](https://www.amazon.com/dp/0062651234)
 - [Dungeon Hacks](https://www.amazon.com/dp/069250186X)
@@ -94,6 +91,7 @@
 ### Money
 - [**The Wealthy Barber**](http://www.amazon.com/dp/0761513116)
 - [**Your Money or Your Life**](http://www.amazon.com/dp/0143115766)
+- [Pound Foolish](http://www.amazon.com/dp/159184679X)
 
 ### Parenting
 - [1-2-3 Magic](https://www.amazon.com/dp/0963386190)
