@@ -162,7 +162,6 @@
 - [Structure and Interpretation of Computer Programs](http://mitpress.mit.edu/sicp/full-text/book/book.html)
 - [Test Driven Development](http://www.amazon.com/dp/0321146530)
 - [Working Effectively with Legacy Code](http://www.amazon.com/dp/0131177052)
-- [xUnit Test Patterns](http://www.amazon.com/dp/0131495054)
 
 ### Psychology - Developmental
 - [Crime and Human Nature](http://www.amazon.com/dp/0684852667): The thing that correlates highest with violent criminal behavior is poor parenting.
