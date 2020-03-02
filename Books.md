@@ -66,6 +66,7 @@
 - [Practical Object-Oriented Design in Ruby](http://www.amazon.com/dp/0321721330)
 - [Rails 5 Test Prescriptions](https://www.amazon.com/dp/B07BGHF1XY)
 - [Refactoring](https://www.amazon.com/dp/0134757599)
+- [xUnit Test Patterns](http://www.amazon.com/dp/0131495054)
 
 ### Psychology - Developmental
 - [**Far From the Tree**](http://www.amazon.com/dp/0743236726)
