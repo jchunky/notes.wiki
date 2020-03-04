@@ -28,7 +28,7 @@
 - [Susan Wise Bauer](https://susanwisebauer.com/books/)
   - [The Well-Trained Mind](https://www.amazon.com/dp/0393253627)
   - [Writing with Ease](https://www.amazon.com/dp/1933339772) (Grades 1-4)
-  - First Language Lessons for the Well-Trained Mind (Grades 1-4)
+  - [First Language Lessons](https://www.amazon.com/s?k=first+language+lessons) (Grades 1-4)
   - Story of the World (Grades 1-6)
   - Grammar for the Well-Trained Mind (Grades 5-8) 
   - Writing with Skill (Grades 8-12)
