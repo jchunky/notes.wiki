@@ -23,7 +23,7 @@
 ### Home Schooling
 - [**A Little History of the World**](https://www.amazon.com/dp/0300197187)
 - [**Teach Your Child to Read in 100 Easy Lessons**](https://www.amazon.ca/dp/0671631985) (Age 5)
-- [What Your Child Needs to Know](https://www.amazon.ca/s?i=stripbooks&rh=p_27%3AE.D.+Hirsch+Jr.&ref=dp_byline_sr_book_1) (Preschool to Grade 6)
+- [What Your Child Needs to Know](https://www.amazon.ca/s?k=%22what+your%22+%22needs+to+know%22+hirsch) (Preschool to Grade 6)
 - [Singapore Math](https://www.amazon.ca/s?i=stripbooks&rh=p_27%3ASingapore+Asian+Publishers&ref=dp_byline_sr_book_1) (Grades 1-6)
 - [Susan Wise Bauer](https://susanwisebauer.com/books/)
   - [The Well-Trained Mind](https://www.amazon.com/dp/0393253627)
