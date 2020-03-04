@@ -32,7 +32,7 @@
   - [Story of the World](https://www.amazon.com/dp/B074CCHY62) (Grades 1-6)
   - Grammar for the Well-Trained Mind (Grades 5-8) 
   - Writing with Skill (Grades 8-12)
-  - History of the World (Grades 9-12)
+  - [History of the World](https://www.amazon.com/s?k=history+of+the+world+susan+wise+bauer&i=digital-text) (Grades 9-12)
 
 ### Parenting
 - [**Grit**](http://www.amazon.com/dp/1501111108)
