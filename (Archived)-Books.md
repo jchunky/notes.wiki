@@ -65,6 +65,7 @@
 - [Dungeon Master's Guide 2 (4th Ed)](https://www.amazon.com/dp/078695244X)
 - [Eurogames](https://www.amazon.com/dp/0786467975)
 - [Hoyle's Rules of Games](https://www.amazon.com/dp/B01FODE2DI)
+- [Of Dice and Men](https://www.amazon.com/dp/1451640501)
 - [Rise of the Dungeon Master](https://www.amazon.com/dp/1568585594)
 - [Stay Awhile and Listen](https://www.amazon.com/dp/0988409917)
 - [The Art of Game Design](https://www.amazon.com/dp/1138632058)
