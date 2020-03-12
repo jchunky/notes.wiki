@@ -137,6 +137,7 @@
 - [The Miracle Equation](http://www.amazon.com/dp/0593150848)
 - [The Miracle Morning for Addiction Recovery](http://www.amazon.com/dp/B07DWBQSY3)
 - [The Well-Educated Mind](https://www.amazon.com/dp/039308096X)
+- [You Are Not a Gadget](https://www.amazon.com/dp/0307389979)
 
 ### Programming - Javascript
 - [JavaScript: The Good Parts](http://www.amazon.com/dp/0596517742)
