@@ -44,6 +44,7 @@
 - [Writing Down the Bones](http://www.amazon.com/dp/0877733759)
 
 ### Design
+- [Building the Cycling City](http://www.amazon.com/dp/1610918797)
 - [Envisioning Information](http://www.amazon.com/dp/0961392118)
 - [Grid Systems in Graphic Design](http://www.amazon.com/dp/3721201450)
 - [The Laws of Simplicity](http://www.amazon.com/dp/0262134721)
