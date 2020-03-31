@@ -16,8 +16,9 @@
 - [PageZipper](https://chrome.google.com/webstore/detail/pagezipper/fbbmnbomimdgmecfpbilhoafgmmeagef): Auto-pagination.
 -->
 
-<!--
 ### Safari
+- [Ghostery Lite](https://apps.apple.com/us/app/ghostery-lite/id1436953057)
+<!--
 - Disable Autoplay: Safari Preferences -> Websites -> General -> Autoplay -> When visiting other websites -> Never Autoplay.
 - [Wipr](https://safari-extensions.apple.com/details/?id=com.giorgiocalderolla.wipr-desktop-4449XA862Y): Ad blocker.
 -->
