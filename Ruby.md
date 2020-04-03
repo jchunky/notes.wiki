@@ -17,17 +17,18 @@
 -->
 
 ### Katas
-- [Diamond](https://github.com/emilybache/DiamondKata)
-- [Exos](https://github.com/kytrinyx/exos)
-- [Fp4rd](https://github.com/jessitron/fp4rd)
-- [Gilded Rose](https://github.com/emilybache/GildedRose-Refactoring-Kata)
-- [Medicine Clash](https://github.com/emilybache/KataMedicineClash)
-- [Parrot](https://github.com/emilybache/Parrot-Refactoring-Kata)
-- [Racing Car](https://github.com/emilybache/Racing-Car-Katas)
-- [Tennis](https://github.com/emilybache/Tennis-Refactoring-Kata)
-- [Top Gear](https://github.com/wouterla/TopGearKata)
-- [Trivia](https://github.com/emilybache/trivia)
-- [Yatzy](https://github.com/emilybache/Yatzy-Refactoring-Kata)
+- [Diamond](https://github.com/jchunky/DiamondKata)
+- [Exos](https://github.com/jchunky/exos)
+- [Fp4rd](https://github.com/jchunky/fp4rd)
+- [Gilded Rose](https://github.com/jchunky/GildedRose-Refactoring-Kata)
+- [Medicine Clash](https://github.com/jchunky/KataMedicineClash)
+- [Parrot](https://github.com/jchunky/Parrot-Refactoring-Kata)
+- [Racing Car](https://github.com/jchunky/Racing-Car-Katas)
+- [Statement](https://github.com/jchunky/statement_kata)
+- [Tennis](https://github.com/jchunky/Tennis-Refactoring-Kata)
+- [Top Gear](https://github.com/jchunky/TopGearKata)
+- [Trivia](https://github.com/jchunky/trivia)
+- [Yatzy](https://github.com/jchunky/Yatzy-Refactoring-Kata)
 <!--
 - [Data Munging](http://codekata.com/kata/kata04-data-munging/)
 -->
