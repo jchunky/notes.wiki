@@ -17,7 +17,9 @@
 -->
 
 ### Katas
+- [Bowling Game](https://github.com/jchunky/bowling_game_kata)
 - [Diamond](https://github.com/jchunky/DiamondKata)
+- [English Number](https://github.com/jchunky/english_number_kata)
 - [Exos](https://github.com/jchunky/exos)
 - [Fp4rd](https://github.com/jchunky/fp4rd)
 - [Gilded Rose](https://github.com/jchunky/GildedRose-Refactoring-Kata)
