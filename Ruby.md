@@ -18,21 +18,21 @@
 
 ### Katas
 - [Bowling Game](https://github.com/jchunky/bowling_game_kata)
-- [Diamond](https://github.com/jchunky/DiamondKata)
 - [English Number](https://github.com/jchunky/english_number_kata)
-- [Exos](https://github.com/jchunky/exos)
-- [Fp4rd](https://github.com/jchunky/fp4rd)
 - [Gilded Rose](https://github.com/jchunky/GildedRose-Refactoring-Kata)
 - [Medicine Clash](https://github.com/jchunky/KataMedicineClash)
 - [Parrot](https://github.com/jchunky/Parrot-Refactoring-Kata)
-- [Racing Car](https://github.com/jchunky/Racing-Car-Katas)
 - [Statement](https://github.com/jchunky/statement_kata)
 - [Tennis](https://github.com/jchunky/Tennis-Refactoring-Kata)
-- [Top Gear](https://github.com/jchunky/TopGearKata)
 - [Trivia](https://github.com/jchunky/trivia)
 - [Yatzy](https://github.com/jchunky/Yatzy-Refactoring-Kata)
 <!--
 - [Data Munging](http://codekata.com/kata/kata04-data-munging/)
+- [Diamond](https://github.com/jchunky/DiamondKata)
+- [Exos](https://github.com/jchunky/exos)
+- [Fp4rd](https://github.com/jchunky/fp4rd)
+- [Racing Car](https://github.com/jchunky/Racing-Car-Katas)
+- [Top Gear](https://github.com/jchunky/TopGearKata)
 -->
 
 ### Study
