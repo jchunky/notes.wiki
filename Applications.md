@@ -9,8 +9,8 @@
 <!--
   - 3rd-party filters -> Social -> Enable 'Anti-ThirdpartySocial' and "Fanboy's Annoyance List".
 -->
-- [uBlock Origin Extra](https://chrome.google.com/webstore/detail/ublock-origin-extra/pgdnlhfefecpicbbihgmbmffkjpaplco)
 <!--
+- [uBlock Origin Extra](https://chrome.google.com/webstore/detail/ublock-origin-extra/pgdnlhfefecpicbbihgmbmffkjpaplco)
 - Block third-party cookies: Chrome -> Preferences -> Advanced -> Privacy and security -> Content settings -> Cookies -> Block third-party cookies.
 - [How to Block JW Player](https://superuser.com/a/1267620)
 - [PageZipper](https://chrome.google.com/webstore/detail/pagezipper/fbbmnbomimdgmecfpbilhoafgmmeagef): Auto-pagination.
