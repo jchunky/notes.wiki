@@ -78,6 +78,7 @@
 ### Programming
 - [GitX](https://github.com/rowanj/gitx): brew cask install rowanj-gitx
 - [pgAdmin](https://www.pgadmin.org/)
+- [Sourcetree](https://www.sourcetreeapp.com/)
 - [VirtualBox](https://www.virtualbox.org/): Free VM software.
   - [Microsoft IE VMs](https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/): Test VMs of IE.
 <!--
@@ -115,6 +116,7 @@
 - [Doodle](http://doodle.com/): Poll a group for a meeting date.
 - [Focus T25](https://www.beachbodyondemand.com/programs/focus-t25)
 - [Goodreads](https://www.goodreads.com/)
+- [Jamboard](https://jamboard.google.com/)
 - [Strong Password Generator](https://1password.com/password-generator/)
 - [Trello](https://trello.com/): Online taskboards.
 - [Wealthsimple](https://www.wealthsimple.com)
