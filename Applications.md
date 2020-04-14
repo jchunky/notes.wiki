@@ -37,7 +37,6 @@
 ### Mac
 - [Alfred](http://www.alfredapp.com/): A better Spotlight.
 - [Bartender](http://www.macbartender.com/): Menu bar item control.
-- [BitBar](https://github.com/matryer/bitbar): Put the output from any script or program in your Mac OS X Menu Bar.
 - [Disk Inventory X](http://www.derlien.com/): Disk usage utility.
 - [KeepingYouAwake](https://github.com/newmarcel/KeepingYouAwake#keepingyouawake): Keep Mac awake.
 - [NetSpot](http://www.netspotapp.com/): Detect signal strength to optimize placement of network range extenders.
@@ -61,6 +60,7 @@
 -->
 <!--
 - [Amphetamine](https://itunes.apple.com/ca/app/amphetamine/id937984704?mt=12): Keep Mac awake.
+- [BitBar](https://github.com/matryer/bitbar): Put the output from any script or program in your Mac OS X Menu Bar.
 - [Caffeine](http://lightheadsw.com/caffeine/): Keep Mac awake.
 - [ClamXav](http://www.clamxav.com/): Free Anti-Virus Solution for Mac OS X.
 - [Gimp](http://www.gimp.org/): Image editor.
@@ -78,10 +78,8 @@
 ### Programming
 - [GitX](https://github.com/rowanj/gitx): brew cask install rowanj-gitx
 - [pgAdmin](https://www.pgadmin.org/)
-- [Postgres.app](http://postgresapp.com/): Simple Mac Postgres server.
 - [VirtualBox](https://www.virtualbox.org/): Free VM software.
   - [Microsoft IE VMs](https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/): Test VMs of IE.
-- [Viscosity](https://www.sparklabs.com/viscosity/): A better Tunnelblick.
 <!--
 - [Awk command-line examples](http://www.vectorsite.net/tsawk_1.html#m2)
 - [Awk output redirection and pipes](http://www.vectorsite.net/tsawk_2.html#m12)
@@ -101,6 +99,7 @@
 - [ImageMagick](http://www.imagemagick.org/index.php)
   ([sample](http://gist.github.com/326156))
 - [Navicat Essentials for PostgreSQL](http://navicat.com/store/navicat-essentials#pgsql_essentials)
+- [Postgres.app](http://postgresapp.com/): Simple Mac Postgres server.
 - [RubyMine](http://www.jetbrains.com/ruby/): Ruby IDE.
 - [Socrates](http://socrates.io): Online Markdown editor.
 - [SourceTree](https://www.sourcetreeapp.com/): Git client.
@@ -108,6 +107,7 @@
   - [Ant build file for UMLGraph](http://gist.github.com/326158)
   - UMLGraph recognizes [X-Windows Colors](http://cubit.sandia.gov/help-version8.1/Appendix/X-Windows_Colors.html).
 - [user-agent-string.info](http://user-agent-string.info/): UA string analysis.
+- [Viscosity](https://www.sparklabs.com/viscosity/): A better Tunnelblick.
 - [xargs](http://ss64.com/bash/xargs.html)
 -->
 
