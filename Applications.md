@@ -112,7 +112,6 @@
 -->
 
 ### Web Apps
-- [AdGuard DNS](https://adguard.com/en/adguard-dns/overview.html)
 - [Doodle](http://doodle.com/): Poll a group for a meeting date.
 - [Focus T25](https://www.beachbodyondemand.com/programs/focus-t25)
 - [Goodreads](https://www.goodreads.com/)
@@ -120,6 +119,7 @@
 - [Trello](https://trello.com/): Online taskboards.
 - [Wealthsimple](https://www.wealthsimple.com)
 <!--
+- [AdGuard DNS](https://adguard.com/en/adguard-dns/overview.html)
 - [Focus T25 Review](https://www.lifestyleupdated.com/focus-t25-review/)
 - [Couch Potato FAQ](http://canadiancouchpotato.com/couch-potato-faq/)
 - [Anonymouse](http://anonymouse.org/anonwww.html): Surf anonymously. Good for checking domain name registration.
@@ -190,7 +190,9 @@
 - Encrypt hard drives.
 - Setup non-admin accounts for family and children.
 - Turn on Safe Search in Google.
+<!--
 - Use AdGuard DNS for family computers.
+-->
 
 <!--
 ### Startup Tools
