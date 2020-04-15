@@ -113,8 +113,10 @@
 -->
 
 ### Web Apps
+- [CodePen](https://codepen.io/)
 - [Doodle](http://doodle.com/): Poll a group for a meeting date.
 - [Focus T25](https://www.beachbodyondemand.com/programs/focus-t25)
+- [Glitch](https://glitch.com/)
 - [Goodreads](https://www.goodreads.com/)
 - [Jamboard](https://jamboard.google.com/)
 - [Strong Password Generator](https://1password.com/password-generator/)
