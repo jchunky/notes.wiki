@@ -78,7 +78,6 @@
 ### Programming
 - [GitX](https://github.com/rowanj/gitx): brew cask install rowanj-gitx
 - [pgAdmin](https://www.pgadmin.org/)
-- [JetBrains Mono font](https://www.jetbrains.com/lp/mono/)
 - [Sourcetree](https://www.sourcetreeapp.com/)
 - [VirtualBox](https://www.virtualbox.org/): Free VM software.
   - [Microsoft IE VMs](https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/): Test VMs of IE.
@@ -157,6 +156,7 @@
 - [Disable tailspind and spindump to Speed Up your Mac](https://www.macobserver.com/tips/how-to/disable-tailspind-spindump-macos-cpu-speed/)
 - [entr](http://entrproject.org/)
 - [Homebrew Bundle](https://github.com/Homebrew/homebrew-bundle)
+- [JetBrains Mono font](https://www.jetbrains.com/lp/mono/)
 - [rbenv-default-gems](https://github.com/rbenv/rbenv-default-gems)
 - Stow:
   - [Using GNU Stow to manage your dotfiles](http://brandon.invergo.net/news/2012-05-26-using-gnu-stow-to-manage-your-dotfiles.html)
