@@ -78,6 +78,7 @@
 ### Programming
 - [GitX](https://github.com/rowanj/gitx): brew cask install rowanj-gitx
 - [pgAdmin](https://www.pgadmin.org/)
+- [JetBrains Mono font](https://www.jetbrains.com/lp/mono/)
 - [Sourcetree](https://www.sourcetreeapp.com/)
 - [VirtualBox](https://www.virtualbox.org/): Free VM software.
   - [Microsoft IE VMs](https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/): Test VMs of IE.
