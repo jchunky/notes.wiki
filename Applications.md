@@ -164,12 +164,14 @@
   - [Using Stow to manage .gitignore](https://github.com/dghubble/dotfiles/blob/master/git/.stow-local-ignore)
 - [Three Finger Drag](https://support.apple.com/en-ca/HT204609): System Preferences -> Accessibility -> Mouse & Trackpad -> Trackpad Options -> Enable dragging -> three finger drag.
 - [Turn Power Chime Off](https://apple.stackexchange.com/a/309947)
-- [zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions)
-- [zsh-you-should-use](https://github.com/MichaelAquilina/zsh-you-should-use)
 - [iTerm2](http://iterm2.com/): Replaces Terminal on my Mac.
   - [How to see invisible text in iTerm2](https://til-engineering.nulogy.com/posts/bb8d202a84-how-to-see-invisible-text-in-iterm2): iTerm2 -> Preferences -> Profiles -> Colors -> Minimum contrast -> Move slider about a third of the way.
   - [Open new tabs in iTerm in the current directory](http://nateeagle.com/2013/03/08/open-new-tabs-in-iterm-in-the-current-directory/): iTerm2 -> Preferences -> Profiles -> General -> Working Directory -> Reuse previous session's directory.
   - [[ItermWithRubyMineHotkeys]]
+- zsh
+  - `plugins=(bundler chruby git history ruby sublime timer)`
+  - [zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions)
+  - [zsh-you-should-use](https://github.com/MichaelAquilina/zsh-you-should-use)
 <!--
   - [Word/Line deletion and navigation shortcuts in iTerm2](https://coderwall.com/p/ds2dha/word-line-deletion-and-navigation-shortcuts-in-iterm2)
   - [Word navigation in iTerm2](https://coderwall.com/p/h6yfda/use-and-to-jump-forwards-backwards-words-in-iterm-2-on-os-x)
