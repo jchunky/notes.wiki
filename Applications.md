@@ -154,7 +154,7 @@
   brew tap homebrew/cask-fonts
   brew cask install font-jetbrains-mono
 
-  # In sublime preferences:
+  # In Sublime preferences:
   "font_face": "JetBrains Mono NL"
   ```
 - [rbenv-default-gems](https://github.com/rbenv/rbenv-default-gems)
