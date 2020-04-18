@@ -28,6 +28,7 @@
 - [Yatzy](https://github.com/jchunky/Yatzy-Refactoring-Kata)
 
 - [Emily Bache: Refactoring Repositories](https://github.com/emilybache)
+
 <!--
 - [Data Munging](http://codekata.com/kata/kata04-data-munging/)
 - [Diamond](https://github.com/jchunky/DiamondKata)
