@@ -93,7 +93,6 @@
 ### Reference
 - [**The Ruby Style Guide**](https://github.com/bbatsov/ruby-style-guide)
 - [4 Simple Memoization Patterns in Ruby](http://www.justinweiss.com/articles/4-simple-memoization-patterns-in-ruby-and-one-gem/)
-- [Kent Beck's Four Hats](http://moleseyhill.com/blog/2009/05/18/kent-becks-four-hats/)
 - [Stop including Enumerable, return Enumerator instead](http://blog.arkency.com/2014/01/ruby-to-enum-for-enumerator/)
 - [Strong Migrations](https://github.com/ankane/strong_migrations)
 - [The Exhaustive Guide to Rails Time Zones](http://danilenko.org/2012/7/6/rails_timezones/)
@@ -101,6 +100,7 @@
 - [The seven rules of a great Git commit message](https://chris.beams.io/posts/git-commit/#seven-rules)
 - [Using Models in Your Migrations](http://guides.rubyonrails.org/migrations.html#using-models-in-your-migrations)
 <!--
+- [Kent Beck's Four Hats](http://moleseyhill.com/blog/2009/05/18/kent-becks-four-hats/)
 - [How to use ActiveSupport::Dependencies.autoload_paths](https://gist.github.com/jugyo/2624955)
 - [Retr-O-Mat](http://www.plans-for-retrospectives.com): Generate random retrospective format.
 - [Argument list too long](http://michael-prokop.at/blog/2007/02/26/argument-list-too-long/): How to remove files on command-line when there are too many files in the directory.
