@@ -150,7 +150,7 @@
 - [Homebrew Bundle](https://github.com/Homebrew/homebrew-bundle)
 - [JetBrains Mono font](https://www.jetbrains.com/lp/mono/)
   ```
-  # In terminal:
+  # In Terminal:
   brew tap homebrew/cask-fonts
   brew cask install font-jetbrains-mono
 
