@@ -145,11 +145,6 @@
 - [TinyURL](http://tinyurl.com/): Create shorter alternative for any URL.
 -->
 
-### Programming in the Cloud
-- [CodePen](https://codepen.io/)
-- [Glitch](https://glitch.com/)
-- [goormIDE](https://ide.goorm.io/)
-
 ### Developer Setup
 - [entr](http://entrproject.org/)
 - [Homebrew Bundle](https://github.com/Homebrew/homebrew-bundle)
@@ -245,4 +240,11 @@
 - [Absolute Tent and Event Services](http://absolute.to/): Rented tables and chairs.
 - [Long &amp; McQuade](http://www.long-mcquade.com/location/1/): Rented audio equipment.
 - [Right Sleeve](http://www.rightsleeve.com): Printed American Apparel t-shirts.
+-->
+
+<!--
+### Programming in the Cloud
+- [CodePen](https://codepen.io/)
+- [Glitch](https://glitch.com/)
+- [goormIDE](https://ide.goorm.io/)
 -->
