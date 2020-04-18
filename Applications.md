@@ -1,6 +1,5 @@
 ### Chrome
 - [Animation Policy](https://chrome.google.com/webstore/detail/animation-policy/ncigbofjfbodhkaffojakplpmnleeoee?hl=en): Disable Autoplay.
-- [Ghostery](https://chrome.google.com/webstore/detail/ghostery-%E2%80%93-privacy-ad-blo/mlomiejdfkolichcflejclcbmpeaniij?hl=en)
 - [Open Slack in Browser, not App](https://chrome.google.com/webstore/detail/open-slack-in-browser-not/jkgehijlkoolgcjifalbiicaomkngakb?hl=en)
 - [Stylus](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)
 - [uBlock Origin](https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm?hl=en)
@@ -12,6 +11,7 @@
 <!--
 - [uBlock Origin Extra](https://chrome.google.com/webstore/detail/ublock-origin-extra/pgdnlhfefecpicbbihgmbmffkjpaplco)
 - Block third-party cookies: Chrome -> Preferences -> Advanced -> Privacy and security -> Content settings -> Cookies -> Block third-party cookies.
+- [Ghostery](https://chrome.google.com/webstore/detail/ghostery-%E2%80%93-privacy-ad-blo/mlomiejdfkolichcflejclcbmpeaniij?hl=en)
 - [How to Block JW Player](https://superuser.com/a/1267620)
 - [PageZipper](https://chrome.google.com/webstore/detail/pagezipper/fbbmnbomimdgmecfpbilhoafgmmeagef): Auto-pagination.
 -->
@@ -146,7 +146,6 @@
 -->
 
 ### Developer Setup
-- [entr](http://entrproject.org/)
 - [Homebrew Bundle](https://github.com/Homebrew/homebrew-bundle)
 - [JetBrains Mono font](https://www.jetbrains.com/lp/mono/)
   ```
@@ -175,7 +174,6 @@
   - `plugins=(bundler chruby git history ruby sublime timer)`
   - [zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions)
   - [zsh-you-should-use](https://github.com/MichaelAquilina/zsh-you-should-use)
-- [Remove .DS_Store files from a Git repository](https://stackoverflow.com/questions/107701#6701239)
 - Miscellaneous:
   ```
   # Gitignore .DS_Store files
@@ -189,7 +187,9 @@
   ```
 
 <!--
+- [entr](http://entrproject.org/)
 - [rbenv-default-gems](https://github.com/rbenv/rbenv-default-gems)
+- [Remove .DS_Store files from a Git repository](https://stackoverflow.com/questions/107701#6701239)
 -->
 
 ### OS X Configuration
