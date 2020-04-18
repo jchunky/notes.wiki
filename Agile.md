@@ -2,7 +2,6 @@
 - [**Hacker School Social Rules**](https://www.recurse.com/manual#sub-sec-social-rules)
 - [**How to Split a User Story**](http://agileforall.com/wp-content/uploads/2012/01/Story-Splitting-Flowchart.pdf)
 - [**Revitalizing a Cross-Functional Product Organization**](http://www.se-radio.net/2018/10/se-radio-episode-340)
-- [12 Signs You’re Working in a Feature Factory](https://hackernoon.com/44a5b938d6a2)
 - [Agile is Dead - Pragmatic Dave Thomas](https://www.youtube.com/watch?v=a-BOSpxYJ9M)
 - [Broken Meetings](http://www.43folders.com/2010/10/06/broken-meetings)
 - [David Heinemeier Hansson on Digital Security, Company Culture, and the Value of Schooling](https://tim.blog/2018/06/19/the-tim-ferriss-show-transcripts-david-heinemeier-hansson)
@@ -28,6 +27,7 @@
 - [What do you mean when you say "leadership"?](https://www.slideshare.net/jchyip/agile-toronto-2016-what-do-you-mean-when-you-say-leadership)
 
 <!--
+- [12 Signs You’re Working in a Feature Factory](https://hackernoon.com/44a5b938d6a2)
 - [Agile Product Ownership in a nutshell](http://blog.crisp.se/2012/10/25/henrikkniberg/agile-product-ownership-in-a-nutshell)
 - [Beyond Roles in Scrum](http://trustartist.com/2014/02/19/beyond-roles-in-scrum/)
 - [Connect Agile Teams to Organizational Hierarchy: A Sociocratic Solution](http://www.infoq.com/articles/agile-teams-sociocratic-solution)
