@@ -1,3 +1,17 @@
+### Security
+- [Use an ad blocker](https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm?hl=en)
+- [Use a password manager.](https://1password.com/)
+- [Generate strong unique passwords for each site.](https://1password.com/password-generator/)
+- [Check if you have an account that has been compromised.](https://haveibeenpwned.com/)
+- [Learn the basics of computer security.](https://www.sans.org/security-awareness-training/ouch-newsletter) 
+- Use two-factor authentication.
+- Encrypt hard drives.
+- Setup non-admin accounts for family and children.
+- Turn on Safe Search in Google.
+<!--
+- Use AdGuard DNS for family computers.
+-->
+
 ### Chrome
 - [Animation Policy](https://chrome.google.com/webstore/detail/animation-policy/ncigbofjfbodhkaffojakplpmnleeoee?hl=en): Disable Autoplay.
 - [Open Slack in Browser, not App](https://chrome.google.com/webstore/detail/open-slack-in-browser-not/jkgehijlkoolgcjifalbiicaomkngakb?hl=en)
@@ -143,20 +157,6 @@
 - [user-agent-string.info](http://user-agent-string.info/): UA string analysis.
 - [Viscosity](https://www.sparklabs.com/viscosity/): A better Tunnelblick.
 - [xargs](http://ss64.com/bash/xargs.html)
--->
-
-### Security
-- [Use an ad blocker](https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm?hl=en)
-- [Use a password manager.](https://1password.com/)
-- [Generate strong unique passwords for each site.](https://1password.com/password-generator/)
-- [Check if you have an account that has been compromised.](https://haveibeenpwned.com/)
-- [Learn the basics of computer security.](https://www.sans.org/security-awareness-training/ouch-newsletter) 
-- Use two-factor authentication.
-- Encrypt hard drives.
-- Setup non-admin accounts for family and children.
-- Turn on Safe Search in Google.
-<!--
-- Use AdGuard DNS for family computers.
 -->
 
 ### OS X Configuration
