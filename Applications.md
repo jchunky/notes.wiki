@@ -196,7 +196,7 @@
 - [Three Finger Drag](https://support.apple.com/en-ca/HT204609): System Preferences -> Accessibility -> Mouse & Trackpad -> Trackpad Options -> Enable dragging -> three finger drag.
 - Miscellaneous:
   ```
-  # Disable Power Chime
+  # Disable power chime
   defaults write com.apple.PowerChime ChimeOnNoHardware -bool true
 
   # Disable the warning when changing a file extension
