@@ -149,6 +149,13 @@
 - [entr](http://entrproject.org/)
 - [Homebrew Bundle](https://github.com/Homebrew/homebrew-bundle)
 - [JetBrains Mono font](https://www.jetbrains.com/lp/mono/)
+  ```
+  brew tap homebrew/cask-fonts
+  brew cask install font-jetbrains-mono
+
+  # In sublime preferences:
+  "font_face": "JetBrains Mono NL"
+  ```
 - [rbenv-default-gems](https://github.com/rbenv/rbenv-default-gems)
 - Stow:
   - [Using GNU Stow to manage your dotfiles](http://brandon.invergo.net/news/2012-05-26-using-gnu-stow-to-manage-your-dotfiles.html)
