@@ -34,6 +34,40 @@
 - Stop GIF animation: Set 'image.animation_mode' to 'none'.
 -->
 
+### Web Apps
+- [Focus T25](https://www.beachbodyondemand.com/programs/focus-t25)
+- [Wealthsimple](https://www.wealthsimple.com)
+<!--
+- [AdGuard DNS](https://adguard.com/en/adguard-dns/overview.html)
+- [Anonymouse](http://anonymouse.org/anonwww.html): Surf anonymously. Good for checking domain name registration.
+- [ClipConverter.cc](http://www.clipconverter.cc): Convert YouTube video to MP3.
+- [Couch Potato FAQ](http://canadiancouchpotato.com/couch-potato-faq/)
+- [CurdBee](http://curdbee.com/): Invoicing.
+- [Focus T25 Review](https://www.lifestyleupdated.com/focus-t25-review/)
+- [Gist](http://gist.github.com/): Pasties via GitHub.
+- [Goodreads](https://www.goodreads.com/)
+- [Gmail](http://www.gmail.com)
+  - [Find The Large Attachments Eating Up Your Gmail Space With A Simple Search](http://www.lifehacker.com.au/2012/11/find-the-large-attachments-eating-up-your-gmail-space-with-a-simple-search/)
+  - [Change button labels from icons to text](http://jasoncrawford.org/2012/04/how-to-cope-with-the-gmail-redesign/)
+  - [Using advanced search](http://mail.google.com/support/bin/answer.py?answer=7190)
+  - [Get rid of Gmail's unread spam count](http://lifehacker.com/software/gmail/get-rid-of-gmails-unread-spam-count-323944.php)
+- [Free Phone Line](http://www.freephoneline.ca/)
+  - Obtain phone IP address: ***, 02.
+  - When entering IP address into browser to configure phone adapter, remove leading zeroes.
+  - [Daylight saving time fix](http://fonality.com/trixbox/forums/vendor-specific-unmoderated/grandstream/daylight-saving-time-fix):
+    Find 'Daylight Savings Time', change it to 'Yes', and the 'Optional rule' to '3,2,7,2,0;11,1,7,2,0;60'.
+- [InoReader](https://www.inoreader.com/): RSS reader.
+  - [Page2RSS](http://page2rss.com/): Create a feed from web page changes.
+  - [ReFilter](http://re.rephrase.net/filter/): RSS filtering.
+- [jsFiddle](http://jsfiddle.net/): Quickly publish and test snippets of JavaScript.
+- [MediaFire](http://www.mediafire.com/): Free online storage.
+- [Mint](https://www.mint.com/): Personal finance.
+- [Picasa](http://picasaweb.google.com): Free photo sharing.
+- [smallpdf](http://smallpdf.com/compress-pdf): Compress PDFs.
+- [TekSavvy](http://teksavvy.com): ISP.
+- [TinyURL](http://tinyurl.com/): Create shorter alternative for any URL.
+-->
+
 ### Mac
 - [Alfred](http://www.alfredapp.com/): A better Spotlight.
 - [Bartender](http://www.macbartender.com/): Menu bar item control.
@@ -111,38 +145,36 @@
 - [xargs](http://ss64.com/bash/xargs.html)
 -->
 
-### Web Apps
-- [Focus T25](https://www.beachbodyondemand.com/programs/focus-t25)
-- [Wealthsimple](https://www.wealthsimple.com)
+### Security
+- [Use an ad blocker](https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm?hl=en)
+- [Use a password manager.](https://1password.com/)
+- [Generate strong unique passwords for each site.](https://1password.com/password-generator/)
+- [Check if you have an account that has been compromised.](https://haveibeenpwned.com/)
+- [Learn the basics of computer security.](https://www.sans.org/security-awareness-training/ouch-newsletter) 
+- Use two-factor authentication.
+- Encrypt hard drives.
+- Setup non-admin accounts for family and children.
+- Turn on Safe Search in Google.
 <!--
-- [AdGuard DNS](https://adguard.com/en/adguard-dns/overview.html)
-- [Anonymouse](http://anonymouse.org/anonwww.html): Surf anonymously. Good for checking domain name registration.
-- [ClipConverter.cc](http://www.clipconverter.cc): Convert YouTube video to MP3.
-- [Couch Potato FAQ](http://canadiancouchpotato.com/couch-potato-faq/)
-- [CurdBee](http://curdbee.com/): Invoicing.
-- [Focus T25 Review](https://www.lifestyleupdated.com/focus-t25-review/)
-- [Gist](http://gist.github.com/): Pasties via GitHub.
-- [Goodreads](https://www.goodreads.com/)
-- [Gmail](http://www.gmail.com)
-  - [Find The Large Attachments Eating Up Your Gmail Space With A Simple Search](http://www.lifehacker.com.au/2012/11/find-the-large-attachments-eating-up-your-gmail-space-with-a-simple-search/)
-  - [Change button labels from icons to text](http://jasoncrawford.org/2012/04/how-to-cope-with-the-gmail-redesign/)
-  - [Using advanced search](http://mail.google.com/support/bin/answer.py?answer=7190)
-  - [Get rid of Gmail's unread spam count](http://lifehacker.com/software/gmail/get-rid-of-gmails-unread-spam-count-323944.php)
-- [Free Phone Line](http://www.freephoneline.ca/)
-  - Obtain phone IP address: ***, 02.
-  - When entering IP address into browser to configure phone adapter, remove leading zeroes.
-  - [Daylight saving time fix](http://fonality.com/trixbox/forums/vendor-specific-unmoderated/grandstream/daylight-saving-time-fix):
-    Find 'Daylight Savings Time', change it to 'Yes', and the 'Optional rule' to '3,2,7,2,0;11,1,7,2,0;60'.
-- [InoReader](https://www.inoreader.com/): RSS reader.
-  - [Page2RSS](http://page2rss.com/): Create a feed from web page changes.
-  - [ReFilter](http://re.rephrase.net/filter/): RSS filtering.
-- [jsFiddle](http://jsfiddle.net/): Quickly publish and test snippets of JavaScript.
-- [MediaFire](http://www.mediafire.com/): Free online storage.
-- [Mint](https://www.mint.com/): Personal finance.
-- [Picasa](http://picasaweb.google.com): Free photo sharing.
-- [smallpdf](http://smallpdf.com/compress-pdf): Compress PDFs.
-- [TekSavvy](http://teksavvy.com): ISP.
-- [TinyURL](http://tinyurl.com/): Create shorter alternative for any URL.
+- Use AdGuard DNS for family computers.
+-->
+
+### OS X Configuration
+- [.macos](https://github.com/mathiasbynens/dotfiles/blob/master/.macos)
+- [Three Finger Drag](https://support.apple.com/en-ca/HT204609): System Preferences -> Accessibility -> Mouse & Trackpad -> Trackpad Options -> Enable dragging -> three finger drag.
+- Miscellaneous:
+  ```
+  # Disable power chime
+  defaults write com.apple.PowerChime ChimeOnNoHardware -bool true
+
+  # Disable the warning when changing a file extension
+  defaults write com.apple.finder FXEnableExtensionChangeWarning -bool false
+
+  # Disable the warning before emptying the Trash
+  defaults write com.apple.finder WarnOnEmptyTrash -bool false
+  ```
+<!--
+- [Disable tailspind and spindump to Speed Up your Mac](https://www.macobserver.com/tips/how-to/disable-tailspind-spindump-macos-cpu-speed/)
 -->
 
 ### Developer Setup
@@ -191,39 +223,6 @@
   - [Managing dotfiles with GNU stow](https://alexpearce.me/2016/02/managing-dotfiles-with-stow/)
   - [Using Stow to manage .gitignore](https://github.com/dghubble/dotfiles/blob/master/git/.stow-local-ignore)
 -->
-
-### OS X Configuration
-- [.macos](https://github.com/mathiasbynens/dotfiles/blob/master/.macos)
-- [Three Finger Drag](https://support.apple.com/en-ca/HT204609): System Preferences -> Accessibility -> Mouse & Trackpad -> Trackpad Options -> Enable dragging -> three finger drag.
-- Miscellaneous:
-  ```
-  # Disable power chime
-  defaults write com.apple.PowerChime ChimeOnNoHardware -bool true
-
-  # Disable the warning when changing a file extension
-  defaults write com.apple.finder FXEnableExtensionChangeWarning -bool false
-
-  # Disable the warning before emptying the Trash
-  defaults write com.apple.finder WarnOnEmptyTrash -bool false
-  ```
-<!--
-- [Disable tailspind and spindump to Speed Up your Mac](https://www.macobserver.com/tips/how-to/disable-tailspind-spindump-macos-cpu-speed/)
--->
-
-### Security
-- [Use an ad blocker](https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm?hl=en)
-- [Use a password manager.](https://1password.com/)
-- [Generate strong unique passwords for each site.](https://1password.com/password-generator/)
-- [Check if you have an account that has been compromised.](https://haveibeenpwned.com/)
-- [Learn the basics of computer security.](https://www.sans.org/security-awareness-training/ouch-newsletter) 
-- Use two-factor authentication.
-- Encrypt hard drives.
-- Setup non-admin accounts for family and children.
-- Turn on Safe Search in Google.
-<!--
-- Use AdGuard DNS for family computers.
--->
-
 <!--
 ### Startup Tools
 - [Balsamiq](http://balsamiq.com/)
