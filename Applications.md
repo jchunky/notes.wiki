@@ -153,6 +153,7 @@
 -->
 
 ### Developer Setup
+- [.macos](https://github.com/mathiasbynens/dotfiles/blob/master/.macos)
 - [Disable tailspind and spindump to Speed Up your Mac](https://www.macobserver.com/tips/how-to/disable-tailspind-spindump-macos-cpu-speed/)
 - [entr](http://entrproject.org/)
 - [Homebrew Bundle](https://github.com/Homebrew/homebrew-bundle)
