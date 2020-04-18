@@ -112,10 +112,7 @@
 -->
 
 ### Web Apps
-- [Doodle](http://doodle.com/): Poll a group for a meeting date.
 - [Focus T25](https://www.beachbodyondemand.com/programs/focus-t25)
-- [Jamboard](https://jamboard.google.com/)
-- [Trello](https://trello.com/): Online taskboards.
 - [Wealthsimple](https://www.wealthsimple.com)
 <!--
 - [AdGuard DNS](https://adguard.com/en/adguard-dns/overview.html)
@@ -232,11 +229,14 @@
 ### Collaborative Tools
 - [Adium](http://adium.im/): Instant messaging.
 - [Confluence](http://www.atlassian.com/software/confluence/): Wiki.
+- [Doodle](http://doodle.com/): Poll a group for a meeting date.
 - [Dropbox](http://www.dropbox.com/): File sharing and online backup.
+- [Jamboard](https://jamboard.google.com/)
 - [Minus](http://min.us/): Simple file sharing.
 - [Lino](http://en.linoit.com/): Online stickies.
 - [Skype](http://www.skype.com/): Free video calls.
 - [Tinychat](http://tinychat.com/): Free online video chat rooms.
+- [Trello](https://trello.com/): Online taskboards.
 - [Yuuguu](http://www.yuuguu.com/home): Easy screen sharing.
 -->
 
