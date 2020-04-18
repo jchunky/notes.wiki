@@ -26,6 +26,7 @@
 - [Tennis](https://github.com/jchunky/Tennis-Refactoring-Kata)
 - [Trivia](https://github.com/jchunky/trivia)
 - [Yatzy](https://github.com/jchunky/Yatzy-Refactoring-Kata)
+- [Emily Bache: Refactoring Katas](https://github.com/emilybache)
 
 <!--
 - [Data Munging](http://codekata.com/kata/kata04-data-munging/)
@@ -37,7 +38,6 @@
 -->
 
 ### Read
-- [Emily Bache: Refactoring Katas](https://github.com/emilybache)
 - [Katrina Owen's Blog](http://kytrinyx.com/talks/)
 - [Kent Beck's Four Hats](http://moleseyhill.com/blog/2009/05/18/kent-becks-four-hats/)
 - [Sandi Metz's Blog](http://www.sandimetz.com/blog/)
