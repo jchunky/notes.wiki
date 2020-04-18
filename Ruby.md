@@ -26,9 +26,9 @@
 - [Tennis](https://github.com/jchunky/Tennis-Refactoring-Kata)
 - [Trivia](https://github.com/jchunky/trivia)
 - [Yatzy](https://github.com/jchunky/Yatzy-Refactoring-Kata)
-- [Emily Bache: Refactoring Katas](https://github.com/emilybache)
 
 <!--
+- [Emily Bache: Refactoring Katas](https://github.com/emilybache)
 - [Data Munging](http://codekata.com/kata/kata04-data-munging/)
 - [Diamond](https://github.com/jchunky/DiamondKata)
 - [Exos](https://github.com/jchunky/exos)
@@ -38,11 +38,11 @@
 -->
 
 ### Read
-- [Katrina Owen's Blog](http://kytrinyx.com/talks/)
 - [Kent Beck's Four Hats](http://moleseyhill.com/blog/2009/05/18/kent-becks-four-hats/)
-- [Sandi Metz's Blog](http://www.sandimetz.com/blog/)
 - [The magic behind 'map(&:to_s)'](https://www.reddit.com/r/learnprogramming/comments/2eh35a/piece_of_trivia_about_your_favorite_programming/cjzjkcf/)
 <!--
+- [Katrina Owen's Blog](http://kytrinyx.com/talks/)
+- [Sandi Metz's Blog](http://www.sandimetz.com/blog/)
 - [Clean Architecture](http://blog.groupbuddies.com/posts/20-clean-architecture)
 - [DDD for Rails Developers](http://www.sitepoint.com/ddd-for-rails-developers-part-1-layered-architecture/)
 - [Destroy All Software](https://www.destroyallsoftware.com)
