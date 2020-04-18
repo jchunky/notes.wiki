@@ -60,7 +60,7 @@
 -->
 
 ### Programming
-- [GitX](https://github.com/rowanj/gitx): brew cask install rowanj-gitx
+- [GitX](https://github.com/rowanj/gitx): `brew cask install rowanj-gitx`
 - [pgAdmin](https://www.pgadmin.org/)
 - [Sourcetree](https://www.sourcetreeapp.com/)
 - [Sublime Text](http://www.sublimetext.com/): My preferred text editor.
