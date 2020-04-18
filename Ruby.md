@@ -67,7 +67,7 @@
 - [Your Tests are Dragging You Down](http://us2.campaign-archive1.com/?u=80ca60ec48ef77dfaa1f38943&id=42f9a0b66f&e=048b4b6c09)
 -->
 
-### Video
+### Videos
 - [**All the Little Things by Sandi Metz**](http://www.databasically.com/2014/06/23/all-the-little-things/)
 - [**Computer Fundamentals**](https://www.youtube.com/channel/UC8butISFwT-Wl7EV0hUK0BQ/playlists?view=50&shelf_id=14&sort=dd)
 - [**Rules by Sandi Metz**](http://www.youtube.com/watch?v=npOGOmkxuio)
