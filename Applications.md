@@ -113,10 +113,8 @@
 -->
 
 ### Web Apps
-- [CodePen](https://codepen.io/)
 - [Doodle](http://doodle.com/): Poll a group for a meeting date.
 - [Focus T25](https://www.beachbodyondemand.com/programs/focus-t25)
-- [Glitch](https://glitch.com/)
 - [Goodreads](https://www.goodreads.com/)
 - [Jamboard](https://jamboard.google.com/)
 - [Strong Password Generator](https://1password.com/password-generator/)
@@ -151,6 +149,11 @@
 - [TekSavvy](http://teksavvy.com): ISP.
 - [TinyURL](http://tinyurl.com/): Create shorter alternative for any URL.
 -->
+
+### Programming in the Cloud
+- [CodePen](https://codepen.io/)
+- [Glitch](https://glitch.com/)
+- [goormIDE](https://ide.goorm.io/)
 
 ### Developer Setup
 - [.macos](https://github.com/mathiasbynens/dotfiles/blob/master/.macos)
