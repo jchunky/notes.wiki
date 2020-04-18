@@ -150,11 +150,11 @@
 - [Homebrew Bundle](https://github.com/Homebrew/homebrew-bundle)
 - [JetBrains Mono font](https://www.jetbrains.com/lp/mono/)
   ```
-  # In Terminal:
+  # Install:
   brew tap homebrew/cask-fonts
   brew cask install font-jetbrains-mono
 
-  # In Sublime preferences:
+  # Set in Sublime:
   "font_face": "JetBrains Mono NL"
   ```
 - [rbenv-default-gems](https://github.com/rbenv/rbenv-default-gems)
