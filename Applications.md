@@ -194,7 +194,7 @@
 - [.macos](https://github.com/mathiasbynens/dotfiles/blob/master/.macos)
 - [Disable tailspind and spindump to Speed Up your Mac](https://www.macobserver.com/tips/how-to/disable-tailspind-spindump-macos-cpu-speed/)
 - [Three Finger Drag](https://support.apple.com/en-ca/HT204609): System Preferences -> Accessibility -> Mouse & Trackpad -> Trackpad Options -> Enable dragging -> three finger drag.
-- Disable annoyances:
+- Miscellaneous:
   ```
   # Disable Power Chime
   defaults write com.apple.PowerChime ChimeOnNoHardware -bool true
