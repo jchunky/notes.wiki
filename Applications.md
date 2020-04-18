@@ -40,7 +40,6 @@
 - [Disk Inventory X](http://www.derlien.com/): Disk usage utility.
 - [KeepingYouAwake](https://github.com/newmarcel/KeepingYouAwake#keepingyouawake): Keep Mac awake.
 - [NetSpot](http://www.netspotapp.com/): Detect signal strength to optimize placement of network range extenders.
-- [Security Awareness Newsletter](https://www.sans.org/security-awareness-training/ouch-newsletter): Use a password manager. Use two-factor authentication. Encrypt hard drives.
 - [Spectacle](https://www.spectacleapp.com/): Move and resize windows with keyboard shortcuts.
 
 <!--
@@ -196,6 +195,7 @@
       echo "gem: --no-document" >> ~/.gemrc
 
 ### Security
+- [Security Awareness Newsletter](https://www.sans.org/security-awareness-training/ouch-newsletter): Use a password manager. Use two-factor authentication. Encrypt hard drives.
 - Use an ad blocker.
 - Use a password manager.
 - Enable two-factor authentication.
