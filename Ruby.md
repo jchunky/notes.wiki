@@ -36,13 +36,13 @@
 -->
 
 ### Read
-- [**How To Write Unmaintainable Code**](https://github.com/Droogans/unmaintainable-code)
 - [Boundaries by Gary Bernhardt](https://www.destroyallsoftware.com/talks/boundaries)
 - [Clean Architecture](http://blog.groupbuddies.com/posts/20-clean-architecture)
 - [Emily Bache: Refactoring Repositories](https://github.com/emilybache)
 - [Emily Bache: The Coding Dojo Handbook](https://pragprog.com/book/ebdojo/the-coding-dojo-handbook)
 - [DDD for Rails Developers](http://www.sitepoint.com/ddd-for-rails-developers-part-1-layered-architecture/)
 - [Destroy All Software](https://www.destroyallsoftware.com)
+- [How To Write Unmaintainable Code](https://github.com/Droogans/unmaintainable-code)
 - [Jessica Kerr's Blog](http://blog.jessitron.com/)
 - [Jessica Kerr: Data-in, Data-out](http://blog.jessitron.com/2015/08/data-in-data-out.html)
 - [Jessica Kerr: Dataflow in Ruby ](http://blog.jessitron.com/2013/04/dataflow-in-ruby.html)
