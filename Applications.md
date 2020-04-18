@@ -1,5 +1,5 @@
 ### Security
-- [Use an ad blocker](https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm?hl=en)
+- [Use an ad blocker.](https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm?hl=en)
 - [Use a password manager.](https://1password.com/)
 - [Generate strong unique passwords for each site.](https://1password.com/password-generator/)
 - [Check if you have an account that has been compromised.](https://haveibeenpwned.com/)
