@@ -36,12 +36,17 @@
 -->
 
 ### Read
-- [Boundaries by Gary Bernhardt](https://www.destroyallsoftware.com/talks/boundaries)
-- [Clean Architecture](http://blog.groupbuddies.com/posts/20-clean-architecture)
 - [Emily Bache: Refactoring Repositories](https://github.com/emilybache)
-- [Emily Bache: The Coding Dojo Handbook](https://pragprog.com/book/ebdojo/the-coding-dojo-handbook)
+- [Katrina Owen's Blog](http://kytrinyx.com/talks/)
+- [Kent Beck's Four Hats](http://moleseyhill.com/blog/2009/05/18/kent-becks-four-hats/)
+- [Sandi Metz's Blog](http://www.sandimetz.com/blog/)
+- [The magic behind 'map(&:to_s)'](https://www.reddit.com/r/learnprogramming/comments/2eh35a/piece_of_trivia_about_your_favorite_programming/cjzjkcf/)
+<!--
+- [Clean Architecture](http://blog.groupbuddies.com/posts/20-clean-architecture)
 - [DDD for Rails Developers](http://www.sitepoint.com/ddd-for-rails-developers-part-1-layered-architecture/)
 - [Destroy All Software](https://www.destroyallsoftware.com)
+- [Emily Bache: The Coding Dojo Handbook](https://pragprog.com/book/ebdojo/the-coding-dojo-handbook)
+- [How learning a static language helped me improve my design](https://8thlight.com/blog/jarkyn-soltobaeva/2016/07/11/how-static-language-helped-improve-design.html)
 - [How To Write Unmaintainable Code](https://github.com/Droogans/unmaintainable-code)
 - [Jessica Kerr's Blog](http://blog.jessitron.com/)
 - [Jessica Kerr: Data-in, Data-out](http://blog.jessitron.com/2015/08/data-in-data-out.html)
@@ -50,25 +55,17 @@
 - [Jessica Kerr: Harder and better](https://www.dropbox.com/s/42qsal8c1f07cn3/HarderAndBetter-Chattanooga.pdf?dl=0)
 - [Jessica Kerr: Passing functions in Ruby: harder than it looks](http://blog.jessitron.com/2013/03/passing-functions-in-ruby-harder-than.html)
 - [Jessica Kerr: Tradeoffs in Coordination Among Teams](http://blog.jessitron.com/2016/05/tradeoffs-in-coordination-among-teams.html)
-- [Katrina Owen's Blog](http://kytrinyx.com/talks/)
-- [Kent Beck's Four Hats](http://moleseyhill.com/blog/2009/05/18/kent-becks-four-hats/)
-- [How learning a static language helped me improve my design](https://8thlight.com/blog/jarkyn-soltobaeva/2016/07/11/how-static-language-helped-improve-design.html)
 - [Mindful Programmer](http://victorsavkin.com/post/128785099226/mindful-programmer)
-- [Outside-In by Avdi Grimm](http://everydayrails.com/2014/01/15/outside-in-example-ruby-tapas.html)
 - [Pixel Perfect Precision Handbook](http://ustwo.com/ppp/)
 - [Rails Tutorial by Michael Hartl](https://www.railstutorial.org/book)
 - [Recycling Tests in TDD](http://claysnow.co.uk/recycling-tests-in-tdd/)
-- [Sandi Metz's Blog](http://www.sandimetz.com/blog/)
 - [Stevey's Google Platforms Rant](https://plus.google.com/+RipRowan/posts/eVeouesvaVX)
 - [That's Not a Decorator](https://8thlight.com/blog/doug-bradbury/2016/07/18/not-a-decorator-ruby.html)
-- [The magic behind 'map(&:to_s)'](https://www.reddit.com/r/learnprogramming/comments/2eh35a/piece_of_trivia_about_your_favorite_programming/cjzjkcf/)
+- [The 'Language' in Domain-Specific Language Doesn't Mean English](http://tinyurl.com/3xo4db)
 - [The Principles of OOD](http://butunclebob.com/ArticleS.UncleBob.PrinciplesOfOod)
 - [Trail Map](https://github.com/thoughtbot/trail-map)
 - ["Unobtrusive Ruby" in Practice](https://practicingruby.com/articles/unobtrusive-ruby-in-practice)
-- [What it Means to Have Good Test Covearage, and why it Matters by Arjun Sharma](https://www.youtube.com/watch?v=rbWUxRNawIw)
 - [Your Tests are Dragging You Down](http://us2.campaign-archive1.com/?u=80ca60ec48ef77dfaa1f38943&id=42f9a0b66f&e=048b4b6c09)
-<!--
-- [The 'Language' in Domain-Specific Language Doesn't Mean English](http://tinyurl.com/3xo4db)
 -->
 
 ### Watch
@@ -80,14 +77,17 @@
 - [**The Magic Tricks of Testing by Sandi Metz**](http://www.youtube.com/watch?v=URSWYvyc42M)
 - [**Therapeutic Refactoring by Katrina Owen**](http://kytrinyx.com/talks/therapeutic-refactoring)
 - [**Turbolinks 5: I Can’t Believe It’s Not Native! by Sam Stephenson**](https://www.youtube.com/watch?v=SWEts0rlezA)
+- [Boundaries by Gary Bernhardt](https://www.destroyallsoftware.com/talks/boundaries)
 - [Component-based Architectures in Ruby and Rails by Stephan Hagemann](https://www.youtube.com/watch?v=-54SDanDC00)
 - [Katrina Owen - Overkill](https://www.youtube.com/watch?reload=9&v=GWEEPt8VvmU)
 - [Katrina Owen - Succession](https://www.youtube.com/watch?v=59YClXmkCVM)
 - [Hey Underscore, You're Doing It Wrong by Brian Lonsdorf](http://www.youtube.com/watch?v=m3svKOdZijA)
 - [Inventing on Principle by Bret Victor](https://www.youtube.com/watch?v=PUv66718DII)
 - [Modeling on the Right Side of the Brain by Nicholas Henry](https://www.youtube.com/watch?v=ABIvpz50cKU)
+- [Outside-In by Avdi Grimm](http://everydayrails.com/2014/01/15/outside-in-example-ruby-tapas.html)
 - [Refactoring from Good to Great by Ben Orenstein](https://www.youtube.com/watch?v=DC-pQPq0acs)
 - [Taming Monoliths Without Microservices](https://www.youtube.com/watch?v=-ovkkvvTiRM)
+- [What it Means to Have Good Test Covearage, and why it Matters by Arjun Sharma](https://www.youtube.com/watch?v=rbWUxRNawIw)
 
 ### Reference
 - [**The Ruby Style Guide**](https://github.com/bbatsov/ruby-style-guide)
