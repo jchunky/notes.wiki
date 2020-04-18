@@ -115,7 +115,6 @@
 - [Doodle](http://doodle.com/): Poll a group for a meeting date.
 - [Focus T25](https://www.beachbodyondemand.com/programs/focus-t25)
 - [Jamboard](https://jamboard.google.com/)
-- [Strong Password Generator](https://1password.com/password-generator/)
 - [Trello](https://trello.com/): Online taskboards.
 - [Wealthsimple](https://www.wealthsimple.com)
 <!--
@@ -207,13 +206,15 @@
   ```
 
 ### Security
-- [Security Awareness Newsletter](https://www.sans.org/security-awareness-training/ouch-newsletter): Use a password manager. Use two-factor authentication. Encrypt hard drives.
-- Use an ad blocker.
-- Use a password manager.
-- Enable two-factor authentication.
-- Encrypt hard drives.
-- Setup non-admin accounts for family and children.
-- Turn on Safe Search in Google.
+- [Security Awareness Newsletter](https://www.sans.org/security-awareness-training/ouch-newsletter) 
+- [Use an ad blocker](https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm?hl=en)
+- [Use a password manager](https://1password.com/)
+- Use two-factor authentication
+- Encrypt hard drives
+- [Generate strong unique passwords for each site](https://1password.com/password-generator/)
+- [Check if you have an account that has been compromised](https://haveibeenpwned.com/)
+- Setup non-admin accounts for family and children
+- Turn on Safe Search in Google
 <!--
 - Use AdGuard DNS for family computers.
 -->
