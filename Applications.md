@@ -177,23 +177,34 @@
   - [Install Solarized for iTerm2](https://github.com/altercation/solarized/tree/master/iterm2-colors-solarized)
   - [iTerm2 Features](http://iterm2.com/features.html)
 -->
-- [Remove .DS_Store files from a Git repository](https://stackoverflow.com/questions/107701#6701239):
+- [Remove .DS_Store files from a Git repository](https://stackoverflow.com/questions/107701#6701239)
+- Miscellaneous:
+```
+# Ignore .DS_Store in git repos
+echo .DS_Store >> ~/.gitignore
 
-      echo .DS_Store >> ~/.gitignore
+# Remove the 'Last login' message from the Terminal
+touch ~/.hushlogin
 
-- Remove the 'Last login' message from the Terminal:
-      
-      touch ~/.hushlogin
-
-- Speed up gem installs:
-
-      echo "gem: --no-document" >> ~/.gemrc
+# Speed up gem installs
+echo "gem: --no-document" >> ~/.gemrc
+```
 
 ### OS X Configuration
 - [.macos](https://github.com/mathiasbynens/dotfiles/blob/master/.macos)
 - [Disable tailspind and spindump to Speed Up your Mac](https://www.macobserver.com/tips/how-to/disable-tailspind-spindump-macos-cpu-speed/)
 - [Three Finger Drag](https://support.apple.com/en-ca/HT204609): System Preferences -> Accessibility -> Mouse & Trackpad -> Trackpad Options -> Enable dragging -> three finger drag.
-- [Turn Power Chime Off](https://apple.stackexchange.com/a/309947)
+- Disable annoyances:
+```
+# Disable Power Chime
+defaults write com.apple.PowerChime ChimeOnNoHardware -bool true
+
+# Disable the warning when changing a file extension
+defaults write com.apple.finder FXEnableExtensionChangeWarning -bool false
+
+# Disable the warning before emptying the Trash
+defaults write com.apple.finder WarnOnEmptyTrash -bool false
+```
 
 ### Security
 - [Security Awareness Newsletter](https://www.sans.org/security-awareness-training/ouch-newsletter): Use a password manager. Use two-factor authentication. Encrypt hard drives.
