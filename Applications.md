@@ -40,24 +40,9 @@
 - [Disk Inventory X](http://www.derlien.com/): Disk usage utility.
 - [KeepingYouAwake](https://github.com/newmarcel/KeepingYouAwake#keepingyouawake): Keep Mac awake.
 - [NetSpot](http://www.netspotapp.com/): Detect signal strength to optimize placement of network range extenders.
-- [Scroll Reverser](https://pilotmoon.com/scrollreverser/): Quickly toggle scroll direction.
 - [Security Awareness Newsletter](https://www.sans.org/security-awareness-training/ouch-newsletter): Use a password manager. Use two-factor authentication. Encrypt hard drives.
 - [Spectacle](https://www.spectacleapp.com/): Move and resize windows with keyboard shortcuts.
-- [Sublime Text](http://www.sublimetext.com/): My preferred text editor.
 
-<!--
-  - [Highlight current line](https://www.sublimetext.com/forum/viewtopic.php?f=3&t=2691)
-  - [Darcula Sublime color scheme](https://github.com/vasilyvlasov/sublime-text-darcula-theme)
-  - [folder_exclude_patterns](http://www.sublimetext.com/docs/2/projects.html)
-  - [Can only exclude file patterns in the user settings file](http://www.sublimetext.com/forum/viewtopic.php?p=37229#p37229)
-  - [OS X Command Line](http://www.sublimetext.com/docs/2/osx_command_line.html)
-  - Reveal file in Side Bar: Right-click on file, and select option from menu.
-  - Create html tags: Contrl+Shift+W
-  - [Sublime Configuration (gist)](https://gist.github.com/4133348)
-  - [Sublime Text 2 Love](http://kennethreitz.com/sublime-text-2-love.html)
-  - [Textmate vs Sublime 2](http://tagsoup.github.com/blog/2012/03/04/textmate-vs-sublime-2/)
-  - [Sublime Text 2 - Files not opening a new tab?](http://stackoverflow.com/questions/9536280)
--->
 <!--
 - [Amphetamine](https://itunes.apple.com/ca/app/amphetamine/id937984704?mt=12): Keep Mac awake.
 - [BitBar](https://github.com/matryer/bitbar): Put the output from any script or program in your Mac OS X Menu Bar.
@@ -79,6 +64,20 @@
 - [GitX](https://github.com/rowanj/gitx): brew cask install rowanj-gitx
 - [pgAdmin](https://www.pgadmin.org/)
 - [Sourcetree](https://www.sourcetreeapp.com/)
+- [Sublime Text](http://www.sublimetext.com/): My preferred text editor.
+<!--
+  - [Highlight current line](https://www.sublimetext.com/forum/viewtopic.php?f=3&t=2691)
+  - [Darcula Sublime color scheme](https://github.com/vasilyvlasov/sublime-text-darcula-theme)
+  - [folder_exclude_patterns](http://www.sublimetext.com/docs/2/projects.html)
+  - [Can only exclude file patterns in the user settings file](http://www.sublimetext.com/forum/viewtopic.php?p=37229#p37229)
+  - [OS X Command Line](http://www.sublimetext.com/docs/2/osx_command_line.html)
+  - Reveal file in Side Bar: Right-click on file, and select option from menu.
+  - Create html tags: Contrl+Shift+W
+  - [Sublime Configuration (gist)](https://gist.github.com/4133348)
+  - [Sublime Text 2 Love](http://kennethreitz.com/sublime-text-2-love.html)
+  - [Textmate vs Sublime 2](http://tagsoup.github.com/blog/2012/03/04/textmate-vs-sublime-2/)
+  - [Sublime Text 2 - Files not opening a new tab?](http://stackoverflow.com/questions/9536280)
+-->
 - [VirtualBox](https://www.virtualbox.org/): Free VM software.
   - [Microsoft IE VMs](https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/): Test VMs of IE.
 <!--
@@ -102,6 +101,7 @@
 - [Navicat Essentials for PostgreSQL](http://navicat.com/store/navicat-essentials#pgsql_essentials)
 - [Postgres.app](http://postgresapp.com/): Simple Mac Postgres server.
 - [RubyMine](http://www.jetbrains.com/ruby/): Ruby IDE.
+- [Scroll Reverser](https://pilotmoon.com/scrollreverser/): Quickly toggle scroll direction.
 - [Socrates](http://socrates.io): Online Markdown editor.
 - [SourceTree](https://www.sourcetreeapp.com/): Git client.
 - [UMLGraph](http://www.umlgraph.org/): Declarative drawing of UML diagrams.
