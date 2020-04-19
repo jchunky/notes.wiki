@@ -161,6 +161,7 @@
 
 ### OS X Configuration
 - [.macos](https://github.com/mathiasbynens/dotfiles/blob/master/.macos)
+- [My dotfiles](https://github.com/jchunky/dotfiles)
 - [Three Finger Drag](https://support.apple.com/en-ca/HT204609): System Preferences -> Accessibility -> Mouse & Trackpad -> Trackpad Options -> Enable dragging -> three finger drag.
 - Miscellaneous:
   ```
