@@ -64,8 +64,6 @@
 - [pgAdmin](https://www.pgadmin.org/)
 - [Sourcetree](https://www.sourcetreeapp.com/)
 - [Sublime Text](http://www.sublimetext.com/): My preferred text editor.
-- [VirtualBox](https://www.virtualbox.org/): Free VM software.
-  - [Microsoft IE VMs](https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/): Test VMs of IE.
 <!--
 - [Postgres.app](http://postgresapp.com/): Simple Mac Postgres server.
 - [RubyMine](http://www.jetbrains.com/ruby/): Ruby IDE.
@@ -73,6 +71,8 @@
 - [UMLGraph](http://www.umlgraph.org/): Declarative drawing of UML diagrams.
   - [Ant build file for UMLGraph](http://gist.github.com/326158)
   - UMLGraph recognizes [X-Windows Colors](http://cubit.sandia.gov/help-version8.1/Appendix/X-Windows_Colors.html).
+- [VirtualBox](https://www.virtualbox.org/): Free VM software.
+  - [Microsoft IE VMs](https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/): Test VMs of IE.
 - [Viscosity](https://www.sparklabs.com/viscosity/): A better Tunnelblick.
 -->
 
