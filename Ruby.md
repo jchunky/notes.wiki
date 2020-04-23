@@ -92,7 +92,7 @@
 -->
 
 ### Reference
-- [**The Ruby Style Guide**](https://github.com/bbatsov/ruby-style-guide)
+- [**The Ruby Style Guide**](https://rubystyle.guide/)
 - [4 Simple Memoization Patterns in Ruby](http://www.justinweiss.com/articles/4-simple-memoization-patterns-in-ruby-and-one-gem/)
 - [Stop including Enumerable, return Enumerator instead](http://blog.arkency.com/2014/01/ruby-to-enum-for-enumerator/)
 - [Strong Migrations](https://github.com/ankane/strong_migrations)
