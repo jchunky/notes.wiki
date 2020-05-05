@@ -1,6 +1,6 @@
 * [[Agile]]
 * [[Applications]]
 * [[Books]]
-* [[JavaScript]]
+* [[Javascript]]
 * [[Programming]]
 * [[Ruby]]
