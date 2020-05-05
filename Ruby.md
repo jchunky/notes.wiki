@@ -177,24 +177,6 @@
 - [Gem Dependencies](http://tinyurl.com/4fbs6g) ([sample](http://gist.github.com/326258))
 -->
 
-### JavaScript
-- [Derek Banas - Learn in One Video](https://www.youtube.com/playlist?list=PLGLfVvz_LVvSX7fVd4OUFp_ODd86H0ZIY)
-- [Hey Underscore, You're Doing It Wrong by Brian Lonsdorf](http://www.youtube.com/watch?v=m3svKOdZijA)
-- [JavaScript Allonge](https://leanpub.com/javascriptallongesix/read)
-- [Ramda.js](https://ramdajs.com/)
-- [The Net Ninja](https://www.youtube.com/channel/UCW5YeuERMmlnqo4oq8vwUpg/playlists)
-- [Traversy Media - Web Development Crash Courses](https://www.youtube.com/playlist?list=PLillGF-RfqbYeckUaD1z6nviTp31GLTH8)
-<!--
-- [jsFiddle](http://jsfiddle.net/)
-- [NodeJS Mac OS X Packages](https://sites.google.com/site/nodejsmacosx/)
-- Install [nodeunit](https://github.com/caolan/nodeunit) using npm:
-
-      sudo npm install nodeunit -g
-
-- [CoffeeScript](http://jashkenas.github.com/coffee-script/)
-- [Unit testing node.js apps](http://cjohansen.no/en/node_js/unit_testing_node_js_apps)
--->
-
 <!--
 ### Gems
 - [activerecord-import](http://stackoverflow.com/questions/8505263): Bulk inserts in Rails.
@@ -423,3 +405,14 @@
 - [Layouts and content_for](http://railscasts.com/episodes/8)
 -->
 
+<!--
+### JavaScript
+- [jsFiddle](http://jsfiddle.net/)
+- [NodeJS Mac OS X Packages](https://sites.google.com/site/nodejsmacosx/)
+- Install [nodeunit](https://github.com/caolan/nodeunit) using npm:
+
+      sudo npm install nodeunit -g
+
+- [CoffeeScript](http://jashkenas.github.com/coffee-script/)
+- [Unit testing node.js apps](http://cjohansen.no/en/node_js/unit_testing_node_js_apps)
+-->
