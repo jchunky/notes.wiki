@@ -70,19 +70,19 @@
 
 ### Video
 - [**All the Little Things by Sandi Metz**](http://www.databasically.com/2014/06/23/all-the-little-things/)
-- [**Computer Fundamentals**](https://www.youtube.com/channel/UC8butISFwT-Wl7EV0hUK0BQ/playlists?view=50&shelf_id=14&sort=dd)
 - [**Rules by Sandi Metz**](http://www.youtube.com/watch?v=npOGOmkxuio)
 - [**The Magic Tricks of Testing by Sandi Metz**](http://www.youtube.com/watch?v=URSWYvyc42M)
 - [**Therapeutic Refactoring by Katrina Owen**](http://kytrinyx.com/talks/therapeutic-refactoring)
-- [**Turbolinks 5: I Can’t Believe It’s Not Native! by Sam Stephenson**](https://www.youtube.com/watch?v=SWEts0rlezA)
 - [Boundaries by Gary Bernhardt](https://www.destroyallsoftware.com/talks/boundaries)
 - [Component-based Architectures in Ruby and Rails by Stephan Hagemann](https://www.youtube.com/watch?v=-54SDanDC00)
+- [Computer Science Concepts by freeCodeCamp](https://www.youtube.com/playlist?list=PLWKjhJtqVAbn5emQ3RRG8gEBqkhf_5vxD)
 - [Inventing on Principle by Bret Victor](https://www.youtube.com/watch?v=PUv66718DII)
 - [Modeling on the Right Side of the Brain by Nicholas Henry](https://www.youtube.com/watch?v=ABIvpz50cKU)
 - [Outside-In by Avdi Grimm](http://everydayrails.com/2014/01/15/outside-in-example-ruby-tapas.html)
 - [Refactoring from Good to Great by Ben Orenstein](https://www.youtube.com/watch?v=DC-pQPq0acs)
 - [Tackling Complexity in the Heart of Software by Eric Evans](https://www.youtube.com/watch?v=kIKwPNKXaLU)
 - [Taming Monoliths Without Microservices by Kelly Sutton](https://www.youtube.com/watch?v=-ovkkvvTiRM)
+- [Turbolinks 5: I Can’t Believe It’s Not Native! by Sam Stephenson](https://www.youtube.com/watch?v=SWEts0rlezA)
 - [What it Means to Have Good Test Covearage, and why it Matters by Arjun Sharma](https://www.youtube.com/watch?v=rbWUxRNawIw)
 <!--
 - [Functional Principles for OO Development by Jessica Kerr](http://www.youtube.com/watch?v=tq5SQ4W3gRI)
