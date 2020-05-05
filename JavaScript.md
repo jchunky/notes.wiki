@@ -1,4 +1,5 @@
 ### Reference
+- [Functional Programming in JavaScript](http://reactivex.io/learnrx/)
 - [JavaScript Allonge](https://leanpub.com/javascriptallongesix/read)
 - [Ramda.js](https://ramdajs.com/)
 - [Web Developer Roadmap](https://github.com/kamranahmedse/developer-roadmap)
