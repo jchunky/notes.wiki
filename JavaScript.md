@@ -1,6 +1,7 @@
 ### Reference
 - [JavaScript Allonge](https://leanpub.com/javascriptallongesix/read)
 - [Ramda.js](https://ramdajs.com/)
+- [Web Developer Roadmap](https://github.com/kamranahmedse/developer-roadmap)
 
 ### Video
 - [Derek Banas](https://www.youtube.com/playlist?list=PLGLfVvz_LVvSX7fVd4OUFp_ODd86H0ZIY)
