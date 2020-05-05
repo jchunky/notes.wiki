@@ -71,7 +71,6 @@
 ### Video
 - [**All the Little Things by Sandi Metz**](http://www.databasically.com/2014/06/23/all-the-little-things/)
 - [**Computer Fundamentals**](https://www.youtube.com/channel/UC8butISFwT-Wl7EV0hUK0BQ/playlists?view=50&shelf_id=14&sort=dd)
-- [**Hey Underscore, You're Doing It Wrong by Brian Lonsdorf**](http://www.youtube.com/watch?v=m3svKOdZijA)
 - [**Rules by Sandi Metz**](http://www.youtube.com/watch?v=npOGOmkxuio)
 - [**The Magic Tricks of Testing by Sandi Metz**](http://www.youtube.com/watch?v=URSWYvyc42M)
 - [**Therapeutic Refactoring by Katrina Owen**](http://kytrinyx.com/talks/therapeutic-refactoring)
@@ -79,13 +78,11 @@
 - [Boundaries by Gary Bernhardt](https://www.destroyallsoftware.com/talks/boundaries)
 - [Component-based Architectures in Ruby and Rails by Stephan Hagemann](https://www.youtube.com/watch?v=-54SDanDC00)
 - [Inventing on Principle by Bret Victor](https://www.youtube.com/watch?v=PUv66718DII)
-- [Learn in One Video](https://www.youtube.com/playlist?list=PLGLfVvz_LVvSX7fVd4OUFp_ODd86H0ZIY)
 - [Modeling on the Right Side of the Brain by Nicholas Henry](https://www.youtube.com/watch?v=ABIvpz50cKU)
 - [Outside-In by Avdi Grimm](http://everydayrails.com/2014/01/15/outside-in-example-ruby-tapas.html)
 - [Refactoring from Good to Great by Ben Orenstein](https://www.youtube.com/watch?v=DC-pQPq0acs)
 - [Tackling Complexity in the Heart of Software](https://www.youtube.com/watch?v=kIKwPNKXaLU)
 - [Taming Monoliths Without Microservices](https://www.youtube.com/watch?v=-ovkkvvTiRM)
-- [Web Development Crash Courses](https://www.youtube.com/playlist?list=PLillGF-RfqbYeckUaD1z6nviTp31GLTH8)
 - [What it Means to Have Good Test Covearage, and why it Matters by Arjun Sharma](https://www.youtube.com/watch?v=rbWUxRNawIw)
 <!--
 - [Functional Principles for OO Development by Jessica Kerr](http://www.youtube.com/watch?v=tq5SQ4W3gRI)
@@ -96,7 +93,6 @@
 ### Reference
 - [**The Ruby Style Guide**](https://rubystyle.guide/)
 - [4 Simple Memoization Patterns in Ruby](http://www.justinweiss.com/articles/4-simple-memoization-patterns-in-ruby-and-one-gem/)
-- [JavaScript Allonge](https://leanpub.com/javascriptallongesix/read)
 - [Stop including Enumerable, return Enumerator instead](http://blog.arkency.com/2014/01/ruby-to-enum-for-enumerator/)
 - [Strong Migrations](https://github.com/ankane/strong_migrations)
 - [The Exhaustive Guide to Rails Time Zones](http://danilenko.org/2012/7/6/rails_timezones/)
@@ -179,6 +175,23 @@
 - [sort_by](http://tinyurl.com/dhfzd2) ([sample](http://gist.github.com/326255))
 - [strftime](http://ca3.php.net/strftime) ([sample](http://gist.github.com/326257))
 - [Gem Dependencies](http://tinyurl.com/4fbs6g) ([sample](http://gist.github.com/326258))
+-->
+
+### JavaScript
+- [Hey Underscore, You're Doing It Wrong by Brian Lonsdorf](http://www.youtube.com/watch?v=m3svKOdZijA)
+- [JavaScript Allonge](https://leanpub.com/javascriptallongesix/read)
+- [Learn in One Video](https://www.youtube.com/playlist?list=PLGLfVvz_LVvSX7fVd4OUFp_ODd86H0ZIY)
+- [The Net Ninja](https://www.youtube.com/channel/UCW5YeuERMmlnqo4oq8vwUpg/playlists)
+- [Web Development Crash Courses](https://www.youtube.com/playlist?list=PLillGF-RfqbYeckUaD1z6nviTp31GLTH8)
+<!--
+- [jsFiddle](http://jsfiddle.net/)
+- [NodeJS Mac OS X Packages](https://sites.google.com/site/nodejsmacosx/)
+- Install [nodeunit](https://github.com/caolan/nodeunit) using npm:
+
+      sudo npm install nodeunit -g
+
+- [CoffeeScript](http://jashkenas.github.com/coffee-script/)
+- [Unit testing node.js apps](http://cjohansen.no/en/node_js/unit_testing_node_js_apps)
 -->
 
 <!--
@@ -409,14 +422,3 @@
 - [Layouts and content_for](http://railscasts.com/episodes/8)
 -->
 
-<!--
-### JavaScript
-- [jsFiddle](http://jsfiddle.net/)
-- [NodeJS Mac OS X Packages](https://sites.google.com/site/nodejsmacosx/)
-- Install [nodeunit](https://github.com/caolan/nodeunit) using npm:
-
-      sudo npm install nodeunit -g
-
-- [CoffeeScript](http://jashkenas.github.com/coffee-script/)
-- [Unit testing node.js apps](http://cjohansen.no/en/node_js/unit_testing_node_js_apps)
--->
