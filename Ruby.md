@@ -79,11 +79,13 @@
 - [Boundaries by Gary Bernhardt](https://www.destroyallsoftware.com/talks/boundaries)
 - [Component-based Architectures in Ruby and Rails by Stephan Hagemann](https://www.youtube.com/watch?v=-54SDanDC00)
 - [Inventing on Principle by Bret Victor](https://www.youtube.com/watch?v=PUv66718DII)
+- [Learn in One Video](https://www.youtube.com/playlist?list=PLGLfVvz_LVvSX7fVd4OUFp_ODd86H0ZIY)
 - [Modeling on the Right Side of the Brain by Nicholas Henry](https://www.youtube.com/watch?v=ABIvpz50cKU)
 - [Outside-In by Avdi Grimm](http://everydayrails.com/2014/01/15/outside-in-example-ruby-tapas.html)
 - [Refactoring from Good to Great by Ben Orenstein](https://www.youtube.com/watch?v=DC-pQPq0acs)
 - [Tackling Complexity in the Heart of Software](https://www.youtube.com/watch?v=kIKwPNKXaLU)
 - [Taming Monoliths Without Microservices](https://www.youtube.com/watch?v=-ovkkvvTiRM)
+- [Web Development Crash Courses](https://www.youtube.com/playlist?list=PLillGF-RfqbYeckUaD1z6nviTp31GLTH8)
 - [What it Means to Have Good Test Covearage, and why it Matters by Arjun Sharma](https://www.youtube.com/watch?v=rbWUxRNawIw)
 <!--
 - [Functional Principles for OO Development by Jessica Kerr](http://www.youtube.com/watch?v=tq5SQ4W3gRI)
