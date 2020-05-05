@@ -73,7 +73,6 @@
 - [**Computer Fundamentals**](https://www.youtube.com/channel/UC8butISFwT-Wl7EV0hUK0BQ/playlists?view=50&shelf_id=14&sort=dd)
 - [**Hey Underscore, You're Doing It Wrong by Brian Lonsdorf**](http://www.youtube.com/watch?v=m3svKOdZijA)
 - [**Rules by Sandi Metz**](http://www.youtube.com/watch?v=npOGOmkxuio)
-- [**Tackling Complexity in the Heart of Software**](https://www.youtube.com/watch?v=kIKwPNKXaLU)
 - [**The Magic Tricks of Testing by Sandi Metz**](http://www.youtube.com/watch?v=URSWYvyc42M)
 - [**Therapeutic Refactoring by Katrina Owen**](http://kytrinyx.com/talks/therapeutic-refactoring)
 - [**Turbolinks 5: I Can’t Believe It’s Not Native! by Sam Stephenson**](https://www.youtube.com/watch?v=SWEts0rlezA)
@@ -83,6 +82,7 @@
 - [Modeling on the Right Side of the Brain by Nicholas Henry](https://www.youtube.com/watch?v=ABIvpz50cKU)
 - [Outside-In by Avdi Grimm](http://everydayrails.com/2014/01/15/outside-in-example-ruby-tapas.html)
 - [Refactoring from Good to Great by Ben Orenstein](https://www.youtube.com/watch?v=DC-pQPq0acs)
+- [Tackling Complexity in the Heart of Software](https://www.youtube.com/watch?v=kIKwPNKXaLU)
 - [Taming Monoliths Without Microservices](https://www.youtube.com/watch?v=-ovkkvvTiRM)
 - [What it Means to Have Good Test Covearage, and why it Matters by Arjun Sharma](https://www.youtube.com/watch?v=rbWUxRNawIw)
 <!--
