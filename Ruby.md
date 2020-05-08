@@ -37,58 +37,6 @@
 - [Top Gear](https://github.com/jchunky/TopGearKata)
 -->
 
-<!--
-### Read
-- [Katrina Owen's Blog](http://kytrinyx.com/talks/)
-- [Sandi Metz's Blog](http://www.sandimetz.com/blog/)
-- [Clean Architecture](http://blog.groupbuddies.com/posts/20-clean-architecture)
-- [DDD for Rails Developers](http://www.sitepoint.com/ddd-for-rails-developers-part-1-layered-architecture/)
-- [Destroy All Software](https://www.destroyallsoftware.com)
-- [Emily Bache: The Coding Dojo Handbook](https://pragprog.com/book/ebdojo/the-coding-dojo-handbook)
-- [How learning a static language helped me improve my design](https://8thlight.com/blog/jarkyn-soltobaeva/2016/07/11/how-static-language-helped-improve-design.html)
-- [How To Write Unmaintainable Code](https://github.com/Droogans/unmaintainable-code)
-- [Jessica Kerr's Blog](http://blog.jessitron.com/)
-- [Jessica Kerr: Data-in, Data-out](http://blog.jessitron.com/2015/08/data-in-data-out.html)
-- [Jessica Kerr: Dataflow in Ruby ](http://blog.jessitron.com/2013/04/dataflow-in-ruby.html)
-- [Jessica Kerr: From imperative to data flow to functional style](http://blog.jessitron.com/2013/01/from-imperative-to-data-flow-to.html)
-- [Jessica Kerr: Harder and better](https://www.dropbox.com/s/42qsal8c1f07cn3/HarderAndBetter-Chattanooga.pdf?dl=0)
-- [Jessica Kerr: Passing functions in Ruby: harder than it looks](http://blog.jessitron.com/2013/03/passing-functions-in-ruby-harder-than.html)
-- [Jessica Kerr: Tradeoffs in Coordination Among Teams](http://blog.jessitron.com/2016/05/tradeoffs-in-coordination-among-teams.html)
-- [Mindful Programmer](http://victorsavkin.com/post/128785099226/mindful-programmer)
-- [Pixel Perfect Precision Handbook](http://ustwo.com/ppp/)
-- [Rails Tutorial by Michael Hartl](https://www.railstutorial.org/book)
-- [Recycling Tests in TDD](http://claysnow.co.uk/recycling-tests-in-tdd/)
-- [Stevey's Google Platforms Rant](https://plus.google.com/+RipRowan/posts/eVeouesvaVX)
-- [That's Not a Decorator](https://8thlight.com/blog/doug-bradbury/2016/07/18/not-a-decorator-ruby.html)
-- [The 'Language' in Domain-Specific Language Doesn't Mean English](http://tinyurl.com/3xo4db)
-- [The Principles of OOD](http://butunclebob.com/ArticleS.UncleBob.PrinciplesOfOod)
-- [Trail Map](https://github.com/thoughtbot/trail-map)
-- ["Unobtrusive Ruby" in Practice](https://practicingruby.com/articles/unobtrusive-ruby-in-practice)
-- [Your Tests are Dragging You Down](http://us2.campaign-archive1.com/?u=80ca60ec48ef77dfaa1f38943&id=42f9a0b66f&e=048b4b6c09)
--->
-
-### Video
-- [**All the Little Things by Sandi Metz**](http://www.databasically.com/2014/06/23/all-the-little-things/)
-- [**Rules by Sandi Metz**](http://www.youtube.com/watch?v=npOGOmkxuio)
-- [**The Magic Tricks of Testing by Sandi Metz**](http://www.youtube.com/watch?v=URSWYvyc42M)
-- [**Therapeutic Refactoring by Katrina Owen**](http://kytrinyx.com/talks/therapeutic-refactoring)
-- [Boundaries by Gary Bernhardt](https://www.destroyallsoftware.com/talks/boundaries)
-- [Component-based Architectures in Ruby and Rails by Stephan Hagemann](https://www.youtube.com/watch?v=-54SDanDC00)
-- [Computer Science Basics by Briana Marie](https://www.youtube.com/playlist?list=PLWKjhJtqVAbmfoj2Th9fvxhHIeqFO7wOy)
-- [Inventing on Principle by Bret Victor](https://www.youtube.com/watch?v=PUv66718DII)
-- [Modeling on the Right Side of the Brain by Nicholas Henry](https://www.youtube.com/watch?v=ABIvpz50cKU)
-- [Outside-In by Avdi Grimm](http://everydayrails.com/2014/01/15/outside-in-example-ruby-tapas.html)
-- [Refactoring from Good to Great by Ben Orenstein](https://www.youtube.com/watch?v=DC-pQPq0acs)
-- [Tackling Complexity in the Heart of Software by Eric Evans](https://www.youtube.com/watch?v=kIKwPNKXaLU)
-- [Taming Monoliths Without Microservices by Kelly Sutton](https://www.youtube.com/watch?v=-ovkkvvTiRM)
-- [Turbolinks 5: I Can’t Believe It’s Not Native! by Sam Stephenson](https://www.youtube.com/watch?v=SWEts0rlezA)
-- [What it Means to Have Good Test Covearage, and why it Matters by Arjun Sharma](https://www.youtube.com/watch?v=rbWUxRNawIw)
-<!--
-- [Functional Principles for OO Development by Jessica Kerr](http://www.youtube.com/watch?v=tq5SQ4W3gRI)
-- [Katrina Owen - Overkill](https://www.youtube.com/watch?reload=9&v=GWEEPt8VvmU)
-- [Katrina Owen - Succession](https://www.youtube.com/watch?v=59YClXmkCVM)
--->
-
 ### Reference
 - [**Collection Pipeline**](https://martinfowler.com/articles/collection-pipeline/)
 - [**The Ruby Style Guide**](https://rubystyle.guide/)
@@ -175,6 +123,28 @@
 - [sort_by](http://tinyurl.com/dhfzd2) ([sample](http://gist.github.com/326255))
 - [strftime](http://ca3.php.net/strftime) ([sample](http://gist.github.com/326257))
 - [Gem Dependencies](http://tinyurl.com/4fbs6g) ([sample](http://gist.github.com/326258))
+-->
+
+### Video
+- [**All the Little Things by Sandi Metz**](http://www.databasically.com/2014/06/23/all-the-little-things/)
+- [**Rules by Sandi Metz**](http://www.youtube.com/watch?v=npOGOmkxuio)
+- [**The Magic Tricks of Testing by Sandi Metz**](http://www.youtube.com/watch?v=URSWYvyc42M)
+- [**Therapeutic Refactoring by Katrina Owen**](http://kytrinyx.com/talks/therapeutic-refactoring)
+- [Boundaries by Gary Bernhardt](https://www.destroyallsoftware.com/talks/boundaries)
+- [Component-based Architectures in Ruby and Rails by Stephan Hagemann](https://www.youtube.com/watch?v=-54SDanDC00)
+- [Computer Science Basics by Briana Marie](https://www.youtube.com/playlist?list=PLWKjhJtqVAbmfoj2Th9fvxhHIeqFO7wOy)
+- [Inventing on Principle by Bret Victor](https://www.youtube.com/watch?v=PUv66718DII)
+- [Modeling on the Right Side of the Brain by Nicholas Henry](https://www.youtube.com/watch?v=ABIvpz50cKU)
+- [Outside-In by Avdi Grimm](http://everydayrails.com/2014/01/15/outside-in-example-ruby-tapas.html)
+- [Refactoring from Good to Great by Ben Orenstein](https://www.youtube.com/watch?v=DC-pQPq0acs)
+- [Tackling Complexity in the Heart of Software by Eric Evans](https://www.youtube.com/watch?v=kIKwPNKXaLU)
+- [Taming Monoliths Without Microservices by Kelly Sutton](https://www.youtube.com/watch?v=-ovkkvvTiRM)
+- [Turbolinks 5: I Can’t Believe It’s Not Native! by Sam Stephenson](https://www.youtube.com/watch?v=SWEts0rlezA)
+- [What it Means to Have Good Test Covearage, and why it Matters by Arjun Sharma](https://www.youtube.com/watch?v=rbWUxRNawIw)
+<!--
+- [Functional Principles for OO Development by Jessica Kerr](http://www.youtube.com/watch?v=tq5SQ4W3gRI)
+- [Katrina Owen - Overkill](https://www.youtube.com/watch?reload=9&v=GWEEPt8VvmU)
+- [Katrina Owen - Succession](https://www.youtube.com/watch?v=59YClXmkCVM)
 -->
 
 <!--
@@ -288,7 +258,6 @@
   - [Twitter Bootstrap Basics - RailsCasts](http://railscasts.com/episodes/328)
   - [More on Twitter Bootstrap - RailsCasts](http://railscasts.com/episodes/329)
   - [Please stop embedding Bootstrap classes in your HTML](http://ruby.bvision.com/blog/please-stop-embedding-bootstrap-classes-in-your-html)
-
 - [Command Line Tools for Xcode](https://developer.apple.com/downloads/index.action?=command%20line%20tools)
 - [Dieline](http://www.thedieline.com/): Sample product photos.
 - [Divshot](https://divshot.com/): Easiest was to publish a static website.
@@ -416,3 +385,34 @@
 - [CoffeeScript](http://jashkenas.github.com/coffee-script/)
 - [Unit testing node.js apps](http://cjohansen.no/en/node_js/unit_testing_node_js_apps)
 -->
+
+<!--
+### Read
+- [Katrina Owen's Blog](http://kytrinyx.com/talks/)
+- [Sandi Metz's Blog](http://www.sandimetz.com/blog/)
+- [Clean Architecture](http://blog.groupbuddies.com/posts/20-clean-architecture)
+- [DDD for Rails Developers](http://www.sitepoint.com/ddd-for-rails-developers-part-1-layered-architecture/)
+- [Destroy All Software](https://www.destroyallsoftware.com)
+- [Emily Bache: The Coding Dojo Handbook](https://pragprog.com/book/ebdojo/the-coding-dojo-handbook)
+- [How learning a static language helped me improve my design](https://8thlight.com/blog/jarkyn-soltobaeva/2016/07/11/how-static-language-helped-improve-design.html)
+- [How To Write Unmaintainable Code](https://github.com/Droogans/unmaintainable-code)
+- [Jessica Kerr's Blog](http://blog.jessitron.com/)
+- [Jessica Kerr: Data-in, Data-out](http://blog.jessitron.com/2015/08/data-in-data-out.html)
+- [Jessica Kerr: Dataflow in Ruby ](http://blog.jessitron.com/2013/04/dataflow-in-ruby.html)
+- [Jessica Kerr: From imperative to data flow to functional style](http://blog.jessitron.com/2013/01/from-imperative-to-data-flow-to.html)
+- [Jessica Kerr: Harder and better](https://www.dropbox.com/s/42qsal8c1f07cn3/HarderAndBetter-Chattanooga.pdf?dl=0)
+- [Jessica Kerr: Passing functions in Ruby: harder than it looks](http://blog.jessitron.com/2013/03/passing-functions-in-ruby-harder-than.html)
+- [Jessica Kerr: Tradeoffs in Coordination Among Teams](http://blog.jessitron.com/2016/05/tradeoffs-in-coordination-among-teams.html)
+- [Mindful Programmer](http://victorsavkin.com/post/128785099226/mindful-programmer)
+- [Pixel Perfect Precision Handbook](http://ustwo.com/ppp/)
+- [Rails Tutorial by Michael Hartl](https://www.railstutorial.org/book)
+- [Recycling Tests in TDD](http://claysnow.co.uk/recycling-tests-in-tdd/)
+- [Stevey's Google Platforms Rant](https://plus.google.com/+RipRowan/posts/eVeouesvaVX)
+- [That's Not a Decorator](https://8thlight.com/blog/doug-bradbury/2016/07/18/not-a-decorator-ruby.html)
+- [The 'Language' in Domain-Specific Language Doesn't Mean English](http://tinyurl.com/3xo4db)
+- [The Principles of OOD](http://butunclebob.com/ArticleS.UncleBob.PrinciplesOfOod)
+- [Trail Map](https://github.com/thoughtbot/trail-map)
+- ["Unobtrusive Ruby" in Practice](https://practicingruby.com/articles/unobtrusive-ruby-in-practice)
+- [Your Tests are Dragging You Down](http://us2.campaign-archive1.com/?u=80ca60ec48ef77dfaa1f38943&id=42f9a0b66f&e=048b4b6c09)
+-->
+
