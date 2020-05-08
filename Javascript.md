@@ -2,11 +2,11 @@
 - [Codecademy](http://www.codecademy.com)
 - [Exercism](http://exercism.io/)
 - [Free Code Camp](https://www.freecodecamp.com)
+- [Functional Programming in Javascript](http://reactivex.io/learnrx/)
+- [Javascript Katas](https://jskatas.org/)
 
 ### Reference
-- [Functional Programming in Javascript](http://reactivex.io/learnrx/)
 - [Javascript Allonge](https://leanpub.com/javascriptallongesix/read)
-- [Javascript Katas](https://jskatas.org/)
 - [Ramda.js](https://ramdajs.com/)
 - [Web Developer Roadmap](https://github.com/kamranahmedse/developer-roadmap)
 
