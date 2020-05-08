@@ -1,14 +1,14 @@
 ### Practice
 - [Codecademy](http://www.codecademy.com)
-- [CodeSignal](https://codesignal.com/)
 - [Exercism](http://exercism.io/)
 - [Free Code Camp](https://www.freecodecamp.com)
-- [HackerRank](https://www.hackerrank.com/)
 <!--
 - [CodeCombat](http://codecombat.com)
 - [Code School](https://www.codeschool.com/)
+- [CodeSignal](https://codesignal.com/)
 - [Codewars](http://www.codewars.com)
 - [Coursera](https://www.coursera.org/)
+- [HackerRank](https://www.hackerrank.com/)
 - [Project Euler](https://projecteuler.net/)
 - [Rubeque](http://www.rubeque.com/problems)
 - [Ruby Koans](http://rubykoans.com/)
