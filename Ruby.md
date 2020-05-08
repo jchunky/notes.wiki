@@ -1,7 +1,6 @@
 ### Practice
 - [Codecademy](http://www.codecademy.com)
 - [Exercism](http://exercism.io/)
-- [Free Code Camp](https://www.freecodecamp.com)
 <!--
 - [CodeCombat](http://codecombat.com)
 - [Code School](https://www.codeschool.com/)
