@@ -1,3 +1,8 @@
+### Practice
+- [Codecademy](http://www.codecademy.com)
+- [Exercism](http://exercism.io/)
+- [Free Code Camp](https://www.freecodecamp.com)
+
 ### Reference
 - [Functional Programming in Javascript](http://reactivex.io/learnrx/)
 - [Javascript Allonge](https://leanpub.com/javascriptallongesix/read)
