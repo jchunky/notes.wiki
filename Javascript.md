@@ -7,8 +7,10 @@
 
 ### Reference
 - [Javascript Allonge](https://leanpub.com/javascriptallongesix/read)
-- [Ramda.js](https://ramdajs.com/)
 - [Web Developer Roadmap](https://github.com/kamranahmedse/developer-roadmap)
+<!--
+- [Ramda.js](https://ramdajs.com/)
+-->
 
 ### Video
 - [Hey Underscore, You're Doing It Wrong by Brian Lonsdorf](http://www.youtube.com/watch?v=m3svKOdZijA)
