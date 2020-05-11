@@ -261,7 +261,7 @@
   - [Please stop embedding Bootstrap classes in your HTML](http://ruby.bvision.com/blog/please-stop-embedding-bootstrap-classes-in-your-html)
 - [Command Line Tools for Xcode](https://developer.apple.com/downloads/index.action?=command%20line%20tools)
 - [Dieline](http://www.thedieline.com/): Sample product photos.
-- [Divshot](https://divshot.com/): Easiest was to publish a static website.
+- [Divshot](https://divshot.com/): Easiest way to publish a static website.
 - [Git](http://git-scm.com/)
   - [Retroactively turn a set of commits into a branch](http://stackoverflow.com/questions/364925#4750829)
   - [My ~/.gitconfig](https://gist.github.com/jchunky/980e6fd28bd208ccc19b)
