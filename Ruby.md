@@ -38,10 +38,10 @@
 -->
 
 ### Reference
-- [**Collection Pipeline**](https://martinfowler.com/articles/collection-pipeline/)
 - [**The Ruby Style Guide**](https://rubystyle.guide/)
 - [**whats_up**](https://www.rubydoc.info/gems/whats_up/1.2.2)
 - [4 Simple Memoization Patterns in Ruby](http://www.justinweiss.com/articles/4-simple-memoization-patterns-in-ruby-and-one-gem/)
+- [Collection Pipeline](https://martinfowler.com/articles/collection-pipeline/)
 - [Stop including Enumerable, return Enumerator instead](http://blog.arkency.com/2014/01/ruby-to-enum-for-enumerator/)
 - [Strong Migrations](https://github.com/ankane/strong_migrations)
 - [The Exhaustive Guide to Rails Time Zones](http://danilenko.org/2012/7/6/rails_timezones/)
