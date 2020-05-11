@@ -6,16 +6,16 @@
 - [Javascript Katas](https://jskatas.org/)
 
 ### Reference
-- [Javascript Allonge](https://leanpub.com/javascriptallongesix/read)
 - [Web Developer Roadmap](https://github.com/kamranahmedse/developer-roadmap)
 <!--
+- [Javascript Allonge](https://leanpub.com/javascriptallongesix/read)
 - [Ramda.js](https://ramdajs.com/)
 -->
 
-### Video
-- [Hey Underscore, You're Doing It Wrong by Brian Lonsdorf](http://www.youtube.com/watch?v=m3svKOdZijA)
 <!--
+### Video
 - [Derek Banas](https://www.youtube.com/playlist?list=PLGLfVvz_LVvSX7fVd4OUFp_ODd86H0ZIY)
+- [Hey Underscore, You're Doing It Wrong by Brian Lonsdorf](http://www.youtube.com/watch?v=m3svKOdZijA)
 - [The Net Ninja](https://www.youtube.com/channel/UCW5YeuERMmlnqo4oq8vwUpg/playlists)
 - [Traversy Media](https://www.youtube.com/playlist?list=PLillGF-RfqbYeckUaD1z6nviTp31GLTH8)
 -->
