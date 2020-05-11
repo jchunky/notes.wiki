@@ -47,6 +47,7 @@
 - [The magic behind 'map(&:to_s)'](https://www.reddit.com/r/learnprogramming/comments/2eh35a/piece_of_trivia_about_your_favorite_programming/cjzjkcf/)
 - [The seven rules of a great Git commit message](https://chris.beams.io/posts/git-commit/#seven-rules)
 - [Using Models in Your Migrations](http://guides.rubyonrails.org/migrations.html#using-models-in-your-migrations)
+- [whats_up](https://www.rubydoc.info/gems/whats_up/1.2.2)
 <!--
 - [Kent Beck's Four Hats](http://moleseyhill.com/blog/2009/05/18/kent-becks-four-hats/)
 - [How to use ActiveSupport::Dependencies.autoload_paths](https://gist.github.com/jugyo/2624955)
