@@ -1,6 +1,9 @@
 ### Practice
 - [Codecademy](http://www.codecademy.com)
 - [Exercism](http://exercism.io/)
+<!--
+  - [Mentor Notes](https://github.com/exercism/website-copy/tree/master/tracks)
+-->
 - [Free Code Camp](https://www.freecodecamp.com)
 - [Functional Programming in Javascript](http://reactivex.io/learnrx/)
 - [Javascript Katas](https://jskatas.org/)
