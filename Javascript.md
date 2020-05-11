@@ -9,6 +9,7 @@
 - [Web Developer Roadmap](https://github.com/kamranahmedse/developer-roadmap)
 <!--
 - [Javascript Allonge](https://leanpub.com/javascriptallongesix/read)
+- [Professor Frisby's Mostly Adequate Guide to Functional Programming](https://drboolean.gitbooks.io/mostly-adequate-guide-old/content/)
 - [Ramda.js](https://ramdajs.com/)
 -->
 
