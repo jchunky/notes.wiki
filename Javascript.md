@@ -11,9 +11,11 @@
 ### Reference
 - [Web Developer Roadmap](https://github.com/kamranahmedse/developer-roadmap)
 <!--
+- [eslint-plugin-lodash-fp](https://github.com/jfmengels/eslint-plugin-lodash-fp)
 - [Javascript Allonge](https://leanpub.com/javascriptallongesix/read)
 - [Professor Frisby's Mostly Adequate Guide to Functional Programming](https://drboolean.gitbooks.io/mostly-adequate-guide-old/content/)
 - [Ramda.js](https://ramdajs.com/)
+- [You-Dont-Need-Lodash-Underscore](https://github.com/you-dont-need/You-Dont-Need-Lodash-Underscore)
 -->
 
 <!--
