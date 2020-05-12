@@ -11,7 +11,7 @@
 
 ### Chrome
 - [Animation Policy](https://chrome.google.com/webstore/detail/animation-policy/ncigbofjfbodhkaffojakplpmnleeoee?hl=en): Disable Autoplay.
-- [Mediumship](https://github.com/swapagarwal/mediumship)
+- [Mediumship](https://github.com/swapagarwal/mediumship): Disable Medium paywall.
 - [Open Slack in Browser, not App](https://chrome.google.com/webstore/detail/open-slack-in-browser-not/jkgehijlkoolgcjifalbiicaomkngakb?hl=en)
 - [uBlock Origin](https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm?hl=en)
 <!--
