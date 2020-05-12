@@ -9,10 +9,10 @@
 -->
 
 ### Reference
+- [Javascript Allonge](https://leanpub.com/javascriptallongesix/read)
 - [Web Developer Roadmap](https://github.com/kamranahmedse/developer-roadmap)
 <!--
 - [eslint-plugin-lodash-fp](https://github.com/jfmengels/eslint-plugin-lodash-fp)
-- [Javascript Allonge](https://leanpub.com/javascriptallongesix/read)
 - [lodash-fp-documentation](https://gist.github.com/jfmengels/6b973b69c491375117dc)
 - [Professor Frisby's Mostly Adequate Guide to Functional Programming](https://drboolean.gitbooks.io/mostly-adequate-guide-old/content/)
 - [Ramda.js](https://ramdajs.com/)
