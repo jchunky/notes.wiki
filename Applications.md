@@ -61,8 +61,8 @@
 
 ### Programming
 - [GitX](https://github.com/rowanj/gitx): `brew cask install rowanj-gitx`
-- [pgAdmin](https://www.pgadmin.org/)
-- [Sourcetree](https://www.sourcetreeapp.com/)
+- [pgAdmin](https://www.pgadmin.org/): SQL client.
+- [Sourcetree](https://www.sourcetreeapp.com/): Git client.
 - [Sublime Text](http://www.sublimetext.com/): My preferred text editor.
 <!--
 - [Postgres.app](http://postgresapp.com/): Simple Mac Postgres server.
