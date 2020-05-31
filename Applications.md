@@ -77,7 +77,7 @@
 -->
 
 ### OS X Configuration
-- [.macos](https://github.com/mathiasbynens/dotfiles/blob/master/.macos)
+- [.macos](https://github.com/mathiasbynens/dotfiles/blob/master/.macos): Script to configure OS X.
 - [Three Finger Drag](https://support.apple.com/en-ca/HT204609): System Preferences -> Accessibility -> Mouse & Trackpad -> Trackpad Options -> Enable dragging -> three finger drag.
 - Miscellaneous:
   ```
