@@ -36,7 +36,7 @@
 
 ### Web Apps
 - [Focus T25](https://www.beachbodyondemand.com/programs/focus-t25): Exercise 25 minutes a day.
-- [Gmail Filters](https://support.google.com/mail/answer/7190?hl=en): In particular, `{}` braces for "OR", and `has:nouserlabels`.
+- [Gmail Search Operators](https://support.google.com/mail/answer/7190?hl=en): In particular, `{}` braces for "OR", and `has:nouserlabels` are very useful for Gmail filters.
 - [Wealthsimple](https://www.wealthsimple.com): Max out your RRSPs and RESPs with automated monthly deposits.
 <!--
 - [Anonymouse](http://anonymouse.org/anonwww.html): Surf anonymously. Good for checking domain name registration.
