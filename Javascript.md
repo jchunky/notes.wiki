@@ -8,6 +8,10 @@
 - [Exercism Mentor Notes](https://github.com/exercism/website-copy/tree/master/tracks)
 -->
 
+### Tools
+- [Lodash](https://lodash.com/)
+- [Prettier](https://prettier.io/)
+
 ### Reference
 - [Javascript Allonge](https://leanpub.com/javascriptallongesix/read)
 - [Web Developer Roadmap](https://github.com/kamranahmedse/developer-roadmap)
