@@ -38,7 +38,8 @@
 -->
 
 ### Reference
-- [**The Ruby Style Guide**](https://rubystyle.guide/)
+- [**guard**](https://github.com/guard/guard)
+- [**rubocop**](https://github.com/rubocop-hq/rubocop)
 - [**whats_up**](https://www.rubydoc.info/gems/whats_up/1.2.2)
 - [4 Simple Memoization Patterns in Ruby](http://www.justinweiss.com/articles/4-simple-memoization-patterns-in-ruby-and-one-gem/)
 - [Collection Pipeline](https://martinfowler.com/articles/collection-pipeline/)
@@ -46,6 +47,7 @@
 - [Strong Migrations](https://github.com/ankane/strong_migrations)
 - [The Exhaustive Guide to Rails Time Zones](http://danilenko.org/2012/7/6/rails_timezones/)
 - [The magic behind 'map(&:to_s)'](https://www.reddit.com/r/learnprogramming/comments/2eh35a/piece_of_trivia_about_your_favorite_programming/cjzjkcf/)
+- [The Ruby Style Guide](https://rubystyle.guide/)
 - [The seven rules of a great Git commit message](https://chris.beams.io/posts/git-commit/#seven-rules)
 - [Using Models in Your Migrations](http://guides.rubyonrails.org/migrations.html#using-models-in-your-migrations)
 <!--
