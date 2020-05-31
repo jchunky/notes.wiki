@@ -40,7 +40,7 @@
 ### Gems
 - [**guard**](https://github.com/guard/guard)
 - [**rubocop**](https://github.com/rubocop-hq/rubocop)
-- [**whats_up**](https://www.rubydoc.info/gems/whats_up/1.2.2)
+- [**whats_up**](https://github.com/brymck/whats_up)
 
 ### Reference
 - [**The Ruby Style Guide**](https://rubystyle.guide/)
