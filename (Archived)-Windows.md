@@ -5,7 +5,7 @@
 - [Classic Shell](http://classicshell.sourceforge.net/): Restore functionality to Start Menu and File Explorer.
 - [Malware Removal Guide](http://forums.majorgeeks.com/showthread.php?t=35407)
 - [Notepad++](http://notepad-plus.sourceforge.net/uk/site.htm): A better Notepad.
-- [Paint.NET](http://www.getpaint.net/index2.html): Free Windows image editor.
+- [Paint.NET](https://www.getpaint.net/): Free Windows image editor.
 - [Process Explorer](http://technet.microsoft.com/en-us/sysinternals/bb896653)
 <!--
 - [Microsoft Security Essentials](http://windows.microsoft.com/en-US/windows/products/security-essentials)
