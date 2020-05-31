@@ -35,7 +35,7 @@
 -->
 
 ### Web Apps
-- [Focus T25](https://www.beachbodyondemand.com/programs/focus-t25): Exercise videos.
+- [Focus T25](https://www.beachbodyondemand.com/programs/focus-t25): Exercise 25 minutes a day.
 - [Wealthsimple](https://www.wealthsimple.com): Max out your RRSPs and RESPS with automated monthly deposits.
 <!--
 - [Anonymouse](http://anonymouse.org/anonwww.html): Surf anonymously. Good for checking domain name registration.
