@@ -25,7 +25,7 @@
 -->
 
 ### Safari
-- [Ghostery Lite](https://apps.apple.com/us/app/ghostery-lite/id1436953057)
+- [Ghostery Lite](https://apps.apple.com/us/app/ghostery-lite/id1436953057): Ad blocker.
 
 <!--
 ### Firefox
