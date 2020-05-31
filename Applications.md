@@ -104,7 +104,9 @@
 - Stow:
   - [Using GNU Stow to manage your dotfiles](http://brandon.invergo.net/news/2012-05-26-using-gnu-stow-to-manage-your-dotfiles.html)
   - [Managing dotfiles with GNU stow](https://alexpearce.me/2016/02/managing-dotfiles-with-stow/)
+<!--
   - [Using Stow to manage .gitignore](https://github.com/dghubble/dotfiles/blob/master/git/.stow-local-ignore)
+-->
 - zsh
   - `plugins=(bundler chruby git history ruby sublime timer)`
   - [zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions)
