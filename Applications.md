@@ -107,6 +107,7 @@
 <!--
   - [Using Stow to manage .gitignore](https://github.com/dghubble/dotfiles/blob/master/git/.stow-local-ignore)
 -->
+- [tldr](https://tldr.sh/): Simplified man pages.
 - zsh
   - `plugins=(bundler chruby git history ruby sublime timer)`
   - [zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions)
