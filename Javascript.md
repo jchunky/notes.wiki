@@ -9,7 +9,7 @@
 -->
 
 ### Tools
-- [Lodash](https://lodash.com/docs/)
+- [Lodash](https://lodash.com/)
 - [Prettier](https://prettier.io/)
 
 ### Reference
