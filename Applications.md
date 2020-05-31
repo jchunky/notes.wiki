@@ -11,8 +11,10 @@
 
 ### Chrome
 - [Animation Policy](https://chrome.google.com/webstore/detail/animation-policy/ncigbofjfbodhkaffojakplpmnleeoee?hl=en): Disable Autoplay.
+- [Ghostery](https://chrome.google.com/webstore/detail/ghostery-%E2%80%93-privacy-ad-blo/mlomiejdfkolichcflejclcbmpeaniij?hl=en)
 - [Mediumship](https://github.com/swapagarwal/mediumship): Disable Medium paywall.
 - [Open Slack in Browser, not App](https://chrome.google.com/webstore/detail/open-slack-in-browser-not/jkgehijlkoolgcjifalbiicaomkngakb?hl=en)
+- [Stylus](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)
 - [uBlock Origin](https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm?hl=en)
 <!--
   - Settings -> Disable 'Make use of context menu where appropriate'.
@@ -20,10 +22,6 @@
 -->
 <!--
 - [uBlock Origin Extra](https://chrome.google.com/webstore/detail/ublock-origin-extra/pgdnlhfefecpicbbihgmbmffkjpaplco)
-- [Ghostery](https://chrome.google.com/webstore/detail/ghostery-%E2%80%93-privacy-ad-blo/mlomiejdfkolichcflejclcbmpeaniij?hl=en)
-  - Disable 'Customer Interaction' blocking
-  - Disable 'Social Media' blocking
-- [Stylus](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)
 -->
 
 ### Safari
@@ -98,10 +96,15 @@
 
 ### Developer Setup
 - [My dotfiles](https://github.com/jchunky/dotfiles)
+- [Homebrew Bundle](https://github.com/Homebrew/homebrew-bundle)
 - [iTerm2](http://iterm2.com/): Replaces Terminal on my Mac.
   - [How to see invisible text in iTerm2](https://til-engineering.nulogy.com/posts/bb8d202a84-how-to-see-invisible-text-in-iterm2): iTerm2 -> Preferences -> Profiles -> Colors -> Minimum contrast -> Move slider about a third of the way.
   - [Open new tabs in iTerm in the current directory](http://nateeagle.com/2013/03/08/open-new-tabs-in-iterm-in-the-current-directory/): iTerm2 -> Preferences -> Profiles -> General -> Working Directory -> Reuse previous session's directory.
   - [[ItermWithRubyMineHotkeys]]
+- Stow:
+  - [Using GNU Stow to manage your dotfiles](http://brandon.invergo.net/news/2012-05-26-using-gnu-stow-to-manage-your-dotfiles.html)
+  - [Managing dotfiles with GNU stow](https://alexpearce.me/2016/02/managing-dotfiles-with-stow/)
+  - [Using Stow to manage .gitignore](https://github.com/dghubble/dotfiles/blob/master/git/.stow-local-ignore)
 - zsh
   - `plugins=(bundler chruby git history ruby sublime timer)`
   - [zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions)
@@ -119,13 +122,8 @@
   ```
 <!--
 - [entr](http://entrproject.org/)
-- [Homebrew Bundle](https://github.com/Homebrew/homebrew-bundle)
 - [rbenv-default-gems](https://github.com/rbenv/rbenv-default-gems)
 - [Remove .DS_Store files from a Git repository](https://stackoverflow.com/questions/107701#6701239)
-- Stow:
-  - [Using GNU Stow to manage your dotfiles](http://brandon.invergo.net/news/2012-05-26-using-gnu-stow-to-manage-your-dotfiles.html)
-  - [Managing dotfiles with GNU stow](https://alexpearce.me/2016/02/managing-dotfiles-with-stow/)
-  - [Using Stow to manage .gitignore](https://github.com/dghubble/dotfiles/blob/master/git/.stow-local-ignore)
 -->
 
 <!--
