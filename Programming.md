@@ -70,7 +70,7 @@
     - Seek regularity in code. Make moves to make code more regular.
 
 ### References
-- [Therapeutic Refactoring by Katrina Owen](http://kytrinyx.com/presentations/therapeutic-refactoring)
+- [Therapeutic Refactoring by Katrina Owen](http://www.kytrinyx.com/talks/therapeutic-refactoring/)
 
 ## What and How to Test
 
