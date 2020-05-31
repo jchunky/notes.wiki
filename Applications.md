@@ -35,7 +35,7 @@
 -->
 
 ### Web Apps
-- [Focus T25](https://www.beachbodyondemand.com/programs/focus-t25)
+- [Focus T25](https://www.beachbodyondemand.com/programs/focus-t25): Exercise videos.
 - [Wealthsimple](https://www.wealthsimple.com)
 <!--
 - [Anonymouse](http://anonymouse.org/anonwww.html): Surf anonymously. Good for checking domain name registration.
