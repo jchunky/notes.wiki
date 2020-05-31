@@ -42,6 +42,7 @@
 - [**rubocop**](https://github.com/rubocop-hq/rubocop)
 - [**whats_up**](https://www.rubydoc.info/gems/whats_up/1.2.2)
 - [4 Simple Memoization Patterns in Ruby](http://www.justinweiss.com/articles/4-simple-memoization-patterns-in-ruby-and-one-gem/)
+- [Approximating “Prettier for Ruby” with RuboCop](https://flexport.engineering/approximating-prettier-for-ruby-with-rubocop-8b863bd64dc6)
 - [Collection Pipeline](https://martinfowler.com/articles/collection-pipeline/)
 - [Stop including Enumerable, return Enumerator instead](http://blog.arkency.com/2014/01/ruby-to-enum-for-enumerator/)
 - [Strong Migrations](https://github.com/ankane/strong_migrations)
