@@ -22,6 +22,7 @@
 - [The Talent Curse](https://hbr.org/2017/05/the-talent-curse)
 - [User Story Mapping](https://www.amazon.com/dp/1491904909)
 - [What do you mean when you say "leadership"?](https://www.slideshare.net/jchyip/agile-toronto-2016-what-do-you-mean-when-you-say-leadership)
+- [Why profits matter (and value investing is not dead)](https://lt3000.blogspot.com/2019/08/why-profits-matter.html)
 
 <!--
 - [12 Signs You’re Working in a Feature Factory](https://hackernoon.com/44a5b938d6a2)
@@ -48,6 +49,5 @@
 - [The ScrumMaster - How to develop a team](https://www.youtube.com/watch?v=yuHuSHoZlmk)
 - [To grow your company and make millions, start working four days a week](http://qz.com/197060/to-grow-your-company-and-make-millions-start-working-four-days-a-week/)
 - [What Color is your Backlog?](http://www.infoq.com/news/2010/05/what-color-backlog)
-- [Why profits matter (and value investing is not dead)](https://lt3000.blogspot.com/2019/08/why-profits-matter.html)
 - [Your Path through Agile Fluency](http://martinfowler.com/articles/agileFluency.html)
 -->
