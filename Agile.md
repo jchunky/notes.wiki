@@ -48,5 +48,6 @@
 - [The ScrumMaster - How to develop a team](https://www.youtube.com/watch?v=yuHuSHoZlmk)
 - [To grow your company and make millions, start working four days a week](http://qz.com/197060/to-grow-your-company-and-make-millions-start-working-four-days-a-week/)
 - [What Color is your Backlog?](http://www.infoq.com/news/2010/05/what-color-backlog)
+- [Why profits matter (and value investing is not dead)](https://lt3000.blogspot.com/2019/08/why-profits-matter.html)
 - [Your Path through Agile Fluency](http://martinfowler.com/articles/agileFluency.html)
 -->
