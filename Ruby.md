@@ -16,11 +16,13 @@
 -->
 
 ### Katas
+- [Alphanumeric Sort](https://github.com/jchunky/alphanumeric-sort)
 - [Bowling Game](https://github.com/jchunky/bowling_game_kata)
 - [English Number](https://github.com/jchunky/english_number_kata)
 - [Gilded Rose](https://github.com/jchunky/GildedRose-Refactoring-Kata)
 - [Medicine Clash](https://github.com/jchunky/KataMedicineClash)
 - [Parrot](https://github.com/jchunky/Parrot-Refactoring-Kata)
+- [Refactoring a Test](https://github.com/jchunky/refactoring_a_test)
 - [Statement](https://github.com/jchunky/statement_kata)
 - [Supermarket Receipt](https://github.com/jchunky/SupermarketReceipt-Refactoring-Kata)
 - [Tennis](https://github.com/jchunky/Tennis-Refactoring-Kata)
