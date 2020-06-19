@@ -12,8 +12,8 @@
 
 ### Design
 - [**Don't Make Me Think**](https://www.amazon.com/dp/0321965515)
+- [**The Design of Everyday Things**](http://www.amazon.com/dp/0465050654)
 - [A Pattern Language](http://www.amazon.com/dp/0195019199)
-- [The Design of Everyday Things](http://www.amazon.com/dp/0385267746)
 - [Understanding Comics](http://www.amazon.com/dp/006097625X)
 
 ### Health
