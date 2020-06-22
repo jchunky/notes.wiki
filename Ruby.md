@@ -54,8 +54,8 @@
 - [The Exhaustive Guide to Rails Time Zones](http://danilenko.org/2012/7/6/rails_timezones/)
 - [The magic behind 'map(&:to_s)'](https://www.reddit.com/r/learnprogramming/comments/2eh35a/piece_of_trivia_about_your_favorite_programming/cjzjkcf/)
 - [The seven rules of a great Git commit message](https://chris.beams.io/posts/git-commit/#seven-rules)
-<!--
 - [Using Models in Your Migrations](https://guides.rubyonrails.org/v3.2/migrations.html#using-models-in-your-migrations)
+<!--
 - [Kent Beck's Four Hats](http://moleseyhill.com/blog/2009/05/18/kent-becks-four-hats/)
 - [How to use ActiveSupport::Dependencies.autoload_paths](https://gist.github.com/jugyo/2624955)
 - [Retr-O-Mat](http://www.plans-for-retrospectives.com): Generate random retrospective format.
