@@ -154,7 +154,6 @@
 - [Growing Object-Oriented Software](http://www.amazon.com/dp/0321503627)
 - [Growing Rails Applications in Practice](https://leanpub.com/growing-rails)
 - [Hackers and Painters](http://www.amazon.com/dp/1449389554)
-- [Head First Design Patterns](http://www.amazon.com/dp/0596007124)
 - [Implementation Patterns](http://www.amazon.com/dp/0321413091)
 - [Implementing Lean Software Development](http://www.amazon.com/dp/0321437381)
 - [Objects on Rails](http://objectsonrails.com/)
