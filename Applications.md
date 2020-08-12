@@ -16,6 +16,7 @@
 - [Open Slack in Browser, not App](https://chrome.google.com/webstore/detail/open-slack-in-browser-not/jkgehijlkoolgcjifalbiicaomkngakb?hl=en)
 - [Stylus](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne): Use this [instead of Stylish.](https://news.ycombinator.com/item?id=17447816)
 - [uBlock Origin](https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm?hl=en): Ad blocker.
+- [Video Speed Controller](https://chrome.google.com/webstore/detail/video-speed-controller/nffaoalbilbmmfgbnbgppjihopabppdk): Change default playback speed on YouTube.
 <!--
   - Settings -> Disable 'Make use of context menu where appropriate'.
   - Settings -> Disable 'Show the number of blocked requests on the icon'.
@@ -49,6 +50,7 @@
 - [Alfred](http://www.alfredapp.com/): A better Spotlight.
 - [Bartender](http://www.macbartender.com/): Menu bar item control.
 - [Disk Inventory X](http://www.derlien.com/): Disk usage utility.
+- [Karabiner-Elements](https://karabiner-elements.pqrs.org/): Keyboard customizer for Mac.
 - [KeepingYouAwake](https://github.com/newmarcel/KeepingYouAwake#keepingyouawake): Keep Mac awake.
 - [NetSpot](http://www.netspotapp.com/): Detect signal strength to optimize placement of network range extenders.
 - [Spectacle](https://www.spectacleapp.com/): Move and resize windows with keyboard shortcuts.
