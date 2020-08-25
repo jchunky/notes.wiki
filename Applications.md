@@ -80,7 +80,7 @@
 - [Disable tailspind and spindump to Speed Up your Mac](https://www.macobserver.com/tips/how-to/disable-tailspind-spindump-macos-cpu-speed/)
 -->
 
-### Programming
+### Programming Apps
 - [GitX](https://github.com/rowanj/gitx): `brew cask install rowanj-gitx`
 - [pgAdmin](https://www.pgadmin.org/): SQL client.
 - [Sourcetree](https://www.sourcetreeapp.com/): Git client.
