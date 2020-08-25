@@ -99,8 +99,8 @@
 
 ### Developer Setup
 - [My dotfiles](https://github.com/jchunky/dotfiles)
-- [Homebrew](https://brew.sh/)
-  - [brew bundle](https://github.com/Homebrew/homebrew-bundle): Package Manager for macOS.
+- [Homebrew](https://brew.sh/): Package Manager for macOS.
+  - [brew bundle](https://github.com/Homebrew/homebrew-bundle): Bundler for Homebrew.
   - [brew rmtree](https://github.com/beeftornado/homebrew-rmtree): Remove a formula and its unused dependencies.
 - [iTerm2](http://iterm2.com/): Replaces Terminal on my Mac.
   - How to see invisible text in iTerm2: iTerm2 -> Preferences -> Profiles -> Colors -> Minimum contrast -> Move slider about a third of the way.
