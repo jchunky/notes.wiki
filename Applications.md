@@ -9,7 +9,7 @@
 - Setup non-admin accounts for family and children.
 - Turn on Safe Search in Google.
 
-### Chrome
+### Chrome Extensions
 - [Animation Policy](https://chrome.google.com/webstore/detail/animation-policy/ncigbofjfbodhkaffojakplpmnleeoee?hl=en): Disable Autoplay.
 - [Ghostery](https://chrome.google.com/webstore/detail/ghostery-%E2%80%93-privacy-ad-blo/mlomiejdfkolichcflejclcbmpeaniij?hl=en): Ad blocker.
 - [Mediumship](https://github.com/swapagarwal/mediumship): Disable Medium paywall.
@@ -25,7 +25,7 @@
 - [uBlock Origin Extra](https://chrome.google.com/webstore/detail/ublock-origin-extra/pgdnlhfefecpicbbihgmbmffkjpaplco)
 -->
 
-### Safari
+### Safari Extensions
 - [Ghostery Lite](https://apps.apple.com/us/app/ghostery-lite/id1436953057): Ad blocker.
 
 <!--
