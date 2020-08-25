@@ -62,6 +62,23 @@
 - [VOX](http://coppertino.com/vox/mac): Music player.
 -->
 
+### Programming Apps
+- [GitX](https://github.com/rowanj/gitx): `brew cask install rowanj-gitx`
+- [pgAdmin](https://www.pgadmin.org/): SQL client.
+- [Sourcetree](https://www.sourcetreeapp.com/): Git client.
+- [Sublime Text](http://www.sublimetext.com/): My preferred text editor.
+<!--
+- [Postgres.app](http://postgresapp.com/): Simple Mac Postgres server.
+- [RubyMine](http://www.jetbrains.com/ruby/): Ruby IDE.
+- [Scroll Reverser](https://pilotmoon.com/scrollreverser/): Quickly toggle scroll direction.
+- [UMLGraph](http://www.umlgraph.org/): Declarative drawing of UML diagrams.
+  - [Ant build file for UMLGraph](http://gist.github.com/326158)
+  - UMLGraph recognizes [X-Windows Colors](http://cubit.sandia.gov/help-version8.1/Appendix/X-Windows_Colors.html).
+- [VirtualBox](https://www.virtualbox.org/): Free VM software.
+  - [Microsoft IE VMs](https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/): Test VMs of IE.
+- [Viscosity](https://www.sparklabs.com/viscosity/): A better Tunnelblick.
+-->
+
 ### Mac Configuration
 - [.macos](https://github.com/mathiasbynens/dotfiles/blob/master/.macos): Script to configure macOS.
 - [Three Finger Drag](https://support.apple.com/en-ca/HT204609): System Preferences -> Accessibility -> Mouse & Trackpad -> Trackpad Options -> Enable dragging -> three finger drag.
@@ -78,23 +95,6 @@
   ```
 <!--
 - [Disable tailspind and spindump to Speed Up your Mac](https://www.macobserver.com/tips/how-to/disable-tailspind-spindump-macos-cpu-speed/)
--->
-
-### Programming Apps
-- [GitX](https://github.com/rowanj/gitx): `brew cask install rowanj-gitx`
-- [pgAdmin](https://www.pgadmin.org/): SQL client.
-- [Sourcetree](https://www.sourcetreeapp.com/): Git client.
-- [Sublime Text](http://www.sublimetext.com/): My preferred text editor.
-<!--
-- [Postgres.app](http://postgresapp.com/): Simple Mac Postgres server.
-- [RubyMine](http://www.jetbrains.com/ruby/): Ruby IDE.
-- [Scroll Reverser](https://pilotmoon.com/scrollreverser/): Quickly toggle scroll direction.
-- [UMLGraph](http://www.umlgraph.org/): Declarative drawing of UML diagrams.
-  - [Ant build file for UMLGraph](http://gist.github.com/326158)
-  - UMLGraph recognizes [X-Windows Colors](http://cubit.sandia.gov/help-version8.1/Appendix/X-Windows_Colors.html).
-- [VirtualBox](https://www.virtualbox.org/): Free VM software.
-  - [Microsoft IE VMs](https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/): Test VMs of IE.
-- [Viscosity](https://www.sparklabs.com/viscosity/): A better Tunnelblick.
 -->
 
 ### Developer Setup
