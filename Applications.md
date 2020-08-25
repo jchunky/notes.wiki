@@ -46,7 +46,7 @@
 - [jsFiddle](http://jsfiddle.net/): Quickly publish and test snippets of JavaScript.
 -->
 
-### Mac
+### Mac Apps
 - [Alfred](http://www.alfredapp.com/): A better Spotlight.
 - [Bartender](http://www.macbartender.com/): Menu bar item control.
 - [Disk Inventory X](http://www.derlien.com/): Disk usage utility.
