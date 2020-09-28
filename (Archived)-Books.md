@@ -202,6 +202,7 @@
 - [Willpower](http://www.amazon.com/dp/0143122231)
 
 ### Science
+- [Arithmetic](https://www.amazon.com/dp/067423751X)
 - [Better](http://www.amazon.com/dp/0312427654): Once birth became a professional service, natural child birth was replaced with cesarians, since they scale better.
 - [Cosmos](http://www.amazon.com/dp/0345331354): War correlates with 2 things: the suppression of sexual behavior among adolescents and the absence of physical affection for the young.
 - [Science Matters](http://www.amazon.com/dp/0307454584)
