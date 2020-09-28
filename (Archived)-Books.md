@@ -91,7 +91,7 @@
 
 ### Parenting
 - [Birth Story (Movie)](http://www.imdb.com/title/tt2395155): Origins of the modern midwifery movement in the United States.
-- [Hold On to Your Kids](http://www.amazon.com/dp/0375760288)
+- [Let Them Eat Dirt](https://www.amazon.com/dp/1616207388)
 - [Little Rabbit's New Baby](http://www.amazon.com/dp/1561459151): A children's book to help the first child prepare for the arrival of the second child.
 - [Reclaiming Conversation](http://www.amazon.com/dp/1594205558)
 - [Self-Reg](http://www.amazon.com/dp/1594206090)
