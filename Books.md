@@ -3,18 +3,18 @@
 - [The Autobiography of Benjamin Franklin](https://www.amazon.com/dp/1517387337)
 
 ### Business
-- [**Radical Candor**](https://www.amazon.com/dp/1250103509)
-- [Drive](http://www.amazon.com/dp/1594484805)
+- [**Radical Candor**](https://www.amazon.com/dp/1250103509): The role of a leader is to cultivate leadership in everyone. Leadership is the ability to work collaboratively to create effective learning feedback cycles.
+- [Drive](http://www.amazon.com/dp/1594484805): People are motivated by autonomy, mastery, purpose.
 - [Strategic Selling](http://www.amazon.com/dp/044669519X): Identify Economic Buyer. Identify Win-Results. Identify Coach for sale. Can't sell to Even Keel or Overconfident. Only Growth or Problem. Don't bother talking about results that do not support people's wins. The most valuable thing you can give an economic buyer is knowledge to help him predict the future. For economic buyers, you sell the concept. Other buyers, you sell the product.
-- [The Five Dysfunctions of a Team](http://www.amazon.com/dp/0787960756)
-- [The One Minute Manager](https://www.amazon.com/dp/8172234996)
+- [The Five Dysfunctions of a Team](http://www.amazon.com/dp/0787960756): Many teams never overcome "avoid conflict". Only teams that can engage in catalytic conflict have a hope of becoming strong teams.
+- [The One Minute Manager](https://www.amazon.com/dp/8172234996): A recipe for how to do explicit contracting.
 - [The Responsibility Virus](http://www.amazon.com/dp/0465044115): On the costs of avoiding uncomfortable conversations, and how to hold such conversations well.
 
 ### Communication
 - [**On Writing Well**](http://www.amazon.com/dp/0060891548): Write for myself.
-- [Illuminate](https://www.amazon.com/dp/1101980168)
+- [Illuminate](https://www.amazon.com/dp/1101980168): How to use narrative to align and motivate people in a shared challenge.
 - [Made to Stick](http://www.amazon.com/dp/1400064287): How to present ideas in a compelling manner.
-- [Words That Work In Business](http://www.amazon.com/dp/1892005018)
+- [Words That Work In Business](http://www.amazon.com/dp/1892005018): A simple recipe for how to apply Non-Violent Communication. 
 
 ### Design
 - [**Don't Make Me Think**](https://www.amazon.com/dp/0321965515)
@@ -47,18 +47,18 @@
   - [History of the World](https://www.amazon.com/s?k=history+of+the+world+bauer&i=digital-text&i=stripbooks-intl-ship) (Grades 9-12)
 
 ### Money
-- [Pound Foolish](http://www.amazon.com/dp/159184679X)
+- [Pound Foolish](http://www.amazon.com/dp/159184679X): The idea of "personal finance" is a myth propagated by the personal finance industry.
 
 ### Parenting
-- [**Grit**](http://www.amazon.com/dp/1501111108): How to cultivate persistence and working hard.
-- [1-2-3 Magic](https://www.amazon.com/dp/0963386190): How to avoid throwing a tantrum yourself when your child is frustrating you. This this book is less about discipline, and more about how to think about how you can allow your child to develop and take responsibility for their own behavior. 
+- [**Grit**](http://www.amazon.com/dp/1501111108): How to cultivate persistence and hard work.
+- [1-2-3 Magic](https://www.amazon.com/dp/0963386190): How to avoid throwing a tantrum yourself when your child is frustrating you. This book is less about discipline, and more about how you can allow your child to develop and take responsibility for their own behavior. 
 - [Bringing Up Bebe](http://www.amazon.com/dp/0143123580): How the French focus on socializing their children, and how the role of "Parent" does not dominate their identity the way it does for Americans.
 - [Dumbing Us Down](http://www.amazon.com/dp/0865714487): Homeschooled kids in New York state are 5 to 10 years ahead of kids who go to public school.
 - [Hold On to Your Kids](http://www.amazon.com/dp/0375760288): How peer relationships take over parental relationships, and why this is a bad thing.
 - [How to Raise a Wild Child](http://www.amazon.com/dp/0544279328): This book made me appreciate the importance of getting outside every day with the kids.
 - [How to Talk So Kids Will Listen](http://www.amazon.com/dp/0380811960): Ostensibly, a guide for parents on how to talk with their children. Really, it's about how to talk with human beings.
 - [Igniting a Passion for Reading](http://www.amazon.com/dp/1571103856): How to have children fall in love with books, and how to have them develop in their ability to think and talk about books.
-- [Mindset](http://www.amazon.com/dp/0345472322): Growth mindset vs fixed mindset.
+- [Mindset](http://www.amazon.com/dp/0345472322): Growth mindset vs fixed mindset. The consequences of calling your child "smart".
 - [The Read-Aloud Handbook](http://www.amazon.com/dp/0143037390): Read to your child every day.
 
 ### Philosophy
@@ -67,12 +67,12 @@
 
 ### Productivity
 - [**Better Than Before**](https://www.amazon.com/dp/0385348630): Know thyself. Do only once or every day.
-- [**Digital Minimalism**](https://www.amazon.com/dp/0525536515): High quality leisure.
+- [**Digital Minimalism**](https://www.amazon.com/dp/0525536515): We are losing the capacity for solace. High quality leisure. Renunciation creates more well being than the benefits of what is being renounced. This is only true if the person renouncing has a clear picture of what they value, and how the act of renunciation is optimizing what they value.
 - [How to Read a Book](http://www.amazon.com/dp/0671212095): How to read non-fiction efficiently.
 - [Spark Joy](http://www.amazon.com/dp/1607749726): Optimize for joy.
 - [The Life-Changing Magic of Tidying Up](https://www.amazon.com/dp/1607747308)
 - [The Miracle Morning](http://www.amazon.com/dp/B00AKKS278): Keep a metrics journal.
-- [The Well-Educated Mind](https://www.amazon.com/dp/039308096X): How to participate in the great human conversation.
+- [The Well-Educated Mind](https://www.amazon.com/dp/039308096X): How to participate in the great human conversation. Keep a reading journal. Only write one sentence per chapter. Write a succinct and descriptive title for each book.
 
 ### Programming - Javascript
 - [Async JavaScript](http://www.amazon.com/dp/1937785270)
@@ -96,9 +96,9 @@
 - [When the Body Says No](http://www.amazon.com/dp/0470923350): If you don't say "no", your body will do so in the form of illness.
 
 ### Psychology - Miscellaneous
-- [**Give and Take**](http://www.amazon.com/dp/0143124986): Give to everyone, but cutoff takers once you identify them.
+- [**Give and Take**](http://www.amazon.com/dp/0143124986): Give to everyone, but cutoff takers once you identify them. Givers ask for help easily. Givers see the best in people, and their expectations usually cause others to meet those expectations. Givers outperform others because they create networks of learning. Givers outperform others because they have stronger motivation (purpose beyond themselves). Cultivate activities outside of work, but related to the larger mission of work, to avoid burnout.
 - [Games Criminals Play](http://www.amazon.com/dp/0960522603): In any interaction, the person with the strongest agenda and preparation will determine the outcome. Any time you feel like you can't talk to someone (because of embarrassment or fear), you should immediately talk to someone to gain perspective and insight.
-- [Influence](http://www.amazon.com/dp/006124189X): Defense from reciprocation: distinguish between favor and compliance trick. Defense from consistency: follow my gut; tell person the trick they are employing; ask ourselves if we would do the same thing if we could go back in time.
+- [Influence](http://www.amazon.com/dp/006124189X): Defense from reciprocation: distinguish between favor and compliance trick. Defense from consistency: follow your gut; tell person the trick they are employing; ask yourself if you would do the same thing if you could go back in time.
 - [The Robot's Rebellion](http://www.amazon.com/dp/0226771253): Cognitive dissonance arises from the conflict between the organism and the replicators (genes and memes). Reason is the organism's defense against replicators.
 
 ### Science
