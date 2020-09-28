@@ -91,7 +91,7 @@
 - [xUnit Test Patterns](http://www.amazon.com/dp/0131495054)
 
 ### Psychology - Developmental
-- [**Far From the Tree**](http://www.amazon.com/dp/0743236726): This removed all fear I had of having children. This book shows that most people have a great capacity for meeting challenge. Challenge, for many people, is something we work hard to avoid, but it can serve to give meaning to your life.
+- [**Far From the Tree**](http://www.amazon.com/dp/0743236726): This removed all fear I had of having children. This book shows that most people have a great capacity for meeting challenge. Challenge is something we work hard to avoid, but it can serve to give meaning to our lives.
 - [In the Realm of Hungry Ghosts](http://www.amazon.com/dp/155643880X): Functional differentiation is the ability to function depending on certain conditions in the environments. Basic differentiation is the ability to function independent of the environmental context. Lack of attunement in the first 3 years of life makes people vulnerable to addiction. Attunement happens when a child feels understood, accepted, mirrored. Bare attention. Counter will: we naturally resist external and internal imposition. Shame destroys motivation.
 - [When the Body Says No](http://www.amazon.com/dp/0470923350): If you don't say "no", your body will do so in the form of illness.
 
