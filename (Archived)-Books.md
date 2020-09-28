@@ -158,14 +158,12 @@
 - [Crime and Human Nature](http://www.amazon.com/dp/0684852667): The thing that correlates highest with violent criminal behavior is poor parenting.
 - [Family Evaluation](http://www.amazon.com/dp/0393700569): Systems thinking applied to human behavior.
 - [Generation to Generation](http://www.amazon.com/dp/0898620597): The role of a leader in the context of systems thinking.
-- [The Developing Mind](http://www.amazon.com/dp/1572307404): The brain is principally a tool for social navigation. Consequently, the most influential stimulus in the development of a child is the quality of the emotional interaction the child has with adults.
 - [The Eight Concepts of Bowen Theory](http://www.amazon.com/dp/097634551X)
 - [The Road Less Traveled](http://www.amazon.com/dp/0743243153): On infatuation, love, and the development of ego boundaries.
 
 ### Psychology - Evolutionary
 - [Sperm Wars](http://www.amazon.com/dp/1560258489): We are built for opportunistic infidelity, and opportunistic rape. Homosexuality receives hostility, since it confers reproductive advantage.
 - [The Handicap Principle](http://www.amazon.com/dp/0195129148): An explanation of waste in animal behavior. Altruism is a means of expressing social rank.
-- [The Moral Animal](http://www.amazon.com/dp/0679763996): Humans are built for self-deception.
 - [The Red Queen](http://www.amazon.com/dp/0060556579): How to account for sex? Answer: parasites. The cost of the brain is tremendous. The only advantage is the red queen race of sexual selection: humor and fore play. Brains are like peacock's feathers: arbitrary, perverse, and conferring no relative advantage.
 
 ### Psychology - Mindfulness
@@ -176,7 +174,6 @@
 - [Stumbling on Happiness](http://www.amazon.com/dp/1400077427): On the futility of pursuing happiness.
 - [The Art of Happiness](http://www.amazon.com/dp/B005H7UGFA)
 - [The Gifts of Imperfection](http://www.amazon.com/dp/159285849X)
-- [The Happiness Hypothesis](http://www.amazon.com/dp/0465028020): Cross-level coherence. Shame. Adversity is essential during teen years, detrimental any other time. Sense making.
 - [The Inner Game of Tennis](http://www.amazon.com/dp/0679778314): Conscious control will impede performance.
 - [The Mindful Brain](http://www.amazon.com/dp/039370470X)
 - [Zen in the Art of Archery](http://www.amazon.com/dp/0375705090): On the value of experience, and the limits of what is knowable through intellect alone.
