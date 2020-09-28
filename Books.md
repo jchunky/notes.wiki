@@ -50,29 +50,29 @@
 - [Pound Foolish](http://www.amazon.com/dp/159184679X)
 
 ### Parenting
-- [**Grit**](http://www.amazon.com/dp/1501111108)
-- [1-2-3 Magic](https://www.amazon.com/dp/0963386190)
-- [Bringing Up Bebe](http://www.amazon.com/dp/0143123580)
+- [**Grit**](http://www.amazon.com/dp/1501111108): How to cultivate persistence and working hard.
+- [1-2-3 Magic](https://www.amazon.com/dp/0963386190): How to avoid throwing a tantrum yourself when your child is frustrating you. This this book is less about discipline, and more about how to think about how you can allow your child to develop and take responsibility for their own behavior. 
+- [Bringing Up Bebe](http://www.amazon.com/dp/0143123580): How the French focus on socializing their children, and how the role of "Parent" does not dominate their identity the way it does for Americans.
 - [Dumbing Us Down](http://www.amazon.com/dp/0865714487): Homeschooled kids in New York state are 5 to 10 years ahead of kids who go to public school.
-- [Hold On to Your Kids](http://www.amazon.com/dp/0375760288)
-- [How to Raise a Wild Child](http://www.amazon.com/dp/0544279328)
+- [Hold On to Your Kids](http://www.amazon.com/dp/0375760288): How peer relationships take over parental relationships, and why this is a bad thing.
+- [How to Raise a Wild Child](http://www.amazon.com/dp/0544279328): This book made me appreciate the importance of getting outside every day with the kids.
 - [How to Talk So Kids Will Listen](http://www.amazon.com/dp/0380811960): Ostensibly, a guide for parents on how to talk with their children. Really, it's about how to talk with human beings.
-- [Igniting a Passion for Reading](http://www.amazon.com/dp/1571103856)
-- [Mindset](http://www.amazon.com/dp/0345472322)
-- [The Read-Aloud Handbook](http://www.amazon.com/dp/0143037390)
+- [Igniting a Passion for Reading](http://www.amazon.com/dp/1571103856): How to have children fall in love with books, and how to have them develop in their ability to think and talk about books.
+- [Mindset](http://www.amazon.com/dp/0345472322): Growth mindset vs fixed mindset.
+- [The Read-Aloud Handbook](http://www.amazon.com/dp/0143037390): Read to your child every day.
 
 ### Philosophy
-- [**12 Rules for Life**](http://www.amazon.com/dp/0345816021)
-- [A Guide to the Good Life](http://www.amazon.com/dp/0195374614)
+- [**12 Rules for Life**](http://www.amazon.com/dp/0345816021): How to live well? Take on the maximum responsibility you can bear.
+- [A Guide to the Good Life](http://www.amazon.com/dp/0195374614): An introduction to Stoic thinking, which is possibly the height of philosophy.
 
 ### Productivity
-- [**Better Than Before**](https://www.amazon.com/dp/0385348630)
-- [**Digital Minimalism**](https://www.amazon.com/dp/0525536515)
-- [**Spark Joy**](http://www.amazon.com/dp/1607749726)
-- [**The Life-Changing Magic of Tidying Up**](https://www.amazon.com/dp/1607747308)
+- [**Better Than Before**](https://www.amazon.com/dp/0385348630): Know thyself. Do only once or every day.
+- [**Digital Minimalism**](https://www.amazon.com/dp/0525536515): High quality leisure.
 - [How to Read a Book](http://www.amazon.com/dp/0671212095): How to read non-fiction efficiently.
-- [The Miracle Morning](http://www.amazon.com/dp/B00AKKS278)
-- [The Well-Educated Mind](https://www.amazon.com/dp/039308096X)
+- [Spark Joy](http://www.amazon.com/dp/1607749726): Optimize for joy.
+- [The Life-Changing Magic of Tidying Up](https://www.amazon.com/dp/1607747308)
+- [The Miracle Morning](http://www.amazon.com/dp/B00AKKS278): Keep a metrics journal.
+- [The Well-Educated Mind](https://www.amazon.com/dp/039308096X): How to participate in the great human conversation.
 
 ### Programming - Javascript
 - [Async JavaScript](http://www.amazon.com/dp/1937785270)
@@ -91,13 +91,13 @@
 - [xUnit Test Patterns](http://www.amazon.com/dp/0131495054)
 
 ### Psychology - Developmental
-- [**Far From the Tree**](http://www.amazon.com/dp/0743236726)
+- [**Far From the Tree**](http://www.amazon.com/dp/0743236726): This removed all fear I had of having children. This book shows that most people have a great capacity for meeting challenge. Challenge, for many people, is something we work hard to avoid, but it can serve to give meaning to your life.
 - [In the Realm of Hungry Ghosts](http://www.amazon.com/dp/155643880X): Functional differentiation is the ability to function depending on certain conditions in the environments. Basic differentiation is the ability to function independent of the environmental context. Lack of attunement in the first 3 years of life makes people vulnerable to addiction. Attunement happens when a child feels understood, accepted, mirrored. Bare attention. Counter will: we naturally resist external and internal imposition. Shame destroys motivation.
-- [When the Body Says No](http://www.amazon.com/dp/0470923350)
+- [When the Body Says No](http://www.amazon.com/dp/0470923350): If you don't say "no", your body will do so in the form of illness.
 
 ### Psychology - Miscellaneous
-- [**Give and Take**](http://www.amazon.com/dp/0143124986)
-- [Games Criminals Play](http://www.amazon.com/dp/0960522603)
+- [**Give and Take**](http://www.amazon.com/dp/0143124986): Give to everyone, but cutoff takers once you identify them.
+- [Games Criminals Play](http://www.amazon.com/dp/0960522603): In any interaction, the person with the strongest agenda and preparation will determine the outcome. Any time you feel like you can't talk to someone (because of embarrassment or fear), you should immediately talk to someone to gain perspective and insight.
 - [Influence](http://www.amazon.com/dp/006124189X): Defense from reciprocation: distinguish between favor and compliance trick. Defense from consistency: follow my gut; tell person the trick they are employing; ask ourselves if we would do the same thing if we could go back in time.
 - [The Robot's Rebellion](http://www.amazon.com/dp/0226771253): Cognitive dissonance arises from the conflict between the organism and the replicators (genes and memes). Reason is the organism's defense against replicators.
 
