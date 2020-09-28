@@ -95,3 +95,4 @@
 - [**Homo Deus**](http://www.amazon.com/dp/0062464310)
 - [**Origin Story**](http://www.amazon.com/dp/0316392006)
 - [**Sapiens**](http://www.amazon.com/dp/0062316095)
+- [Arithmetic](https://www.amazon.com/dp/067423751X)
