@@ -11,6 +11,10 @@
 ### Art
 - [How to Draw Fantasy Art and RPG Maps](https://www.amazon.com/dp/1440340242)
 
+### Biography
+- [Hillbilly Elegy](https://www.amazon.com/dp/0062300547)
+- [The Autobiography of Benjamin Franklin](https://www.amazon.com/dp/1517387337)
+
 ### Business
 - [Artful Making](http://www.amazon.com/dp/0130086959): "Mistake", "failure", and "experiment" are not useful words to artists.
 - [B4B](http://www.amazon.com/dp/0986046205)
