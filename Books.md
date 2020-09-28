@@ -71,7 +71,7 @@
 - [How to Read a Book](http://www.amazon.com/dp/0671212095): How to read non-fiction efficiently.
 - [Spark Joy](http://www.amazon.com/dp/1607749726): Optimize for joy.
 - [The Life-Changing Magic of Tidying Up](https://www.amazon.com/dp/1607747308)
-- [The Miracle Morning](http://www.amazon.com/dp/B00AKKS278): Keep a metrics journal.
+- [The Miracle Morning](http://www.amazon.com/dp/B00AKKS278): Keep a metrics journal. Develop self-awareness. Change your relationship with yourself to intentionally become the person you want to be.
 - [The Well-Educated Mind](https://www.amazon.com/dp/039308096X): How to participate in the great human conversation. Keep a reading journal. Only write one sentence per chapter. Write a succinct and descriptive title for each book.
 
 ### Programming - Javascript
