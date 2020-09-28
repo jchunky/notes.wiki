@@ -51,8 +51,15 @@
 
 ### Parenting
 - [**Grit**](http://www.amazon.com/dp/1501111108)
+- [1-2-3 Magic](https://www.amazon.com/dp/0963386190)
+- [Bringing Up Bebe](http://www.amazon.com/dp/0143123580)
+- [Dumbing Us Down](http://www.amazon.com/dp/0865714487): Homeschooled kids in New York state are 5 to 10 years ahead of kids who go to public school.
+- [How to Raise a Wild Child](http://www.amazon.com/dp/0544279328)
 - [How to Talk So Kids Will Listen](http://www.amazon.com/dp/0380811960): Ostensibly, a guide for parents on how to talk with their children. Really, it's about how to talk with human beings.
+- [Igniting a Passion for Reading](http://www.amazon.com/dp/1571103856)
+- [Let Them Eat Dirt](https://www.amazon.com/dp/1616207388)
 - [Mindset](http://www.amazon.com/dp/0345472322)
+- [The Read-Aloud Handbook](http://www.amazon.com/dp/0143037390)
 
 ### Philosophy
 - [**12 Rules for Life**](http://www.amazon.com/dp/0345816021)
