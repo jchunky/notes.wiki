@@ -90,14 +90,8 @@
 - [**Your Money or Your Life**](http://www.amazon.com/dp/0143115766)
 
 ### Parenting
-- [1-2-3 Magic](https://www.amazon.com/dp/0963386190)
 - [Birth Story (Movie)](http://www.imdb.com/title/tt2395155): Origins of the modern midwifery movement in the United States.
-- [Bringing Up Bebe](http://www.amazon.com/dp/0143123580)
-- [Dumbing Us Down](http://www.amazon.com/dp/0865714487): Homeschooled kids in New York state are 5 to 10 years ahead of kids who go to public school.
 - [Hold On to Your Kids](http://www.amazon.com/dp/0375760288)
-- [How to Raise a Wild Child](http://www.amazon.com/dp/0544279328)
-- [Igniting a Passion for Reading](http://www.amazon.com/dp/1571103856)
-- [Let Them Eat Dirt](https://www.amazon.com/dp/1616207388)
 - [Little Rabbit's New Baby](http://www.amazon.com/dp/1561459151): A children's book to help the first child prepare for the arrival of the second child.
 - [Reclaiming Conversation](http://www.amazon.com/dp/1594205558)
 - [Self-Reg](http://www.amazon.com/dp/1594206090)
@@ -107,7 +101,6 @@
 - [The Business of Being Born (Movie)](http://www.imdb.com/title/tt0995061): Shows the escalation of intervention in the modern medical system in the United States.
 - [The Continuum Concept](http://www.amazon.com/dp/0201050714): An account of how the Yequana South American Indians raise their children. The Yequana hold their children continuously for the first year. They don't protect their children, and they don't coerce or make decisions for their children. The impact of these behaviors on the children is remarkable.
 - [The New Basics](https://www.amazon.com/dp/0060535482)
-- [The Read-Aloud Handbook](http://www.amazon.com/dp/0143037390)
 - [When Your Doctor is Wrong: Hepatitis B Vaccine and Autism](http://www.amazon.com/dp/1401029736)
 
 ### Philosophy
