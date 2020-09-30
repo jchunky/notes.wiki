@@ -30,6 +30,9 @@
 - [**Food: What the Heck Should I Eat**](http://www.amazon.com/dp/0316338869)
 
 ### History
+- [Homo Deus](http://www.amazon.com/dp/0062464310)
+- [Origin Story](http://www.amazon.com/dp/0316392006)
+- [Sapiens](http://www.amazon.com/dp/0062316095)
 - [Zealot](http://www.amazon.com/dp/0812981480)
 
 ### Home Schooling
@@ -108,6 +111,3 @@
 ### Science
 - [Algorithms to Live By](http://www.amazon.com/dp/1250118360)
 - [Arithmetic](https://www.amazon.com/dp/067423751X)
-- [Homo Deus](http://www.amazon.com/dp/0062464310)
-- [Origin Story](http://www.amazon.com/dp/0316392006)
-- [Sapiens](http://www.amazon.com/dp/0062316095)
