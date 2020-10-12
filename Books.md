@@ -28,7 +28,7 @@
 
 ### Health
 - [**Becoming a Supple Leopard**](http://www.amazon.com/dp/1628600837)
-- [**Food: What the Heck Should I Eat**](http://www.amazon.com/dp/0316338869)
+- [In Defense of Food](https://www.amazon.com/dp/0143114964)
 
 ### History
 - [Homo Deus](http://www.amazon.com/dp/0062464310)
