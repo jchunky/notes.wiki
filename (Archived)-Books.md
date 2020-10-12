@@ -76,6 +76,7 @@
 - [Anticancer](http://www.amazon.com/dp/1554682223)
 - [Deskbound](http://www.amazon.com/dp/1628600586)
 - [Food Rules](http://www.amazon.com/dp/1594203083)
+- [Food: What the Heck Should I Eat](http://www.amazon.com/dp/0316338869)
 - [Ready to Run](http://www.amazon.com/dp/1628600098)
 - [The Protein Power Lifeplan](http://www.amazon.com/dp/0446678678)
 - [Wheat Belly](http://www.amazon.com/dp/1609614798)
