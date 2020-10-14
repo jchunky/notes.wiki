@@ -12,7 +12,7 @@
 - [The Responsibility Virus](http://www.amazon.com/dp/0465044115): On the costs of avoiding uncomfortable conversations, and how to hold such conversations well.
 
 ### Communication
-- [**On Writing Well**](http://www.amazon.com/dp/0060891548): Write for myself.
+- [**On Writing Well**](http://www.amazon.com/dp/0060891548): Write for yourself.
 - [Illuminate](https://www.amazon.com/dp/1101980168): How to use narrative to align and motivate people in a shared challenge.
 - [Made to Stick](http://www.amazon.com/dp/1400064287): How to present ideas in a compelling manner.
 - [Words That Work In Business](http://www.amazon.com/dp/1892005018): A simple recipe for how to apply Non-Violent Communication. 
