@@ -15,6 +15,7 @@
 - [**On Writing Well**](http://www.amazon.com/dp/0060891548): Write for yourself.
 - [Illuminate](https://www.amazon.com/dp/1101980168): How to use narrative to align and motivate people in a shared challenge.
 - [Made to Stick](http://www.amazon.com/dp/1400064287): How to present ideas in a compelling manner.
+- [Words in Context](http://www.amazon.com/dp/477002780X): Boundaries in the semantic landscape are, for the most part, arbitrary.
 - [Words That Work In Business](http://www.amazon.com/dp/1892005018): A simple recipe for how to apply Non-Violent Communication. 
 
 ### Design
@@ -103,6 +104,7 @@
 
 ### Psychology - Miscellaneous
 - [**Give and Take**](http://www.amazon.com/dp/0143124986): The happiest and unhappiest people are both Givers. The unhappy ones give to everyone. The happy ones do not give to Takers. The Golden Rule: give to everyone, but cutoff Takers once you identify them. Givers ask for help easily. Givers see the best in people, and their expectations usually cause others to meet those expectations. Givers outperform others because they create networks of learning. Givers outperform others because they have stronger motivation (purpose beyond themselves). Cultivate activities outside of work, but related to the larger mission of work, to avoid burnout. One Taker will neutralize the presence of ten Givers. Givers are successful because the vast majority of people are Matchers. Matchers go out of their way to reward Givers and punish Takers. Matchers handicap themselves because they don't ask for help if they don't think they can reciprocate.
+- [Games Criminals Play](http://www.amazon.com/dp/0960522603): In any interaction, the person with the strongest agenda and preparation will determine the outcome. Any time you feel like you can't talk to someone (because of embarrassment or fear), you should immediately talk to someone to gain perspective and insight.
 - [Influence](http://www.amazon.com/dp/006124189X): Defense from reciprocation: distinguish between favor and compliance trick. Defense from consistency: follow your gut; tell person the trick they are employing; ask yourself if you would do the same thing if you could go back in time.
 - [The Happiness Hypothesis](http://www.amazon.com/dp/0465028020): Cross-level coherence. Shame. Adversity is essential during teen years, detrimental any other time. Sense making.
 - [The Moral Animal](http://www.amazon.com/dp/0679763996): Humans are built for self-deception.
