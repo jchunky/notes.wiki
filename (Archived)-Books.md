@@ -38,7 +38,6 @@
 - [The Improv Handbook](http://www.amazon.com/dp/0826428584)
 - [True and False: Heresy and Common Sense for the Actor](http://www.amazon.com/dp/0679772642): Belief produces self-deception.
 - [Why Am I Afraid to Tell You Who I Am](http://www.amazon.com/dp/0883473232): Express "gut level" feelings and emotions as they are experienced.
-- [Words in Context](http://www.amazon.com/dp/477002780X): Boundaries in the semantic landscape are, for the most part, arbitrary.
 - [Writing Down the Bones](http://www.amazon.com/dp/0877733759)
 
 ### Design
@@ -183,7 +182,6 @@
 - [**Mating in Captivity**](https://www.amazon.com/dp/0060753641)
 - [**The Way of the Superior Man**](http://www.amazon.com/dp/1591792576)
 - [Blink](http://www.amazon.com/dp/0316010669): Experts and non-experts make high-quality decisions in different ways. Non-experts will actually impair the quality of their decisions if they articulate their reasoning during decision-making.
-- [Games Criminals Play](http://www.amazon.com/dp/0960522603): In any interaction, the person with the strongest agenda and preparation will determine the outcome. Any time you feel like you can't talk to someone (because of embarrassment or fear), you should immediately talk to someone to gain perspective and insight.
 - [How to Be an Assertive Woman](http://www.amazon.com/dp/B000VF265Q)
 - [Mental Traps](http://www.amazon.com/dp/0385662505): Stress and misery are not caused by what happens to us. They are caused by how we think about what happens to us.
 - [Outliers](http://www.amazon.com/dp/0316017922): Mastery is ten thousand hours.
