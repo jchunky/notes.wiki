@@ -74,6 +74,7 @@
 ### Productivity
 - [**Better Than Before**](https://www.amazon.com/dp/0385348630): Know thyself. Do only once or every day.
 - [**Digital Minimalism**](https://www.amazon.com/dp/0525536515): We are losing the capacity for solace. High quality leisure. Renunciation creates more well being than the benefits of what is being renounced. This is only true if the person renouncing has a clear picture of what they value, and how the act of renunciation is optimizing for what they value.
+- [Atomic Habits](https://www.amazon.com/dp/0735211299)
 - [How to Read a Book](http://www.amazon.com/dp/0671212095): How to read non-fiction efficiently.
 - [Spark Joy](http://www.amazon.com/dp/1607749726): Optimize for joy. Most people have three categories: things you love, things you don't love, and things you have to keep. Marie Kondo refuses to accept the third category. This uncompromising attitude allows her to optimize for joy in creative and surprisingly effective ways.
 - [The Life-Changing Magic of Tidying Up](https://www.amazon.com/dp/1607747308)
