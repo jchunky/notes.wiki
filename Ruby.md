@@ -150,6 +150,7 @@
 - [The Future of Programming by Bret Victor](https://www.youtube.com/watch?v=8pTEmbeENF4)
 - [The Soul of Erlang and Elixir by Saša Jurić](https://www.youtube.com/watch?v=JvBT4XBdoUE)
 - [Turbolinks 5: I Can’t Believe It’s Not Native! by Sam Stephenson](https://www.youtube.com/watch?v=SWEts0rlezA)
+- [Use "barewords" to embrace the true power of late-binding in Ruby by Avdi Grimm](https://www.rubytapas.com/2018/06/05/barewords/)
 - [What it Means to Have Good Test Covearage, and why it Matters by Arjun Sharma](https://www.youtube.com/watch?v=rbWUxRNawIw)
 <!--
 - [Functional Principles for OO Development by Jessica Kerr](http://www.youtube.com/watch?v=tq5SQ4W3gRI)
