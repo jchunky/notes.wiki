@@ -90,6 +90,7 @@
 - [**Your Money or Your Life**](http://www.amazon.com/dp/0143115766)
 
 ### Parenting
+- [1-2-3 Magic](https://www.amazon.com/dp/0963386190): How to avoid throwing a tantrum yourself when your child is frustrating you. This book is less about discipline, and more about how you can allow your child to develop and take responsibility for their own behavior. 
 - [Birth Story (Movie)](http://www.imdb.com/title/tt2395155): Origins of the modern midwifery movement in the United States.
 - [Let Them Eat Dirt](https://www.amazon.com/dp/1616207388)
 - [Little Rabbit's New Baby](http://www.amazon.com/dp/1561459151): A children's book to help the first child prepare for the arrival of the second child.
