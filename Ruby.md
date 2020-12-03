@@ -1,8 +1,8 @@
 ### Practice
-- [Advent of Code](https://adventofcode.com/)
 - [Codecademy](http://www.codecademy.com)
 - [Exercism](http://exercism.io/)
 <!--
+- [Advent of Code](https://adventofcode.com/)
 - [CodeCombat](http://codecombat.com)
 - [Code School](https://www.codeschool.com/)
 - [CodeSignal](https://codesignal.com/)
