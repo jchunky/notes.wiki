@@ -93,6 +93,9 @@
 
   # Disable the warning before emptying the Trash
   defaults write com.apple.finder WarnOnEmptyTrash -bool false
+
+  # Disable dock (set dock autohide delay to 1000 seconds; reboot required)
+  defaults write com.apple.dock autohide-delay -float 1000
   ```
 <!--
 - [Disable tailspind and spindump to Speed Up your Mac](https://www.macobserver.com/tips/how-to/disable-tailspind-spindump-macos-cpu-speed/)
