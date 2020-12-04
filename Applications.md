@@ -28,8 +28,10 @@
 - [uBlock Origin Extra](https://chrome.google.com/webstore/detail/ublock-origin-extra/pgdnlhfefecpicbbihgmbmffkjpaplco)
 -->
 
+<!--
 ### Safari Extensions
 - [Ghostery Lite](https://apps.apple.com/us/app/ghostery-lite/id1436953057): Ad blocker.
+-->
 
 <!--
 ### Firefox
