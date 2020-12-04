@@ -50,15 +50,15 @@
 ### Mac Apps
 - [Alfred](http://www.alfredapp.com/): A better Spotlight.
 - [Bartender](http://www.macbartender.com/): Menu bar item control.
-- [Disk Inventory X](http://www.derlien.com/): Disk usage utility.
-- [Karabiner-Elements](https://karabiner-elements.pqrs.org/): Keyboard customizer for Mac.
 - [KeepingYouAwake](https://github.com/newmarcel/KeepingYouAwake#keepingyouawake): Keep Mac awake.
-- [NetSpot](http://www.netspotapp.com/): Detect signal strength to optimize placement of network range extenders.
 - [Spectacle](https://www.spectacleapp.com/): Move and resize windows with keyboard shortcuts.
 <!--
 - [BitBar](https://github.com/matryer/bitbar): Put the output from any script or program in your macOS Menu Bar.
+- [Disk Inventory X](http://www.derlien.com/): Disk usage utility.
 - [Gimp](http://www.gimp.org/): Image editor.
 - [iFixit](http://www.ifixit.com/Info/ID-your-Mac/608): Mac parts and repair manuals.
+- [Karabiner-Elements](https://karabiner-elements.pqrs.org/): Keyboard customizer for Mac.
+- [NetSpot](http://www.netspotapp.com/): Detect signal strength to optimize placement of network range extenders.
 - [PosteRazor](http://posterazor.sourceforge.net/): Posterize an image (i.e. convert an image into a multi-page PDF).
 - [VOX](http://coppertino.com/vox/mac): Music player.
 -->
