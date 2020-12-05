@@ -86,8 +86,9 @@
 
 ### Mac Configuration
 - [.macos](https://github.com/mathiasbynens/dotfiles/blob/master/.macos): Script to configure macOS.
+- [Disable the beep when I perform an invalid action](https://superuser.com/questions/98868)
 - [Enable Touch ID for sudo](https://apple.stackexchange.com/a/306324)
-- [How to resolve 'Error: &lt;application&gt; cannot be opened because the developer cannot be verified'](https://stackoverflow.com/questions/60362018/macos-catalinav-10-15-3-error-chromedriver-cannot-be-opened-because-the-de/64019725#64019725)
+- [Resolve 'Error: &lt;application&gt; cannot be opened because the developer cannot be verified'](https://stackoverflow.com/questions/60362018)
 - [Three Finger Drag](https://support.apple.com/en-ca/HT204609): System Preferences -> Accessibility -> Mouse & Trackpad -> Trackpad Options -> Enable dragging -> three finger drag.
 - Miscellaneous:
   ```
