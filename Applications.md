@@ -14,6 +14,7 @@
 ### Chrome Extensions
 - [Animation Policy](https://chrome.google.com/webstore/detail/animation-policy/ncigbofjfbodhkaffojakplpmnleeoee?hl=en): Disable Autoplay.
 - [Ghostery](https://chrome.google.com/webstore/detail/ghostery-%E2%80%93-privacy-ad-blo/mlomiejdfkolichcflejclcbmpeaniij?hl=en): Ad blocker.
+- [Mediumship](https://github.com/swapagarwal/mediumship): Disable Medium paywall.
 - [Open Slack in Browser, not App](https://chrome.google.com/webstore/detail/open-slack-in-browser-not/jkgehijlkoolgcjifalbiicaomkngakb?hl=en)
 - [Stylus](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne): Use this [instead of Stylish.](https://news.ycombinator.com/item?id=17447816)
 - [uBlock Origin](https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm?hl=en): Ad blocker.
@@ -24,7 +25,6 @@
 -->
 <!--
 - [Bookmark Favicon Changer](https://chrome.google.com/webstore/detail/bookmark-favicon-changer/acmfnomgphggonodopogfbmkneepfgnh/)
-- [Mediumship](https://github.com/swapagarwal/mediumship): Disable Medium paywall.
 - [uBlock Origin Extra](https://chrome.google.com/webstore/detail/ublock-origin-extra/pgdnlhfefecpicbbihgmbmffkjpaplco)
 -->
 
@@ -88,7 +88,6 @@
 - [.macos](https://github.com/mathiasbynens/dotfiles/blob/master/.macos): Script to configure macOS.
 - [Disable the beep when I perform an invalid action](https://superuser.com/questions/98868)
 - [Enable Touch ID for sudo](https://apple.stackexchange.com/a/306324)
-- [Resolve 'Error: &lt;application&gt; cannot be opened because the developer cannot be verified'](https://stackoverflow.com/questions/60362018)
 - [Three Finger Drag](https://support.apple.com/en-ca/HT204609): System Preferences -> Accessibility -> Mouse & Trackpad -> Trackpad Options -> Enable dragging -> three finger drag.
 - Miscellaneous:
   ```
@@ -106,6 +105,7 @@
   ```
 <!--
 - [Disable tailspind and spindump to Speed Up your Mac](https://www.macobserver.com/tips/how-to/disable-tailspind-spindump-macos-cpu-speed/)
+- [Resolve 'Error: &lt;application&gt; cannot be opened because the developer cannot be verified'](https://stackoverflow.com/questions/60362018)
 -->
 
 ### Developer Setup
