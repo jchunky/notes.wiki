@@ -22,7 +22,6 @@
 - [Gilded Rose](https://github.com/jchunky/GildedRose-Refactoring-Kata)
 - [Medicine Clash](https://github.com/jchunky/KataMedicineClash)
 - [Parrot](https://github.com/jchunky/Parrot-Refactoring-Kata)
-- [Refactoring a Test](https://github.com/jchunky/refactoring_a_test)
 - [Supermarket Receipt](https://github.com/jchunky/SupermarketReceipt-Refactoring-Kata)
 - [Tennis](https://github.com/jchunky/Tennis-Refactoring-Kata)
 - [Theatrical Players](https://github.com/jchunky/Theatrical-Players-Refactoring-Kata)
@@ -37,6 +36,7 @@
 - [Exos](https://github.com/jchunky/exos)
 - [Fp4rd](https://github.com/jchunky/fp4rd)
 - [Racing Car](https://github.com/jchunky/Racing-Car-Katas)
+- [Refactoring a Test](https://github.com/jchunky/refactoring_a_test)
 - [Statement](https://github.com/jchunky/statement_kata)
 - [Top Gear](https://github.com/jchunky/TopGearKata)
 -->
