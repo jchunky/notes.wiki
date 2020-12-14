@@ -17,7 +17,6 @@
 -->
 
 ### Katas
-- [Alphanumeric Sort](https://github.com/jchunky/alphanumeric-sort)
 - [Bowling Game](https://github.com/jchunky/bowling_game_kata)
 - [English Number](https://github.com/jchunky/english_number_kata)
 - [Gilded Rose](https://github.com/jchunky/GildedRose-Refactoring-Kata)
@@ -31,6 +30,7 @@
 - [Yatzy](https://github.com/jchunky/Yatzy-Refactoring-Kata)
 
 <!--
+- [Alphanumeric Sort](https://github.com/jchunky/alphanumeric-sort)
 - [Emily Bache: Refactoring Katas](https://github.com/emilybache)
 - [Data Munging](http://codekata.com/kata/kata04-data-munging/)
 - [Diamond](https://github.com/jchunky/DiamondKata)
