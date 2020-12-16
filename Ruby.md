@@ -22,7 +22,6 @@
 - [Parrot](https://github.com/jchunky/Parrot-Refactoring-Kata)
 - [Supermarket Receipt](https://github.com/jchunky/SupermarketReceipt-Refactoring-Kata)
 - [Tennis](https://github.com/jchunky/Tennis-Refactoring-Kata)
-- [Theatrical Players](https://github.com/jchunky/Theatrical-Players-Refactoring-Kata)
 - [Trivia](https://github.com/jchunky/trivia)
 - [Yatzy](https://github.com/jchunky/Yatzy-Refactoring-Kata)
 
@@ -38,6 +37,7 @@
 - [Racing Car](https://github.com/jchunky/Racing-Car-Katas)
 - [Refactoring a Test](https://github.com/jchunky/refactoring_a_test)
 - [Statement](https://github.com/jchunky/statement_kata)
+- [Theatrical Players](https://github.com/jchunky/Theatrical-Players-Refactoring-Kata)
 - [Top Gear](https://github.com/jchunky/TopGearKata)
 -->
 
