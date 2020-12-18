@@ -113,7 +113,7 @@
 
 ### Developer Setup
 - [My dotfiles](https://github.com/jchunky/dotfiles)
-- [entr](https://github.com/eradman/entr)
+- [entr](https://github.com/eradman/entr): A utility for running arbitrary commands when files change.
 - [Homebrew](https://brew.sh/): Package Manager for macOS.
   - [brew bundle](https://github.com/Homebrew/homebrew-bundle): Bundler for Homebrew.
   - [brew rmtree](https://github.com/beeftornado/homebrew-rmtree): Remove a formula and its unused dependencies.
