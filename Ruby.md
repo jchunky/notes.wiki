@@ -42,9 +42,11 @@
 -->
 
 ### Gems
-- [**guard**](https://github.com/guard/guard)
 - [**rubocop**](https://github.com/rubocop-hq/rubocop)
 - [**whats_up**](https://github.com/brymck/whats_up)
+<!--
+- [**guard**](https://github.com/guard/guard)
+-->
 
 ### Reference
 - [**The Ruby Style Guide**](https://rubystyle.guide/)
