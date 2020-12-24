@@ -70,12 +70,18 @@
 ### Programming Apps
 - [GitX](https://github.com/rowanj/gitx): `brew cask install rowanj-gitx`
 - [pgAdmin](https://www.pgadmin.org/): SQL client.
+- [RubyMine](http://www.jetbrains.com/ruby/): Ruby IDE.
+  - Disable extraneous plugins
+  - [Enable mnemonics](https://stackoverflow.com/questions/44542792/how-to-access-mnemonics-in-intellij-2017-on-mac/44543906#44543906)
+  - [entr](https://github.com/eradman/entr): use to run tests
+  - Global [File Watcher](https://www.jetbrains.com/help/ruby/using-file-watchers.html): Create [a script to format Ruby on save using RuboCop](https://github.com/jchunky/dotfiles/blob/main/.bin/format_ruby). A script is necessary to ensure that 'bundle exec' is used to call RuboCop.
+  - [Prettier RubyMine plugin](https://www.jetbrains.com/help/ruby/prettier.html)
+  - Sublime keyboard shortcuts
 - [Sourcetree](https://www.sourcetreeapp.com/): Git client.
-- [Sublime Text](http://www.sublimetext.com/): My preferred text editor.
 <!--
 - [Postgres.app](http://postgresapp.com/): Simple Mac Postgres server.
-- [RubyMine](http://www.jetbrains.com/ruby/): Ruby IDE.
 - [Scroll Reverser](https://pilotmoon.com/scrollreverser/): Quickly toggle scroll direction.
+- [Sublime Text](http://www.sublimetext.com/): My preferred text editor.
 - [UMLGraph](http://www.umlgraph.org/): Declarative drawing of UML diagrams.
   - [Ant build file for UMLGraph](http://gist.github.com/326158)
   - UMLGraph recognizes [X-Windows Colors](http://cubit.sandia.gov/help-version8.1/Appendix/X-Windows_Colors.html).
@@ -86,8 +92,10 @@
 
 ### Mac Configuration
 - [.macos](https://github.com/mathiasbynens/dotfiles/blob/master/.macos): Script to configure macOS.
+- Disable extraneous keyboard shortcuts (eliminate conflicts with RubyMine)
 - [Disable the beep when I perform an invalid action](https://superuser.com/questions/98868)
 - [Enable Touch ID for sudo](https://apple.stackexchange.com/a/306324)
+- Exclude home directory from Spotlight (eliminate needless indexing)
 - [Three Finger Drag](https://support.apple.com/en-ca/HT204609): System Preferences -> Accessibility -> Mouse & Trackpad -> Trackpad Options -> Enable dragging -> three finger drag.
 - Miscellaneous:
   ```
@@ -144,7 +152,6 @@
   echo "gem: --no-document" >> ~/.gemrc
   ```
 <!--
-- [entr](http://entrproject.org/)
 - [rbenv-default-gems](https://github.com/rbenv/rbenv-default-gems)
 - [Remove .DS_Store files from a Git repository](https://stackoverflow.com/questions/107701#6701239)
 -->
