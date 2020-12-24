@@ -29,7 +29,7 @@
   - Disable extraneous RubyMine plugins.
   - [Enable mnemonics](https://stackoverflow.com/questions/44542792/how-to-access-mnemonics-in-intellij-2017-on-mac/44543906#44543906): For enabling keyboard shortcuts in dialog prompts during refactoring.
   - [entr](#developer-setup): Use to run tests.
-  - [File Watcher](https://drive.google.com/file/d/1D7JkvJ_nZ4x77jKEYELNjn0lXDiVUP-Z/view?usp=sharing): Create [a script to format Ruby on save using RuboCop](https://github.com/jchunky/dotfiles/blob/main/.bin/format_ruby). A script is necessary to ensure that 'bundle exec' is used to call RuboCop. You can make the File Watcher global across projects.
+  - [File Watcher](https://www.jetbrains.com/help/ruby/using-file-watchers.html): Create a [File Watcher format Ruby on save](https://drive.google.com/file/d/1wymnwG_ZO5nj32Rhkh_vMN3JdQWSltW2/view?usp=sharing) using [a script to format Ruby on save using RuboCop](https://github.com/jchunky/dotfiles/blob/main/.bin/format_ruby). A script is necessary to ensure that 'bundle exec' is used to call RuboCop. You can make the File Watcher global across projects.
   - [Prettier RubyMine plugin](https://www.jetbrains.com/help/ruby/prettier.html): Format JavaScript on save.
 
 <!--
