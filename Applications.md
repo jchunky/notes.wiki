@@ -74,6 +74,20 @@
   - Open new tabs in iTerm in the current directory: iTerm2 -> Preferences -> Profiles -> General -> Working Directory -> Reuse previous session's directory.
   - [[ItermWithRubyMineHotkeys]]
 - [pgAdmin](https://www.pgadmin.org/): SQL client.
+- [Sourcetree](https://www.sourcetreeapp.com/): Git client.
+<!--
+- [Postgres.app](http://postgresapp.com/): Simple Mac Postgres server.
+- [Scroll Reverser](https://pilotmoon.com/scrollreverser/): Quickly toggle scroll direction.
+- [Sublime Text](http://www.sublimetext.com/): My preferred text editor.
+- [UMLGraph](http://www.umlgraph.org/): Declarative drawing of UML diagrams.
+  - [Ant build file for UMLGraph](http://gist.github.com/326158)
+  - UMLGraph recognizes [X-Windows Colors](http://cubit.sandia.gov/help-version8.1/Appendix/X-Windows_Colors.html).
+- [VirtualBox](https://www.virtualbox.org/): Free VM software.
+  - [Microsoft IE VMs](https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/): Test VMs of IE.
+- [Viscosity](https://www.sparklabs.com/viscosity/): A better Tunnelblick.
+-->
+
+### RubyMine
 - [RubyMine](http://www.jetbrains.com/ruby/): Ruby IDE.
   - Disable extraneous RubyMine plugins.
   - [Enable mnemonics](https://stackoverflow.com/questions/44542792/how-to-access-mnemonics-in-intellij-2017-on-mac/44543906#44543906): For enabling keyboard shortcuts in dialog prompts during refactoring.
@@ -101,18 +115,6 @@
     Select All Occurrences: <Option+Command+D>
     Add Carets to Ends of Selected Lines: <Option+Shift+D>
     ```
-- [Sourcetree](https://www.sourcetreeapp.com/): Git client.
-<!--
-- [Postgres.app](http://postgresapp.com/): Simple Mac Postgres server.
-- [Scroll Reverser](https://pilotmoon.com/scrollreverser/): Quickly toggle scroll direction.
-- [Sublime Text](http://www.sublimetext.com/): My preferred text editor.
-- [UMLGraph](http://www.umlgraph.org/): Declarative drawing of UML diagrams.
-  - [Ant build file for UMLGraph](http://gist.github.com/326158)
-  - UMLGraph recognizes [X-Windows Colors](http://cubit.sandia.gov/help-version8.1/Appendix/X-Windows_Colors.html).
-- [VirtualBox](https://www.virtualbox.org/): Free VM software.
-  - [Microsoft IE VMs](https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/): Test VMs of IE.
-- [Viscosity](https://www.sparklabs.com/viscosity/): A better Tunnelblick.
--->
 
 ### Mac Configuration
 - [.macos](https://github.com/mathiasbynens/dotfiles/blob/master/.macos): Script to configure macOS.
