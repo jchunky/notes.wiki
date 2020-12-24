@@ -71,12 +71,12 @@
 - [GitX](https://github.com/rowanj/gitx): `brew cask install rowanj-gitx`
 - [pgAdmin](https://www.pgadmin.org/): SQL client.
 - [RubyMine](http://www.jetbrains.com/ruby/): Ruby IDE.
-  - Disable extraneous plugins
-  - [Enable mnemonics](https://stackoverflow.com/questions/44542792/how-to-access-mnemonics-in-intellij-2017-on-mac/44543906#44543906)
-  - [entr](https://github.com/eradman/entr): use to run tests
-  - Global [File Watcher](https://www.jetbrains.com/help/ruby/using-file-watchers.html): Create [a script to format Ruby on save using RuboCop](https://github.com/jchunky/dotfiles/blob/main/.bin/format_ruby). A script is necessary to ensure that 'bundle exec' is used to call RuboCop.
-  - [Prettier RubyMine plugin](https://www.jetbrains.com/help/ruby/prettier.html)
-  - Sublime keyboard shortcuts
+  - Disable extraneous RubyMine plugins.
+  - [Enable mnemonics](https://stackoverflow.com/questions/44542792/how-to-access-mnemonics-in-intellij-2017-on-mac/44543906#44543906): For enabling keyboard shortcuts in dialog prompts during refactoring.
+  - [entr](https://github.com/eradman/entr): Use to run tests.
+  - [File Watcher](https://www.jetbrains.com/help/ruby/using-file-watchers.html): Create [a script to format Ruby on save using RuboCop](https://github.com/jchunky/dotfiles/blob/main/.bin/format_ruby). A script is necessary to ensure that 'bundle exec' is used to call RuboCop. You can make the File Watcher global across projects.
+  - [Prettier RubyMine plugin](https://www.jetbrains.com/help/ruby/prettier.html): Format JavaScript on save.
+  - Sublime keyboard shortcuts.
 - [Sourcetree](https://www.sourcetreeapp.com/): Git client.
 <!--
 - [Postgres.app](http://postgresapp.com/): Simple Mac Postgres server.
