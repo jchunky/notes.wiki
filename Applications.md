@@ -69,6 +69,10 @@
 
 ### Programming Apps
 - [GitX](https://github.com/rowanj/gitx): `brew cask install rowanj-gitx`
+- [iTerm2](http://iterm2.com/): Replaces Terminal on my Mac.
+  - How to see invisible text in iTerm2: iTerm2 -> Preferences -> Profiles -> Colors -> Minimum contrast -> Move slider about a third of the way.
+  - Open new tabs in iTerm in the current directory: iTerm2 -> Preferences -> Profiles -> General -> Working Directory -> Reuse previous session's directory.
+  - [[ItermWithRubyMineHotkeys]]
 - [pgAdmin](https://www.pgadmin.org/): SQL client.
 - [RubyMine](http://www.jetbrains.com/ruby/): Ruby IDE.
   - Disable extraneous RubyMine plugins.
@@ -125,10 +129,6 @@
 - [Homebrew](https://brew.sh/): Package Manager for macOS.
   - [brew bundle](https://github.com/Homebrew/homebrew-bundle): Bundler for Homebrew.
   - [brew rmtree](https://github.com/beeftornado/homebrew-rmtree): Remove a formula and its unused dependencies.
-- [iTerm2](http://iterm2.com/): Replaces Terminal on my Mac.
-  - How to see invisible text in iTerm2: iTerm2 -> Preferences -> Profiles -> Colors -> Minimum contrast -> Move slider about a third of the way.
-  - Open new tabs in iTerm in the current directory: iTerm2 -> Preferences -> Profiles -> General -> Working Directory -> Reuse previous session's directory.
-  - [[ItermWithRubyMineHotkeys]]
 - [stow](https://www.gnu.org/software/stow/)
   - [Using GNU stow to manage your dotfiles](http://brandon.invergo.net/news/2012-05-26-using-gnu-stow-to-manage-your-dotfiles.html)
   - [Managing dotfiles with GNU stow](https://alexpearce.me/2016/02/managing-dotfiles-with-stow/)
