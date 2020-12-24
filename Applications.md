@@ -64,10 +64,11 @@
 - [Disable the beep when I perform an invalid action](https://superuser.com/questions/98868)
 - [Enable Touch ID for sudo](https://apple.stackexchange.com/a/306324)
 - Exclude home directory from Spotlight (eliminate needless indexing).
-- Show Battery percentage.
 - [Three Finger Drag](https://support.apple.com/en-ca/HT204609): System Preferences -> Accessibility -> Mouse & Trackpad -> Trackpad Options -> Enable dragging -> three finger drag.
-- Turn off Transparency in Accessibility options.
-- Turn off sound on startup.
+- Big Sur:
+  - Show Battery percentage.
+  - Turn off Transparency in Accessibility options.
+  - Turn off sound on startup.
 - Miscellaneous:
   ```
   # Disable power chime
