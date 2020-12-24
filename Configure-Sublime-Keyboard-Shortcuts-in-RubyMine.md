@@ -1,6 +1,7 @@
 ```
 Delete Line: <Control+Shift+K>
 Duplicate Line or Selection: <Option+D>
+Extract Module: <F7>
 Go to File: <Command+T>
 Indent Line or Selection: <Command+]>
 Unindent Line or Selection: <Command+[>
