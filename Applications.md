@@ -92,7 +92,7 @@
 
 ### Mac Configuration
 - [.macos](https://github.com/mathiasbynens/dotfiles/blob/master/.macos): Script to configure macOS.
-- Disable extraneous MacOS keyboard shortcuts (eliminate conflicts with RubyMine).
+- Disable extraneous macOS keyboard shortcuts (eliminate conflicts with RubyMine).
 - [Disable the beep when I perform an invalid action](https://superuser.com/questions/98868)
 - [Enable Touch ID for sudo](https://apple.stackexchange.com/a/306324)
 - Exclude home directory from Spotlight (eliminate needless indexing).
