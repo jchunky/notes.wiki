@@ -1,16 +1,3 @@
-<!--
-### Security Tips
-- [Use an ad blocker.](https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm?hl=en)
-- [Use a password manager.](https://1password.com/)
-- [Generate strong unique passwords for each site.](https://1password.com/password-generator/)
-- [Check if you have an account that has been compromised.](https://haveibeenpwned.com/)
-- [Learn the basics of computer security.](https://www.sans.org/security-awareness-training/ouch-newsletter) 
-- Use two-factor authentication.
-- Encrypt hard drives.
-- Setup non-admin accounts for family and children.
-- Turn on Safe Search in Google.
--->
-
 ### Chrome Extensions
 - [Animation Policy](https://chrome.google.com/webstore/detail/animation-policy/ncigbofjfbodhkaffojakplpmnleeoee?hl=en): Disable animated GIFs.
 - [Ghostery](https://chrome.google.com/webstore/detail/ghostery-%E2%80%93-privacy-ad-blo/mlomiejdfkolichcflejclcbmpeaniij?hl=en): Ad blocker.
@@ -20,62 +7,44 @@
 - [uBlock Origin](https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm?hl=en): Ad blocker.
 - [Video Speed Controller](https://chrome.google.com/webstore/detail/video-speed-controller/nffaoalbilbmmfgbnbgppjihopabppdk): Change default playback speed on YouTube.
 <!--
-  - Settings -> Disable 'Make use of context menu where appropriate'.
-  - Settings -> Disable 'Show the number of blocked requests on the icon'.
--->
-<!--
 - [Bookmark Favicon Changer](https://chrome.google.com/webstore/detail/bookmark-favicon-changer/acmfnomgphggonodopogfbmkneepfgnh/)
 - [uBlock Origin Extra](https://chrome.google.com/webstore/detail/ublock-origin-extra/pgdnlhfefecpicbbihgmbmffkjpaplco)
 -->
 
-<!--
-### Safari Extensions
-- [Ghostery Lite](https://apps.apple.com/us/app/ghostery-lite/id1436953057): Ad blocker.
--->
-
-<!--
-### Firefox
-- [Disable marquee tags](http://www.mozilla.org/unix/customizing.html#usercss): Place 'marquee {display:none !important;}' in 'userContent.css' file.
-- Stop autoplay videos: Set 'media.autoplay.default' to '1'.
-- Stop GIF animation: Set 'image.animation_mode' to 'none'.
--->
-
-### Web Apps
-- [Gmail Search Operators](https://support.google.com/mail/answer/7190?hl=en): In particular, `{}` braces for "OR", and `has:nouserlabels` are very useful for custom filters.
-<!--
-- [Anonymouse](http://anonymouse.org/anonwww.html): Surf anonymously. Good for checking domain name registration.
-- [BuiltWith](https://builtwith.com/)
-- [ClipConverter.cc](http://www.clipconverter.cc): Convert YouTube video to MP3.
-- [Focus T25](https://www.beachbodyondemand.com/programs/focus-t25): Exercise 25 minutes a day.
-- [jsFiddle](http://jsfiddle.net/): Quickly publish and test snippets of JavaScript.
-- [Wealthsimple](https://www.wealthsimple.com): Max out your RRSPs and RESPs with automated monthly deposits.
--->
-
-### Mac Apps
+### Apps
 - [Alfred](http://www.alfredapp.com/): A better Spotlight.
 - [Bartender](http://www.macbartender.com/): Menu bar item control.
-- [KeepingYouAwake](https://github.com/newmarcel/KeepingYouAwake#keepingyouawake): Keep Mac awake.
-- [Spectacle](https://www.spectacleapp.com/): Move and resize windows with keyboard shortcuts.
-<!--
-- [BitBar](https://github.com/matryer/bitbar): Put the output from any script or program in your macOS Menu Bar.
-- [Disk Inventory X](http://www.derlien.com/): Disk usage utility.
-- [Gimp](http://www.gimp.org/): Image editor.
-- [iFixit](http://www.ifixit.com/Info/ID-your-Mac/608): Mac parts and repair manuals.
-- [Karabiner-Elements](https://karabiner-elements.pqrs.org/): Keyboard customizer for Mac.
-- [NetSpot](http://www.netspotapp.com/): Detect signal strength to optimize placement of network range extenders.
-- [PosteRazor](http://posterazor.sourceforge.net/): Posterize an image (i.e. convert an image into a multi-page PDF).
-- [VOX](http://coppertino.com/vox/mac): Music player.
--->
-
-### Programming Apps
 - [GitX](https://github.com/rowanj/gitx): `brew cask install rowanj-gitx`
+- [Gmail Search Operators](https://support.google.com/mail/answer/7190?hl=en): In particular, `{}` braces for "OR", and `has:nouserlabels` are very useful for custom filters.
 - [iTerm2](http://iterm2.com/): Replaces Terminal on my Mac.
   - How to see invisible text in iTerm2: iTerm2 -> Preferences -> Profiles -> Colors -> Minimum contrast -> Move slider about a third of the way.
   - Open new tabs in iTerm in the current directory: iTerm2 -> Preferences -> Profiles -> General -> Working Directory -> Reuse previous session's directory.
   - [[Configure RubyMine Keyboard Shortcuts in iTerm2]]
+- [KeepingYouAwake](https://github.com/newmarcel/KeepingYouAwake#keepingyouawake): Keep Mac awake.
 - [pgAdmin](https://www.pgadmin.org/): SQL client.
+- [RubyMine](https://www.jetbrains.com/ruby/): Ruby IDE.
+  - [[Configure Sublime Keyboard Shortcuts in RubyMine]]
+  - Disable extraneous RubyMine plugins.
+  - [Enable mnemonics](https://stackoverflow.com/questions/44542792/how-to-access-mnemonics-in-intellij-2017-on-mac/44543906#44543906): For enabling keyboard shortcuts in dialog prompts during refactoring.
+  - [entr](#developer-setup): Use to run tests.
+  - [File Watcher](https://drive.google.com/file/d/1D7JkvJ_nZ4x77jKEYELNjn0lXDiVUP-Z/view?usp=sharing): Create [a script to format Ruby on save using RuboCop](https://github.com/jchunky/dotfiles/blob/main/.bin/format_ruby). A script is necessary to ensure that 'bundle exec' is used to call RuboCop. You can make the File Watcher global across projects.
+  - [Prettier RubyMine plugin](https://www.jetbrains.com/help/ruby/prettier.html): Format JavaScript on save.
 - [Sourcetree](https://www.sourcetreeapp.com/): Git client.
+- [Spectacle](https://www.spectacleapp.com/): Move and resize windows with keyboard shortcuts.
+
 <!--
+- [Anonymouse](http://anonymouse.org/anonwww.html): Surf anonymously. Good for checking domain name registration.
+- [BitBar](https://github.com/matryer/bitbar): Put the output from any script or program in your macOS Menu Bar.
+- [BuiltWith](https://builtwith.com/)
+- [ClipConverter.cc](http://www.clipconverter.cc): Convert YouTube video to MP3.
+- [Disk Inventory X](http://www.derlien.com/): Disk usage utility.
+- [Focus T25](https://www.beachbodyondemand.com/programs/focus-t25): Exercise 25 minutes a day.
+- [Gimp](http://www.gimp.org/): Image editor.
+- [iFixit](http://www.ifixit.com/Info/ID-your-Mac/608): Mac parts and repair manuals.
+- [jsFiddle](http://jsfiddle.net/): Quickly publish and test snippets of JavaScript.
+- [Karabiner-Elements](https://karabiner-elements.pqrs.org/): Keyboard customizer for Mac.
+- [NetSpot](http://www.netspotapp.com/): Detect signal strength to optimize placement of network range extenders.
+- [PosteRazor](http://posterazor.sourceforge.net/): Posterize an image (i.e. convert an image into a multi-page PDF).
 - [Postgres.app](http://postgresapp.com/): Simple Mac Postgres server.
 - [Scroll Reverser](https://pilotmoon.com/scrollreverser/): Quickly toggle scroll direction.
 - [Sublime Text](http://www.sublimetext.com/): My preferred text editor.
@@ -85,15 +54,9 @@
 - [VirtualBox](https://www.virtualbox.org/): Free VM software.
   - [Microsoft IE VMs](https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/): Test VMs of IE.
 - [Viscosity](https://www.sparklabs.com/viscosity/): A better Tunnelblick.
+- [VOX](http://coppertino.com/vox/mac): Music player.
+- [Wealthsimple](https://www.wealthsimple.com): Max out your RRSPs and RESPs with automated monthly deposits.
 -->
-
-### RubyMine
-- [[Configure Sublime Keyboard Shortcuts in RubyMine]]
-- Disable extraneous RubyMine plugins.
-- [Enable mnemonics](https://stackoverflow.com/questions/44542792/how-to-access-mnemonics-in-intellij-2017-on-mac/44543906#44543906): For enabling keyboard shortcuts in dialog prompts during refactoring.
-- [entr](#developer-setup): Use to run tests.
-- [File Watcher](https://drive.google.com/file/d/1D7JkvJ_nZ4x77jKEYELNjn0lXDiVUP-Z/view?usp=sharing): Create [a script to format Ruby on save using RuboCop](https://github.com/jchunky/dotfiles/blob/main/.bin/format_ruby). A script is necessary to ensure that 'bundle exec' is used to call RuboCop. You can make the File Watcher global across projects.
-- [Prettier RubyMine plugin](https://www.jetbrains.com/help/ruby/prettier.html): Format JavaScript on save.
 
 ### Mac Configuration
 - [.macos](https://github.com/mathiasbynens/dotfiles/blob/master/.macos): Script to configure macOS.
@@ -157,6 +120,31 @@
 <!--
 - [rbenv-default-gems](https://github.com/rbenv/rbenv-default-gems)
 - [Remove .DS_Store files from a Git repository](https://stackoverflow.com/questions/107701#6701239)
+-->
+
+<!--
+### Security Tips
+- [Use an ad blocker.](https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm?hl=en)
+- [Use a password manager.](https://1password.com/)
+- [Generate strong unique passwords for each site.](https://1password.com/password-generator/)
+- [Check if you have an account that has been compromised.](https://haveibeenpwned.com/)
+- [Learn the basics of computer security.](https://www.sans.org/security-awareness-training/ouch-newsletter) 
+- Use two-factor authentication.
+- Encrypt hard drives.
+- Setup non-admin accounts for family and children.
+- Turn on Safe Search in Google.
+-->
+
+<!--
+### Safari Extensions
+- [Ghostery Lite](https://apps.apple.com/us/app/ghostery-lite/id1436953057): Ad blocker.
+-->
+
+<!--
+### Firefox
+- [Disable marquee tags](http://www.mozilla.org/unix/customizing.html#usercss): Place 'marquee {display:none !important;}' in 'userContent.css' file.
+- Stop autoplay videos: Set 'media.autoplay.default' to '1'.
+- Stop GIF animation: Set 'image.animation_mode' to 'none'.
 -->
 
 <!--
