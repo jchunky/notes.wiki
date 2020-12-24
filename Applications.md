@@ -16,12 +16,14 @@
 - [Bartender](http://www.macbartender.com/): Menu bar item control.
 - [GitX](https://github.com/rowanj/gitx): `brew cask install rowanj-gitx`
 - [Gmail Search Operators](https://support.google.com/mail/answer/7190?hl=en): In particular, `{}` braces for "OR", and `has:nouserlabels` are very useful for custom filters.
+- [KeepingYouAwake](https://github.com/newmarcel/KeepingYouAwake#keepingyouawake): Keep Mac awake.
+- [pgAdmin](https://www.pgadmin.org/): SQL client.
+- [Sourcetree](https://www.sourcetreeapp.com/): Git client.
+- [Spectacle](https://www.spectacleapp.com/): Move and resize windows with keyboard shortcuts.
 - [iTerm2](http://iterm2.com/): Replaces Terminal on my Mac.
   - How to see invisible text in iTerm2: iTerm2 -> Preferences -> Profiles -> Colors -> Minimum contrast -> Move slider about a third of the way.
   - Open new tabs in iTerm in the current directory: iTerm2 -> Preferences -> Profiles -> General -> Working Directory -> Reuse previous session's directory.
   - [[Configure RubyMine Keyboard Shortcuts in iTerm2]]
-- [KeepingYouAwake](https://github.com/newmarcel/KeepingYouAwake#keepingyouawake): Keep Mac awake.
-- [pgAdmin](https://www.pgadmin.org/): SQL client.
 - [RubyMine](https://www.jetbrains.com/ruby/): Ruby IDE.
   - [[Configure Sublime Keyboard Shortcuts in RubyMine]]
   - Disable extraneous RubyMine plugins.
@@ -29,8 +31,6 @@
   - [entr](#developer-setup): Use to run tests.
   - [File Watcher](https://drive.google.com/file/d/1D7JkvJ_nZ4x77jKEYELNjn0lXDiVUP-Z/view?usp=sharing): Create [a script to format Ruby on save using RuboCop](https://github.com/jchunky/dotfiles/blob/main/.bin/format_ruby). A script is necessary to ensure that 'bundle exec' is used to call RuboCop. You can make the File Watcher global across projects.
   - [Prettier RubyMine plugin](https://www.jetbrains.com/help/ruby/prettier.html): Format JavaScript on save.
-- [Sourcetree](https://www.sourcetreeapp.com/): Git client.
-- [Spectacle](https://www.spectacleapp.com/): Move and resize windows with keyboard shortcuts.
 
 <!--
 - [Anonymouse](http://anonymouse.org/anonwww.html): Surf anonymously. Good for checking domain name registration.
