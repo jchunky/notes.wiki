@@ -93,7 +93,7 @@
 - [entr](#developer-setup): Use to run tests.
 - [File Watcher](https://www.jetbrains.com/help/ruby/using-file-watchers.html): Create [a script to format Ruby on save using RuboCop](https://github.com/jchunky/dotfiles/blob/main/.bin/format_ruby). A script is necessary to ensure that 'bundle exec' is used to call RuboCop. You can make the File Watcher global across projects.
 - [Prettier RubyMine plugin](https://www.jetbrains.com/help/ruby/prettier.html): Format JavaScript on save.
-- [[Sublime Keyboard Shortcuts in RubyMine]]
+- [[Configure Sublime Keyboard Shortcuts in RubyMine]]
 
 ### Mac Configuration
 - [.macos](https://github.com/mathiasbynens/dotfiles/blob/master/.macos): Script to configure macOS.
