@@ -12,6 +12,7 @@ Move Caret to Text Start: <Command+Up>
 Move Caret to Text Start with Selection: <Shift+Command+Up>
 Move Line Down: <Control+Command+Down>
 Move Line Up: <Control+Command+Up>
+Rename: <F6>
 
 Add Selection for Next Occurrence: <Command+D>
 Unselect Occurrence: <Shift+Command+D>
