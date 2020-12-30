@@ -67,6 +67,7 @@
 - [Peaceful Parent, Happy Kids](https://www.amazon.com/dp/0399160280)
 - [The Continuum Concept](https://www.amazon.com/dp/0201050714): An account of how the Yequana South American Indians raise their children. The Yequana hold their children continuously for the first year. They don't protect their children, and they don't coerce or make decisions for their children. The impact of these behaviors on the children is remarkable.
 - [The Read-Aloud Handbook](https://www.amazon.com/dp/0143037390): Read to your child every day.
+- [What Great Parents Do](https://www.amazon.com/dp/0399176691): Read to your child every day.
 
 ### Philosophy
 - [**12 Rules for Life**](https://www.amazon.com/dp/0345816021): How to live well? Take on the maximum responsibility you can bear.
