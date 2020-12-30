@@ -165,7 +165,7 @@
 ### Psychology - Evolutionary
 - [Sperm Wars](http://www.amazon.com/dp/1560258489): We are built for opportunistic infidelity, and opportunistic rape. Homosexuality receives hostility, since it confers reproductive advantage.
 - [The Handicap Principle](http://www.amazon.com/dp/0195129148): An explanation of waste in animal behavior. Altruism is a means of expressing social rank.
-- [The Red Queen](http://www.amazon.com/dp/0060556579): How to account for sex? Answer: parasites. The cost of the brain is tremendous. The only advantage is the red queen race of sexual selection: humor and fore play. Brains are like peacock's feathers: arbitrary, perverse, and conferring no relative advantage.
+- [The Red Queen](http://www.amazon.com/dp/0060556579): How to account for sex? Answer: parasites. The cost of the brain is tremendous. The only advantage is the red queen race of sexual selection: humor and foreplay. Brains are like peacock's feathers: arbitrary, perverse, and conferring no relative advantage.
 
 ### Psychology - Mindfulness
 - [**Waking Up**](http://www.amazon.com/dp/1451636024): 5 minutes of daily meditation for 5 weeks results in measurable differences in brain behavior.
