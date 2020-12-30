@@ -30,7 +30,7 @@
 
 ### Health
 - [**Becoming a Supple Leopard**](https://www.amazon.com/dp/1628600837)
-- [In Defense of Food](https://www.amazon.com/dp/0143114964)
+- [In Defense of Food](https://www.amazon.com/dp/0143114964): Eat food. Not too much. Mostly plants.
 
 ### History
 - [Homo Deus](https://www.amazon.com/dp/0062464310)
