@@ -51,9 +51,9 @@
 ### Home Schooling
 - [Teach Your Child to Read in 100 Easy Lessons](https://www.amazon.com/dp/0671631985) (Age 5)
 - [Singapore Math](https://www.amazon.ca/s?i=stripbooks&rh=p_27%3ASingapore+Asian+Publishers) (Grades 1-6)
-- [Susan Wise Bauer](https://susanwisebauer.com/books/)
-  - [First Language Lessons](https://www.amazon.com/s?k=first+language+lessons&i=stripbooks-intl-ship) (Grades 1-4)
+- [First Language Lessons](https://www.amazon.com/s?k=first+language+lessons&i=stripbooks-intl-ship) (Grades 1-4)
 <!--
+- [Susan Wise Bauer](https://susanwisebauer.com/books/)
   - [The Well-Trained Mind](https://www.amazon.com/dp/0393253627)
   - [Writing with Ease](https://www.amazon.com/s?k=%22writing+with+ease%22+bauer&i=stripbooks-intl-ship) (Grades 1-4)
   - [Story of the World](https://www.amazon.com/gp/bookseries/B00CKDHK94) (Grades 1-6)
