@@ -1,9 +1,7 @@
 ### Biography
-- [Educated](https://www.amazon.com/dp/0399590501)
-- [Hillbilly Elegy](https://www.amazon.com/dp/0062300547)
-<!--
+- [**Educated**](https://www.amazon.com/dp/0399590501)
+- [**Hillbilly Elegy**](https://www.amazon.com/dp/0062300547)
 - [The Autobiography of Benjamin Franklin](https://www.amazon.com/dp/1517387337)
--->
 
 ### Business
 - [**Drive**](https://www.amazon.com/dp/1594484805): People are motivated by autonomy, mastery, purpose.
