@@ -14,7 +14,9 @@
 ### Biography
 - [Educated](https://www.amazon.com/dp/0399590501)
 - [Hillbilly Elegy](https://www.amazon.com/dp/0062300547)
+<!--
 - [The Autobiography of Benjamin Franklin](https://www.amazon.com/dp/1517387337)
+-->
 
 ### Business
 - [Artful Making](http://www.amazon.com/dp/0130086959): "Mistake", "failure", and "experiment" are not useful words to artists.
