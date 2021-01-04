@@ -1,3 +1,7 @@
+### Biography
+- [Educated](https://www.amazon.com/dp/0399590501)
+- [Hillbilly Elegy](https://www.amazon.com/dp/0062300547)
+
 ### Business
 - [Drive](https://www.amazon.com/dp/1594484805): People are motivated by autonomy, mastery, purpose.
 - [The One Minute Manager](https://www.amazon.com/dp/8172234996): A recipe for how to do explicit contracting.
