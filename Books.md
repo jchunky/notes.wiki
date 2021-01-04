@@ -42,12 +42,7 @@
 - [The Life-Changing Magic of Tidying Up](https://www.amazon.com/dp/1607747308)
 - [Why We Sleep](https://www.amazon.com/dp/1501144324)
 
-### Programming - Javascript
-- [Async JavaScript](https://www.amazon.com/dp/1937785270)
-- [Functional JavaScript](https://www.amazon.com/dp/1449360726)
-- [Secrets of the JavaScript Ninja](https://www.amazon.com/dp/193398869X)
-
-### Programming - Miscellaneous
+### Programming 
 - [99 Bottles of OOP](https://www.sandimetz.com/99bottles)
 - [Effective Testing with RSpec 3](https://www.amazon.com/dp/1680501984)
 - [Eloquent Ruby](https://www.amazon.com/dp/0321584104)
