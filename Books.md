@@ -49,18 +49,22 @@
 -->
 
 ### Home Schooling
-- [A Little History of the World](https://www.amazon.com/dp/0300197187)
 - [Teach Your Child to Read in 100 Easy Lessons](https://www.amazon.com/dp/0671631985) (Age 5)
-- [What Your Child Needs to Know](https://www.amazon.com/s?k=what+your+needs+to+know+hirsch&i=stripbooks-intl-ship) (Preschool to Grade 6)
 - [Singapore Math](https://www.amazon.ca/s?i=stripbooks&rh=p_27%3ASingapore+Asian+Publishers) (Grades 1-6)
 - [Susan Wise Bauer](https://susanwisebauer.com/books/)
-  - [The Well-Trained Mind](https://www.amazon.com/dp/0393253627)
   - [First Language Lessons](https://www.amazon.com/s?k=first+language+lessons&i=stripbooks-intl-ship) (Grades 1-4)
+<!--
+  - [The Well-Trained Mind](https://www.amazon.com/dp/0393253627)
   - [Writing with Ease](https://www.amazon.com/s?k=%22writing+with+ease%22+bauer&i=stripbooks-intl-ship) (Grades 1-4)
   - [Story of the World](https://www.amazon.com/gp/bookseries/B00CKDHK94) (Grades 1-6)
   - [Grammar for the Well-Trained Mind](https://www.amazon.com/s?k=%22grammar+well+trained%22+susan&i=stripbooks-intl-ship) (Grades 5-8) 
   - [Writing with Skill](https://www.amazon.com/s?k=%22writing+with+skill%22+%22susan+wise+bauer%22&i=stripbooks-intl-ship) (Grades 8-12)
   - [History of the World](https://www.amazon.com/s?k=history+of+the+world+bauer&i=digital-text&i=stripbooks-intl-ship) (Grades 9-12)
+-->
+<!--
+- [A Little History of the World](https://www.amazon.com/dp/0300197187)
+- [What Your Child Needs to Know](https://www.amazon.com/s?k=what+your+needs+to+know+hirsch&i=stripbooks-intl-ship) (Preschool to Grade 6)
+-->
 
 <!--
 ### Money
