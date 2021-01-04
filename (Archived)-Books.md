@@ -197,8 +197,11 @@
 - [You Are Not a Gadget](https://www.amazon.com/dp/0307389979)
 -->
 
-<!--
 ### Programming - Javascript
+- [Async JavaScript](https://www.amazon.com/dp/1937785270)
+- [Functional JavaScript](https://www.amazon.com/dp/1449360726)
+- [Secrets of the JavaScript Ninja](https://www.amazon.com/dp/193398869X)
+<!--
 - [JavaScript: The Good Parts](http://www.amazon.com/dp/0596517742)
 -->
 
