@@ -1,6 +1,6 @@
+<!--
 ### Agile
 - [The Art of Agile Development](http://www.amazon.com/dp/0596527675)
-<!--
 - [Agile Adoption Patterns](http://www.amazon.com/dp/0321514521)
 - [Agile Estimating and Planning](http://www.amazon.com/dp/0131479415)
 - [Agile Management for Software Engineering](http://www.amazon.com/dp/0131424602)
