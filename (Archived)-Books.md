@@ -28,11 +28,11 @@
 - [The Five Dysfunctions of a Team](https://www.amazon.com/dp/0787960756): Many teams never overcome "avoid conflict". Only teams that can engage in catalytic conflict have a hope of becoming strong teams.
 - [The Responsibility Virus](https://www.amazon.com/dp/0465044115): On the costs of avoiding uncomfortable conversations, and how to hold such conversations well.
 <!--
+- [**Good to Great**](http://www.amazon.com/dp/0066620996)
 - [Artful Making](http://www.amazon.com/dp/0130086959): "Mistake", "failure", and "experiment" are not useful words to artists.
 - [B4B](http://www.amazon.com/dp/0986046205)
 - [Collaboration Explained](http://www.amazon.com/dp/0321268776)
 - [Commitment](http://www.amazon.com/dp/9082056909): [Read my review](http://jchunky.blogspot.com/2014/12/real-options.html).
-- [Good to Great](http://www.amazon.com/dp/0066620996)
 - [Impact Mapping](http://www.amazon.com/dp/0955683645)
 - [Lean Enterprise](http://www.amazon.com/dp/1449368425)
 - [Moneyball](http://www.amazon.com/dp/0393324818)
@@ -107,14 +107,14 @@
 
 <!--
 ### Health
+- [**Deskbound**](http://www.amazon.com/dp/1628600586)
+- [**Food: What the Heck Should I Eat**](http://www.amazon.com/dp/0316338869)
+- [**Wheat Belly**](http://www.amazon.com/dp/1609614798)
+- [**Why We Get Fat**](http://www.amazon.com/dp/0307474259)
 - [Anticancer](http://www.amazon.com/dp/1554682223)
-- [Deskbound](http://www.amazon.com/dp/1628600586)
 - [Food Rules](http://www.amazon.com/dp/1594203083)
-- [Food: What the Heck Should I Eat](http://www.amazon.com/dp/0316338869)
 - [Ready to Run](http://www.amazon.com/dp/1628600098)
 - [The Protein Power Lifeplan](http://www.amazon.com/dp/0446678678)
-- [Wheat Belly](http://www.amazon.com/dp/1609614798)
-- [Why We Get Fat](http://www.amazon.com/dp/0307474259)
 - [You Are Your Own Gym](http://www.amazon.com/dp/0345528581)
 -->
 
@@ -138,8 +138,8 @@
 ### Money
 - [Pound Foolish](https://www.amazon.com/dp/159184679X): The idea of "personal finance" is a myth propagated by the personal finance industry.
 <!--
-- [The Wealthy Barber](http://www.amazon.com/dp/0761513116)
-- [Your Money or Your Life](http://www.amazon.com/dp/0143115766)
+- [**The Wealthy Barber**](http://www.amazon.com/dp/0761513116)
+- [**Your Money or Your Life**](http://www.amazon.com/dp/0143115766)
 <!--
 -->
 
@@ -151,14 +151,14 @@
 - [The Continuum Concept](https://www.amazon.com/dp/0201050714): An account of how the Yequana South American Indians raise their children. The Yequana hold their children continuously for the first year. They don't protect their children, and they don't coerce or make decisions for their children. The impact of these behaviors on the children is remarkable.
 - [The Read-Aloud Handbook](https://www.amazon.com/dp/0143037390): Read to your child every day.
 <!--
-- [1-2-3 Magic](https://www.amazon.com/dp/0963386190): How to avoid throwing a tantrum yourself when your child is frustrating you. This book is less about discipline, and more about how you can allow your child to develop and take responsibility for their own behavior. 
+- [**1-2-3 Magic**](https://www.amazon.com/dp/0963386190): How to avoid throwing a tantrum yourself when your child is frustrating you. This book is less about discipline, and more about how you can allow your child to develop and take responsibility for their own behavior. 
+- [**Self-Reg**](http://www.amazon.com/dp/1594206090)
 - [Birth Story (Movie)](http://www.imdb.com/title/tt2395155): Origins of the modern midwifery movement in the United States.
+- [**Simplicity Parenting**](http://www.amazon.com/dp/B002LLRDS8): Children need lots of unstructured time. When it comes to toys, books, and structured activites, less is more. Children benefit from ritual.
 - [Let Them Eat Dirt](https://www.amazon.com/dp/1616207388)
 - [Little Rabbit's New Baby](http://www.amazon.com/dp/1561459151): A children's book to help the first child prepare for the arrival of the second child.
 - [Reclaiming Conversation](http://www.amazon.com/dp/1594205558)
-- [Self-Reg](http://www.amazon.com/dp/1594206090)
 - [Sign With Your Baby](http://www.amazon.com/dp/0966836774): Babies can learn sign language before their vocal cords are ready for speech.
-- [Simplicity Parenting](http://www.amazon.com/dp/B002LLRDS8): Children need lots of unstructured time. When it comes to toys, books, and structured activites, less is more. Children benefit from ritual.
 - [Sleeping with Your Baby](http://www.amazon.com/dp/1930775342)
 - [The Business of Being Born (Movie)](http://www.imdb.com/title/tt0995061): Shows the escalation of intervention in the modern medical system in the United States.
 - [The New Basics](https://www.amazon.com/dp/0060535482)
@@ -168,7 +168,7 @@
 ### Philosophy
 - [A Guide to the Good Life](https://www.amazon.com/dp/0195374614): An introduction to Stoic thinking, which is possibly the height of philosophy.
 <!--
-- [Ego Is the Enemy](http://www.amazon.com/dp/1591847818)
+- [**Ego Is the Enemy**](http://www.amazon.com/dp/1591847818)
 - [Godel, Escher, Bach](http://www.amazon.com/dp/0465026567)
 - [How to Think More About Sex](http://www.amazon.com/dp/125003065X)
 - [Human Nature After Darwin](http://www.amazon.com/dp/0415212448): How to think critically.
@@ -187,12 +187,12 @@
 - [The Miracle Morning](https://www.amazon.com/dp/B00AKKS278): Keep a metrics journal. Develop self-awareness. Change your relationship with yourself to intentionally become the person you want to be.
 - [The Well-Educated Mind](https://www.amazon.com/dp/039308096X): How to participate in the great human conversation. Keep a reading journal. Only write one sentence per chapter. Write a succinct and descriptive title for each book.
 <!--
+- [**Ten Arguments for Deleting Your Social Media Accounts Right Now**](http://www.amazon.com/dp/1250239087)
+- [**The Miracle Equation**](http://www.amazon.com/dp/0593150848)
 - [Getting Things Done](http://www.amazon.com/dp/B00KWG9M2E): The brain is a poor tool for holding to do lists.
 - [Margin](http://www.amazon.com/dp/1576836827): The amount of genuine leisure available in a society is generally in inverse proportion to the amount of labor-saving machinery it employs. -- E. F. Schumacher
 - [Mini Habits](https://www.amazon.com/dp/1494882272)
-- [Ten Arguments for Deleting Your Social Media Accounts Right Now](http://www.amazon.com/dp/1250239087)
 - [The Life-Changing Manga of Tidying Up](https://www.amazon.com/dp/0399580530)
-- [The Miracle Equation](http://www.amazon.com/dp/0593150848)
 - [The Miracle Morning for Addiction Recovery](http://www.amazon.com/dp/B07DWBQSY3)
 - [You Are Not a Gadget](https://www.amazon.com/dp/0307389979)
 -->
@@ -251,12 +251,12 @@
 
 <!--
 ### Psychology - Mindfulness
+- [**The Gifts of Imperfection**](http://www.amazon.com/dp/159285849X)
 - [How You Stand, How You Move, How You Live](http://www.amazon.com/dp/1600940064): People have a great capacity to endure discomfort, but this capacity can diminish through avoidance.
 - [Mindfulness in Plain English](http://www.amazon.com/dp/0861713214): An introduction to the practice of meditation.
 - [Search Inside Yourself](http://www.amazon.com/dp/0062116932)
 - [Stumbling on Happiness](http://www.amazon.com/dp/1400077427): On the futility of pursuing happiness.
 - [The Art of Happiness](http://www.amazon.com/dp/B005H7UGFA)
-- [The Gifts of Imperfection](http://www.amazon.com/dp/159285849X)
 - [The Inner Game of Tennis](http://www.amazon.com/dp/0679778314): Conscious control will impede performance.
 - [The Mindful Brain](http://www.amazon.com/dp/039370470X)
 - [Waking Up](http://www.amazon.com/dp/1451636024): 5 minutes of daily meditation for 5 weeks results in measurable differences in brain behavior.
@@ -270,14 +270,14 @@
 - [The Moral Animal](https://www.amazon.com/dp/0679763996): Humans are built for self-deception.
 - [The Robot's Rebellion](https://www.amazon.com/dp/0226771253): Cognitive dissonance arises from the conflict between the organism and the replicators (genes and memes). Reason is the organism's defense against replicators.
 <!--
-- [Blink](http://www.amazon.com/dp/0316010669): Experts and non-experts make high-quality decisions in different ways. Non-experts will actually impair the quality of their decisions if they articulate their reasoning during decision-making.
+- [**Blink**](http://www.amazon.com/dp/0316010669): Experts and non-experts make high-quality decisions in different ways. Non-experts will actually impair the quality of their decisions if they articulate their reasoning during decision-making.
+- [**Outliers**](http://www.amazon.com/dp/0316017922): Mastery is ten thousand hours.
+- [**Predictably Irrational**](http://www.amazon.com/dp/006135323X)
+- [**The 48 Laws of Power**](http://www.amazon.com/dp/0140280197): What history teaches us about power in human relationships.
 - [How to Be an Assertive Woman](http://www.amazon.com/dp/B000VF265Q)
 - [Mating in Captivity](https://www.amazon.com/dp/0060753641)
 - [Mental Traps](http://www.amazon.com/dp/0385662505): Stress and misery are not caused by what happens to us. They are caused by how we think about what happens to us.
-- [Outliers](http://www.amazon.com/dp/0316017922): Mastery is ten thousand hours.
-- [Predictably Irrational](http://www.amazon.com/dp/006135323X)
 - [Switch](http://www.amazon.com/dp/0385528752)
-- [The 48 Laws of Power](http://www.amazon.com/dp/0140280197): What history teaches us about power in human relationships.
 - [The Art of Seduction](http://www.amazon.com/dp/1861977697): People are starved for theater and play.
 - [The Upside of Irrationality](http://www.amazon.com/dp/0061995037): Ignoring someone's work is equally demotivating as destroying their work.
 - [The Way of the Superior Man](http://www.amazon.com/dp/1591792576)
