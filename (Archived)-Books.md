@@ -229,9 +229,21 @@
 - [Working Effectively with Legacy Code](http://www.amazon.com/dp/0131177052)
 -->
 
-### Psychology - Developmental
+### Psychology 
+- [Blink](http://www.amazon.com/dp/0316010669): Experts and non-experts make high-quality decisions in different ways. Non-experts will actually impair the quality of their decisions if they articulate their reasoning during decision-making.
+- [Games Criminals Play](https://www.amazon.com/dp/0960522603): In any interaction, the person with the strongest agenda and preparation will determine the outcome. Any time you feel like you can't talk to someone (because of embarrassment or fear), you should immediately talk to someone to gain perspective and insight.
+- [Give and Take](https://www.amazon.com/dp/0143124986): The happiest and unhappiest people are both Givers. The unhappy ones give to everyone. The happy ones do not give to Takers. The Golden Rule: give to everyone, but cutoff Takers once you identify them. Givers ask for help easily. Givers see the best in people, and their expectations usually cause others to meet those expectations. Givers outperform others because they create networks of learning. Givers outperform others because they have stronger motivation (purpose beyond themselves). Cultivate activities outside of work, but related to the larger mission of work, to avoid burnout. One Taker will neutralize the presence of ten Givers. Givers are successful because the vast majority of people are Matchers. Matchers go out of their way to reward Givers and punish Takers. Matchers handicap themselves because they don't ask for help if they don't think they can reciprocate.
+- [Outliers](http://www.amazon.com/dp/0316017922): Mastery is ten thousand hours.
+- [Predictably Irrational](http://www.amazon.com/dp/006135323X)
+- [The 48 Laws of Power](http://www.amazon.com/dp/0140280197): What history teaches us about power in human relationships.
 - [The Developing Mind](https://www.amazon.com/dp/1572307404): The brain is principally a tool for social navigation. Consequently, the most influential stimulus in the development of a child is the quality of the emotional interaction the child has with adults.
+- [The Gifts of Imperfection](http://www.amazon.com/dp/159285849X)
+- [The Happiness Hypothesis](https://www.amazon.com/dp/0465028020): Cross-level coherence. Shame. Adversity is essential during teen years, detrimental any other time. Sense making.
+- [The Moral Animal](https://www.amazon.com/dp/0679763996): Humans are built for self-deception.
+- [The Robot's Rebellion](https://www.amazon.com/dp/0226771253): Cognitive dissonance arises from the conflict between the organism and the replicators (genes and memes). Reason is the organism's defense against replicators.
+
 <!--
+### Psychology - Developmental
 - [Crime and Human Nature](http://www.amazon.com/dp/0684852667): The thing that correlates highest with violent criminal behavior is poor parenting.
 - [Family Evaluation](http://www.amazon.com/dp/0393700569): Systems thinking applied to human behavior.
 - [Generation to Generation](http://www.amazon.com/dp/0898620597): The role of a leader in the context of systems thinking.
@@ -246,9 +258,8 @@
 - [The Red Queen](http://www.amazon.com/dp/0060556579): How to account for sex? Answer: parasites. The cost of the brain is tremendous. The only advantage is the red queen race of sexual selection: humor and foreplay. Brains are like peacock's feathers: arbitrary, perverse, and conferring no relative advantage.
 -->
 
-### Psychology - Mindfulness
-- [The Gifts of Imperfection](http://www.amazon.com/dp/159285849X)
 <!--
+### Psychology - Mindfulness
 - [How You Stand, How You Move, How You Live](http://www.amazon.com/dp/1600940064): People have a great capacity to endure discomfort, but this capacity can diminish through avoidance.
 - [Mindfulness in Plain English](http://www.amazon.com/dp/0861713214): An introduction to the practice of meditation.
 - [Search Inside Yourself](http://www.amazon.com/dp/0062116932)
@@ -260,17 +271,8 @@
 - [Zen in the Art of Archery](http://www.amazon.com/dp/0375705090): On the value of experience, and the limits of what is knowable through intellect alone.
 -->
 
-### Psychology - Miscellaneous
-- [Blink](http://www.amazon.com/dp/0316010669): Experts and non-experts make high-quality decisions in different ways. Non-experts will actually impair the quality of their decisions if they articulate their reasoning during decision-making.
-- [Games Criminals Play](https://www.amazon.com/dp/0960522603): In any interaction, the person with the strongest agenda and preparation will determine the outcome. Any time you feel like you can't talk to someone (because of embarrassment or fear), you should immediately talk to someone to gain perspective and insight.
-- [Give and Take](https://www.amazon.com/dp/0143124986): The happiest and unhappiest people are both Givers. The unhappy ones give to everyone. The happy ones do not give to Takers. The Golden Rule: give to everyone, but cutoff Takers once you identify them. Givers ask for help easily. Givers see the best in people, and their expectations usually cause others to meet those expectations. Givers outperform others because they create networks of learning. Givers outperform others because they have stronger motivation (purpose beyond themselves). Cultivate activities outside of work, but related to the larger mission of work, to avoid burnout. One Taker will neutralize the presence of ten Givers. Givers are successful because the vast majority of people are Matchers. Matchers go out of their way to reward Givers and punish Takers. Matchers handicap themselves because they don't ask for help if they don't think they can reciprocate.
-- [Outliers](http://www.amazon.com/dp/0316017922): Mastery is ten thousand hours.
-- [Predictably Irrational](http://www.amazon.com/dp/006135323X)
-- [The 48 Laws of Power](http://www.amazon.com/dp/0140280197): What history teaches us about power in human relationships.
-- [The Happiness Hypothesis](https://www.amazon.com/dp/0465028020): Cross-level coherence. Shame. Adversity is essential during teen years, detrimental any other time. Sense making.
-- [The Moral Animal](https://www.amazon.com/dp/0679763996): Humans are built for self-deception.
-- [The Robot's Rebellion](https://www.amazon.com/dp/0226771253): Cognitive dissonance arises from the conflict between the organism and the replicators (genes and memes). Reason is the organism's defense against replicators.
 <!--
+### Psychology - Miscellaneous
 - [How to Be an Assertive Woman](http://www.amazon.com/dp/B000VF265Q)
 - [Mating in Captivity](https://www.amazon.com/dp/0060753641)
 - [Mental Traps](http://www.amazon.com/dp/0385662505): Stress and misery are not caused by what happens to us. They are caused by how we think about what happens to us.
