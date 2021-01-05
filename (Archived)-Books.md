@@ -23,12 +23,12 @@
 -->
 
 ### Business
+- [Good to Great](http://www.amazon.com/dp/0066620996)
 - [Radical Candor](https://www.amazon.com/dp/1250103509): The role of a leader is to cultivate leadership in everyone. Leadership is the ability to work collaboratively to create effective learning feedback cycles.
 - [Strategic Selling](https://www.amazon.com/dp/044669519X): Identify Economic Buyer. Identify Win-Results. Identify Coach for sale. Can't sell to Even Keel or Overconfident. Only Growth or Problem. Don't bother talking about results that do not support people's wins. The most valuable thing you can give an economic buyer is knowledge to help him predict the future. For economic buyers, you sell the concept. Other buyers, you sell the product.
 - [The Five Dysfunctions of a Team](https://www.amazon.com/dp/0787960756): Many teams never overcome "avoid conflict". Only teams that can engage in catalytic conflict have a hope of becoming strong teams.
 - [The Responsibility Virus](https://www.amazon.com/dp/0465044115): On the costs of avoiding uncomfortable conversations, and how to hold such conversations well.
 <!--
-- [**Good to Great**](http://www.amazon.com/dp/0066620996)
 - [Artful Making](http://www.amazon.com/dp/0130086959): "Mistake", "failure", and "experiment" are not useful words to artists.
 - [B4B](http://www.amazon.com/dp/0986046205)
 - [Collaboration Explained](http://www.amazon.com/dp/0321268776)
@@ -105,12 +105,12 @@
 - [Ultimate Book of Card Games](https://www.amazon.com/dp/0811866424)
 -->
 
-<!--
 ### Health
-- [**Deskbound**](http://www.amazon.com/dp/1628600586)
-- [**Food: What the Heck Should I Eat**](http://www.amazon.com/dp/0316338869)
-- [**Wheat Belly**](http://www.amazon.com/dp/1609614798)
-- [**Why We Get Fat**](http://www.amazon.com/dp/0307474259)
+- [Deskbound](http://www.amazon.com/dp/1628600586)
+- [Food: What the Heck Should I Eat](http://www.amazon.com/dp/0316338869)
+- [Wheat Belly](http://www.amazon.com/dp/1609614798)
+- [Why We Get Fat](http://www.amazon.com/dp/0307474259)
+<!--
 - [Anticancer](http://www.amazon.com/dp/1554682223)
 - [Food Rules](http://www.amazon.com/dp/1594203083)
 - [Ready to Run](http://www.amazon.com/dp/1628600098)
@@ -137,24 +137,21 @@
 
 ### Money
 - [Pound Foolish](https://www.amazon.com/dp/159184679X): The idea of "personal finance" is a myth propagated by the personal finance industry.
-<!--
-- [**The Wealthy Barber**](http://www.amazon.com/dp/0761513116)
-- [**Your Money or Your Life**](http://www.amazon.com/dp/0143115766)
-<!--
--->
+- [The Wealthy Barber](http://www.amazon.com/dp/0761513116)
+- [Your Money or Your Life](http://www.amazon.com/dp/0143115766)
 
 ### Parenting
+- [1-2-3 Magic](https://www.amazon.com/dp/0963386190): How to avoid throwing a tantrum yourself when your child is frustrating you. This book is less about discipline, and more about how you can allow your child to develop and take responsibility for their own behavior. 
 - [Dumbing Us Down](https://www.amazon.com/dp/0865714487): Homeschooled kids in New York state are 5 to 10 years ahead of kids who go to public school.
 - [How to Raise a Wild Child](https://www.amazon.com/dp/0544279328): This book made me appreciate the importance of getting outside every day with the kids.
 - [Igniting a Passion for Reading](https://www.amazon.com/dp/1571103856): How to have children fall in love with books, and how to have them develop in their ability to think and talk about books.
 - [Peaceful Parent, Happy Kids](https://www.amazon.com/dp/0399160280)
+- [Self-Reg](http://www.amazon.com/dp/1594206090)
+- [Simplicity Parenting](http://www.amazon.com/dp/B002LLRDS8): Children need lots of unstructured time. When it comes to toys, books, and structured activites, less is more. Children benefit from ritual.
 - [The Continuum Concept](https://www.amazon.com/dp/0201050714): An account of how the Yequana South American Indians raise their children. The Yequana hold their children continuously for the first year. They don't protect their children, and they don't coerce or make decisions for their children. The impact of these behaviors on the children is remarkable.
 - [The Read-Aloud Handbook](https://www.amazon.com/dp/0143037390): Read to your child every day.
 <!--
-- [**1-2-3 Magic**](https://www.amazon.com/dp/0963386190): How to avoid throwing a tantrum yourself when your child is frustrating you. This book is less about discipline, and more about how you can allow your child to develop and take responsibility for their own behavior. 
-- [**Self-Reg**](http://www.amazon.com/dp/1594206090)
 - [Birth Story (Movie)](http://www.imdb.com/title/tt2395155): Origins of the modern midwifery movement in the United States.
-- [**Simplicity Parenting**](http://www.amazon.com/dp/B002LLRDS8): Children need lots of unstructured time. When it comes to toys, books, and structured activites, less is more. Children benefit from ritual.
 - [Let Them Eat Dirt](https://www.amazon.com/dp/1616207388)
 - [Little Rabbit's New Baby](http://www.amazon.com/dp/1561459151): A children's book to help the first child prepare for the arrival of the second child.
 - [Reclaiming Conversation](http://www.amazon.com/dp/1594205558)
@@ -167,8 +164,8 @@
 
 ### Philosophy
 - [A Guide to the Good Life](https://www.amazon.com/dp/0195374614): An introduction to Stoic thinking, which is possibly the height of philosophy.
+- [Ego Is the Enemy](http://www.amazon.com/dp/1591847818)
 <!--
-- [**Ego Is the Enemy**](http://www.amazon.com/dp/1591847818)
 - [Godel, Escher, Bach](http://www.amazon.com/dp/0465026567)
 - [How to Think More About Sex](http://www.amazon.com/dp/125003065X)
 - [Human Nature After Darwin](http://www.amazon.com/dp/0415212448): How to think critically.
@@ -184,11 +181,11 @@
 
 ### Productivity
 - [How to Read a Book](https://www.amazon.com/dp/0671212095): How to read non-fiction efficiently.
+- [Ten Arguments for Deleting Your Social Media Accounts Right Now](http://www.amazon.com/dp/1250239087)
+- [The Miracle Equation](http://www.amazon.com/dp/0593150848)
 - [The Miracle Morning](https://www.amazon.com/dp/B00AKKS278): Keep a metrics journal. Develop self-awareness. Change your relationship with yourself to intentionally become the person you want to be.
 - [The Well-Educated Mind](https://www.amazon.com/dp/039308096X): How to participate in the great human conversation. Keep a reading journal. Only write one sentence per chapter. Write a succinct and descriptive title for each book.
 <!--
-- [**Ten Arguments for Deleting Your Social Media Accounts Right Now**](http://www.amazon.com/dp/1250239087)
-- [**The Miracle Equation**](http://www.amazon.com/dp/0593150848)
 - [Getting Things Done](http://www.amazon.com/dp/B00KWG9M2E): The brain is a poor tool for holding to do lists.
 - [Margin](http://www.amazon.com/dp/1576836827): The amount of genuine leisure available in a society is generally in inverse proportion to the amount of labor-saving machinery it employs. -- E. F. Schumacher
 - [Mini Habits](https://www.amazon.com/dp/1494882272)
@@ -249,9 +246,9 @@
 - [The Red Queen](http://www.amazon.com/dp/0060556579): How to account for sex? Answer: parasites. The cost of the brain is tremendous. The only advantage is the red queen race of sexual selection: humor and foreplay. Brains are like peacock's feathers: arbitrary, perverse, and conferring no relative advantage.
 -->
 
-<!--
 ### Psychology - Mindfulness
-- [**The Gifts of Imperfection**](http://www.amazon.com/dp/159285849X)
+- [The Gifts of Imperfection](http://www.amazon.com/dp/159285849X)
+<!--
 - [How You Stand, How You Move, How You Live](http://www.amazon.com/dp/1600940064): People have a great capacity to endure discomfort, but this capacity can diminish through avoidance.
 - [Mindfulness in Plain English](http://www.amazon.com/dp/0861713214): An introduction to the practice of meditation.
 - [Search Inside Yourself](http://www.amazon.com/dp/0062116932)
@@ -264,16 +261,16 @@
 -->
 
 ### Psychology - Miscellaneous
+- [Blink](http://www.amazon.com/dp/0316010669): Experts and non-experts make high-quality decisions in different ways. Non-experts will actually impair the quality of their decisions if they articulate their reasoning during decision-making.
 - [Games Criminals Play](https://www.amazon.com/dp/0960522603): In any interaction, the person with the strongest agenda and preparation will determine the outcome. Any time you feel like you can't talk to someone (because of embarrassment or fear), you should immediately talk to someone to gain perspective and insight.
 - [Give and Take](https://www.amazon.com/dp/0143124986): The happiest and unhappiest people are both Givers. The unhappy ones give to everyone. The happy ones do not give to Takers. The Golden Rule: give to everyone, but cutoff Takers once you identify them. Givers ask for help easily. Givers see the best in people, and their expectations usually cause others to meet those expectations. Givers outperform others because they create networks of learning. Givers outperform others because they have stronger motivation (purpose beyond themselves). Cultivate activities outside of work, but related to the larger mission of work, to avoid burnout. One Taker will neutralize the presence of ten Givers. Givers are successful because the vast majority of people are Matchers. Matchers go out of their way to reward Givers and punish Takers. Matchers handicap themselves because they don't ask for help if they don't think they can reciprocate.
+- [Outliers](http://www.amazon.com/dp/0316017922): Mastery is ten thousand hours.
+- [Predictably Irrational](http://www.amazon.com/dp/006135323X)
+- [The 48 Laws of Power](http://www.amazon.com/dp/0140280197): What history teaches us about power in human relationships.
 - [The Happiness Hypothesis](https://www.amazon.com/dp/0465028020): Cross-level coherence. Shame. Adversity is essential during teen years, detrimental any other time. Sense making.
 - [The Moral Animal](https://www.amazon.com/dp/0679763996): Humans are built for self-deception.
 - [The Robot's Rebellion](https://www.amazon.com/dp/0226771253): Cognitive dissonance arises from the conflict between the organism and the replicators (genes and memes). Reason is the organism's defense against replicators.
 <!--
-- [**Blink**](http://www.amazon.com/dp/0316010669): Experts and non-experts make high-quality decisions in different ways. Non-experts will actually impair the quality of their decisions if they articulate their reasoning during decision-making.
-- [**Outliers**](http://www.amazon.com/dp/0316017922): Mastery is ten thousand hours.
-- [**Predictably Irrational**](http://www.amazon.com/dp/006135323X)
-- [**The 48 Laws of Power**](http://www.amazon.com/dp/0140280197): What history teaches us about power in human relationships.
 - [How to Be an Assertive Woman](http://www.amazon.com/dp/B000VF265Q)
 - [Mating in Captivity](https://www.amazon.com/dp/0060753641)
 - [Mental Traps](http://www.amazon.com/dp/0385662505): Stress and misery are not caused by what happens to us. They are caused by how we think about what happens to us.
