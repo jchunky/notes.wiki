@@ -136,7 +136,6 @@
 - [What Your Child Needs to Know](https://www.amazon.com/s?k=what+your+needs+to+know+hirsch&i=stripbooks-intl-ship) (Preschool to Grade 6)
 
 ### Money
-- [Pound Foolish](https://www.amazon.com/dp/159184679X): The idea of "personal finance" is a myth propagated by the personal finance industry.
 - [The Wealthy Barber](http://www.amazon.com/dp/0761513116)
 - [Your Money or Your Life](http://www.amazon.com/dp/0143115766)
 
