@@ -23,6 +23,10 @@
 - [Singapore Math](https://www.amazon.ca/s?i=stripbooks&rh=p_27%3ASingapore+Asian+Publishers) (Grades 1-6)
 - [First Language Lessons](https://www.amazon.com/s?k=first+language+lessons&i=stripbooks-intl-ship) (Grades 1-4)
 
+### Money
+- [Pound Foolish](https://www.amazon.com/dp/159184679X): The idea of "personal finance" is a myth propagated by the personal finance industry.
+- [The Index Card](https://www.amazon.com/dp/1591847680)
+
 ### Parenting
 - [Bringing Up Bebe](https://www.amazon.com/dp/0143123580): How the French focus on socializing their children, and how the role of "Parent" does not dominate their identity the way it does for Americans.
 - [Grit](https://www.amazon.com/dp/1501111108): How to cultivate persistence and hard work.
