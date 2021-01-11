@@ -23,7 +23,6 @@
 -->
 
 ### Business
-- [Good to Great](http://www.amazon.com/dp/0066620996)
 - [Radical Candor](https://www.amazon.com/dp/1250103509): The role of a leader is to cultivate leadership in everyone. Leadership is the ability to work collaboratively to create effective learning feedback cycles.
 - [Strategic Selling](https://www.amazon.com/dp/044669519X): Identify Economic Buyer. Identify Win-Results. Identify Coach for sale. Can't sell to Even Keel or Overconfident. Only Growth or Problem. Don't bother talking about results that do not support people's wins. The most valuable thing you can give an economic buyer is knowledge to help him predict the future. For economic buyers, you sell the concept. Other buyers, you sell the product.
 - [The Five Dysfunctions of a Team](https://www.amazon.com/dp/0787960756): Many teams never overcome "avoid conflict". Only teams that can engage in catalytic conflict have a hope of becoming strong teams.
@@ -33,6 +32,7 @@
 - [B4B](http://www.amazon.com/dp/0986046205)
 - [Collaboration Explained](http://www.amazon.com/dp/0321268776)
 - [Commitment](http://www.amazon.com/dp/9082056909): [Read my review](http://jchunky.blogspot.com/2014/12/real-options.html).
+- [Good to Great](http://www.amazon.com/dp/0066620996)
 - [Impact Mapping](http://www.amazon.com/dp/0955683645)
 - [Lean Enterprise](http://www.amazon.com/dp/1449368425)
 - [Moneyball](http://www.amazon.com/dp/0393324818)
@@ -78,9 +78,9 @@
 - [Visual Explanations](http://www.amazon.com/dp/0961392126)
 -->
 
+<!--
 ### Fiction
 - [Exhalation](https://www.amazon.com/dp/1101947888)
-<!--
 - [Anathem](http://www.amazon.com/dp/0061694940)
 - [More Than Human](http://www.amazon.com/dp/0375703713)
 - [The Gormenghast Novels](http://www.amazon.com/dp/0879516283)
@@ -107,14 +107,14 @@
 
 ### Health
 - [Deskbound](http://www.amazon.com/dp/1628600586)
-- [Food: What the Heck Should I Eat](http://www.amazon.com/dp/0316338869)
-- [Wheat Belly](http://www.amazon.com/dp/1609614798)
 - [Why We Get Fat](http://www.amazon.com/dp/0307474259)
 <!--
 - [Anticancer](http://www.amazon.com/dp/1554682223)
+- [Food: What the Heck Should I Eat](http://www.amazon.com/dp/0316338869)
 - [Food Rules](http://www.amazon.com/dp/1594203083)
 - [Ready to Run](http://www.amazon.com/dp/1628600098)
 - [The Protein Power Lifeplan](http://www.amazon.com/dp/0446678678)
+- [Wheat Belly](http://www.amazon.com/dp/1609614798)
 - [You Are Your Own Gym](http://www.amazon.com/dp/0345528581)
 -->
 
@@ -135,9 +135,11 @@
   - [History of the World](https://www.amazon.com/s?k=history+of+the+world+bauer&i=digital-text&i=stripbooks-intl-ship) (Grades 9-12)
 - [What Your Child Needs to Know](https://www.amazon.com/s?k=what+your+needs+to+know+hirsch&i=stripbooks-intl-ship) (Preschool to Grade 6)
 
+<!--
 ### Money
 - [The Wealthy Barber](http://www.amazon.com/dp/0761513116)
 - [Your Money or Your Life](http://www.amazon.com/dp/0143115766)
+-->
 
 ### Parenting
 - [1-2-3 Magic](https://www.amazon.com/dp/0963386190): How to avoid throwing a tantrum yourself when your child is frustrating you. This book is less about discipline, and more about how you can allow your child to develop and take responsibility for their own behavior. 
@@ -145,8 +147,6 @@
 - [How to Raise a Wild Child](https://www.amazon.com/dp/0544279328): This book made me appreciate the importance of getting outside every day with the kids.
 - [Igniting a Passion for Reading](https://www.amazon.com/dp/1571103856): How to have children fall in love with books, and how to have them develop in their ability to think and talk about books.
 - [Peaceful Parent, Happy Kids](https://www.amazon.com/dp/0399160280)
-- [Self-Reg](http://www.amazon.com/dp/1594206090)
-- [Simplicity Parenting](http://www.amazon.com/dp/B002LLRDS8): Children need lots of unstructured time. When it comes to toys, books, and structured activites, less is more. Children benefit from ritual.
 - [The Continuum Concept](https://www.amazon.com/dp/0201050714): An account of how the Yequana South American Indians raise their children. The Yequana hold their children continuously for the first year. They don't protect their children, and they don't coerce or make decisions for their children. The impact of these behaviors on the children is remarkable.
 - [The Read-Aloud Handbook](https://www.amazon.com/dp/0143037390): Read to your child every day.
 <!--
@@ -154,7 +154,9 @@
 - [Let Them Eat Dirt](https://www.amazon.com/dp/1616207388)
 - [Little Rabbit's New Baby](http://www.amazon.com/dp/1561459151): A children's book to help the first child prepare for the arrival of the second child.
 - [Reclaiming Conversation](http://www.amazon.com/dp/1594205558)
+- [Self-Reg](http://www.amazon.com/dp/1594206090)
 - [Sign With Your Baby](http://www.amazon.com/dp/0966836774): Babies can learn sign language before their vocal cords are ready for speech.
+- [Simplicity Parenting](http://www.amazon.com/dp/B002LLRDS8): Children need lots of unstructured time. When it comes to toys, books, and structured activites, less is more. Children benefit from ritual.
 - [Sleeping with Your Baby](http://www.amazon.com/dp/1930775342)
 - [The Business of Being Born (Movie)](http://www.imdb.com/title/tt0995061): Shows the escalation of intervention in the modern medical system in the United States.
 - [The New Basics](https://www.amazon.com/dp/0060535482)
@@ -180,15 +182,15 @@
 
 ### Productivity
 - [How to Read a Book](https://www.amazon.com/dp/0671212095): How to read non-fiction efficiently.
-- [Ten Arguments for Deleting Your Social Media Accounts Right Now](http://www.amazon.com/dp/1250239087)
-- [The Miracle Equation](http://www.amazon.com/dp/0593150848)
 - [The Miracle Morning](https://www.amazon.com/dp/B00AKKS278): Keep a metrics journal. Develop self-awareness. Change your relationship with yourself to intentionally become the person you want to be.
 - [The Well-Educated Mind](https://www.amazon.com/dp/039308096X): How to participate in the great human conversation. Keep a reading journal. Only write one sentence per chapter. Write a succinct and descriptive title for each book.
 <!--
 - [Getting Things Done](http://www.amazon.com/dp/B00KWG9M2E): The brain is a poor tool for holding to do lists.
 - [Margin](http://www.amazon.com/dp/1576836827): The amount of genuine leisure available in a society is generally in inverse proportion to the amount of labor-saving machinery it employs. -- E. F. Schumacher
 - [Mini Habits](https://www.amazon.com/dp/1494882272)
+- [Ten Arguments for Deleting Your Social Media Accounts Right Now](http://www.amazon.com/dp/1250239087)
 - [The Life-Changing Manga of Tidying Up](https://www.amazon.com/dp/0399580530)
+- [The Miracle Equation](http://www.amazon.com/dp/0593150848)
 - [The Miracle Morning for Addiction Recovery](http://www.amazon.com/dp/B07DWBQSY3)
 - [You Are Not a Gadget](https://www.amazon.com/dp/0307389979)
 -->
@@ -229,24 +231,24 @@
 -->
 
 ### Psychology 
-- [Blink](http://www.amazon.com/dp/0316010669): Experts and non-experts make high-quality decisions in different ways. Non-experts will actually impair the quality of their decisions if they articulate their reasoning during decision-making.
 - [Games Criminals Play](https://www.amazon.com/dp/0960522603): In any interaction, the person with the strongest agenda and preparation will determine the outcome. Any time you feel like you can't talk to someone (because of embarrassment or fear), you should immediately talk to someone to gain perspective and insight.
 - [Give and Take](https://www.amazon.com/dp/0143124986): The happiest and unhappiest people are both Givers. The unhappy ones give to everyone. The happy ones do not give to Takers. The Golden Rule: give to everyone, but cutoff Takers once you identify them. Givers ask for help easily. Givers see the best in people, and their expectations usually cause others to meet those expectations. Givers outperform others because they create networks of learning. Givers outperform others because they have stronger motivation (purpose beyond themselves). Cultivate activities outside of work, but related to the larger mission of work, to avoid burnout. One Taker will neutralize the presence of ten Givers. Givers are successful because the vast majority of people are Matchers. Matchers go out of their way to reward Givers and punish Takers. Matchers handicap themselves because they don't ask for help if they don't think they can reciprocate.
-- [Outliers](http://www.amazon.com/dp/0316017922): Mastery is ten thousand hours.
-- [Predictably Irrational](http://www.amazon.com/dp/006135323X)
-- [The 48 Laws of Power](http://www.amazon.com/dp/0140280197): What history teaches us about power in human relationships.
 - [The Developing Mind](https://www.amazon.com/dp/1572307404): The brain is principally a tool for social navigation. Consequently, the most influential stimulus in the development of a child is the quality of the emotional interaction the child has with adults.
-- [The Gifts of Imperfection](http://www.amazon.com/dp/159285849X)
 - [The Happiness Hypothesis](https://www.amazon.com/dp/0465028020): Cross-level coherence. Shame. Adversity is essential during teen years, detrimental any other time. Sense making.
 - [The Moral Animal](https://www.amazon.com/dp/0679763996): Humans are built for self-deception.
 - [The Robot's Rebellion](https://www.amazon.com/dp/0226771253): Cognitive dissonance arises from the conflict between the organism and the replicators (genes and memes). Reason is the organism's defense against replicators.
 
 <!--
 ### Psychology - Developmental
+- [Blink](http://www.amazon.com/dp/0316010669): Experts and non-experts make high-quality decisions in different ways. Non-experts will actually impair the quality of their decisions if they articulate their reasoning during decision-making.
 - [Crime and Human Nature](http://www.amazon.com/dp/0684852667): The thing that correlates highest with violent criminal behavior is poor parenting.
 - [Family Evaluation](http://www.amazon.com/dp/0393700569): Systems thinking applied to human behavior.
 - [Generation to Generation](http://www.amazon.com/dp/0898620597): The role of a leader in the context of systems thinking.
+- [Outliers](http://www.amazon.com/dp/0316017922): Mastery is ten thousand hours.
+- [Predictably Irrational](http://www.amazon.com/dp/006135323X)
+- [The 48 Laws of Power](http://www.amazon.com/dp/0140280197): What history teaches us about power in human relationships.
 - [The Eight Concepts of Bowen Theory](http://www.amazon.com/dp/097634551X)
+- [The Gifts of Imperfection](http://www.amazon.com/dp/159285849X)
 - [The Road Less Traveled](http://www.amazon.com/dp/0743243153): On infatuation, love, and the development of ego boundaries.
 -->
 
