@@ -148,7 +148,7 @@
 - [Gem Dependencies](http://tinyurl.com/4fbs6g) ([sample](http://gist.github.com/326258))
 -->
 
-### Video
+### Videos
 - [**All the Little Things by Sandi Metz**](http://www.databasically.com/2014/06/23/all-the-little-things/)
 - [**Rules by Sandi Metz**](http://www.youtube.com/watch?v=npOGOmkxuio)
 - [**The Magic Tricks of Testing by Sandi Metz**](http://www.youtube.com/watch?v=URSWYvyc42M)
