@@ -15,10 +15,10 @@
 - [How to Draw Fantasy Art and RPG Maps](https://www.amazon.com/dp/1440340242)
 -->
 
+<!--
 ### Biography
 - [Educated](https://www.amazon.com/dp/0399590501)
 - [Hillbilly Elegy](https://www.amazon.com/dp/0062300547)
-<!--
 - [The Autobiography of Benjamin Franklin](https://www.amazon.com/dp/1517387337)
 -->
 
@@ -193,11 +193,11 @@
 - [You Are Not a Gadget](https://www.amazon.com/dp/0307389979)
 -->
 
+<!--
 ### Programming - Javascript
 - [Async JavaScript](https://www.amazon.com/dp/1937785270)
 - [Functional JavaScript](https://www.amazon.com/dp/1449360726)
 - [Secrets of the JavaScript Ninja](https://www.amazon.com/dp/193398869X)
-<!--
 - [JavaScript: The Good Parts](http://www.amazon.com/dp/0596517742)
 -->
 
