@@ -16,6 +16,13 @@
 - [Ruby Warrior](https://github.com/ryanb/ruby-warrior)
 -->
 
+### Gems
+- [**rubocop**](https://github.com/rubocop-hq/rubocop)
+- [**whats_up**](https://github.com/brymck/whats_up)
+<!--
+- [**guard**](https://github.com/guard/guard)
+-->
+
 ### Katas
 - [Gilded Rose](https://github.com/jchunky/GildedRose-Refactoring-Kata)
 - [Medicine Clash](https://github.com/jchunky/KataMedicineClash)
@@ -39,13 +46,6 @@
 - [Statement](https://github.com/jchunky/statement_kata)
 - [Theatrical Players](https://github.com/jchunky/Theatrical-Players-Refactoring-Kata)
 - [Top Gear](https://github.com/jchunky/TopGearKata)
--->
-
-### Gems
-- [**rubocop**](https://github.com/rubocop-hq/rubocop)
-- [**whats_up**](https://github.com/brymck/whats_up)
-<!--
-- [**guard**](https://github.com/guard/guard)
 -->
 
 ### Books 
