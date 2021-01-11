@@ -47,17 +47,6 @@
 - [The Life-Changing Magic of Tidying Up](https://www.amazon.com/dp/1607747308)
 - [Why We Sleep](https://www.amazon.com/dp/1501144324)
 
-### Programming 
-- [99 Bottles of OOP](https://www.sandimetz.com/99bottles)
-- [Effective Testing with RSpec 3](https://www.amazon.com/dp/1680501984)
-- [Eloquent Ruby](https://www.amazon.com/dp/0321584104)
-- [Head First Design Patterns](https://www.amazon.com/dp/0596007124)
-- [Metaprogramming Ruby 2](https://www.amazon.com/dp/1941222129)
-- [Practical Object-Oriented Design in Ruby](https://www.amazon.com/dp/0134456475)
-- [Rails 5 Test Prescriptions](https://www.amazon.com/dp/B07BGHF1XY)
-- [Refactoring](https://www.amazon.com/dp/0134757599)
-- [xUnit Test Patterns](https://www.amazon.com/dp/0131495054)
-
 ### Psychology 
 - [Far From the Tree](https://www.amazon.com/dp/0743236726): This removed all fear I had of having children. This book shows that most people have a great capacity for meeting challenge. Challenge is something we work hard to avoid, but it can serve to give meaning to our lives.
 - [In the Realm of Hungry Ghosts](https://www.amazon.com/dp/155643880X): Functional differentiation is the ability to function depending on certain conditions in the environments. Basic differentiation is the ability to function independent of the environmental context. Lack of attunement in the first 3 years of life makes people vulnerable to addiction. Attunement happens when a child feels understood, accepted, mirrored. Bare attention. Counter will: we naturally resist external and internal imposition. Shame destroys motivation.
