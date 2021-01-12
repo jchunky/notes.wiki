@@ -14,8 +14,8 @@
 - [In Defense of Food](https://www.amazon.com/dp/0143114964): Eat food. Not too much. Mostly plants.
 
 ### History
-- [Homo Deus](https://www.amazon.com/dp/0062464310): The future of humanity.
-- [Sapiens](https://www.amazon.com/dp/0062316095): The history of humanity.
+- [Homo Deus](https://www.amazon.com/dp/0062464310): The future of humanity. What holds humanities attention once war, disease, and poverty are overcome.
+- [Sapiens](https://www.amazon.com/dp/0062316095): The history of humanity. The arrow of history. After reading this, I see colonialism, religion, and money is a new light. 
 - [Zealot](https://www.amazon.com/dp/0812981480): This history of Jesus Christ and the creation of Christianity.
 
 ### Home Schooling
