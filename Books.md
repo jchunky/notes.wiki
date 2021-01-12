@@ -32,7 +32,7 @@
 - [Grit](https://www.amazon.com/dp/1501111108): How to cultivate persistence and hard work.
 - [Hold On to Your Kids](https://www.amazon.com/dp/0375760288): How peer relationships take over parental relationships, and why this is a bad thing.
 - [How to Talk So Kids Will Listen](https://www.amazon.com/dp/0380811960): Ostensibly, a guide for parents on how to talk with their children. Really, it's about how to talk with human beings.
-- [Kids, Sex & Screens](https://www.amazon.com/dp/1592338526): How to establish strong boundaries in kids to protect them from online and offline threats and vulnerabilities.
+- [Kids, Sex & Screens](https://www.amazon.com/dp/1592338526): How to cultivate strong boundaries in kids to protect them from online and offline threats and vulnerabilities.
 - [Mindset](https://www.amazon.com/dp/0345472322): Growth mindset vs fixed mindset. The consequences of calling your child "smart".
 - [What Great Parents Do](https://www.amazon.com/dp/0399176691): A ton of tips and mental models to reframe parenting from controller to servant leader.
 
