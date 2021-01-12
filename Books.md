@@ -4,19 +4,19 @@
 
 ### Communication
 - [Made to Stick](https://www.amazon.com/dp/1400064287): How to present ideas in a compelling manner.
-- [The Elements of Style](https://www.amazon.com/dp/0205313426)
+- [The Elements of Style](https://www.amazon.com/dp/0205313426): Writing style guide.
 
 ### Design
-- [A Pattern Language](https://www.amazon.com/dp/0195019199)
+- [A Pattern Language](https://www.amazon.com/dp/0195019199): How resolve design forces to create habitable spaces.
 
 ### Health
-- [Becoming a Supple Leopard](https://www.amazon.com/dp/1628600837)
+- [Becoming a Supple Leopard](https://www.amazon.com/dp/1628600837): Pain is a symptom of misuse.
 - [In Defense of Food](https://www.amazon.com/dp/0143114964): Eat food. Not too much. Mostly plants.
 
 ### History
-- [Homo Deus](https://www.amazon.com/dp/0062464310)
-- [Sapiens](https://www.amazon.com/dp/0062316095)
-- [Zealot](https://www.amazon.com/dp/0812981480)
+- [Homo Deus](https://www.amazon.com/dp/0062464310): The future of humanity.
+- [Sapiens](https://www.amazon.com/dp/0062316095): The history of humanity.
+- [Zealot](https://www.amazon.com/dp/0812981480): This history of Jesus Christ.
 
 ### Home Schooling
 - [Teach Your Child to Read in 100 Easy Lessons](https://www.amazon.com/dp/0671631985) (Age 5)
@@ -25,14 +25,14 @@
 
 ### Money
 - [Pound Foolish](https://www.amazon.com/dp/159184679X): The idea of "personal finance" is a myth propagated by the personal finance industry.
-- [The Index Card](https://www.amazon.com/dp/1591847680)
+- [The Index Card](https://www.amazon.com/dp/1591847680): The basics of personal finance.
 
 ### Parenting
 - [Bringing Up Bebe](https://www.amazon.com/dp/0143123580): How the French focus on socializing their children, and how the role of "Parent" does not dominate their identity the way it does for Americans.
 - [Grit](https://www.amazon.com/dp/1501111108): How to cultivate persistence and hard work.
 - [Hold On to Your Kids](https://www.amazon.com/dp/0375760288): How peer relationships take over parental relationships, and why this is a bad thing.
 - [How to Talk So Kids Will Listen](https://www.amazon.com/dp/0380811960): Ostensibly, a guide for parents on how to talk with their children. Really, it's about how to talk with human beings.
-- [Kids, Sex & Screens](https://www.amazon.com/dp/1592338526)
+- [Kids, Sex & Screens](https://www.amazon.com/dp/1592338526): How to establish strong boundaries in kids to protect them from online and offline threats and vulnerabilities.
 - [Mindset](https://www.amazon.com/dp/0345472322): Growth mindset vs fixed mindset. The consequences of calling your child "smart".
 - [What Great Parents Do](https://www.amazon.com/dp/0399176691)
 
@@ -45,7 +45,7 @@
 - [Digital Minimalism](https://www.amazon.com/dp/0525536515): We are losing the capacity for solace. High quality leisure. Renunciation creates more well being than the benefits of what is being renounced. This is only true if the person renouncing has a clear picture of what they value, and how the act of renunciation is optimizing for what they value.
 - [Spark Joy](https://www.amazon.com/dp/1607749726): Optimize for joy. Most people have three categories: things you love, things you don't love, and things you have to keep. Marie Kondo refuses to accept the third category. This uncompromising attitude allows her to optimize for joy in creative and surprisingly effective ways.
 - [The Life-Changing Magic of Tidying Up](https://www.amazon.com/dp/1607747308)
-- [Why We Sleep](https://www.amazon.com/dp/1501144324)
+- [Why We Sleep](https://www.amazon.com/dp/1501144324): Sleep 7 hours. Turn down the lights. No computer in the bedroom.
 
 ### Psychology 
 - [Far From the Tree](https://www.amazon.com/dp/0743236726): This removed all fear I had of having children. This book shows that most people have a great capacity for meeting challenge. Challenge is something we work hard to avoid, but it can serve to give meaning to our lives.
@@ -54,4 +54,4 @@
 - [When the Body Says No](https://www.amazon.com/dp/0470923350): If you don't say "no", your body will do so in the form of illness.
 
 ### Science
-- [Algorithms to Live By](https://www.amazon.com/dp/1250118360)
+- [Algorithms to Live By](https://www.amazon.com/dp/1250118360): How to apply computer algorithms to solve human problems.
