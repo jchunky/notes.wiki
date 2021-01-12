@@ -16,7 +16,7 @@
 ### History
 - [Homo Deus](https://www.amazon.com/dp/0062464310): The future of humanity.
 - [Sapiens](https://www.amazon.com/dp/0062316095): The history of humanity.
-- [Zealot](https://www.amazon.com/dp/0812981480): This history of Jesus Christ.
+- [Zealot](https://www.amazon.com/dp/0812981480): This history of Jesus Christ and the creation of Christianity.
 
 ### Home Schooling
 - [Teach Your Child to Read in 100 Easy Lessons](https://www.amazon.com/dp/0671631985) (Age 5)
