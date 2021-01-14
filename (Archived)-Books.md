@@ -182,6 +182,7 @@
 -->
 
 ### Productivity
+- [Happier at Home](https://www.amazon.com/dp/0307886786)
 - [How to Read a Book](https://www.amazon.com/dp/0671212095): How to read non-fiction efficiently.
 - [The Miracle Morning](https://www.amazon.com/dp/B00AKKS278): Keep a metrics journal. Develop self-awareness. Change your relationship with yourself to intentionally become the person you want to be.
 - [The Well-Educated Mind](https://www.amazon.com/dp/039308096X): How to participate in the great human conversation. Keep a reading journal. Only write one sentence per chapter. Write a succinct and descriptive title for each book.
