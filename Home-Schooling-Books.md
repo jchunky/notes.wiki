@@ -20,7 +20,7 @@
 - [Timelines of Everything](https://www.amazon.ca/dp/1465474935) (age 9)
 - [Visual Encyclopedia](https://www.amazon.ca/dp/1465499946) (age 9)
 - [Philosophy](https://www.amazon.ca/dp/0744029120) (age 11)
-### Language
+### Language Reference
 - [Merriam-Webster Children's Dictionary](https://www.amazon.ca/dp/1465488820) (age 6)
 - [First Illustrated Grammar And Punctuation](https://www.amazon.ca/dp/1474924514) (age 8)
 - [Scholastic Pocket Dictionary of Synonyms, Antonyms, Homonyms](https://www.amazon.ca/dp/0545426677) (age 8)
