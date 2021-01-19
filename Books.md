@@ -32,11 +32,13 @@
 - [My Mixed Emotions](https://www.amazon.ca/dp/1465473327) (age 7)
 - [Are You What You Eat?](https://www.amazon.ca/dp/1465429441) (age 8)
 - [First Illustrated Grammar And Punctuation](https://www.amazon.ca/dp/1474924514) (age 8)
+- [The Arts](https://www.amazon.ca/dp/1465499962) (age 8)
 - [History Year by Year](https://www.amazon.ca/dp/1465414185) (age 9)
 - [Science Year by Year](https://www.amazon.ca/dp/1465457585) (age 9)
 - [Timelines of Everyone](https://www.amazon.ca/dp/1465499962) (age 9)
 - [Timelines of Everything](https://www.amazon.ca/dp/1465474935) (age 9)
 - [Visual Encyclopedia](https://www.amazon.ca/dp/1465499946) (age 9)
+- [Philosophy](https://www.amazon.ca/dp/0744029120) (age 11)
 - [Singapore Math](https://www.amazon.ca/s?i=stripbooks&rh=p_27%3ASingapore+Asian+Publishers) (Grades 1-6)
 - [First Language Lessons](https://www.amazon.ca/s?k=first+language+lessons&i=stripbooks) (Grades 1-4)
 
