@@ -23,7 +23,7 @@
 - [My Encyclopedia of Very Important Things](https://www.amazon.ca/dp/146544968X) (age 5)
 - [Natural History](https://www.amazon.ca/dp/0756667526) (age 5)
 - [One Million Things](https://www.amazon.ca/dp/146548051X) (age 5)
-- [Step-By-step Drawing Book](https://www.amazon.ca/dp/140956519X) (age 5)
+- [Step-by-step Drawing Book](https://www.amazon.ca/dp/140956519X) (age 5)
 - [Teach Your Child to Read in 100 Easy Lessons](https://www.amazon.ca/dp/0671631985) (age 5)
 - [Merriam-Webster Children's Dictionary](https://www.amazon.ca/dp/1465488820) (age 6)
 - [The World Around Us](https://www.torontopubliclibrary.ca/search.jsp?view=grid&Erp=25&Ntt=world+around+us&N=4289055262+37751+37918) (age 6)
