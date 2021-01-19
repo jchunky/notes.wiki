@@ -1,5 +1,6 @@
 ### Activity Books
 - [Let's Get Gardening](https://www.amazon.ca/dp/146548549X) (age 5)
+- [Phonics Pathways](https://www.amazon.ca/dp/1118022432) (age 5)
 - [Step-by-step Drawing Book](https://www.amazon.ca/dp/140956519X) (age 5)
 - [Teach Your Child to Read in 100 Easy Lessons](https://www.amazon.ca/dp/0671631985) (age 5)
 - [Singapore Math](https://www.amazon.ca/s?i=stripbooks&rh=p_27%3ASingapore+Asian+Publishers) (Grades 1-6)
