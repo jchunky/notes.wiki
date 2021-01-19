@@ -19,6 +19,7 @@
 - [Zealot](https://www.amazon.com/dp/0812981480): The history of Jesus Christ and the creation of Christianity.
 
 ### Home Schooling
+- [Just Enough](https://www.torontopubliclibrary.ca/search.jsp?view=grid&Erp=25&Ntt=just+enough&N=4289055262+37751+37918) (age 3)
 - [My Encyclopedia of Very Important Things](https://www.amazon.ca/dp/146544968X) (age 5)
 - [Natural History](https://www.amazon.ca/dp/0756667526) (age 5)
 - [One Million Things](https://www.amazon.ca/dp/146548051X) (age 5)
@@ -30,6 +31,7 @@
 - [First Illustrated Grammar And Punctuation](https://www.amazon.ca/dp/1474924514) (age 8)
 - [History Year by Year](https://www.amazon.ca/dp/1465414185) (age 9)
 - [Science Year by Year](https://www.amazon.ca/dp/1465457585) (age 9)
+- [The World Around Us](https://www.torontopubliclibrary.ca/search.jsp?view=grid&Erp=25&Ntt=world+around+us&N=4289055262+37751+37918) (age 6)
 - [Timelines of Everyone](https://www.amazon.ca/dp/1465499962) (age 9)
 - [Timelines of Everything](https://www.amazon.ca/dp/1465474935) (age 9)
 - [Visual Encyclopedia](https://www.amazon.ca/dp/1465499946) (age 9)
