@@ -19,9 +19,22 @@
 - [Zealot](https://www.amazon.com/dp/0812981480): The history of Jesus Christ and the creation of Christianity.
 
 ### Home Schooling
-- [Teach Your Child to Read in 100 Easy Lessons](https://www.amazon.com/dp/0671631985) (Age 5)
+- [My Encyclopedia of Very Important Things](https://www.amazon.ca/dp/146544968X) (age 5)
+- [Natural History](https://www.amazon.ca/dp/0756667526) (age 5)
+- [One Million Things](https://www.amazon.ca/dp/146548051X) (age 5)
+- [Step-By-step Drawing Book](https://www.amazon.ca/dp/140956519X) (age 5)
+- [Teach Your Child to Read in 100 Easy Lessons](https://www.amazon.ca/dp/0671631985) (age 5)
+- [Merriam-Webster Children's Dictionary](https://www.amazon.ca/dp/1465488820) (age 6)
+- [A Street Through Time](https://www.amazon.ca/dp/1465490639) (age 7)
+- [Are You What You Eat?](https://www.amazon.ca/dp/1465429441) (age 8)
+- [First Illustrated Grammar And Punctuation](https://www.amazon.ca/dp/1474924514) (age 8)
+- [History Year by Year](https://www.amazon.ca/dp/1465414185) (age 9)
+- [Science Year by Year](https://www.amazon.ca/dp/1465457585) (age 9)
+- [Timelines of Everyone](https://www.amazon.ca/dp/1465499962) (age 9)
+- [Timelines of Everything](https://www.amazon.ca/dp/1465474935) (age 9)
+- [Visual Encyclopedia](https://www.amazon.ca/dp/1465499946) (age 9)
 - [Singapore Math](https://www.amazon.ca/s?i=stripbooks&rh=p_27%3ASingapore+Asian+Publishers) (Grades 1-6)
-- [First Language Lessons](https://www.amazon.com/s?k=first+language+lessons&i=stripbooks-intl-ship) (Grades 1-4)
+- [First Language Lessons](https://www.amazon.ca/s?k=first+language+lessons&i=stripbooks) (Grades 1-4)
 
 ### Money
 - [Pound Foolish](https://www.amazon.com/dp/159184679X): The idea of "personal finance" is a myth propagated by the personal finance industry.
