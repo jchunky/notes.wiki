@@ -24,6 +24,6 @@
 - [Merriam-Webster Children's Dictionary](https://www.amazon.ca/dp/1465488820) (age 6)
 - [First Illustrated Grammar And Punctuation](https://www.amazon.ca/dp/1474924514) (age 8)
 - [Scholastic Pocket Dictionary of Synonyms, Antonyms, Homonyms](https://www.amazon.ca/dp/0545426677) (age 8)
-### Miscellaneous
+### Miscellaneous Reference
 - [A Street Through Time](https://www.amazon.ca/dp/1465490639) (age 7)
 - [Are You What You Eat?](https://www.amazon.ca/dp/1465429441) (age 8)
