@@ -5,7 +5,7 @@
 - [Teach Your Child to Read in 100 Easy Lessons](https://www.amazon.ca/dp/0671631985) (age 5)
 - [Singapore Math](https://www.amazon.ca/s?i=stripbooks&rh=p_27%3ASingapore+Asian+Publishers) (Grades 1-6)
 - [First Language Lessons](https://www.amazon.ca/s?k=first+language+lessons&i=stripbooks) (Grades 1-4)
-### Difficult Subject Matters
+### Difficult Topics
 - [Just Enough](https://www.torontopubliclibrary.ca/search.jsp?view=grid&Erp=25&Ntt=just+enough&N=4289055262+37751+37918) (age 3)
 - [The World Around Us](https://www.torontopubliclibrary.ca/search.jsp?view=grid&Erp=25&Ntt=world+around+us&N=4289055262+37751+37918) (age 6)
 ### Emotion Coaching
