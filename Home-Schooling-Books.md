@@ -1,0 +1,27 @@
+### Emotion Coaching
+- [My Mixed Emotions](https://www.amazon.ca/dp/1465473327) (age 7)
+### Difficult Subject Matters
+- [Just Enough](https://www.torontopubliclibrary.ca/search.jsp?view=grid&Erp=25&Ntt=just+enough&N=4289055262+37751+37918) (age 3)
+- [The World Around Us](https://www.torontopubliclibrary.ca/search.jsp?view=grid&Erp=25&Ntt=world+around+us&N=4289055262+37751+37918) (age 6)
+### Activity Books
+- [Let's Get Gardening](https://www.amazon.ca/dp/146548549X) (age 5)
+- [Step-by-step Drawing Book](https://www.amazon.ca/dp/140956519X) (age 5)
+- [Teach Your Child to Read in 100 Easy Lessons](https://www.amazon.ca/dp/0671631985) (age 5)
+- [Singapore Math](https://www.amazon.ca/s?i=stripbooks&rh=p_27%3ASingapore+Asian+Publishers) (Grades 1-6)
+- [First Language Lessons](https://www.amazon.ca/s?k=first+language+lessons&i=stripbooks) (Grades 1-4)
+### Reference
+- [My Encyclopedia of Very Important Things](https://www.amazon.ca/dp/146544968X) (age 5)
+- [Natural History](https://www.amazon.ca/dp/0756667526) (age 5)
+- [One Million Things](https://www.amazon.ca/dp/146548051X) (age 5)
+- [Merriam-Webster Children's Dictionary](https://www.amazon.ca/dp/1465488820) (age 6)
+- [A Street Through Time](https://www.amazon.ca/dp/1465490639) (age 7)
+- [Are You What You Eat?](https://www.amazon.ca/dp/1465429441) (age 8)
+- [First Illustrated Grammar And Punctuation](https://www.amazon.ca/dp/1474924514) (age 8)
+- [Scholastic Pocket Dictionary of Synonyms, Antonyms, Homonyms](https://www.amazon.ca/dp/0545426677) (age 8)
+- [The Arts](https://www.amazon.ca/dp/1465499962) (age 8)
+- [History Year by Year](https://www.amazon.ca/dp/1465414185) (age 9)
+- [Science Year by Year](https://www.amazon.ca/dp/1465457585) (age 9)
+- [Timelines of Everyone](https://www.amazon.ca/dp/1465499962) (age 9)
+- [Timelines of Everything](https://www.amazon.ca/dp/1465474935) (age 9)
+- [Visual Encyclopedia](https://www.amazon.ca/dp/1465499946) (age 9)
+- [Philosophy](https://www.amazon.ca/dp/0744029120) (age 11)
