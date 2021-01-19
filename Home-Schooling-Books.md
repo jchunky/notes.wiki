@@ -13,7 +13,7 @@
 - [My Encyclopedia of Very Important Things](https://www.amazon.ca/dp/146544968X) (age 5)
 - [Natural History](https://www.amazon.ca/dp/0756667526) (age 5)
 - [One Million Things](https://www.amazon.ca/dp/146548051X) (age 5)
-- [The Arts](https://www.amazon.ca/dp/1465499962) (age 8)
+- [The Arts](https://www.amazon.ca/dp/1465461787) (age 8)
 - [History Year by Year](https://www.amazon.ca/dp/1465414185) (age 9)
 - [Science Year by Year](https://www.amazon.ca/dp/1465457585) (age 9)
 - [Timelines of Everyone](https://www.amazon.ca/dp/1465499962) (age 9)
