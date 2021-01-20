@@ -4,6 +4,8 @@
 - [Step-by-step Drawing Book](https://www.amazon.ca/dp/140956519X) (age 5)
 - [Teach Your Child to Read in 100 Easy Lessons](https://www.amazon.ca/dp/0671631985) (age 5)
 - [How to Be Good at Math](https://www.amazon.ca/dp/1465435751) (age 7)
+- [How to Be Good at Science](https://www.amazon.ca/dp/1465473599) (age 9)
+- [What's the Point of Math?](https://www.amazon.ca/dp/1465481737) (age 9)
 - [Singapore Math](https://www.amazon.ca/s?i=stripbooks&rh=p_27%3ASingapore+Asian+Publishers) (Grades 1-6)
 - [First Language Lessons](https://www.amazon.ca/s?k=first+language+lessons&i=stripbooks) (Grades 1-4)
 ### Difficult Topics
