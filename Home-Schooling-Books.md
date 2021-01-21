@@ -23,10 +23,12 @@
 -->
 
 ### Math
+- [Singapore Math](https://www.amazon.ca/s?i=stripbooks&rh=p_27%3ASingapore+Asian+Publishers) (Grades 1-6)
+<!--
 - [How to Be Good at Math](https://www.amazon.ca/dp/1465435751) (age 7)
 - [How to Be Good at Science](https://www.amazon.ca/dp/1465473599) (age 9)
 - [What's the Point of Math?](https://www.amazon.ca/dp/1465481737) (age 9)
-- [Singapore Math](https://www.amazon.ca/s?i=stripbooks&rh=p_27%3ASingapore+Asian+Publishers) (Grades 1-6)
+-->
 
 ### Miscellaneous
 - [Let's Get Gardening](https://www.amazon.ca/dp/146548549X) (age 5)
