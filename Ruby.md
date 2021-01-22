@@ -52,7 +52,7 @@
 - [99 Bottles of OOP](https://www.sandimetz.com/99bottles)
 - [Effective Testing with RSpec 3](https://www.amazon.com/dp/1680501984)
 - [Eloquent Ruby](https://www.amazon.com/dp/0321584104)
-- [Head First Design Patterns](https://www.amazon.com/dp/0596007124)
+- [Head First Design Patterns](https://www.amazon.com/dp/149207800X)
 - [Metaprogramming Ruby 2](https://www.amazon.com/dp/1941222129)
 - [Practical Object-Oriented Design in Ruby](https://www.amazon.com/dp/0134456475)
 - [Rails 5 Test Prescriptions](https://www.amazon.com/dp/B07BGHF1XY)
