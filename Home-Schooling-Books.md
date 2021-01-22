@@ -1,17 +1,3 @@
-### Encyclopedias
-- [My Encyclopedia of Very Important Things](https://www.amazon.ca/dp/146544968X) (age 5)
-- [Natural History](https://www.amazon.ca/dp/0756667526) (age 5)
-- [One Million Things](https://www.amazon.ca/dp/146548051X) (age 5)
-<!--
-- [The Arts](https://www.amazon.ca/dp/1465461787) (age 8)
-- [History Year by Year](https://www.amazon.ca/dp/1465414185) (age 9)
-- [Science Year by Year](https://www.amazon.ca/dp/1465457585) (age 9)
-- [Timelines of Everyone](https://www.amazon.ca/dp/1465499962) (age 9)
-- [Timelines of Everything](https://www.amazon.ca/dp/1465474935) (age 9)
-- [Visual Encyclopedia](https://www.amazon.ca/dp/1465499946) (age 9)
-- [Philosophy](https://www.amazon.ca/dp/0744029120) (age 11)
--->
-
 ### Language 
 - [Phonics Pathways](https://www.amazon.ca/dp/1118022432) (age 5)
 - [Teach Your Child to Read in 100 Easy Lessons](https://www.amazon.ca/dp/0671631985) (age 5)
@@ -41,6 +27,18 @@
 
 ### Emotion Coaching
 - [My Mixed Emotions](https://www.amazon.ca/dp/1465473327) (age 7)
+
+### Encyclopedias
+- [My Encyclopedia of Very Important Things](https://www.amazon.ca/dp/146544968X) (age 5)
+- [Natural History](https://www.amazon.ca/dp/0756667526) (age 5)
+- [One Million Things](https://www.amazon.ca/dp/146548051X) (age 5)
+- [The Arts](https://www.amazon.ca/dp/1465461787) (age 8)
+- [History Year by Year](https://www.amazon.ca/dp/1465414185) (age 9)
+- [Science Year by Year](https://www.amazon.ca/dp/1465457585) (age 9)
+- [Timelines of Everyone](https://www.amazon.ca/dp/1465499962) (age 9)
+- [Timelines of Everything](https://www.amazon.ca/dp/1465474935) (age 9)
+- [Visual Encyclopedia](https://www.amazon.ca/dp/1465499946) (age 9)
+- [Philosophy](https://www.amazon.ca/dp/0744029120) (age 11)
 
 ### Miscellaneous Reference
 - [A Street Through Time](https://www.amazon.ca/dp/1465490639) (age 7)
