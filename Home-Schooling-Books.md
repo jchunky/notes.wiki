@@ -21,6 +21,7 @@
 ### Miscellaneous
 - [Let's Get Gardening](https://www.amazon.ca/dp/146548549X) (age 5)
 - [Step-by-step Drawing Book](https://www.amazon.ca/dp/140956519X) (age 5)
+- [A Street Through Time](https://www.amazon.ca/dp/1465490639) (age 7)
 
 <!--
 ### Difficult Topics
@@ -43,6 +44,5 @@
 - [Philosophy](https://www.amazon.ca/dp/0744029120) (age 11)
 
 ### Miscellaneous Reference
-- [A Street Through Time](https://www.amazon.ca/dp/1465490639) (age 7)
 - [Are You What You Eat?](https://www.amazon.ca/dp/1465429441) (age 8)
 -->
