@@ -1,6 +1,7 @@
 ### Language 
 - [Phonics Pathways](https://www.amazon.ca/dp/1118022432) (age 5)
 - [Teach Your Child to Read in 100 Easy Lessons](https://www.amazon.ca/dp/0671631985) (age 5)
+- [Visual Guide to Grammar and Punctuation](https://www.amazon.ca/dp/1465462589) (age 5)
 - [Merriam-Webster Children's Dictionary](https://www.amazon.ca/dp/1465488820) (age 6)
 - [Merriam-Webster Collegiate Dictionary](https://www.amazon.ca/dp/0877798095)
 - [First Language Lessons](https://www.amazon.ca/s?k=first+language+lessons&i=stripbooks) (Grades 1-4)
