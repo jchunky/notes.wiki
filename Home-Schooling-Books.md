@@ -22,15 +22,14 @@
 - [Let's Get Gardening](https://www.amazon.ca/dp/146548549X) (age 5)
 - [Step-by-step Drawing Book](https://www.amazon.ca/dp/140956519X) (age 5)
 - [A Street Through Time](https://www.amazon.ca/dp/1465490639) (age 7)
-
 <!--
-### Difficult Topics
 - [Just Enough](https://www.torontopubliclibrary.ca/search.jsp?view=grid&Erp=25&Ntt=just+enough&N=4289055262+37751+37918) (age 3)
 - [The World Around Us](https://www.torontopubliclibrary.ca/search.jsp?view=grid&Erp=25&Ntt=world+around+us&N=4289055262+37751+37918) (age 6)
-
-### Emotion Coaching
 - [My Mixed Emotions](https://www.amazon.ca/dp/1465473327) (age 7)
+- [Are You What You Eat?](https://www.amazon.ca/dp/1465429441) (age 8)
+-->
 
+<!--
 ### Encyclopedias
 - [My Encyclopedia of Very Important Things](https://www.amazon.ca/dp/146544968X) (age 5)
 - [Natural History](https://www.amazon.ca/dp/0756667526) (age 5)
@@ -42,7 +41,4 @@
 - [Timelines of Everything](https://www.amazon.ca/dp/1465474935) (age 9)
 - [Visual Encyclopedia](https://www.amazon.ca/dp/1465499946) (age 9)
 - [Philosophy](https://www.amazon.ca/dp/0744029120) (age 11)
-
-### Miscellaneous Reference
-- [Are You What You Eat?](https://www.amazon.ca/dp/1465429441) (age 8)
 -->
