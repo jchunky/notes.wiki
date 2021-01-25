@@ -167,6 +167,8 @@
 ### Philosophy
 - [A Guide to the Good Life](https://www.amazon.com/dp/0195374614): An introduction to Stoic thinking, which is possibly the height of philosophy.
 - [Ego Is the Enemy](http://www.amazon.com/dp/1591847818)
+- [The Stoic Challenge](http://www.amazon.com/dp/B07XJYRW2G): The stoic reframes all setbacks as tests from the stoic gods. The point of reframing is not to suffer setbacks while remaining calm. The point is to experience setbacks without suffering. 
+
 <!--
 - [Godel, Escher, Bach](http://www.amazon.com/dp/0465026567)
 - [How to Think More About Sex](http://www.amazon.com/dp/125003065X)
