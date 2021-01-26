@@ -1,13 +1,6 @@
-### Business
-- [Drive](https://www.amazon.com/dp/1594484805): People are motivated by autonomy, mastery, purpose.
-- [The One Minute Manager](https://www.amazon.com/dp/8172234996): A recipe for how to do explicit contracting.
-
-### Communication
-- [Made to Stick](https://www.amazon.com/dp/1400064287): How to present ideas in a compelling manner.
-- [The Elements of Style](https://www.amazon.com/dp/0205313426): Writing style guide.
-
 ### Design
 - [A Pattern Language](https://www.amazon.com/dp/0195019199): How resolve design forces to create habitable spaces.
+- [The Visual Display of Quantitative Information](https://www.amazon.com/dp/0961392142)
 
 ### Health
 - [Becoming a Supple Leopard](https://www.amazon.com/dp/1628600837): Pain is a symptom of misuse.
@@ -25,10 +18,8 @@
 ### Parenting
 - [Bringing Up Bebe](https://www.amazon.com/dp/0143123580): How the French focus on socializing their children, and how the role of "Parent" does not dominate their identity the way it does for Americans.
 - [Grit](https://www.amazon.com/dp/1501111108): How to cultivate persistence and hard work.
-- [Hold On to Your Kids](https://www.amazon.com/dp/0375760288): How peer relationships take over parental relationships, and why this is a bad thing.
 - [How to Talk So Kids Will Listen](https://www.amazon.com/dp/0380811960): Ostensibly, a guide for parents on how to talk with their children. Really, it's about how to talk with human beings.
 - [Kids, Sex & Screens](https://www.amazon.com/dp/1592338526): How to cultivate strong boundaries in kids to protect them from online and offline threats and vulnerabilities.
-- [Mindset](https://www.amazon.com/dp/0345472322): Growth mindset vs fixed mindset. The consequences of calling your child "smart".
 - [What Great Parents Do](https://www.amazon.com/dp/0399176691): A ton of tips and mental models to reframe parenting from controller to servant leader.
 
 ### Philosophy
