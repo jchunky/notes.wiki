@@ -126,9 +126,8 @@
 - [You Are Your Own Gym](http://www.amazon.com/dp/0345528581)
 -->
 
-### History
-- [Origin Story](https://www.amazon.com/dp/0316392006)
 <!--
+### History
 - [The Lessons of History](http://www.amazon.com/dp/143914995X)
 -->
 
