@@ -12,8 +12,8 @@
 - [Bringing Up Bebe](https://www.amazon.com/dp/0143123580): How the French focus on socializing their children, and how the role of "Parent" does not dominate their identity the way it does for Americans.
 - [Grit](https://www.amazon.com/dp/1501111108): How to cultivate persistence and hard work.
 - [How to Raise a Wild Child](https://www.amazon.com/dp/0544279328): This book made me appreciate the importance of getting outside every day with the kids.
-- [What Great Parents Do](https://www.amazon.com/dp/0399176691): A ton of tips and mental models to reframe parenting from controller to servant leader.
 - [The Coddling of the American Mind](https://www.amazon.com/dp/0735224897): The 3 Great Untruths: What doesn't kill you makes you weaker, always trust your feelings, and life is a battle between good people and evil people.
+- [What Great Parents Do](https://www.amazon.com/dp/0399176691): A ton of tips and mental models to reframe parenting from controller to servant leader.
 
 ### Philosophy
 - [12 Rules for Life](https://www.amazon.com/dp/0345816021): How to live well? Take on the maximum responsibility you can bear.
