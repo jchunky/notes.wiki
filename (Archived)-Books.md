@@ -74,8 +74,8 @@
 - [Don't Make Me Think](https://www.amazon.com/dp/0321965515)
 - [The Design of Everyday Things](https://www.amazon.com/dp/0465050654)
 - [The Non-Designer's Design Book](https://www.amazon.com/dp/0133966151)
-- [Understanding Comics](https://www.amazon.com/dp/006097625X)
 - [The Visual Display of Quantitative Information](https://www.amazon.com/dp/0961392142)
+- [Understanding Comics](https://www.amazon.com/dp/006097625X)
 <!--
 - [Envisioning Information](http://www.amazon.com/dp/0961392118)
 - [Grid Systems in Graphic Design](http://www.amazon.com/dp/3721201450)
