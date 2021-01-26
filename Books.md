@@ -1,5 +1,6 @@
 ### History
 - [Homo Deus](https://www.amazon.com/dp/0062464310): The future of humanity. What holds humanities attention once war, disease, and poverty are overcome.
+- [Origin Story](https://www.amazon.com/dp/0316392006)
 - [Sapiens](https://www.amazon.com/dp/0062316095): The history of humanity. The arrow of history. Impacted how I think about colonialism, religion, and money. 
 - [Zealot](https://www.amazon.com/dp/0812981480): The history of Jesus Christ and the creation of Christianity.
 
