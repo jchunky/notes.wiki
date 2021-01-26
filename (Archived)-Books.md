@@ -68,12 +68,14 @@
 -->
 
 ### Design
+- [A Pattern Language](https://www.amazon.com/dp/0195019199): How resolve design forces to create habitable spaces.
 - [Beautiful Evidence](https://www.amazon.com/dp/0961392177)
 - [Building the Cycling City](https://www.amazon.com/dp/1610918797)
 - [Don't Make Me Think](https://www.amazon.com/dp/0321965515)
 - [The Design of Everyday Things](https://www.amazon.com/dp/0465050654)
 - [The Non-Designer's Design Book](https://www.amazon.com/dp/0133966151)
 - [Understanding Comics](https://www.amazon.com/dp/006097625X)
+- [The Visual Display of Quantitative Information](https://www.amazon.com/dp/0961392142)
 <!--
 - [Envisioning Information](http://www.amazon.com/dp/0961392118)
 - [Grid Systems in Graphic Design](http://www.amazon.com/dp/3721201450)
@@ -110,6 +112,7 @@
 -->
 
 ### Health
+- [Becoming a Supple Leopard](https://www.amazon.com/dp/1628600837): Pain is a symptom of misuse.
 - [Deskbound](http://www.amazon.com/dp/1628600586)
 - [In Defense of Food](https://www.amazon.com/dp/0143114964): Eat food. Not too much. Mostly plants.
 - [Why We Get Fat](http://www.amazon.com/dp/0307474259)
@@ -150,7 +153,6 @@
 - [1-2-3 Magic](https://www.amazon.com/dp/0963386190): How to avoid throwing a tantrum yourself when your child is frustrating you. This book is less about discipline, and more about how you can allow your child to develop and take responsibility for their own behavior. 
 - [Dumbing Us Down](https://www.amazon.com/dp/0865714487): Homeschooled kids in New York state are 5 to 10 years ahead of kids who go to public school.
 - [Hold On to Your Kids](https://www.amazon.com/dp/0375760288): How peer relationships take over parental relationships, and why this is a bad thing.
-- [How to Raise a Wild Child](https://www.amazon.com/dp/0544279328): This book made me appreciate the importance of getting outside every day with the kids.
 - [How to Talk So Kids Will Listen](https://www.amazon.com/dp/0380811960): Ostensibly, a guide for parents on how to talk with their children. Really, it's about how to talk with human beings.
 - [Igniting a Passion for Reading](https://www.amazon.com/dp/1571103856): How to have children fall in love with books, and how to have them develop in their ability to think and talk about books.
 - [Mindset](https://www.amazon.com/dp/0345472322): Growth mindset vs fixed mindset. The consequences of calling your child "smart".
@@ -192,9 +194,7 @@
 ### Productivity
 - [Happier at Home](https://www.amazon.com/dp/0307886786)
 - [How to Read a Book](https://www.amazon.com/dp/0671212095): How to read non-fiction efficiently.
-- [Ten Arguments for Deleting Your Social Media Accounts Right Now](http://www.amazon.com/dp/1250239087)
 - [The Miracle Morning](https://www.amazon.com/dp/B00AKKS278): Keep a metrics journal. Develop self-awareness. Change your relationship with yourself to intentionally become the person you want to be.
-- [The Well-Educated Mind](https://www.amazon.com/dp/039308096X): How to participate in the great human conversation. Keep a reading journal. Only write one sentence per chapter. Write a succinct and descriptive title for each book.
 <!--
 - [Getting Things Done](http://www.amazon.com/dp/B00KWG9M2E): The brain is a poor tool for holding to do lists.
 - [Margin](http://www.amazon.com/dp/1576836827): The amount of genuine leisure available in a society is generally in inverse proportion to the amount of labor-saving machinery it employs. -- E. F. Schumacher
@@ -299,9 +299,8 @@
 - [Willpower](http://www.amazon.com/dp/0143122231)
 -->
 
-### Science
-- [Arithmetic](https://www.amazon.com/dp/067423751X)
 <!--
+### Science
 - [Better](http://www.amazon.com/dp/0312427654): Once birth became a professional service, natural child birth was replaced with cesarians, since they scale better.
 - [Cosmos](http://www.amazon.com/dp/0345331354): War correlates with 2 things: the suppression of sexual behavior among adolescents and the absence of physical affection for the young.
 - [Science Matters](http://www.amazon.com/dp/0307454584)
