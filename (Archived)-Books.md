@@ -23,9 +23,11 @@
 -->
 
 ### Business
+- [Drive](https://www.amazon.com/dp/1594484805): People are motivated by autonomy, mastery, purpose.
 - [Radical Candor](https://www.amazon.com/dp/1250103509): The role of a leader is to cultivate leadership in everyone. Leadership is the ability to work collaboratively to create effective learning feedback cycles.
 - [Strategic Selling](https://www.amazon.com/dp/044669519X): Identify Economic Buyer. Identify Win-Results. Identify Coach for sale. Can't sell to Even Keel or Overconfident. Only Growth or Problem. Don't bother talking about results that do not support people's wins. The most valuable thing you can give an economic buyer is knowledge to help him predict the future. For economic buyers, you sell the concept. Other buyers, you sell the product.
 - [The Five Dysfunctions of a Team](https://www.amazon.com/dp/0787960756): Many teams never overcome "avoid conflict". Only teams that can engage in catalytic conflict have a hope of becoming strong teams.
+- [The One Minute Manager](https://www.amazon.com/dp/8172234996): A recipe for how to do explicit contracting.
 - [The Responsibility Virus](https://www.amazon.com/dp/0465044115): On the costs of avoiding uncomfortable conversations, and how to hold such conversations well.
 <!--
 - [Artful Making](http://www.amazon.com/dp/0130086959): "Mistake", "failure", and "experiment" are not useful words to artists.
@@ -51,7 +53,9 @@
 
 ### Communication
 - [Illuminate](https://www.amazon.com/dp/1101980168): How to use narrative to align and motivate people in a shared challenge.
+- [Made to Stick](https://www.amazon.com/dp/1400064287): How to present ideas in a compelling manner.
 - [On Writing Well](https://www.amazon.com/dp/0060891548): Write for yourself.
+- [The Elements of Style](https://www.amazon.com/dp/0205313426): Writing style guide.
 - [Words in Context](https://www.amazon.com/dp/477002780X): Boundaries in the semantic landscape are, for the most part, arbitrary.
 - [Words That Work In Business](https://www.amazon.com/dp/1892005018): A simple recipe for how to apply Non-Violent Communication. 
 <!--
@@ -69,7 +73,6 @@
 - [Don't Make Me Think](https://www.amazon.com/dp/0321965515)
 - [The Design of Everyday Things](https://www.amazon.com/dp/0465050654)
 - [The Non-Designer's Design Book](https://www.amazon.com/dp/0133966151)
-- [The Visual Display of Quantitative Information](https://www.amazon.com/dp/0961392142)
 - [Understanding Comics](https://www.amazon.com/dp/006097625X)
 <!--
 - [Envisioning Information](http://www.amazon.com/dp/0961392118)
@@ -145,8 +148,10 @@
 ### Parenting
 - [1-2-3 Magic](https://www.amazon.com/dp/0963386190): How to avoid throwing a tantrum yourself when your child is frustrating you. This book is less about discipline, and more about how you can allow your child to develop and take responsibility for their own behavior. 
 - [Dumbing Us Down](https://www.amazon.com/dp/0865714487): Homeschooled kids in New York state are 5 to 10 years ahead of kids who go to public school.
+- [Hold On to Your Kids](https://www.amazon.com/dp/0375760288): How peer relationships take over parental relationships, and why this is a bad thing.
 - [How to Raise a Wild Child](https://www.amazon.com/dp/0544279328): This book made me appreciate the importance of getting outside every day with the kids.
 - [Igniting a Passion for Reading](https://www.amazon.com/dp/1571103856): How to have children fall in love with books, and how to have them develop in their ability to think and talk about books.
+- [Mindset](https://www.amazon.com/dp/0345472322): Growth mindset vs fixed mindset. The consequences of calling your child "smart".
 - [Peaceful Parent, Happy Kids](https://www.amazon.com/dp/0399160280)
 - [The Continuum Concept](https://www.amazon.com/dp/0201050714): An account of how the Yequana South American Indians raise their children. The Yequana hold their children continuously for the first year. They don't protect their children, and they don't coerce or make decisions for their children. The impact of these behaviors on the children is remarkable.
 - [The Read-Aloud Handbook](https://www.amazon.com/dp/0143037390): Read to your child every day.
