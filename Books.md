@@ -18,9 +18,9 @@
 ### Parenting
 - [Bringing Up Bebe](https://www.amazon.com/dp/0143123580): How the French focus on socializing their children, and how the role of "Parent" does not dominate their identity the way it does for Americans.
 - [Grit](https://www.amazon.com/dp/1501111108): How to cultivate persistence and hard work.
-- [How to Talk So Kids Will Listen](https://www.amazon.com/dp/0380811960): Ostensibly, a guide for parents on how to talk with their children. Really, it's about how to talk with human beings.
 - [Kids, Sex & Screens](https://www.amazon.com/dp/1592338526): How to cultivate strong boundaries in kids to protect them from online and offline threats and vulnerabilities.
 - [What Great Parents Do](https://www.amazon.com/dp/0399176691): A ton of tips and mental models to reframe parenting from controller to servant leader.
+- [The Coddling of the American Mind](https://www.amazon.com/dp/0735224897): The 3 Great Untruths: What doesn't kill you makes you weaker, always trust your feelings, and life is a battle between good people and evil people.
 
 ### Philosophy
 - [12 Rules for Life](https://www.amazon.com/dp/0345816021): How to live well? Take on the maximum responsibility you can bear.
@@ -31,13 +31,8 @@
 - [Better Than Before](https://www.amazon.com/dp/0385348630): Know thyself. Do only once or every day.
 - [Digital Minimalism](https://www.amazon.com/dp/0525536515): We are losing the capacity for solace. High quality leisure. Renunciation creates more well being than the benefits of what is being renounced. This is only true if the person renouncing has a clear picture of what they value, and how the act of renunciation is optimizing for what they value.
 - [Spark Joy](https://www.amazon.com/dp/1607749726): Optimize for joy. Most people have three categories: things you love, things you don't love, and things you have to keep. Marie Kondo refuses to accept the third category. This uncompromising attitude allows her to optimize for joy in creative and surprisingly effective ways.
-- [The Coddling of the American Mind](https://www.amazon.com/dp/0735224897): The 3 Great Untruths: What doesn't kill you makes you weaker, always trust your feelings, and life is a battle between good people and evil people.
 - [The Life-Changing Magic of Tidying Up](https://www.amazon.com/dp/1607747308): Minimalism plus optimizing for joy.
 - [Why We Sleep](https://www.amazon.com/dp/1501144324): Sleep 7 hours. Turn down the lights. No computer in the bedroom. Each night of bad sleep is permanent harm. Nature has no defense against sleep deprivation.
-
-### Psychology 
-- [Far From the Tree](https://www.amazon.com/dp/0743236726): This removed all fear I had of having children. This book shows that most people have a great capacity for meeting challenge. Challenge is something we work hard to avoid, but it can serve to give meaning to our lives.
-- [Influence](https://www.amazon.com/dp/006124189X): Defense from reciprocation: distinguish between favor and compliance trick. Defense from consistency: follow your gut; tell person the trick they are employing; ask yourself if you would do the same thing if you could go back in time.
 
 ### Science
 - [Algorithms to Live By](https://www.amazon.com/dp/1250118360): How to apply computer algorithms to solve human problems.
