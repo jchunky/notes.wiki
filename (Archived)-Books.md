@@ -167,7 +167,6 @@
 ### Philosophy
 - [A Guide to the Good Life](https://www.amazon.com/dp/0195374614): An introduction to Stoic thinking, which is possibly the height of philosophy.
 - [Ego Is the Enemy](http://www.amazon.com/dp/1591847818)
-- [The Stoic Challenge](http://www.amazon.com/dp/B07XJYRW2G): The stoic reframes all setbacks as tests from the stoic gods. The point of reframing is not to suffer setbacks while remaining calm. The point is to experience setbacks without suffering. 
 
 <!--
 - [Godel, Escher, Bach](http://www.amazon.com/dp/0465026567)
@@ -237,12 +236,13 @@
 ### Psychology 
 - [Games Criminals Play](https://www.amazon.com/dp/0960522603): In any interaction, the person with the strongest agenda and preparation will determine the outcome. Any time you feel like you can't talk to someone (because of embarrassment or fear), you should immediately talk to someone to gain perspective and insight.
 - [Give and Take](https://www.amazon.com/dp/0143124986): The happiest and unhappiest people are both Givers. The unhappy ones give to everyone. The happy ones do not give to Takers. The Golden Rule: give to everyone, but cutoff Takers once you identify them. Givers ask for help easily. Givers see the best in people, and their expectations usually cause others to meet those expectations. Givers outperform others because they create networks of learning. Givers outperform others because they have stronger motivation (purpose beyond themselves). Cultivate activities outside of work, but related to the larger mission of work, to avoid burnout. One Taker will neutralize the presence of ten Givers. Givers are successful because the vast majority of people are Matchers. Matchers go out of their way to reward Givers and punish Takers. Matchers handicap themselves because they don't ask for help if they don't think they can reciprocate.
-- [The Coddling of the American Mind](https://www.amazon.com/dp/0735224897): The 3 Great Untruths: What doesn't kill you makes you weaker, always trust your feelings, and life is a battle between good people and evil people.
+- [In the Realm of Hungry Ghosts](https://www.amazon.com/dp/155643880X): Functional differentiation is the ability to function depending on certain conditions in the environments. Basic differentiation is the ability to function independent of the environmental context. Lack of attunement in the first 3 years of life makes people vulnerable to addiction. Attunement happens when a child feels understood, accepted, mirrored. Bare attention. Counter will: we naturally resist external and internal imposition. Shame destroys motivation.
 - [The Developing Mind](https://www.amazon.com/dp/1572307404): The brain is principally a tool for social navigation. Consequently, the most influential stimulus in the development of a child is the quality of the emotional interaction the child has with adults.
 - [The Happiness Hypothesis](https://www.amazon.com/dp/0465028020): Cross-level coherence. Shame. Adversity is essential during teen years, detrimental any other time. Sense making.
 - [The Moral Animal](https://www.amazon.com/dp/0679763996): Humans are built for self-deception.
 - [The Robot's Rebellion](https://www.amazon.com/dp/0226771253): Cognitive dissonance arises from the conflict between the organism and the replicators (genes and memes). Reason is the organism's defense against replicators.
 - [The State of Affairs](https://www.amazon.com/dp/0062322583): Once upon a time people never expected love in their marriage, and they sought it elsewhere. Now, people expect it, are disappointed when they don't find it, and then seek it elsewhere. In the past, people believed marriages took work. Now, because of the development of individuality, consumerism and a sense of entitlement to personal happiness, people are more likely to have affairs. Consensual open relationships are just as vulnerable to infidelity, because they are equally prone to the temptations of transgression. Sufferers hang on to the past. Builders seek security and safety. Explorers meet ambiguity, uncertainty and challenge with playfulness, vulnerability and communication. Trying to be vigilant does not reduce risk, it increases the allure of transgression. Great relationships have great communication and the ability to maintain spark by playing with the edge of transgression (e.g. flirting).
+- [When the Body Says No](https://www.amazon.com/dp/0470923350): If you don't say "no", your body will do so in the form of illness.
 
 <!--
 ### Psychology - Developmental
