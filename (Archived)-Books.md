@@ -26,8 +26,6 @@
 - [Drive](https://www.amazon.com/dp/1594488843): People are motivated by autonomy, mastery, purpose.
 - [Radical Candor](https://www.amazon.com/dp/1250235375): The role of a leader is to cultivate leadership in everyone. Leadership is the ability to work collaboratively to create effective learning feedback cycles.
 - [The Five Dysfunctions of a Team](https://www.amazon.com/dp/0787960756): Many teams never overcome "avoid conflict". Only teams that can engage in catalytic conflict have a hope of becoming strong teams.
-- [The One Minute Manager](https://www.amazon.com/dp/8172234996): A recipe for how to do explicit contracting.
-- [The Responsibility Virus](https://www.amazon.com/dp/0465044115): On the costs of avoiding uncomfortable conversations, and how to hold such conversations well.
 <!--
 - [Artful Making](http://www.amazon.com/dp/0130086959): "Mistake", "failure", and "experiment" are not useful words to artists.
 - [B4B](http://www.amazon.com/dp/0986046205)
@@ -46,7 +44,9 @@
 - [The Effortless Experience](http://www.amazon.com/dp/1591845815)
 - [The Fifth Discipline](http://www.amazon.com/dp/0385517254): An introduction to systems thinking (i.e. how to manage middle-number systems effectively).
 - [The Innovator's Dilemma](http://www.amazon.com/dp/0062060244)
+- [The One Minute Manager](https://www.amazon.com/dp/8172234996): A recipe for how to do explicit contracting.
 - [The Opposable Mind](http://www.amazon.com/dp/1422139778): Distinguish between models and reality. Be explicit about models. Refine them based on data. Solicit the models of others.
+- [The Responsibility Virus](https://www.amazon.com/dp/0465044115): On the costs of avoiding uncomfortable conversations, and how to hold such conversations well.
 - [The Skilled Facilitator](http://www.amazon.com/dp/0787947237): The best way to improve how people make decisions is to serve as a model. Publicly declare observations and reasoning, and solicit feedback. It is essential for creating an environment that does not avoid conflict to name people specifically and publicly when undesirable behavior is observed. The only strategies that should be employed to influence others are those that can be publicly declared before using them, and they should be declared.
 - [Workplace Management](http://www.amazon.com/dp/0978638751)
 -->
