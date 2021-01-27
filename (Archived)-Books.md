@@ -25,7 +25,6 @@
 ### Business
 - [Drive](https://www.amazon.com/dp/1594484805): People are motivated by autonomy, mastery, purpose.
 - [Radical Candor](https://www.amazon.com/dp/1250103509): The role of a leader is to cultivate leadership in everyone. Leadership is the ability to work collaboratively to create effective learning feedback cycles.
-- [Strategic Selling](https://www.amazon.com/dp/044669519X): Identify Economic Buyer. Identify Win-Results. Identify Coach for sale. Can't sell to Even Keel or Overconfident. Only Growth or Problem. Don't bother talking about results that do not support people's wins. The most valuable thing you can give an economic buyer is knowledge to help him predict the future. For economic buyers, you sell the concept. Other buyers, you sell the product.
 - [The Five Dysfunctions of a Team](https://www.amazon.com/dp/0787960756): Many teams never overcome "avoid conflict". Only teams that can engage in catalytic conflict have a hope of becoming strong teams.
 - [The One Minute Manager](https://www.amazon.com/dp/8172234996): A recipe for how to do explicit contracting.
 - [The Responsibility Virus](https://www.amazon.com/dp/0465044115): On the costs of avoiding uncomfortable conversations, and how to hold such conversations well.
@@ -41,6 +40,7 @@
 - [Radical Focus](http://www.amazon.com/dp/0996006028)
 - [Running Lean](http://www.amazon.com/dp/1449305172)
 - [Sprint](http://www.amazon.com/dp/150112174X)
+- [Strategic Selling](https://www.amazon.com/dp/044669519X): Identify Economic Buyer. Identify Win-Results. Identify Coach for sale. Can't sell to Even Keel or Overconfident. Only Growth or Problem. Don't bother talking about results that do not support people's wins. The most valuable thing you can give an economic buyer is knowledge to help him predict the future. For economic buyers, you sell the concept. Other buyers, you sell the product.
 - [The Back of the Napkin](http://www.amazon.com/dp/1591841992)
 - [The Design of Business](http://www.amazon.com/dp/1422177807): The Knowledge Funnel. Abductive reasoning.
 - [The Effortless Experience](http://www.amazon.com/dp/1591845815)
