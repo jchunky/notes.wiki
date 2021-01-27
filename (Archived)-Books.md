@@ -54,34 +54,34 @@
 ### Communication
 - [Illuminate](https://www.amazon.com/dp/1101980168): How to use narrative to align and motivate people in a shared challenge.
 - [Made to Stick](https://www.amazon.com/dp/1400064287): How to present ideas in a compelling manner.
-- [On Writing Well](https://www.amazon.com/dp/0060891548): Write for yourself.
 - [The Elements of Style](https://www.amazon.com/dp/0205313426): Writing style guide.
-- [Words in Context](https://www.amazon.com/dp/477002780X): Boundaries in the semantic landscape are, for the most part, arbitrary.
-- [Words That Work In Business](https://www.amazon.com/dp/1892005018): A simple recipe for how to apply Non-Violent Communication. 
 <!--
 - [Crucial Conversations](http://www.amazon.com/dp/0071771328)
 - [Nonviolent Communication](http://www.amazon.com/dp/189200528X)
+- [On Writing Well](https://www.amazon.com/dp/0060891548): Write for yourself.
 - [The Improv Handbook](http://www.amazon.com/dp/0826428584)
 - [True and False: Heresy and Common Sense for the Actor](http://www.amazon.com/dp/0679772642): Belief produces self-deception.
 - [Why Am I Afraid to Tell You Who I Am](http://www.amazon.com/dp/0883473232): Express "gut level" feelings and emotions as they are experienced.
+- [Words in Context](https://www.amazon.com/dp/477002780X): Boundaries in the semantic landscape are, for the most part, arbitrary.
+- [Words That Work In Business](https://www.amazon.com/dp/1892005018): A simple recipe for how to apply Non-Violent Communication. 
 - [Writing Down the Bones](http://www.amazon.com/dp/0877733759)
 -->
 
 ### Design
 - [A Pattern Language](https://www.amazon.com/dp/0195019199): How resolve design forces to create habitable spaces.
 - [Beautiful Evidence](https://www.amazon.com/dp/0961392177)
+- [Envisioning Information](http://www.amazon.com/dp/0961392118)
+- [The Visual Display of Quantitative Information](https://www.amazon.com/dp/0961392142)
+- [Visual Explanations](http://www.amazon.com/dp/0961392126)
+<!--
 - [Building the Cycling City](https://www.amazon.com/dp/1610918797)
 - [Don't Make Me Think](https://www.amazon.com/dp/0321965515)
-- [The Design of Everyday Things](https://www.amazon.com/dp/0465050654)
-- [The Non-Designer's Design Book](https://www.amazon.com/dp/0133966151)
-- [The Visual Display of Quantitative Information](https://www.amazon.com/dp/0961392142)
-- [Understanding Comics](https://www.amazon.com/dp/006097625X)
-<!--
-- [Envisioning Information](http://www.amazon.com/dp/0961392118)
 - [Grid Systems in Graphic Design](http://www.amazon.com/dp/3721201450)
+- [The Design of Everyday Things](https://www.amazon.com/dp/0465050654)
 - [The Laws of Simplicity](http://www.amazon.com/dp/0262134721)
+- [The Non-Designer's Design Book](https://www.amazon.com/dp/0133966151)
 - [The Timeless Way of Building](http://www.amazon.com/dp/0195024028)
-- [Visual Explanations](http://www.amazon.com/dp/0961392126)
+- [Understanding Comics](https://www.amazon.com/dp/006097625X)
 -->
 
 <!--
@@ -149,20 +149,20 @@
 -->
 
 ### Parenting
-- [1-2-3 Magic](https://www.amazon.com/dp/0963386190): How to avoid throwing a tantrum yourself when your child is frustrating you. This book is less about discipline, and more about how you can allow your child to develop and take responsibility for their own behavior. 
 - [Dumbing Us Down](https://www.amazon.com/dp/0865714487): Homeschooled kids in New York state are 5 to 10 years ahead of kids who go to public school.
 - [Hold On to Your Kids](https://www.amazon.com/dp/0375760288): How peer relationships take over parental relationships, and why this is a bad thing.
 - [How to Talk So Kids Will Listen](https://www.amazon.com/dp/0380811960): Ostensibly, a guide for parents on how to talk with their children. Really, it's about how to talk with human beings.
-- [Igniting a Passion for Reading](https://www.amazon.com/dp/1571103856): How to have children fall in love with books, and how to have them develop in their ability to think and talk about books.
-- [Kids, Sex & Screens](https://www.amazon.com/dp/1592338526): How to cultivate strong boundaries in kids to protect them from online and offline threats and vulnerabilities.
 - [Mindset](https://www.amazon.com/dp/0345472322): Growth mindset vs fixed mindset. The consequences of calling your child "smart".
-- [Peaceful Parent, Happy Kids](https://www.amazon.com/dp/0399160280)
 - [The Continuum Concept](https://www.amazon.com/dp/0201050714): An account of how the Yequana South American Indians raise their children. The Yequana hold their children continuously for the first year. They don't protect their children, and they don't coerce or make decisions for their children. The impact of these behaviors on the children is remarkable.
 - [The Read-Aloud Handbook](https://www.amazon.com/dp/0143037390): Read to your child every day.
 <!--
+- [1-2-3 Magic](https://www.amazon.com/dp/0963386190): How to avoid throwing a tantrum yourself when your child is frustrating you. This book is less about discipline, and more about how you can allow your child to develop and take responsibility for their own behavior. 
 - [Birth Story (Movie)](http://www.imdb.com/title/tt2395155): Origins of the modern midwifery movement in the United States.
+- [Igniting a Passion for Reading](https://www.amazon.com/dp/1571103856): How to have children fall in love with books, and how to have them develop in their ability to think and talk about books.
+- [Kids, Sex & Screens](https://www.amazon.com/dp/1592338526): How to cultivate strong boundaries in kids to protect them from online and offline threats and vulnerabilities.
 - [Let Them Eat Dirt](https://www.amazon.com/dp/1616207388)
 - [Little Rabbit's New Baby](http://www.amazon.com/dp/1561459151): A children's book to help the first child prepare for the arrival of the second child.
+- [Peaceful Parent, Happy Kids](https://www.amazon.com/dp/0399160280)
 - [Reclaiming Conversation](http://www.amazon.com/dp/1594205558)
 - [Self-Reg](http://www.amazon.com/dp/1594206090)
 - [Sign With Your Baby](http://www.amazon.com/dp/0966836774): Babies can learn sign language before their vocal cords are ready for speech.
@@ -247,8 +247,6 @@
 - [Games Criminals Play](https://www.amazon.com/dp/0960522603): In any interaction, the person with the strongest agenda and preparation will determine the outcome. Any time you feel like you can't talk to someone (because of embarrassment or fear), you should immediately talk to someone to gain perspective and insight.
 - [Give and Take](https://www.amazon.com/dp/0143124986): The happiest and unhappiest people are both Givers. The unhappy ones give to everyone. The happy ones do not give to Takers. The Golden Rule: give to everyone, but cutoff Takers once you identify them. Givers ask for help easily. Givers see the best in people, and their expectations usually cause others to meet those expectations. Givers outperform others because they create networks of learning. Givers outperform others because they have stronger motivation (purpose beyond themselves). Cultivate activities outside of work, but related to the larger mission of work, to avoid burnout. One Taker will neutralize the presence of ten Givers. Givers are successful because the vast majority of people are Matchers. Matchers go out of their way to reward Givers and punish Takers. Matchers handicap themselves because they don't ask for help if they don't think they can reciprocate.
 - [In the Realm of Hungry Ghosts](https://www.amazon.com/dp/155643880X): Functional differentiation is the ability to function depending on certain conditions in the environments. Basic differentiation is the ability to function independent of the environmental context. Lack of attunement in the first 3 years of life makes people vulnerable to addiction. Attunement happens when a child feels understood, accepted, mirrored. Bare attention. Counter will: we naturally resist external and internal imposition. Shame destroys motivation.
-- [Influence](https://www.amazon.com/dp/006124189X): Defense from reciprocation: distinguish between favor and compliance trick. Defense from consistency: follow your gut; tell person the trick they are employing; ask yourself if you would do the same thing if you could go back in time.
-- [The Developing Mind](https://www.amazon.com/dp/1572307404): The brain is principally a tool for social navigation. Consequently, the most influential stimulus in the development of a child is the quality of the emotional interaction the child has with adults.
 - [The Happiness Hypothesis](https://www.amazon.com/dp/0465028020): Cross-level coherence. Shame. Adversity is essential during teen years, detrimental any other time. Sense making.
 - [The Moral Animal](https://www.amazon.com/dp/0679763996): Humans are built for self-deception.
 - [The Robot's Rebellion](https://www.amazon.com/dp/0226771253): Cognitive dissonance arises from the conflict between the organism and the replicators (genes and memes). Reason is the organism's defense against replicators.
@@ -261,9 +259,11 @@
 - [Crime and Human Nature](http://www.amazon.com/dp/0684852667): The thing that correlates highest with violent criminal behavior is poor parenting.
 - [Family Evaluation](http://www.amazon.com/dp/0393700569): Systems thinking applied to human behavior.
 - [Generation to Generation](http://www.amazon.com/dp/0898620597): The role of a leader in the context of systems thinking.
+- [Influence](https://www.amazon.com/dp/006124189X): Defense from reciprocation: distinguish between favor and compliance trick. Defense from consistency: follow your gut; tell person the trick they are employing; ask yourself if you would do the same thing if you could go back in time.
 - [Outliers](http://www.amazon.com/dp/0316017922): Mastery is ten thousand hours.
 - [Predictably Irrational](http://www.amazon.com/dp/006135323X)
 - [The 48 Laws of Power](http://www.amazon.com/dp/0140280197): What history teaches us about power in human relationships.
+- [The Developing Mind](https://www.amazon.com/dp/1572307404): The brain is principally a tool for social navigation. Consequently, the most influential stimulus in the development of a child is the quality of the emotional interaction the child has with adults.
 - [The Eight Concepts of Bowen Theory](http://www.amazon.com/dp/097634551X)
 - [The Gifts of Imperfection](http://www.amazon.com/dp/159285849X)
 - [The Road Less Traveled](http://www.amazon.com/dp/0743243153): On infatuation, love, and the development of ego boundaries.
