@@ -132,7 +132,6 @@
 -->
 
 ### Home Schooling
-- [A Little History of the World](https://www.amazon.com/dp/0300197187)
 - [Susan Wise Bauer](https://susanwisebauer.com/books/)
   - [The Well-Trained Mind](https://www.amazon.com/dp/0393253627)
   - [Writing with Ease](https://www.amazon.com/s?k=%22writing+with+ease%22+bauer&i=stripbooks-intl-ship) (Grades 1-4)
@@ -141,6 +140,9 @@
   - [Writing with Skill](https://www.amazon.com/s?k=%22writing+with+skill%22+%22susan+wise+bauer%22&i=stripbooks-intl-ship) (Grades 8-12)
   - [History of the World](https://www.amazon.com/s?k=history+of+the+world+bauer&i=digital-text&i=stripbooks-intl-ship) (Grades 9-12)
 - [What Your Child Needs to Know](https://www.amazon.com/s?k=what+your+needs+to+know+hirsch&i=stripbooks-intl-ship) (Preschool to Grade 6)
+<!--
+- [A Little History of the World](https://www.amazon.com/dp/0300197187)
+-->
 
 <!--
 ### Money
@@ -150,7 +152,6 @@
 
 ### Parenting
 - [Dumbing Us Down](https://www.amazon.com/dp/0865714487): Homeschooled kids in New York state are 5 to 10 years ahead of kids who go to public school.
-- [Hold On to Your Kids](https://www.amazon.com/dp/0375760288): How peer relationships take over parental relationships, and why this is a bad thing.
 - [How to Talk So Kids Will Listen](https://www.amazon.com/dp/0380811960): Ostensibly, a guide for parents on how to talk with their children. Really, it's about how to talk with human beings.
 - [Mindset](https://www.amazon.com/dp/0345472322): Growth mindset vs fixed mindset. The consequences of calling your child "smart".
 - [The Continuum Concept](https://www.amazon.com/dp/0201050714): An account of how the Yequana South American Indians raise their children. The Yequana hold their children continuously for the first year. They don't protect their children, and they don't coerce or make decisions for their children. The impact of these behaviors on the children is remarkable.
@@ -158,6 +159,7 @@
 <!--
 - [1-2-3 Magic](https://www.amazon.com/dp/0963386190): How to avoid throwing a tantrum yourself when your child is frustrating you. This book is less about discipline, and more about how you can allow your child to develop and take responsibility for their own behavior. 
 - [Birth Story (Movie)](http://www.imdb.com/title/tt2395155): Origins of the modern midwifery movement in the United States.
+- [Hold On to Your Kids](https://www.amazon.com/dp/0375760288): How peer relationships take over parental relationships, and why this is a bad thing.
 - [Igniting a Passion for Reading](https://www.amazon.com/dp/1571103856): How to have children fall in love with books, and how to have them develop in their ability to think and talk about books.
 - [Kids, Sex & Screens](https://www.amazon.com/dp/1592338526): How to cultivate strong boundaries in kids to protect them from online and offline threats and vulnerabilities.
 - [Let Them Eat Dirt](https://www.amazon.com/dp/1616207388)
