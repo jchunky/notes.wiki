@@ -15,11 +15,11 @@
 - [How to Draw Fantasy Art and RPG Maps](https://www.amazon.com/dp/1440340242)
 -->
 
-<!--
 ### Biography
 - [Educated](https://www.amazon.com/dp/0399590501)
 - [Hillbilly Elegy](https://www.amazon.com/dp/0062300547)
 - [The Autobiography of Benjamin Franklin](https://www.amazon.com/dp/1517387337)
+<!--
 -->
 
 ### Business
@@ -84,12 +84,12 @@
 - [Understanding Comics](https://www.amazon.com/dp/006097625X)
 -->
 
-<!--
 ### Fiction
 - [Exhalation](https://www.amazon.com/dp/1101947888)
 - [Anathem](http://www.amazon.com/dp/0061694940)
 - [More Than Human](http://www.amazon.com/dp/0375703713)
 - [The Gormenghast Novels](http://www.amazon.com/dp/0879516283)
+<!--
 -->
 
 <!--
