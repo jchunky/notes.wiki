@@ -57,8 +57,6 @@
 - [Metaprogramming Ruby 2](https://www.amazon.com/dp/1941222129)
 - [Practical Object-Oriented Design in Ruby](https://www.amazon.com/dp/0134456475)
 - [Rails 5 Test Prescriptions](https://www.amazon.com/dp/B07BGHF1XY)
-- [Refactoring](https://www.amazon.com/dp/0134757599)
-- [xUnit Test Patterns](https://www.amazon.com/dp/0131495054)
 
 ### Reference
 - [**The Ruby Style Guide**](https://rubystyle.guide/)
