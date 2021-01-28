@@ -17,10 +17,10 @@
 -->
 
 ### Gems
-- [**rubocop**](https://github.com/rubocop-hq/rubocop)
-- [**whats_up**](https://github.com/brymck/whats_up)
+- [rubocop](https://github.com/rubocop-hq/rubocop)
+- [whats_up](https://github.com/brymck/whats_up)
 <!--
-- [**guard**](https://github.com/guard/guard)
+- [guard](https://github.com/guard/guard)
 -->
 
 ### Katas
