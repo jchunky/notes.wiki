@@ -2,6 +2,13 @@
 - [Let's Get Gardening](https://www.amazon.ca/dp/146548549X) (age 5)
 - [Step-by-step Drawing Book](https://www.amazon.ca/dp/140956519X) (age 5)
 
+<!--
+### History
+- [A Little History of the World](https://www.amazon.com/dp/0300197187)
+- [Story of the World](https://www.amazon.com/gp/bookseries/B00CKDHK94) (Grades 1-6)
+- [History of the World](https://www.amazon.com/s?k=history+of+the+world+bauer&i=digital-text&i=stripbooks-intl-ship) (Grades 9-12)
+-->
+
 ### Language 
 - [Phonics Pathways](https://www.amazon.ca/dp/1118022432) (age 5)
 - [Teach Your Child to Read in 100 Easy Lessons](https://www.amazon.ca/dp/0671631985) (age 5)
@@ -12,6 +19,9 @@
 <!--
 - [First Illustrated Grammar And Punctuation](https://www.amazon.ca/dp/1474924514) (age 8)
 - [Scholastic Pocket Dictionary of Synonyms, Antonyms, Homonyms](https://www.amazon.ca/dp/0545426677) (age 8)
+- [Grammar for the Well-Trained Mind](https://www.amazon.com/s?k=%22grammar+well+trained%22+susan&i=stripbooks-intl-ship) (Grades 5-8) 
+- [Writing with Ease](https://www.amazon.com/s?k=%22writing+with+ease%22+bauer&i=stripbooks-intl-ship) (Grades 1-4)
+- [Writing with Skill](https://www.amazon.com/s?k=%22writing+with+skill%22+%22susan+wise+bauer%22&i=stripbooks-intl-ship) (Grades 8-12)
 -->
 
 ### Math
@@ -29,6 +39,7 @@
 <!--
 - [Just Enough](https://www.torontopubliclibrary.ca/search.jsp?view=grid&Erp=25&Ntt=just+enough&N=4289055262+37751+37918) (age 3)
 - [The World Around Us](https://www.torontopubliclibrary.ca/search.jsp?view=grid&Erp=25&Ntt=world+around+us&N=4289055262+37751+37918) (age 6)
+- [What Your Child Needs to Know](https://www.amazon.com/s?k=what+your+needs+to+know+hirsch&i=stripbooks-intl-ship) (Preschool to Grade 6)
 -->
 
 <!--
