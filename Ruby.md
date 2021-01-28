@@ -50,6 +50,7 @@
 
 ### Books 
 - [99 Bottles of OOP](https://www.sandimetz.com/99bottles)
+- [Design Patterns in Ruby](http://www.amazon.com/dp/0321490452)
 - [Effective Testing with RSpec 3](https://www.amazon.com/dp/1680501984)
 - [Eloquent Ruby](https://www.amazon.com/dp/0321584104)
 - [Head First Design Patterns](https://www.amazon.com/dp/149207800X)
