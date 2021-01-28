@@ -198,9 +198,9 @@
 
 ### Programming
 - [Continuous Delivery](http://www.amazon.com/dp/0321601912)
-- [Design Patterns in Ruby](http://www.amazon.com/dp/0321490452)
 - [Domain-Driven Design](http://www.amazon.com/dp/0321125215)
 - [Implementing Domain-Driven Design](http://www.amazon.com/dp/0321834577)
+- [Refactoring](https://www.amazon.com/dp/0134757599)
 <!--
 - [Confident Ruby](http://www.confidentruby.com/)
 - [Exceptional Ruby](http://pragprog.com/book/ager/exceptional-ruby)
@@ -221,6 +221,7 @@
 - [Structure and Interpretation of Computer Programs](http://mitpress.mit.edu/sicp/full-text/book/book.html)
 - [Test Driven Development](http://www.amazon.com/dp/0321146530)
 - [Working Effectively with Legacy Code](http://www.amazon.com/dp/0131177052)
+- [xUnit Test Patterns](https://www.amazon.com/dp/0131495054)
 -->
 
 <!--
