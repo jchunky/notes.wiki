@@ -208,26 +208,18 @@
 - [You Are Not a Gadget](https://www.amazon.com/dp/0307389979)
 -->
 
-<!--
-### Programming - Javascript
-- [Async JavaScript](https://www.amazon.com/dp/1937785270)
-- [Functional JavaScript](https://www.amazon.com/dp/1449360726)
-- [Secrets of the JavaScript Ninja](https://www.amazon.com/dp/193398869X)
-- [JavaScript: The Good Parts](http://www.amazon.com/dp/0596517742)
--->
-
-<!--
-### Programming - Miscellaneous
-- [Confident Ruby](http://www.confidentruby.com/)
+### Programming
 - [Continuous Delivery](http://www.amazon.com/dp/0321601912)
 - [Design Patterns in Ruby](http://www.amazon.com/dp/0321490452)
 - [Domain-Driven Design](http://www.amazon.com/dp/0321125215)
+- [Implementing Domain-Driven Design](http://www.amazon.com/dp/0321834577)
+<!--
+- [Confident Ruby](http://www.confidentruby.com/)
 - [Exceptional Ruby](http://pragprog.com/book/ager/exceptional-ruby)
 - [Growing Object-Oriented Software](http://www.amazon.com/dp/0321503627)
 - [Growing Rails Applications in Practice](https://leanpub.com/growing-rails)
 - [Hackers and Painters](http://www.amazon.com/dp/1449389554)
 - [Implementation Patterns](http://www.amazon.com/dp/0321413091)
-- [Implementing Domain-Driven Design](http://www.amazon.com/dp/0321834577)
 - [Implementing Lean Software Development](http://www.amazon.com/dp/0321437381)
 - [Objects on Rails](http://objectsonrails.com/)
 - [Rails AntiPatterns](http://www.amazon.com/dp/0321604814)
@@ -241,6 +233,14 @@
 - [Structure and Interpretation of Computer Programs](http://mitpress.mit.edu/sicp/full-text/book/book.html)
 - [Test Driven Development](http://www.amazon.com/dp/0321146530)
 - [Working Effectively with Legacy Code](http://www.amazon.com/dp/0131177052)
+-->
+
+<!--
+### Programming - Javascript
+- [Async JavaScript](https://www.amazon.com/dp/1937785270)
+- [Functional JavaScript](https://www.amazon.com/dp/1449360726)
+- [Secrets of the JavaScript Ninja](https://www.amazon.com/dp/193398869X)
+- [JavaScript: The Good Parts](http://www.amazon.com/dp/0596517742)
 -->
 
 ### Psychology 
