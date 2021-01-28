@@ -196,19 +196,17 @@
 - [You Are Not a Gadget](https://www.amazon.com/dp/0307389979)
 -->
 
+<!--
 ### Programming
+- [Confident Ruby](http://www.confidentruby.com/)
 - [Continuous Delivery](http://www.amazon.com/dp/0321601912)
 - [Domain-Driven Design](http://www.amazon.com/dp/0321125215)
-- [Head First Design Patterns](https://www.amazon.com/dp/149207800X)
-- [Implementing Domain-Driven Design](http://www.amazon.com/dp/0321834577)
-- [Refactoring](https://www.amazon.com/dp/0134757599)
-<!--
-- [Confident Ruby](http://www.confidentruby.com/)
 - [Exceptional Ruby](http://pragprog.com/book/ager/exceptional-ruby)
 - [Growing Object-Oriented Software](http://www.amazon.com/dp/0321503627)
 - [Growing Rails Applications in Practice](https://leanpub.com/growing-rails)
 - [Hackers and Painters](http://www.amazon.com/dp/1449389554)
 - [Implementation Patterns](http://www.amazon.com/dp/0321413091)
+- [Implementing Domain-Driven Design](http://www.amazon.com/dp/0321834577)
 - [Implementing Lean Software Development](http://www.amazon.com/dp/0321437381)
 - [Objects on Rails](http://objectsonrails.com/)
 - [Rails AntiPatterns](http://www.amazon.com/dp/0321604814)
