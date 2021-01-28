@@ -199,6 +199,7 @@
 ### Programming
 - [Continuous Delivery](http://www.amazon.com/dp/0321601912)
 - [Domain-Driven Design](http://www.amazon.com/dp/0321125215)
+- [Head First Design Patterns](https://www.amazon.com/dp/149207800X)
 - [Implementing Domain-Driven Design](http://www.amazon.com/dp/0321834577)
 - [Refactoring](https://www.amazon.com/dp/0134757599)
 <!--
