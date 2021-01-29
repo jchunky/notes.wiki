@@ -27,6 +27,6 @@
 - [Why We Sleep](https://www.amazon.com/dp/1501144324): Sleep 7 hours. Turn down the lights. No computer in the bedroom. Each night of bad sleep is permanent harm. Nature has no defense against sleep deprivation.
 
 ### Science
-- [Arithmetic](https://www.amazon.com/dp/067423751X)
+- [Arithmetic](https://www.amazon.com/dp/067423751X): The history of counting.
 - [Algorithms to Live By](https://www.amazon.com/dp/1250118360): How to apply computer algorithms to solve human problems.
-- [Origin Story](https://www.amazon.com/dp/0316392006)
+- [Origin Story](https://www.amazon.com/dp/0316392006): History from a secular perspective.
