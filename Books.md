@@ -8,6 +8,7 @@
 
 ### Parenting
 - [Grit](https://www.amazon.com/dp/1785042661): How to cultivate persistence and hard work.
+- [How to Raise a Wild Child](https://www.amazon.com/dp/0544279328): This book made me appreciate the importance of getting outside every day with the kids.
 - [Igniting a Passion for Reading](https://www.amazon.com/dp/1571103856): How to have children fall in love with books, and how to have them develop in their ability to think and talk about books.
 - [Let Them Eat Dirt](https://www.amazon.com/dp/1616207388)
 - [Mindset](https://www.amazon.com/dp/0345472322): Growth mindset vs fixed mindset. The consequences of calling your child "smart".
@@ -19,7 +20,6 @@
 - [Birth Story (Movie)](http://www.imdb.com/title/tt2395155): Origins of the modern midwifery movement in the United States.
 - [Bringing Up Bebe](https://www.amazon.com/dp/0143123580): How the French focus on socializing their children, and how the role of "Parent" does not dominate their identity the way it does for Americans.
 - [Hold On to Your Kids](https://www.amazon.com/dp/0375760288): How peer relationships take over parental relationships, and why this is a bad thing.
-- [How to Raise a Wild Child](https://www.amazon.com/dp/0544279328): This book made me appreciate the importance of getting outside every day with the kids.
 - [How to Talk So Kids Will Listen](https://www.amazon.com/dp/0380811960): Ostensibly, a guide for parents on how to talk with their children. Really, it's about how to talk with human beings.
 - [Kids, Sex & Screens](https://www.amazon.com/dp/1592338526): How to cultivate strong boundaries in kids to protect them from online and offline threats and vulnerabilities.
 - [Little Rabbit's New Baby](http://www.amazon.com/dp/1561459151): A children's book to help the first child prepare for the arrival of the second child.
@@ -58,21 +58,21 @@
 - [Atomic Habits](https://www.amazon.com/dp/0735211299): Identity and habits form a feedback loop. Point and call: make all habits conscious. Inventory and evaluate all habits.
 - [Better Than Before](https://www.amazon.com/dp/0385348630): Know thyself. Do only once or every day.
 - [Digital Minimalism](https://www.amazon.com/dp/0525536515): We are losing the capacity for solace. High quality leisure. Renunciation creates more well being than the benefits of what is being renounced. This is only true if the person renouncing has a clear picture of what they value, and how the act of renunciation is optimizing for what they value.
+- [How to Read a Book](https://www.amazon.com/dp/0671212095): How to read non-fiction efficiently.
 - [Spark Joy](https://www.amazon.com/dp/1785041029): Optimize for joy. Most people have three categories: things you love, things you don't love, and things you have to keep. Marie Kondo refuses to accept the third category. This uncompromising attitude allows her to optimize for joy in creative and surprisingly effective ways.
 - [Ten Arguments for Deleting Your Social Media Accounts Right Now](http://www.amazon.com/dp/1250239087)
 - [The Miracle Morning](https://www.amazon.com/dp/0979019710): Keep a metrics journal. Develop self-awareness. Change your relationship with yourself to intentionally become the person you want to be.
+- [The Well-Educated Mind](https://www.amazon.com/dp/039308096X): How to participate in the great human conversation. Keep a reading journal. Only write one sentence per chapter. Write a succinct and descriptive title for each book.
 - [Why We Sleep](https://www.amazon.com/dp/1501144324): Sleep 7 hours. Turn down the lights. No computer in the bedroom. Each night of bad sleep is permanent harm. Nature has no defense against sleep deprivation.
 <!--
 - [Getting Things Done](http://www.amazon.com/dp/B00KWG9M2E): The brain is a poor tool for holding to do lists.
 - [Happier at Home](https://www.amazon.com/dp/0307886786)
-- [How to Read a Book](https://www.amazon.com/dp/0671212095): How to read non-fiction efficiently.
 - [Margin](http://www.amazon.com/dp/1576836827): The amount of genuine leisure available in a society is generally in inverse proportion to the amount of labor-saving machinery it employs. -- E. F. Schumacher
 - [Mini Habits](https://www.amazon.com/dp/1494882272)
 - [The Life-Changing Magic of Tidying Up](https://www.amazon.com/dp/1607747308): Minimalism plus optimizing for joy.
 - [The Life-Changing Manga of Tidying Up](https://www.amazon.com/dp/0399580530)
 - [The Miracle Equation](http://www.amazon.com/dp/0593150848)
 - [The Miracle Morning for Addiction Recovery](http://www.amazon.com/dp/B07DWBQSY3)
-- [The Well-Educated Mind](https://www.amazon.com/dp/039308096X): How to participate in the great human conversation. Keep a reading journal. Only write one sentence per chapter. Write a succinct and descriptive title for each book.
 - [You Are Not a Gadget](https://www.amazon.com/dp/0307389979)
 -->
 
