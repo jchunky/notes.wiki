@@ -220,6 +220,7 @@
 -->
 
 ### Psychology 
+- [Crime and Human Nature](http://www.amazon.com/dp/0684852667): The thing that correlates highest with violent criminal behavior is poor parenting.
 - [Far From the Tree](https://www.amazon.com/dp/0743236718): This removed all fear I had of having children. This book shows that most people have a great capacity for meeting challenge. Challenge is something we work hard to avoid, but it can serve to give meaning to our lives.
 - [Games Criminals Play](https://www.amazon.com/dp/0960522603): In any interaction, the person with the strongest agenda and preparation will determine the outcome. Any time you feel like you can't talk to someone (because of embarrassment or fear), you should immediately talk to someone to gain perspective and insight.
 - [Give and Take](https://www.amazon.com/dp/0670026557): The happiest and unhappiest people are both Givers. The unhappy ones give to everyone. The happy ones do not give to Takers. The Golden Rule: give to everyone, but cutoff Takers once you identify them. Givers ask for help easily. Givers see the best in people, and their expectations usually cause others to meet those expectations. Givers outperform others because they create networks of learning. Givers outperform others because they have stronger motivation (purpose beyond themselves). Cultivate activities outside of work, but related to the larger mission of work, to avoid burnout. One Taker will neutralize the presence of ten Givers. Givers are successful because the vast majority of people are Matchers. Matchers go out of their way to reward Givers and punish Takers. Matchers handicap themselves because they don't ask for help if they don't think they can reciprocate.
@@ -236,7 +237,6 @@
 <!--
 ### Psychology - Developmental
 - [Blink](http://www.amazon.com/dp/0316010669): Experts and non-experts make high-quality decisions in different ways. Non-experts will actually impair the quality of their decisions if they articulate their reasoning during decision-making.
-- [Crime and Human Nature](http://www.amazon.com/dp/0684852667): The thing that correlates highest with violent criminal behavior is poor parenting.
 - [Family Evaluation](http://www.amazon.com/dp/0393700569): Systems thinking applied to human behavior.
 - [Generation to Generation](http://www.amazon.com/dp/0898620597): The role of a leader in the context of systems thinking.
 - [Outliers](http://www.amazon.com/dp/0316017922): Mastery is ten thousand hours.
