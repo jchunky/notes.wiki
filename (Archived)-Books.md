@@ -113,9 +113,9 @@
 
 ### Health
 - [Becoming a Supple Leopard](https://www.amazon.com/dp/1628600837): Pain is a symptom of misuse.
-- [Deskbound](http://www.amazon.com/dp/1628600586)
+- [Deskbound](http://www.amazon.com/dp/1628600586): Expensive chairs are a scam. Just keep moving.
 - [In Defense of Food](https://www.amazon.com/dp/0143114964): Eat food. Not too much. Mostly plants.
-- [Why We Get Fat](http://www.amazon.com/dp/0307474259)
+- [Why We Get Fat](http://www.amazon.com/dp/0307474259): After puberty, there's no value in eating carbs.
 <!--
 - [Anticancer](http://www.amazon.com/dp/1554682223)
 - [Food: What the Heck Should I Eat](http://www.amazon.com/dp/0316338869)
@@ -133,7 +133,7 @@
 
 ### Home Schooling
 - [Dumbing Us Down](https://www.amazon.com/dp/0865714487): Homeschooled kids in New York state are 5 to 10 years ahead of kids who go to public school.
-- [The Well-Trained Mind](https://www.amazon.com/dp/0393253627)
+- [The Well-Trained Mind](https://www.amazon.com/dp/0393253627): Use classical education to home school your kids.
 
 <!--
 ### Money
