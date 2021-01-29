@@ -228,8 +228,9 @@
 -->
 
 ### Programming - Miscellaneous
+- [Head First Design Patterns](https://www.amazon.com/dp/149207800X)
 - [Implementation Patterns](http://www.amazon.com/dp/0321413091)
-- [Rails AntiPatterns](http://www.amazon.com/dp/0321604814)
+- [Refactoring](https://www.amazon.com/dp/0134757599)
 - [Specification by Example](http://www.amazon.com/dp/1617290084)
 - [Streamlined Object Modeling](http://www.amazon.com/dp/0130668397)
 - [Test Driven Development](http://www.amazon.com/dp/0321146530)
@@ -258,11 +259,10 @@
 - [99 Bottles of OOP](https://www.sandimetz.com/99bottles)
 - [Design Patterns in Ruby](http://www.amazon.com/dp/0321490452)
 - [Effective Testing with RSpec 3](https://www.amazon.com/dp/1680501984)
-- [Head First Design Patterns](https://www.amazon.com/dp/149207800X)
 - [Head First Ruby](https://www.amazon.com/dp/1449372651)
 - [Practical Object-Oriented Design in Ruby](https://www.amazon.com/dp/0134456475)
 - [Rails 5 Test Prescriptions](https://www.amazon.com/dp/B07BGHF1XY)
-- [Refactoring](https://www.amazon.com/dp/0134757599)
+- [Rails AntiPatterns](http://www.amazon.com/dp/0321604814)
 <!--
 - [Eloquent Ruby](https://www.amazon.com/dp/0321584104)
 - [Metaprogramming Ruby 2](https://www.amazon.com/dp/1941222129)
