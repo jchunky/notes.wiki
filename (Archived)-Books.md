@@ -113,7 +113,7 @@
 
 ### Health
 - [Becoming a Supple Leopard](https://www.amazon.com/dp/1628600837): Pain is a symptom of misuse.
-- [Deskbound](http://www.amazon.com/dp/1628600586): Expensive chairs are a scam. The important thing is to not keep in one position for long periods of time.
+- [Deskbound](http://www.amazon.com/dp/1628600586): Expensive chairs are a scam. The important thing is to not remain in one position for  long periods of time.
 - [In Defense of Food](https://www.amazon.com/dp/0143114964): Eat food. Not too much. Mostly plants.
 - [Why We Get Fat](http://www.amazon.com/dp/0307474259): After puberty, there's no value in eating carbs.
 <!--
