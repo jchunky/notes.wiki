@@ -114,25 +114,23 @@
 ### Health
 - [Becoming a Supple Leopard](https://www.amazon.com/dp/1628600837): Pain is a symptom of misuse.
 - [Deskbound](http://www.amazon.com/dp/1628600586): Expensive chairs are a scam. The important thing is to not remain in one position for  long periods of time.
+- [In Defense of Food](https://www.amazon.com/dp/0143114964): Eat food. Not too much. Mostly plants.
+- [Why We Get Fat](http://www.amazon.com/dp/0307474259): After puberty, there's no value in eating carbs.
 <!--
 - [Anticancer](http://www.amazon.com/dp/1554682223)
 - [Food: What the Heck Should I Eat](http://www.amazon.com/dp/0316338869)
 - [Food Rules](http://www.amazon.com/dp/1594203083)
-- [In Defense of Food](https://www.amazon.com/dp/0143114964): Eat food. Not too much. Mostly plants.
 - [Ready to Run](http://www.amazon.com/dp/1628600098)
 - [The Protein Power Lifeplan](http://www.amazon.com/dp/0446678678)
 - [Wheat Belly](http://www.amazon.com/dp/1609614798)
-- [Why We Get Fat](http://www.amazon.com/dp/0307474259): After puberty, there's no value in eating carbs.
 - [You Are Your Own Gym](http://www.amazon.com/dp/0345528581)
 -->
 
-<!--
 ### History
 - [Homo Deus](https://www.amazon.com/dp/0062464310): The future of humanity. What holds humanities attention once war, disease, and poverty are overcome.
 - [Sapiens](https://www.amazon.com/dp/0062316095): The history of humanity. The arrow of history. Impacted how I think about colonialism, religion, and money. 
 - [The Lessons of History](http://www.amazon.com/dp/143914995X)
 - [Zealot](https://www.amazon.com/dp/0812981480): The history of Jesus Christ and the creation of Christianity.
--->
 
 ### Home Schooling
 - [Dumbing Us Down](https://www.amazon.com/dp/0865718563): Homeschooled kids in New York state are 5 to 10 years ahead of kids who go to public school.
