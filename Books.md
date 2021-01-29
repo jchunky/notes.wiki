@@ -150,7 +150,10 @@
 
 ### Parenting
 - [Grit](https://www.amazon.com/dp/1501111108): How to cultivate persistence and hard work.
+- [Igniting a Passion for Reading](https://www.amazon.com/dp/1571103856): How to have children fall in love with books, and how to have them develop in their ability to think and talk about books.
+- [Let Them Eat Dirt](https://www.amazon.com/dp/1616207388)
 - [Mindset](https://www.amazon.com/dp/0345472322): Growth mindset vs fixed mindset. The consequences of calling your child "smart".
+- [Peaceful Parent, Happy Kids](https://www.amazon.com/dp/0399160280)
 - [The Coddling of the American Mind](https://www.amazon.com/dp/0735224897): The 3 Great Untruths: what doesn't kill you makes you weaker, always trust your feelings, and life is a battle between good people and evil people.
 - [What Great Parents Do](https://www.amazon.com/dp/0399176691): A ton of tips and mental models to reframe parenting from controller to servant leader.
 <!--
@@ -160,11 +163,8 @@
 - [Hold On to Your Kids](https://www.amazon.com/dp/0375760288): How peer relationships take over parental relationships, and why this is a bad thing.
 - [How to Raise a Wild Child](https://www.amazon.com/dp/0544279328): This book made me appreciate the importance of getting outside every day with the kids.
 - [How to Talk So Kids Will Listen](https://www.amazon.com/dp/0380811960): Ostensibly, a guide for parents on how to talk with their children. Really, it's about how to talk with human beings.
-- [Igniting a Passion for Reading](https://www.amazon.com/dp/1571103856): How to have children fall in love with books, and how to have them develop in their ability to think and talk about books.
 - [Kids, Sex & Screens](https://www.amazon.com/dp/1592338526): How to cultivate strong boundaries in kids to protect them from online and offline threats and vulnerabilities.
-- [Let Them Eat Dirt](https://www.amazon.com/dp/1616207388)
 - [Little Rabbit's New Baby](http://www.amazon.com/dp/1561459151): A children's book to help the first child prepare for the arrival of the second child.
-- [Peaceful Parent, Happy Kids](https://www.amazon.com/dp/0399160280)
 - [Reclaiming Conversation](http://www.amazon.com/dp/1594205558)
 - [Self-Reg](http://www.amazon.com/dp/1594206090)
 - [Sign With Your Baby](http://www.amazon.com/dp/0966836774): Babies can learn sign language before their vocal cords are ready for speech.
