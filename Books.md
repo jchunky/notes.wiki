@@ -52,14 +52,14 @@
 -->
 
 ### Communication
-- [Illuminate](https://www.amazon.com/dp/1101980168): How to use narrative to align and motivate people in a shared challenge.
 - [Made to Stick](https://www.amazon.com/dp/009950569X): How to present ideas in a compelling manner.
-- [On Writing Well](https://www.amazon.com/dp/0060891548): Write for yourself.
 - [The Elements of Style](https://www.amazon.com/dp/0205313426): Writing style guide.
 - [Words That Work In Business](https://www.amazon.com/dp/1934336157): A simple recipe for how to apply Non-Violent Communication. 
 <!--
 - [Crucial Conversations](http://www.amazon.com/dp/0071771328)
+- [Illuminate](https://www.amazon.com/dp/1101980168): How to use narrative to align and motivate people in a shared challenge.
 - [Nonviolent Communication](http://www.amazon.com/dp/189200528X)
+- [On Writing Well](https://www.amazon.com/dp/0060891548): Write for yourself.
 - [The Improv Handbook](http://www.amazon.com/dp/0826428584)
 - [True and False: Heresy and Common Sense for the Actor](http://www.amazon.com/dp/0679772642): Belief produces self-deception.
 - [Why Am I Afraid to Tell You Who I Am](http://www.amazon.com/dp/0883473232): Express "gut level" feelings and emotions as they are experienced.
@@ -115,29 +115,31 @@
 ### Health
 - [Becoming a Supple Leopard](https://www.amazon.com/dp/1628600837): Pain is a symptom of misuse.
 - [Deskbound](http://www.amazon.com/dp/1628600586): Expensive chairs are a scam. The important thing is to not remain in one position for  long periods of time.
-- [In Defense of Food](https://www.amazon.com/dp/0143114964): Eat food. Not too much. Mostly plants.
-- [Why We Get Fat](http://www.amazon.com/dp/0307474259): After puberty, there's no value in eating carbs.
 <!--
 - [Anticancer](http://www.amazon.com/dp/1554682223)
 - [Food: What the Heck Should I Eat](http://www.amazon.com/dp/0316338869)
 - [Food Rules](http://www.amazon.com/dp/1594203083)
+- [In Defense of Food](https://www.amazon.com/dp/0143114964): Eat food. Not too much. Mostly plants.
 - [Ready to Run](http://www.amazon.com/dp/1628600098)
 - [The Protein Power Lifeplan](http://www.amazon.com/dp/0446678678)
 - [Wheat Belly](http://www.amazon.com/dp/1609614798)
+- [Why We Get Fat](http://www.amazon.com/dp/0307474259): After puberty, there's no value in eating carbs.
 - [You Are Your Own Gym](http://www.amazon.com/dp/0345528581)
 -->
 
+<!--
 ### History
 - [Homo Deus](https://www.amazon.com/dp/0062464310): The future of humanity. What holds humanities attention once war, disease, and poverty are overcome.
 - [Sapiens](https://www.amazon.com/dp/0062316095): The history of humanity. The arrow of history. Impacted how I think about colonialism, religion, and money. 
-- [Zealot](https://www.amazon.com/dp/0812981480): The history of Jesus Christ and the creation of Christianity.
-<!--
 - [The Lessons of History](http://www.amazon.com/dp/143914995X)
+- [Zealot](https://www.amazon.com/dp/0812981480): The history of Jesus Christ and the creation of Christianity.
 -->
 
 ### Home Schooling
 - [Dumbing Us Down](https://www.amazon.com/dp/0865718563): Homeschooled kids in New York state are 5 to 10 years ahead of kids who go to public school.
+<!--
 - [The Well-Trained Mind](https://www.amazon.com/dp/0393253627): Use classical education to home school your kids.
+-->
 
 ### Money
 - [Pound Foolish](https://www.amazon.com/dp/159184679X): The idea of "personal finance" is a myth propagated by the personal finance industry.
@@ -176,7 +178,6 @@
 - [When Your Doctor is Wrong: Hepatitis B Vaccine and Autism](http://www.amazon.com/dp/1401029736)
 -->
 
-
 ### Philosophy
 - [Human Nature After Darwin](http://www.amazon.com/dp/0415212448): An introduction to critical thinking.
 - [The Stoic Challenge](http://www.amazon.com/dp/0393652491): The stoic reframes all setbacks as tests from the stoic gods. The point of reframing is not to suffer setbacks while remaining calm. The point is to experience setbacks without suffering.
@@ -203,7 +204,6 @@
 - [Spark Joy](https://www.amazon.com/dp/1785041029): Optimize for joy. Most people have three categories: things you love, things you don't love, and things you have to keep. Marie Kondo refuses to accept the third category. This uncompromising attitude allows her to optimize for joy in creative and surprisingly effective ways.
 - [Ten Arguments for Deleting Your Social Media Accounts Right Now](http://www.amazon.com/dp/1250239087)
 - [The Miracle Morning](https://www.amazon.com/dp/0979019710): Keep a metrics journal. Develop self-awareness. Change your relationship with yourself to intentionally become the person you want to be.
-- [The Well-Educated Mind](https://www.amazon.com/dp/039308096X): How to participate in the great human conversation. Keep a reading journal. Only write one sentence per chapter. Write a succinct and descriptive title for each book.
 - [Why We Sleep](https://www.amazon.com/dp/1501144324): Sleep 7 hours. Turn down the lights. No computer in the bedroom. Each night of bad sleep is permanent harm. Nature has no defense against sleep deprivation.
 <!--
 - [Getting Things Done](http://www.amazon.com/dp/B00KWG9M2E): The brain is a poor tool for holding to do lists.
@@ -215,6 +215,7 @@
 - [The Life-Changing Manga of Tidying Up](https://www.amazon.com/dp/0399580530)
 - [The Miracle Equation](http://www.amazon.com/dp/0593150848)
 - [The Miracle Morning for Addiction Recovery](http://www.amazon.com/dp/B07DWBQSY3)
+- [The Well-Educated Mind](https://www.amazon.com/dp/039308096X): How to participate in the great human conversation. Keep a reading journal. Only write one sentence per chapter. Write a succinct and descriptive title for each book.
 - [You Are Not a Gadget](https://www.amazon.com/dp/0307389979)
 -->
 
