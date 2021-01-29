@@ -52,14 +52,14 @@
 -->
 
 ### Communication
+- [Illuminate](https://www.amazon.com/dp/1101980168): How to use narrative to align and motivate people in a shared challenge.
 - [Made to Stick](https://www.amazon.com/dp/009950569X): How to present ideas in a compelling manner.
+- [On Writing Well](https://www.amazon.com/dp/0060891548): Write for yourself.
 - [The Elements of Style](https://www.amazon.com/dp/0205313426): Writing style guide.
 - [Words That Work In Business](https://www.amazon.com/dp/1934336157): A simple recipe for how to apply Non-Violent Communication. 
 <!--
 - [Crucial Conversations](http://www.amazon.com/dp/0071771328)
-- [Illuminate](https://www.amazon.com/dp/1101980168): How to use narrative to align and motivate people in a shared challenge.
 - [Nonviolent Communication](http://www.amazon.com/dp/189200528X)
-- [On Writing Well](https://www.amazon.com/dp/0060891548): Write for yourself.
 - [The Improv Handbook](http://www.amazon.com/dp/0826428584)
 - [True and False: Heresy and Common Sense for the Actor](http://www.amazon.com/dp/0679772642): Belief produces self-deception.
 - [Why Am I Afraid to Tell You Who I Am](http://www.amazon.com/dp/0883473232): Express "gut level" feelings and emotions as they are experienced.
