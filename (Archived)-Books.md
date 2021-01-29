@@ -166,7 +166,7 @@
 -->
 
 ### Philosophy
-- [A Guide to the Good Life](https://www.amazon.com/dp/0195374614): An introduction to Stoic thinking, which is possibly the height of philosophy.
+- [A Guide to the Good Life](https://www.amazon.com/dp/0195374614): An introduction to Stoic thinking.
 <!--
 - [Ego Is the Enemy](http://www.amazon.com/dp/1591847818)
 - [Godel, Escher, Bach](http://www.amazon.com/dp/0465026567)
