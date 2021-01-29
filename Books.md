@@ -69,15 +69,16 @@
 
 ### Design
 - [A Pattern Language](https://www.amazon.com/dp/0195019199): How resolve design forces to create habitable spaces.
-- [Beautiful Evidence](https://www.amazon.com/dp/0961392177)
-- [Envisioning Information](http://www.amazon.com/dp/0961392118)
-- [The Visual Display of Quantitative Information](https://www.amazon.com/dp/0961392142)
-- [Visual Explanations](http://www.amazon.com/dp/0961392126)
+- [The Design of Everyday Things](https://www.amazon.com/dp/0465050654)
+- Edward Tufte:
+  - [Beautiful Evidence](https://www.amazon.com/dp/0961392177)
+  - [Envisioning Information](http://www.amazon.com/dp/0961392118)
+  - [The Visual Display of Quantitative Information](https://www.amazon.com/dp/0961392142)
+  - [Visual Explanations](http://www.amazon.com/dp/0961392126)
 <!--
 - [Building the Cycling City](https://www.amazon.com/dp/1610918797)
 - [Don't Make Me Think](https://www.amazon.com/dp/0321965515)
 - [Grid Systems in Graphic Design](http://www.amazon.com/dp/3721201450)
-- [The Design of Everyday Things](https://www.amazon.com/dp/0465050654)
 - [The Laws of Simplicity](http://www.amazon.com/dp/0262134721)
 - [The Non-Designer's Design Book](https://www.amazon.com/dp/0133966151)
 - [The Timeless Way of Building](http://www.amazon.com/dp/0195024028)
