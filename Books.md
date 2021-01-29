@@ -29,4 +29,4 @@
 ### Science
 - [Arithmetic](https://www.amazon.com/dp/067423751X): The history of counting.
 - [Algorithms to Live By](https://www.amazon.com/dp/1250118360): How to apply computer algorithms to solve human problems.
-- [Origin Story](https://www.amazon.com/dp/0316392006): History from a secular perspective.
+- [Origin Story](https://www.amazon.com/dp/0316392006): The drive towards increasing complexity in history.
