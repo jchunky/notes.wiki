@@ -219,7 +219,15 @@
 - [You Are Not a Gadget](https://www.amazon.com/dp/0307389979)
 -->
 
-### Programming
+### Programming - Javascript
+- [Async JavaScript](https://www.amazon.com/dp/1937785270)
+- [Functional JavaScript](https://www.amazon.com/dp/1449360726)
+<!--
+- [Secrets of the JavaScript Ninja](https://www.amazon.com/dp/193398869X)
+- [JavaScript: The Good Parts](http://www.amazon.com/dp/0596517742)
+-->
+
+### Programming - Miscellaneous
 - [Implementation Patterns](http://www.amazon.com/dp/0321413091)
 - [Rails AntiPatterns](http://www.amazon.com/dp/0321604814)
 - [Specification by Example](http://www.amazon.com/dp/1617290084)
@@ -246,12 +254,18 @@
 - [xUnit Test Patterns](https://www.amazon.com/dp/0131495054)
 -->
 
-### Programming - Javascript
-- [Async JavaScript](https://www.amazon.com/dp/1937785270)
-- [Functional JavaScript](https://www.amazon.com/dp/1449360726)
+### Programming - Ruby 
+- [99 Bottles of OOP](https://www.sandimetz.com/99bottles)
+- [Design Patterns in Ruby](http://www.amazon.com/dp/0321490452)
+- [Effective Testing with RSpec 3](https://www.amazon.com/dp/1680501984)
+- [Head First Design Patterns](https://www.amazon.com/dp/149207800X)
+- [Head First Ruby](https://www.amazon.com/dp/1449372651)
+- [Practical Object-Oriented Design in Ruby](https://www.amazon.com/dp/0134456475)
+- [Rails 5 Test Prescriptions](https://www.amazon.com/dp/B07BGHF1XY)
+- [Refactoring](https://www.amazon.com/dp/0134757599)
 <!--
-- [Secrets of the JavaScript Ninja](https://www.amazon.com/dp/193398869X)
-- [JavaScript: The Good Parts](http://www.amazon.com/dp/0596517742)
+- [Eloquent Ruby](https://www.amazon.com/dp/0321584104)
+- [Metaprogramming Ruby 2](https://www.amazon.com/dp/1941222129)
 -->
 
 ### Psychology 
