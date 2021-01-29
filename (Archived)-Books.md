@@ -132,7 +132,7 @@
 -->
 
 ### Home Schooling
-- [Dumbing Us Down](https://www.amazon.com/dp/0865714487): Homeschooled kids in New York state are 5 to 10 years ahead of kids who go to public school.
+- [Dumbing Us Down](https://www.amazon.com/dp/0865718563): Homeschooled kids in New York state are 5 to 10 years ahead of kids who go to public school.
 - [The Well-Trained Mind](https://www.amazon.com/dp/0393253627): Use classical education to home school your kids.
 
 <!--
