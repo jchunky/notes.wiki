@@ -48,20 +48,6 @@
 - [Top Gear](https://github.com/jchunky/TopGearKata)
 -->
 
-### Books 
-- [99 Bottles of OOP](https://www.sandimetz.com/99bottles)
-- [Head First Design Patterns](https://www.amazon.com/dp/149207800X)
-- [Head First Ruby](https://www.amazon.com/dp/1449372651)
-- [Practical Object-Oriented Design in Ruby](https://www.amazon.com/dp/0134456475)
-- [Refactoring](https://www.amazon.com/dp/0134757599)
-<!--
-- [Design Patterns in Ruby](http://www.amazon.com/dp/0321490452)
-- [Effective Testing with RSpec 3](https://www.amazon.com/dp/1680501984)
-- [Eloquent Ruby](https://www.amazon.com/dp/0321584104)
-- [Metaprogramming Ruby 2](https://www.amazon.com/dp/1941222129)
-- [Rails 5 Test Prescriptions](https://www.amazon.com/dp/B07BGHF1XY)
--->
-
 ### Reference
 - [**The Ruby Style Guide**](https://rubystyle.guide/)
 - [4 Simple Memoization Patterns in Ruby](http://www.justinweiss.com/articles/4-simple-memoization-patterns-in-ruby-and-one-gem/)
