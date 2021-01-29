@@ -52,9 +52,9 @@
 -->
 
 ### Communication
-- [**The Elements of Style**](https://www.amazon.com/dp/0205313426): Writing style guide.
 - [Illuminate](https://www.amazon.com/dp/1101980168): How to use narrative to align and motivate people in a shared challenge.
 - [Made to Stick](https://www.amazon.com/dp/1400064287): How to present ideas in a compelling manner.
+- [**The Elements of Style**](https://www.amazon.com/dp/0205313426): Writing style guide.
 <!--
 - [Crucial Conversations](http://www.amazon.com/dp/0071771328)
 - [Nonviolent Communication](http://www.amazon.com/dp/189200528X)
