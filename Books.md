@@ -179,7 +179,6 @@
 -->
 
 ### Philosophy
-- [Human Nature After Darwin](http://www.amazon.com/dp/0415212448): An introduction to critical thinking.
 - [The Stoic Challenge](http://www.amazon.com/dp/0393652491): The stoic reframes all setbacks as tests from the stoic gods. The point of reframing is not to suffer setbacks while remaining calm. The point is to experience setbacks without suffering.
 <!--
 - [12 Rules for Life](https://www.amazon.com/dp/0345816021): How to live well? Take on the maximum responsibility you can bear.
@@ -187,6 +186,7 @@
 - [Ego Is the Enemy](http://www.amazon.com/dp/1591847818)
 - [Godel, Escher, Bach](http://www.amazon.com/dp/0465026567)
 - [How to Think More About Sex](http://www.amazon.com/dp/125003065X)
+- [Human Nature After Darwin](http://www.amazon.com/dp/0415212448): An introduction to critical thinking.
 - [I Am a Strange Loop](http://www.amazon.com/dp/0465030785): Self-consciousness arises in the species as soon as individuals start to model the internal states of others. At this point, individuals begin to model themselves. Godel's Incompleteness Theorem, which applies to all artificial models that support self-reference, applies to self-definition. Consequently, our description of ourselves cannot be both complete and consistent.
 - [Morality and the Meaning of Life](http://www.amazon.com/dp/0155013084): The question 'What is the meaning of life?' is meaningless in any objective sense.
 - [Morals by Agreement](http://www.amazon.com/dp/0198249926): We have very good reasons to confer moral regard on those for which there is potential for mutual cooperative gain. This single factor (potential for mutual cooperative gain) is the strongest general predictor for whether one person actually confers moral regard on another.
