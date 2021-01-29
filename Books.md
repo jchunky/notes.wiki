@@ -179,6 +179,7 @@
 
 
 ### Philosophy
+- [Human Nature After Darwin](http://www.amazon.com/dp/0415212448): An introduction to critical thinking.
 - [The Stoic Challenge](http://www.amazon.com/dp/0393652491): The stoic reframes all setbacks as tests from the stoic gods. The point of reframing is not to suffer setbacks while remaining calm. The point is to experience setbacks without suffering.
 <!--
 - [12 Rules for Life](https://www.amazon.com/dp/0345816021): How to live well? Take on the maximum responsibility you can bear.
@@ -186,7 +187,6 @@
 - [Ego Is the Enemy](http://www.amazon.com/dp/1591847818)
 - [Godel, Escher, Bach](http://www.amazon.com/dp/0465026567)
 - [How to Think More About Sex](http://www.amazon.com/dp/125003065X)
-- [Human Nature After Darwin](http://www.amazon.com/dp/0415212448): How to think critically.
 - [I Am a Strange Loop](http://www.amazon.com/dp/0465030785): Self-consciousness arises in the species as soon as individuals start to model the internal states of others. At this point, individuals begin to model themselves. Godel's Incompleteness Theorem, which applies to all artificial models that support self-reference, applies to self-definition. Consequently, our description of ourselves cannot be both complete and consistent.
 - [Morality and the Meaning of Life](http://www.amazon.com/dp/0155013084): The question 'What is the meaning of life?' is meaningless in any objective sense.
 - [Morals by Agreement](http://www.amazon.com/dp/0198249926): We have very good reasons to confer moral regard on those for which there is potential for mutual cooperative gain. This single factor (potential for mutual cooperative gain) is the strongest general predictor for whether one person actually confers moral regard on another.
@@ -203,6 +203,7 @@
 - [Digital Minimalism](https://www.amazon.com/dp/0525536515): We are losing the capacity for solace. High quality leisure. Renunciation creates more well being than the benefits of what is being renounced. This is only true if the person renouncing has a clear picture of what they value, and how the act of renunciation is optimizing for what they value.
 - [Spark Joy](https://www.amazon.com/dp/1607749726): Optimize for joy. Most people have three categories: things you love, things you don't love, and things you have to keep. Marie Kondo refuses to accept the third category. This uncompromising attitude allows her to optimize for joy in creative and surprisingly effective ways.
 - [Ten Arguments for Deleting Your Social Media Accounts Right Now](http://www.amazon.com/dp/1250239087)
+- [The Miracle Morning](https://www.amazon.com/dp/B00AKKS278): Keep a metrics journal. Develop self-awareness. Change your relationship with yourself to intentionally become the person you want to be.
 - [Why We Sleep](https://www.amazon.com/dp/1501144324): Sleep 7 hours. Turn down the lights. No computer in the bedroom. Each night of bad sleep is permanent harm. Nature has no defense against sleep deprivation.
 <!--
 - [Getting Things Done](http://www.amazon.com/dp/B00KWG9M2E): The brain is a poor tool for holding to do lists.
@@ -213,7 +214,6 @@
 - [The Life-Changing Magic of Tidying Up](https://www.amazon.com/dp/1607747308): Minimalism plus optimizing for joy.
 - [The Life-Changing Manga of Tidying Up](https://www.amazon.com/dp/0399580530)
 - [The Miracle Equation](http://www.amazon.com/dp/0593150848)
-- [The Miracle Morning](https://www.amazon.com/dp/B00AKKS278): Keep a metrics journal. Develop self-awareness. Change your relationship with yourself to intentionally become the person you want to be.
 - [The Miracle Morning for Addiction Recovery](http://www.amazon.com/dp/B07DWBQSY3)
 - [The Well-Educated Mind](https://www.amazon.com/dp/039308096X): How to participate in the great human conversation. Keep a reading journal. Only write one sentence per chapter. Write a succinct and descriptive title for each book.
 - [You Are Not a Gadget](https://www.amazon.com/dp/0307389979)
