@@ -40,7 +40,7 @@
 - [Effective Testing with RSpec 3](https://www.amazon.com/dp/1680501984)
 - [Head First Ruby](https://www.amazon.com/dp/1449372651)
 - [Practical Object-Oriented Design in Ruby](https://www.amazon.com/dp/0134456475)
-- [Rails 5 Test Prescriptions](https://www.amazon.com/dp/B07BGHF1XY)
+- [Rails 5 Test Prescriptions](https://www.amazon.com/dp/1680502506)
 - [Rails AntiPatterns](http://www.amazon.com/dp/0321604814)
 <!--
 - [Eloquent Ruby](https://www.amazon.com/dp/0321584104)
