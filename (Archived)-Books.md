@@ -15,15 +15,14 @@
 - [How to Draw Fantasy Art and RPG Maps](https://www.amazon.com/dp/1440340242)
 -->
 
+<!--
 ### Biography
 - [Educated](https://www.amazon.com/dp/0399590501)
 - [Hillbilly Elegy](https://www.amazon.com/dp/0062300547)
-<!--
 - [The Autobiography of Benjamin Franklin](https://www.amazon.com/dp/1517387337)
 -->
 
 ### Business
-- [Drive](https://www.amazon.com/dp/1594488843): People are motivated by autonomy, mastery, purpose.
 - [Radical Candor](https://www.amazon.com/dp/1250235375): The role of a leader is to cultivate leadership in everyone. Leadership is the ability to work collaboratively to create effective learning feedback cycles.
 - [The Five Dysfunctions of a Team](https://www.amazon.com/dp/0787960756): Many teams never overcome "avoid conflict". Only teams that can engage in catalytic conflict have a hope of becoming strong teams.
 <!--
@@ -31,6 +30,7 @@
 - [B4B](http://www.amazon.com/dp/0986046205)
 - [Collaboration Explained](http://www.amazon.com/dp/0321268776)
 - [Commitment](http://www.amazon.com/dp/9082056909): [Read my review](http://jchunky.blogspot.com/2014/12/real-options.html).
+- [Drive](https://www.amazon.com/dp/1594488843): People are motivated by autonomy, mastery, purpose.
 - [Good to Great](http://www.amazon.com/dp/0066620996)
 - [Impact Mapping](http://www.amazon.com/dp/0955683645)
 - [Lean Enterprise](http://www.amazon.com/dp/1449368425)
@@ -52,11 +52,11 @@
 -->
 
 ### Communication
-- [Illuminate](https://www.amazon.com/dp/1101980168): How to use narrative to align and motivate people in a shared challenge.
 - [Made to Stick](https://www.amazon.com/dp/1400064287): How to present ideas in a compelling manner.
 - [The Elements of Style](https://www.amazon.com/dp/0205313426): Writing style guide.
 <!--
 - [Crucial Conversations](http://www.amazon.com/dp/0071771328)
+- [Illuminate](https://www.amazon.com/dp/1101980168): How to use narrative to align and motivate people in a shared challenge.
 - [Nonviolent Communication](http://www.amazon.com/dp/189200528X)
 - [On Writing Well](https://www.amazon.com/dp/0060891548): Write for yourself.
 - [The Improv Handbook](http://www.amazon.com/dp/0826428584)
@@ -86,10 +86,10 @@
 
 ### Fiction
 - [Exhalation](https://www.amazon.com/dp/1101947888)
-- [The Gormenghast Novels](http://www.amazon.com/dp/0879516283)
 <!--
 - [Anathem](http://www.amazon.com/dp/0061694940)
 - [More Than Human](http://www.amazon.com/dp/0375703713)
+- [The Gormenghast Novels](http://www.amazon.com/dp/0879516283)
 -->
 
 <!--
@@ -114,15 +114,15 @@
 ### Health
 - [Becoming a Supple Leopard](https://www.amazon.com/dp/1628600837): Pain is a symptom of misuse.
 - [Deskbound](http://www.amazon.com/dp/1628600586): Expensive chairs are a scam. The important thing is to not remain in one position for  long periods of time.
-- [In Defense of Food](https://www.amazon.com/dp/0143114964): Eat food. Not too much. Mostly plants.
-- [Why We Get Fat](http://www.amazon.com/dp/0307474259): After puberty, there's no value in eating carbs.
 <!--
 - [Anticancer](http://www.amazon.com/dp/1554682223)
 - [Food: What the Heck Should I Eat](http://www.amazon.com/dp/0316338869)
 - [Food Rules](http://www.amazon.com/dp/1594203083)
+- [In Defense of Food](https://www.amazon.com/dp/0143114964): Eat food. Not too much. Mostly plants.
 - [Ready to Run](http://www.amazon.com/dp/1628600098)
 - [The Protein Power Lifeplan](http://www.amazon.com/dp/0446678678)
 - [Wheat Belly](http://www.amazon.com/dp/1609614798)
+- [Why We Get Fat](http://www.amazon.com/dp/0307474259): After puberty, there's no value in eating carbs.
 - [You Are Your Own Gym](http://www.amazon.com/dp/0345528581)
 -->
 
@@ -136,7 +136,9 @@
 
 ### Home Schooling
 - [Dumbing Us Down](https://www.amazon.com/dp/0865718563): Homeschooled kids in New York state are 5 to 10 years ahead of kids who go to public school.
+<!--
 - [The Well-Trained Mind](https://www.amazon.com/dp/0393253627): Use classical education to home school your kids.
+-->
 
 <!--
 ### Money
@@ -145,13 +147,13 @@
 -->
 
 ### Parenting
-- [Bringing Up Bebe](https://www.amazon.com/dp/0143123580): How the French focus on socializing their children, and how the role of "Parent" does not dominate their identity the way it does for Americans.
-- [How to Raise a Wild Child](https://www.amazon.com/dp/0544279328): This book made me appreciate the importance of getting outside every day with the kids.
 - [Mindset](https://www.amazon.com/dp/0345472322): Growth mindset vs fixed mindset. The consequences of calling your child "smart".
 <!--
 - [1-2-3 Magic](https://www.amazon.com/dp/0963386190): How to avoid throwing a tantrum yourself when your child is frustrating you. This book is less about discipline, and more about how you can allow your child to develop and take responsibility for their own behavior. 
 - [Birth Story (Movie)](http://www.imdb.com/title/tt2395155): Origins of the modern midwifery movement in the United States.
+- [Bringing Up Bebe](https://www.amazon.com/dp/0143123580): How the French focus on socializing their children, and how the role of "Parent" does not dominate their identity the way it does for Americans.
 - [Hold On to Your Kids](https://www.amazon.com/dp/0375760288): How peer relationships take over parental relationships, and why this is a bad thing.
+- [How to Raise a Wild Child](https://www.amazon.com/dp/0544279328): This book made me appreciate the importance of getting outside every day with the kids.
 - [How to Talk So Kids Will Listen](https://www.amazon.com/dp/0380811960): Ostensibly, a guide for parents on how to talk with their children. Really, it's about how to talk with human beings.
 - [Igniting a Passion for Reading](https://www.amazon.com/dp/1571103856): How to have children fall in love with books, and how to have them develop in their ability to think and talk about books.
 - [Kids, Sex & Screens](https://www.amazon.com/dp/1592338526): How to cultivate strong boundaries in kids to protect them from online and offline threats and vulnerabilities.
@@ -189,19 +191,19 @@
 -->
 
 ### Productivity
-- [How to Read a Book](https://www.amazon.com/dp/0671212095): How to read non-fiction efficiently.
 - [Spark Joy](https://www.amazon.com/dp/1607749726): Optimize for joy. Most people have three categories: things you love, things you don't love, and things you have to keep. Marie Kondo refuses to accept the third category. This uncompromising attitude allows her to optimize for joy in creative and surprisingly effective ways.
-- [The Life-Changing Magic of Tidying Up](https://www.amazon.com/dp/1607747308): Minimalism plus optimizing for joy.
-- [The Well-Educated Mind](https://www.amazon.com/dp/039308096X): How to participate in the great human conversation. Keep a reading journal. Only write one sentence per chapter. Write a succinct and descriptive title for each book.
 <!--
 - [Getting Things Done](http://www.amazon.com/dp/B00KWG9M2E): The brain is a poor tool for holding to do lists.
 - [Happier at Home](https://www.amazon.com/dp/0307886786)
+- [How to Read a Book](https://www.amazon.com/dp/0671212095): How to read non-fiction efficiently.
 - [Margin](http://www.amazon.com/dp/1576836827): The amount of genuine leisure available in a society is generally in inverse proportion to the amount of labor-saving machinery it employs. -- E. F. Schumacher
 - [Mini Habits](https://www.amazon.com/dp/1494882272)
+- [The Life-Changing Magic of Tidying Up](https://www.amazon.com/dp/1607747308): Minimalism plus optimizing for joy.
 - [The Life-Changing Manga of Tidying Up](https://www.amazon.com/dp/0399580530)
 - [The Miracle Equation](http://www.amazon.com/dp/0593150848)
 - [The Miracle Morning](https://www.amazon.com/dp/B00AKKS278): Keep a metrics journal. Develop self-awareness. Change your relationship with yourself to intentionally become the person you want to be.
 - [The Miracle Morning for Addiction Recovery](http://www.amazon.com/dp/B07DWBQSY3)
+- [The Well-Educated Mind](https://www.amazon.com/dp/039308096X): How to participate in the great human conversation. Keep a reading journal. Only write one sentence per chapter. Write a succinct and descriptive title for each book.
 - [You Are Not a Gadget](https://www.amazon.com/dp/0307389979)
 -->
 
