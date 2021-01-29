@@ -24,8 +24,8 @@
 
 ### Business
 - [Drive](https://www.amazon.com/dp/1594488843): People are motivated by autonomy, mastery, purpose.
-- [**Radical Candor**](https://www.amazon.com/dp/1250235375): The role of a leader is to cultivate leadership in everyone. Leadership is the ability to work collaboratively to create effective learning feedback cycles.
-- [**The Five Dysfunctions of a Team**](https://www.amazon.com/dp/0787960756): Many teams never overcome "avoid conflict". Only teams that can engage in catalytic conflict have a hope of becoming strong teams.
+- [Radical Candor](https://www.amazon.com/dp/1250235375): The role of a leader is to cultivate leadership in everyone. Leadership is the ability to work collaboratively to create effective learning feedback cycles.
+- [The Five Dysfunctions of a Team](https://www.amazon.com/dp/0787960756): Many teams never overcome "avoid conflict". Only teams that can engage in catalytic conflict have a hope of becoming strong teams.
 <!--
 - [Artful Making](http://www.amazon.com/dp/0130086959): "Mistake", "failure", and "experiment" are not useful words to artists.
 - [B4B](http://www.amazon.com/dp/0986046205)
@@ -54,7 +54,7 @@
 ### Communication
 - [Illuminate](https://www.amazon.com/dp/1101980168): How to use narrative to align and motivate people in a shared challenge.
 - [Made to Stick](https://www.amazon.com/dp/1400064287): How to present ideas in a compelling manner.
-- [**The Elements of Style**](https://www.amazon.com/dp/0205313426): Writing style guide.
+- [The Elements of Style](https://www.amazon.com/dp/0205313426): Writing style guide.
 <!--
 - [Crucial Conversations](http://www.amazon.com/dp/0071771328)
 - [Nonviolent Communication](http://www.amazon.com/dp/189200528X)
@@ -68,11 +68,11 @@
 -->
 
 ### Design
-- [**A Pattern Language**](https://www.amazon.com/dp/0195019199): How resolve design forces to create habitable spaces.
-- [**Beautiful Evidence**](https://www.amazon.com/dp/0961392177)
-- [**Envisioning Information**](http://www.amazon.com/dp/0961392118)
-- [**The Visual Display of Quantitative Information**](https://www.amazon.com/dp/0961392142)
-- [**Visual Explanations**](http://www.amazon.com/dp/0961392126)
+- [A Pattern Language](https://www.amazon.com/dp/0195019199): How resolve design forces to create habitable spaces.
+- [Beautiful Evidence](https://www.amazon.com/dp/0961392177)
+- [Envisioning Information](http://www.amazon.com/dp/0961392118)
+- [The Visual Display of Quantitative Information](https://www.amazon.com/dp/0961392142)
+- [Visual Explanations](http://www.amazon.com/dp/0961392126)
 <!--
 - [Building the Cycling City](https://www.amazon.com/dp/1610918797)
 - [Don't Make Me Think](https://www.amazon.com/dp/0321965515)
@@ -112,8 +112,8 @@
 -->
 
 ### Health
-- [**Becoming a Supple Leopard**](https://www.amazon.com/dp/1628600837): Pain is a symptom of misuse.
-- [**Deskbound**](http://www.amazon.com/dp/1628600586): Expensive chairs are a scam. The important thing is to not remain in one position for  long periods of time.
+- [Becoming a Supple Leopard](https://www.amazon.com/dp/1628600837): Pain is a symptom of misuse.
+- [Deskbound](http://www.amazon.com/dp/1628600586): Expensive chairs are a scam. The important thing is to not remain in one position for  long periods of time.
 - [In Defense of Food](https://www.amazon.com/dp/0143114964): Eat food. Not too much. Mostly plants.
 - [Why We Get Fat](http://www.amazon.com/dp/0307474259): After puberty, there's no value in eating carbs.
 <!--
@@ -132,7 +132,7 @@
 -->
 
 ### Home Schooling
-- [**Dumbing Us Down**](https://www.amazon.com/dp/0865718563): Homeschooled kids in New York state are 5 to 10 years ahead of kids who go to public school.
+- [Dumbing Us Down](https://www.amazon.com/dp/0865718563): Homeschooled kids in New York state are 5 to 10 years ahead of kids who go to public school.
 - [The Well-Trained Mind](https://www.amazon.com/dp/0393253627): Use classical education to home school your kids.
 
 <!--
@@ -234,9 +234,9 @@
 -->
 
 ### Psychology 
-- [**Far From the Tree**](https://www.amazon.com/dp/0743236726): This removed all fear I had of having children. This book shows that most people have a great capacity for meeting challenge. Challenge is something we work hard to avoid, but it can serve to give meaning to our lives.
-- [**Give and Take**](https://www.amazon.com/dp/0143124986): The happiest and unhappiest people are both Givers. The unhappy ones give to everyone. The happy ones do not give to Takers. The Golden Rule: give to everyone, but cutoff Takers once you identify them. Givers ask for help easily. Givers see the best in people, and their expectations usually cause others to meet those expectations. Givers outperform others because they create networks of learning. Givers outperform others because they have stronger motivation (purpose beyond themselves). Cultivate activities outside of work, but related to the larger mission of work, to avoid burnout. One Taker will neutralize the presence of ten Givers. Givers are successful because the vast majority of people are Matchers. Matchers go out of their way to reward Givers and punish Takers. Matchers handicap themselves because they don't ask for help if they don't think they can reciprocate.
-- [**The Robot's Rebellion**](https://www.amazon.com/dp/0226771253): Cognitive dissonance arises from the conflict between the organism and the replicators (genes and memes). Reason is the organism's defense against replicators.
+- [Far From the Tree](https://www.amazon.com/dp/0743236726): This removed all fear I had of having children. This book shows that most people have a great capacity for meeting challenge. Challenge is something we work hard to avoid, but it can serve to give meaning to our lives.
+- [Give and Take](https://www.amazon.com/dp/0143124986): The happiest and unhappiest people are both Givers. The unhappy ones give to everyone. The happy ones do not give to Takers. The Golden Rule: give to everyone, but cutoff Takers once you identify them. Givers ask for help easily. Givers see the best in people, and their expectations usually cause others to meet those expectations. Givers outperform others because they create networks of learning. Givers outperform others because they have stronger motivation (purpose beyond themselves). Cultivate activities outside of work, but related to the larger mission of work, to avoid burnout. One Taker will neutralize the presence of ten Givers. Givers are successful because the vast majority of people are Matchers. Matchers go out of their way to reward Givers and punish Takers. Matchers handicap themselves because they don't ask for help if they don't think they can reciprocate.
+- [The Robot's Rebellion](https://www.amazon.com/dp/0226771253): Cognitive dissonance arises from the conflict between the organism and the replicators (genes and memes). Reason is the organism's defense against replicators.
 - [When the Body Says No](https://www.amazon.com/dp/0470923350): If you don't say "no", your body will do so in the form of illness.
 <!--
 - [Games Criminals Play](https://www.amazon.com/dp/0960522603): In any interaction, the person with the strongest agenda and preparation will determine the outcome. Any time you feel like you can't talk to someone (because of embarrassment or fear), you should immediately talk to someone to gain perspective and insight.
