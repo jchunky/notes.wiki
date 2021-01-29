@@ -167,8 +167,8 @@
 
 ### Philosophy
 - [A Guide to the Good Life](https://www.amazon.com/dp/0195374614): An introduction to Stoic thinking, which is possibly the height of philosophy.
-- [Ego Is the Enemy](http://www.amazon.com/dp/1591847818)
 <!--
+- [Ego Is the Enemy](http://www.amazon.com/dp/1591847818)
 - [Godel, Escher, Bach](http://www.amazon.com/dp/0465026567)
 - [How to Think More About Sex](http://www.amazon.com/dp/125003065X)
 - [Human Nature After Darwin](http://www.amazon.com/dp/0415212448): How to think critically.
