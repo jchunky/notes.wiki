@@ -1,0 +1,48 @@
+### JavaScript
+- [Async JavaScript](https://www.amazon.com/dp/1937785270)
+- [Functional JavaScript](https://www.amazon.com/dp/1449360726)
+<!--
+- [Secrets of the JavaScript Ninja](https://www.amazon.com/dp/193398869X)
+- [JavaScript: The Good Parts](http://www.amazon.com/dp/0596517742)
+-->
+
+### Miscellaneous
+- [Head First Design Patterns](https://www.amazon.com/dp/149207800X)
+- [Implementation Patterns](http://www.amazon.com/dp/0321413091)
+- [Refactoring](https://www.amazon.com/dp/0134757599)
+- [Specification by Example](http://www.amazon.com/dp/1617290084)
+- [Streamlined Object Modeling](http://www.amazon.com/dp/0130668397)
+- [Test Driven Development](http://www.amazon.com/dp/0321146530)
+- [Working Effectively with Legacy Code](http://www.amazon.com/dp/0131177052)
+<!--
+- [Confident Ruby](http://www.confidentruby.com/)
+- [Continuous Delivery](http://www.amazon.com/dp/0321601912)
+- [Domain-Driven Design](http://www.amazon.com/dp/0321125215)
+- [Exceptional Ruby](http://pragprog.com/book/ager/exceptional-ruby)
+- [Growing Object-Oriented Software](http://www.amazon.com/dp/0321503627)
+- [Growing Rails Applications in Practice](https://leanpub.com/growing-rails)
+- [Hackers and Painters](http://www.amazon.com/dp/1449389554)
+- [Implementing Domain-Driven Design](http://www.amazon.com/dp/0321834577)
+- [Implementing Lean Software Development](http://www.amazon.com/dp/0321437381)
+- [Objects on Rails](http://objectsonrails.com/)
+- [Rails As She Is Spoke](http://railsoopbook.com/)
+- [Rebuilding Rails](https://rebuilding-rails.com/)
+- [Refactoring to Patterns](http://www.amazon.com/dp/0321213351)
+- [Refactoring: Ruby Edition](http://www.amazon.com/dp/0321603508)
+- [Release It](http://www.amazon.com/dp/0978739213)
+- [Structure and Interpretation of Computer Programs](http://mitpress.mit.edu/sicp/full-text/book/book.html)
+- [xUnit Test Patterns](https://www.amazon.com/dp/0131495054)
+-->
+
+### Ruby 
+- [99 Bottles of OOP](https://www.sandimetz.com/99bottles)
+- [Design Patterns in Ruby](http://www.amazon.com/dp/0321490452)
+- [Effective Testing with RSpec 3](https://www.amazon.com/dp/1680501984)
+- [Head First Ruby](https://www.amazon.com/dp/1449372651)
+- [Practical Object-Oriented Design in Ruby](https://www.amazon.com/dp/0134456475)
+- [Rails 5 Test Prescriptions](https://www.amazon.com/dp/B07BGHF1XY)
+- [Rails AntiPatterns](http://www.amazon.com/dp/0321604814)
+<!--
+- [Eloquent Ruby](https://www.amazon.com/dp/0321584104)
+- [Metaprogramming Ruby 2](https://www.amazon.com/dp/1941222129)
+-->
