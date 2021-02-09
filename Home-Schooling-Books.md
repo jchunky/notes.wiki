@@ -4,9 +4,9 @@
 <!--
 ### History
 - [A Little History of the World](https://www.amazon.com/dp/0300197187)
+- [Let's Get Gardening](https://www.amazon.ca/dp/146548549X) (age 5)
 - [Story of the World](https://www.amazon.com/gp/bookseries/B00CKDHK94) (Grades 1-6)
 - [History of the World](https://www.amazon.com/s?k=history+of+the+world+bauer&i=digital-text&i=stripbooks-intl-ship) (Grades 9-12)
-- [Let's Get Gardening](https://www.amazon.ca/dp/146548549X) (age 5)
 -->
 
 ### Language 
