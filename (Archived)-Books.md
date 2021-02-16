@@ -25,6 +25,7 @@
 ### Business
 - [Radical Candor](https://www.amazon.com/dp/1250235375): The role of a leader is to cultivate leadership in everyone. Leadership is the ability to work collaboratively to create effective learning feedback cycles.
 - [The Five Dysfunctions of a Team](https://www.amazon.com/dp/0787960756): Many teams never overcome "avoid conflict". Only teams that can engage in catalytic conflict have a hope of becoming strong teams.
+- [The Phoenix Project](https://www.amazon.com/dp/1942788290)
 <!--
 - [Artful Making](http://www.amazon.com/dp/0130086959): "Mistake", "failure", and "experiment" are not useful words to artists.
 - [B4B](http://www.amazon.com/dp/0986046205)
