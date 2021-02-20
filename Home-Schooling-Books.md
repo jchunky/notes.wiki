@@ -25,8 +25,8 @@
 -->
 
 ### Math
-- [Singapore Math](https://www.amazon.ca/s?i=stripbooks&rh=p_27%3ASingapore+Asian+Publishers) (Grades 1-6)
 - [Jump at Home](https://www.amazon.ca/s?k=jump+at+home+john+mighton&i=stripbooks) (Grades 1-8)
+- [Singapore Math](https://www.amazon.ca/s?i=stripbooks&rh=p_27%3ASingapore+Asian+Publishers) (Grades 1-6)
 <!--
 - [How to Be Good at Math](https://www.amazon.ca/dp/1465435751) (age 7)
 - [How to Be Good at Science](https://www.amazon.ca/dp/1465473599) (age 9)
