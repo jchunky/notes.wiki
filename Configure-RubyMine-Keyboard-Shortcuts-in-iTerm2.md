@@ -7,7 +7,7 @@
 
   NOTE: The above steps are necessary to allow the <Option + Left/Right> shortcuts to work.
 
-### 2. iTerm2 Preferences -> Keys -> Global Shortcut Keys
+### 2. iTerm2 Preferences -> Keys -> Key Bindings
 
   Add the following shortcuts:
 
