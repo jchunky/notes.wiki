@@ -23,12 +23,12 @@
 -->
 
 ### Business
+- [B4B](http://www.amazon.com/dp/0986046205)
 - [Radical Candor](https://www.amazon.com/dp/1250235375): The role of a leader is to cultivate leadership in everyone. Leadership is the ability to work collaboratively to create effective learning feedback cycles.
 - [The Five Dysfunctions of a Team](https://www.amazon.com/dp/0787960756): Many teams never overcome "avoid conflict". Only teams that can engage in catalytic conflict have a hope of becoming strong teams.
 - [The Phoenix Project](https://www.amazon.com/dp/1942788290)
 <!--
 - [Artful Making](http://www.amazon.com/dp/0130086959): "Mistake", "failure", and "experiment" are not useful words to artists.
-- [B4B](http://www.amazon.com/dp/0986046205)
 - [Collaboration Explained](http://www.amazon.com/dp/0321268776)
 - [Commitment](http://www.amazon.com/dp/9082056909): [Read my review](http://jchunky.blogspot.com/2014/12/real-options.html).
 - [Drive](https://www.amazon.com/dp/1594488843): People are motivated by autonomy, mastery, purpose.
