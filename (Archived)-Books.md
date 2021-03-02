@@ -53,7 +53,7 @@
 -->
 
 ### Communication
-- [Made to Stick](https://www.amazon.com/dp/009950569X): How to present ideas in a compelling manner.
+- [Made to Stick](https://www.amazon.com/dp/1400064287): How to present ideas in a compelling manner.
 - [On Writing Well](https://www.amazon.com/dp/0060891548): Write for yourself.
 - [The Elements of Style](https://www.amazon.com/dp/0205313426): Writing style guide.
 - [Words That Work In Business](https://www.amazon.com/dp/1934336157): A simple recipe for how to apply Non-Violent Communication. 
@@ -132,13 +132,13 @@
 - [Homo Deus](https://www.amazon.com/dp/0062464310): The future of humanity. What holds humanities attention once war, disease, and poverty are overcome.
 - [On Tyranny](https://www.amazon.com/dp/0804190119)
 - [Sapiens](https://www.amazon.com/dp/0062316095): The history of humanity. The arrow of history. Impacted how I think about colonialism, religion, and money. 
-- [Zealot](https://www.amazon.com/dp/0812981480): The history of Jesus Christ and the creation of Christianity.
+- [Zealot](https://www.amazon.com/dp/140006922X): The history of Jesus Christ and the creation of Christianity.
 <!--
 - [The Lessons of History](http://www.amazon.com/dp/143914995X)
 -->
 
 ### Home Schooling
-- [Dumbing Us Down](https://www.amazon.com/dp/0865718563): Homeschooled kids in New York state are 5 to 10 years ahead of kids who go to public school.
+- [Dumbing Us Down](https://www.amazon.com/dp/0865718547): Homeschooled kids in New York state are 5 to 10 years ahead of kids who go to public school.
 - [The Well-Trained Mind](https://www.amazon.com/dp/0393253627): Use classical education to home school your kids.
 
 ### Psychology 
