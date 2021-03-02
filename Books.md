@@ -7,13 +7,13 @@
 -->
 
 ### Parenting
-- [Grit](https://www.amazon.com/dp/1785042661): How to cultivate persistence and hard work.
+- [Grit](https://www.amazon.com/dp/1501111108): How to cultivate persistence and hard work.
 - [How to Raise a Wild Child](https://www.amazon.com/dp/0544279328): This book made me appreciate the importance of getting outside every day with the kids.
 - [Igniting a Passion for Reading](https://www.amazon.com/dp/1571103856): How to have children fall in love with books, and how to have them develop in their ability to think and talk about books.
 - [Let Them Eat Dirt](https://www.amazon.com/dp/1616207388)
 - [Mindset](https://www.amazon.com/dp/0345472322): Growth mindset vs fixed mindset. The consequences of calling your child "smart".
 - [Peaceful Parent, Happy Kids](https://www.amazon.com/dp/0399160280)
-- [The Coddling of the American Mind](https://www.amazon.com/dp/0141986301): The 3 Great Untruths: what doesn't kill you makes you weaker, always trust your feelings, and life is a battle between good people and evil people.
+- [The Coddling of the American Mind](https://www.amazon.com/dp/0735224919): The 3 Great Untruths: what doesn't kill you makes you weaker, always trust your feelings, and life is a battle between good people and evil people.
 - [What Great Parents Do](https://www.amazon.com/dp/0399176691): A ton of tips and mental models to reframe parenting from controller to servant leader.
 <!--
 - [1-2-3 Magic](https://www.amazon.com/dp/0963386190): How to avoid throwing a tantrum yourself when your child is frustrating you. This book is less about discipline, and more about how you can allow your child to develop and take responsibility for their own behavior. 
@@ -61,7 +61,7 @@
 - [Digital Minimalism](https://www.amazon.com/dp/0525536515): We are losing the capacity for solace. High quality leisure. Renunciation creates more well being than the benefits of what is being renounced. This is only true if the person renouncing has a clear picture of what they value, and how the act of renunciation is optimizing for what they value.
 - [How to Do Nothing](https://www.amazon.com/dp/1612198554)
 - [How to Read a Book](https://www.amazon.com/dp/0671212095): How to read non-fiction efficiently.
-- [Spark Joy](https://www.amazon.com/dp/1785041029): Optimize for joy. Most people have three categories: things you love, things you don't love, and things you have to keep. Marie Kondo refuses to accept the third category. This uncompromising attitude allows her to optimize for joy in creative and surprisingly effective ways.
+- [Spark Joy](https://www.amazon.com/dp/1607749726): Optimize for joy. Most people have three categories: things you love, things you don't love, and things you have to keep. Marie Kondo refuses to accept the third category. This uncompromising attitude allows her to optimize for joy in creative and surprisingly effective ways.
 - [Ten Arguments for Deleting Your Social Media Accounts Right Now](http://www.amazon.com/dp/1250239087)
 - [The Miracle Morning](https://www.amazon.com/dp/0979019710): Keep a metrics journal. Develop self-awareness. Change your relationship with yourself to intentionally become the person you want to be.
 - [The Well-Educated Mind](https://www.amazon.com/dp/039308096X): How to participate in the great human conversation. Keep a reading journal. Only write one sentence per chapter. Write a succinct and descriptive title for each book.
