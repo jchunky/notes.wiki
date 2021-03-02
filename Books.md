@@ -10,7 +10,7 @@
 - [Grit](https://www.amazon.com/dp/1501111108): How to cultivate persistence and hard work.
 - [How to Raise a Wild Child](https://www.amazon.com/dp/0544279328): This book made me appreciate the importance of getting outside every day with the kids.
 - [Igniting a Passion for Reading](https://www.amazon.com/dp/1571103856): How to have children fall in love with books, and how to have them develop in their ability to think and talk about books.
-- [Let Them Eat Dirt](https://www.amazon.com/dp/1616207388)
+- [Let Them Eat Dirt](https://www.amazon.com/dp/1616206497)
 - [Mindset](https://www.amazon.com/dp/0345472322): Growth mindset vs fixed mindset. The consequences of calling your child "smart".
 - [Peaceful Parent, Happy Kids](https://www.amazon.com/dp/0399160280)
 - [The Coddling of the American Mind](https://www.amazon.com/dp/0735224919): The 3 Great Untruths: what doesn't kill you makes you weaker, always trust your feelings, and life is a battle between good people and evil people.
@@ -57,7 +57,7 @@
 
 ### Productivity
 - [Atomic Habits](https://www.amazon.com/dp/0735211299): Identity and habits form a feedback loop. Point and call: make all habits conscious. Inventory and evaluate all habits.
-- [Better Than Before](https://www.amazon.com/dp/0385348630): Know thyself. Do only once or every day.
+- [Better Than Before](https://www.amazon.com/dp/0385348614): Know thyself. Do only once or every day.
 - [Digital Minimalism](https://www.amazon.com/dp/0525536515): We are losing the capacity for solace. High quality leisure. Renunciation creates more well being than the benefits of what is being renounced. This is only true if the person renouncing has a clear picture of what they value, and how the act of renunciation is optimizing for what they value.
 - [How to Do Nothing](https://www.amazon.com/dp/1612198554)
 - [How to Read a Book](https://www.amazon.com/dp/0671212095): How to read non-fiction efficiently.
