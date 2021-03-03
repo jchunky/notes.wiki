@@ -39,7 +39,7 @@
 - [Design Patterns in Ruby](http://www.amazon.com/dp/0321490452)
 - [Effective Testing with RSpec 3](https://www.amazon.com/dp/1680501984)
 - [Head First Ruby](https://www.amazon.com/dp/1449372651)
-- [Practical Object-Oriented Design in Ruby](https://www.amazon.com/dp/0134456475)
+- [Practical Object-Oriented Design in Ruby](https://www.amazon.com/dp/0134456475). The goal of design is to reduce the cost of change. Interrogate. Cohesion. Depend on things that change less often. Hook methods. Shallow hierarchies. Let objects speak for themselves. No Services. Inheritance is evil; prefer composition. Use 'instance_double', not 'double'.
 - [Rails 5 Test Prescriptions](https://www.amazon.com/dp/1680502506)
 - [Rails AntiPatterns](http://www.amazon.com/dp/0321604814)
 <!--
