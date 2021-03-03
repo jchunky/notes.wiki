@@ -41,7 +41,7 @@
 - [12 Rules for Life](https://www.amazon.com/dp/0345816021): How to live well? Take on the maximum responsibility you can bear.
 - [A Guide to the Good Life](https://www.amazon.com/dp/0195374614): An introduction to Stoic thinking.
 - [Ego Is the Enemy](http://www.amazon.com/dp/1591847818)
-- [Everything Is F*cked](https://www.amazon.com/dp/0062888439)
+- [Everything Is F*cked](https://www.amazon.com/dp/0062888439): We are hardcoded for 7 happiness. I will never be happier than right now. Now is the happiest point of my life.
 - [Godel, Escher, Bach](http://www.amazon.com/dp/0465026567)
 - [How to Think More About Sex](http://www.amazon.com/dp/125003065X)
 - [Human Nature After Darwin](http://www.amazon.com/dp/0415212448): An introduction to critical thinking.
