@@ -26,7 +26,7 @@
 - [B4B](http://www.amazon.com/dp/0986046205)
 - [Radical Candor](https://www.amazon.com/dp/1250235375): The role of a leader is to cultivate leadership in everyone. Leadership is the ability to work collaboratively to create effective learning feedback cycles.
 - [The Five Dysfunctions of a Team](https://www.amazon.com/dp/0787960756): Many teams never overcome "avoid conflict". Only teams that can engage in catalytic conflict have a hope of becoming strong teams.
-- [The Phoenix Project](https://www.amazon.com/dp/1942788290)
+- [The Phoenix Project](https://www.amazon.com/dp/1942788290): Slack: time waiting = time busy / time idle. Bottle neck. Kanban. WIP. Identify business goals. One-button deploy. One-button build. Pull.
 <!--
 - [Artful Making](http://www.amazon.com/dp/0130086959): "Mistake", "failure", and "experiment" are not useful words to artists.
 - [Collaboration Explained](http://www.amazon.com/dp/0321268776)
@@ -204,7 +204,7 @@
 <!--
 ### Psychology - Miscellaneous
 - [How to Be an Assertive Woman](http://www.amazon.com/dp/B000VF265Q)
-- [Mating in Captivity](https://www.amazon.com/dp/0060753641)
+- [Mating in Captivity](https://www.amazon.com/dp/0060753641): Affection/intimacy kill desire; flirt; maintain privacy/mystery; live apart. Lust is physiologically expensive; it dies once there are children. Parents invest their sensual energy into their children. Have dinner out, without kids, dress up, pay for babysitters. Engage in fantasy, assertiveness. Threat of infidelity feeds desire.
 - [Mental Traps](http://www.amazon.com/dp/0385662505): Stress and misery are not caused by what happens to us. They are caused by how we think about what happens to us.
 - [Switch](http://www.amazon.com/dp/0385528752)
 - [The Art of Seduction](http://www.amazon.com/dp/1861977697): People are starved for theater and play.
