@@ -68,6 +68,17 @@
 - [Writing Down the Bones](http://www.amazon.com/dp/0877733759)
 -->
 
+<!--
+### Decision Making
+- [Flow](https://www.amazon.com/dp/0061339202)
+- [How to Decide](https://www.amazon.com/dp/0593418484)
+- [The Organized Mind](https://www.amazon.com/dp/060636823X)
+- [The Undoing Project](https://www.amazon.com/dp/0393354776)
+- [Thinking, Fast and Slow](https://www.amazon.com/dp/0374275637)
+- [Thinking in Bets](https://www.amazon.com/dp/0735216355): Make a decision as if you are betting all of your money on your choice. Don't take shortcuts based on your inborn biases and seek contrarian opinions and experienced counsel. Don't blame bad luck on bad outcomes; figure out how you could have made a better informed decision. Join groups with participants who have had similar experiences and expertise who can critique your choices and illuminate your blindspots.
+- [Why Smart People Make Big Money Mistakes and How to Correct Them](https://www.amazon.com/dp/1439163367)
+-->
+
 ### Design
 - [A Pattern Language](https://www.amazon.com/dp/0195019199): How resolve design forces to create habitable spaces.
 - [The Design of Everyday Things](https://www.amazon.com/dp/0465050654)
