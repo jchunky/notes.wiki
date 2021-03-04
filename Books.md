@@ -8,20 +8,19 @@
 
 ### Parenting
 - [Grit](https://www.amazon.com/dp/1501111108): How to cultivate persistence and hard work.
-- [How to Raise a Wild Child](https://www.amazon.com/dp/0544279328): This book made me appreciate the importance of getting outside every day with the kids.
-- [Igniting a Passion for Reading](https://www.amazon.com/dp/1571103856): How to have children fall in love with books, and how to have them develop in their ability to think and talk about books.
-- [Let Them Eat Dirt](https://www.amazon.com/dp/1616206497)
 - [Mindset](https://www.amazon.com/dp/0345472322): Growth mindset vs fixed mindset. The consequences of calling your child "smart".
 - [Peaceful Parent, Happy Kids](https://www.amazon.com/dp/0399160280): No punishment, no yelling, rough housing, do over, explain reasoning.
 - [The Coddling of the American Mind](https://www.amazon.com/dp/0735224919): The 3 Great Untruths: what doesn't kill you makes you weaker, always trust your feelings, and life is a battle between good people and evil people.
-- [What Great Parents Do](https://www.amazon.com/dp/0399176691): A ton of tips and mental models to reframe parenting from controller to servant leader.
 <!--
 - [1-2-3 Magic](https://www.amazon.com/dp/0963386190): How to avoid throwing a tantrum yourself when your child is frustrating you. This book is less about discipline, and more about how you can allow your child to develop and take responsibility for their own behavior. 
 - [Birth Story (Movie)](http://www.imdb.com/title/tt2395155): Origins of the modern midwifery movement in the United States.
 - [Bringing Up Bebe](https://www.amazon.com/dp/0143123580): How the French focus on socializing their children, and how the role of "Parent" does not dominate their identity the way it does for Americans.
 - [Hold On to Your Kids](https://www.amazon.com/dp/0375760288): How peer relationships take over parental relationships, and why this is a bad thing.
+- [How to Raise a Wild Child](https://www.amazon.com/dp/0544279328): This book made me appreciate the importance of getting outside every day with the kids.
 - [How to Talk So Kids Will Listen](https://www.amazon.com/dp/0380811960): Ostensibly, a guide for parents on how to talk with their children. Really, it's about how to talk with human beings.
+- [Igniting a Passion for Reading](https://www.amazon.com/dp/1571103856): How to have children fall in love with books, and how to have them develop in their ability to think and talk about books.
 - [Kids, Sex & Screens](https://www.amazon.com/dp/1592338526): How to cultivate strong boundaries in kids to protect them from online and offline threats and vulnerabilities.
+- [Let Them Eat Dirt](https://www.amazon.com/dp/1616206497)
 - [Little Rabbit's New Baby](http://www.amazon.com/dp/1561459151): A children's book to help the first child prepare for the arrival of the second child.
 - [Reclaiming Conversation](http://www.amazon.com/dp/1594205558)
 - [Self-Reg](http://www.amazon.com/dp/1594206090)
@@ -32,6 +31,7 @@
 - [The Continuum Concept](https://www.amazon.com/dp/0201050714): An account of how the Yequana South American Indians raise their children. The Yequana hold their children continuously for the first year. They don't protect their children, and they don't coerce or make decisions for their children. The impact of these behaviors on the children is remarkable.
 - [The New Basics](https://www.amazon.com/dp/0060535482)
 - [The Read-Aloud Handbook](https://www.amazon.com/dp/0143037390): Read to your child every day.
+- [What Great Parents Do](https://www.amazon.com/dp/0399176691): A ton of tips and mental models to reframe parenting from controller to servant leader.
 - [When Your Doctor is Wrong: Hepatitis B Vaccine and Autism](http://www.amazon.com/dp/1401029736)
 -->
 
@@ -59,7 +59,6 @@
 - [Atomic Habits](https://www.amazon.com/dp/0735211299): Identity and habits form a feedback loop. Point and call: make all habits conscious. Inventory and evaluate all habits. Point and call. Habit stacking. One space, one use. Social norms. Fall in love with boredom.
 - [Better Than Before](https://www.amazon.com/dp/0385348614): Know thyself. Do only once or every day.
 - [Digital Minimalism](https://www.amazon.com/dp/0525536515): We are losing the capacity for solace. High quality leisure. Renunciation creates more well being than the benefits of what is being renounced. This is only true if the person renouncing has a clear picture of what they value, and how the act of renunciation is optimizing for what they value.
-- [How to Do Nothing](https://www.amazon.com/dp/1612198554): Reframe: see that others may have a bad day or urgent needs. 3D Render. Digital news is context free: lacking connection to time and place. Self-discipline has no hope against the algorithms of social media; equally likely to use mindfulness to win against a chess AI. Manifest dismantling. Do-nothing farming.
 - [Spark Joy](https://www.amazon.com/dp/1607749726): Optimize for joy. Most people have three categories: things you love, things you don't love, and things you have to keep. Marie Kondo refuses to accept the third category. This uncompromising attitude allows her to optimize for joy in creative and surprisingly effective ways.
 - [Ten Arguments for Deleting Your Social Media Accounts Right Now](http://www.amazon.com/dp/1250239087)
 - [The Miracle Morning](https://www.amazon.com/dp/0979019710): Keep a metrics journal. Develop self-awareness. Change your relationship with yourself to intentionally become the person you want to be.
@@ -67,6 +66,7 @@
 <!--
 - [Getting Things Done](http://www.amazon.com/dp/B00KWG9M2E): The brain is a poor tool for holding to do lists.
 - [Happier at Home](https://www.amazon.com/dp/0307886786)
+- [How to Do Nothing](https://www.amazon.com/dp/1612198554): Reframe: see that others may have a bad day or urgent needs. 3D Render. Digital news is context free: lacking connection to time and place. Self-discipline has no hope against the algorithms of social media; equally likely to use mindfulness to win against a chess AI. Manifest dismantling. Do-nothing farming.
 - [How to Read a Book](https://www.amazon.com/dp/0671212095): How to read non-fiction efficiently.
 - [Margin](http://www.amazon.com/dp/1576836827): The amount of genuine leisure available in a society is generally in inverse proportion to the amount of labor-saving machinery it employs. -- E. F. Schumacher
 - [Mini Habits](https://www.amazon.com/dp/1494882272)
@@ -79,12 +79,12 @@
 -->
 
 ### Science
-- [Arithmetic](https://www.amazon.com/dp/067423751X): The history of counting.
 - [Algorithms to Live By](https://www.amazon.com/dp/1250118360): How to apply computer algorithms to solve human problems.
-- [Origin Story](https://www.amazon.com/dp/0316392014): The drive toward systems of increasing complexity in history.
 <!--
+- [Arithmetic](https://www.amazon.com/dp/067423751X): The history of counting.
 - [Better](http://www.amazon.com/dp/0312427654): Once birth became a professional service, natural child birth was replaced with cesarians, since they scale better.
 - [Cosmos](http://www.amazon.com/dp/0345331354): War correlates with 2 things: the suppression of sexual behavior among adolescents and the absence of physical affection for the young.
+- [Origin Story](https://www.amazon.com/dp/0316392014): The drive toward systems of increasing complexity in history.
 - [Science Matters](http://www.amazon.com/dp/0307454584)
 - [The Pattern on the Stone](http://www.amazon.com/dp/046502596X): Systems that result from design can be understood by studying the parts. Systems that result from evolution cannot be understood by that method.
 - [Who Owns the Future?](http://www.amazon.com/dp/1451654979)
