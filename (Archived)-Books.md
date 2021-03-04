@@ -152,11 +152,9 @@
 - [The Lessons of History](http://www.amazon.com/dp/143914995X)
 -->
 
-<!--
 ### Home Schooling
 - [Dumbing Us Down](https://www.amazon.com/dp/0865718547): Homeschooled kids in New York state are 5 to 10 years ahead of kids who go to public school.
 - [The Well-Trained Mind](https://www.amazon.com/dp/0393253627): Use classical education to home school your kids.
--->
 
 ### Psychology 
 - [Far From the Tree](https://www.amazon.com/dp/0743236718): This removed all fear I had of having children. This book shows that most people have a great capacity for meeting challenge. Challenge is something we work hard to avoid, but it can serve to give meaning to our lives.
