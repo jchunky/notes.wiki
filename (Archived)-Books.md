@@ -82,7 +82,7 @@
 -->
 
 ### Design
-- [A Pattern Language](https://www.amazon.com/dp/0195019199): How resolve design forces to create habitable spaces.
+- [A Pattern Language](https://www.amazon.com/dp/0195019199): How to resolve design forces to create habitable spaces.
 - [The Design of Everyday Things](https://www.amazon.com/dp/0465050654)
 - Edward Tufte:
   - [Beautiful Evidence](https://www.amazon.com/dp/0961392177)
