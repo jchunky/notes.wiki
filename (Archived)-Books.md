@@ -58,6 +58,7 @@
 - [Made to Stick](https://www.amazon.com/dp/1400064287): How to present ideas in a compelling manner.
 - [On Writing Well](https://www.amazon.com/dp/0060891548): Write for yourself.
 - [The Elements of Style](https://www.amazon.com/dp/0205313426): Writing style guide.
+- [Words in Context](https://www.amazon.com/dp/477002780X): Boundaries in the semantic landscape are, for the most part, arbitrary.
 - [Words That Work In Business](https://www.amazon.com/dp/1934336157): A simple recipe for how to apply Non-Violent Communication. 
 <!--
 - [Crucial Conversations](http://www.amazon.com/dp/0071771328)
@@ -66,7 +67,6 @@
 - [The Improv Handbook](http://www.amazon.com/dp/0826428584)
 - [True and False: Heresy and Common Sense for the Actor](http://www.amazon.com/dp/0679772642): Belief produces self-deception.
 - [Why Am I Afraid to Tell You Who I Am](http://www.amazon.com/dp/0883473232): Express "gut level" feelings and emotions as they are experienced.
-- [Words in Context](https://www.amazon.com/dp/477002780X): Boundaries in the semantic landscape are, for the most part, arbitrary.
 - [Writing Down the Bones](http://www.amazon.com/dp/0877733759)
 -->
 
