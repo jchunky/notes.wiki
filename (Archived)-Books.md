@@ -1,13 +1,13 @@
-### Agile
-- [Extreme Programming Explained](http://www.amazon.com/dp/0321278658)
-- [The Art of Agile Development](http://www.amazon.com/dp/0596527675)
 <!--
+### Agile
 - [Agile Adoption Patterns](http://www.amazon.com/dp/0321514521)
 - [Agile Estimating and Planning](http://www.amazon.com/dp/0131479415)
 - [Agile Management for Software Engineering](http://www.amazon.com/dp/0131424602)
 - [Agile Retrospectives](http://www.amazon.com/dp/0977616649)
 - [Agile Software Development](http://www.amazon.com/dp/0321482751)
+- [Extreme Programming Explained](http://www.amazon.com/dp/0321278658)
 - [Questioning Extreme Programming](http://www.amazon.com/dp/0201844575)
+- [The Art of Agile Development](http://www.amazon.com/dp/0596527675)
 -->
 
 <!--
