@@ -100,6 +100,8 @@
 
 ### Fiction
 - [Exhalation](https://www.amazon.com/dp/1101972084)
+- [The Way of Kings](https://www.amazon.com/dp/0765326353)
+- [Wool](https://www.amazon.com/dp/0358447836)
 <!--
 - [Anathem](http://www.amazon.com/dp/0061694940)
 - [More Than Human](http://www.amazon.com/dp/0375703713)
