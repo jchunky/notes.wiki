@@ -37,6 +37,7 @@
 
 ### Philosophy
 - [12 Rules for Life](https://www.amazon.com/dp/0345816021): How to live well? Take on the maximum responsibility you can bear.
+- [The Stoic Challenge](http://www.amazon.com/dp/0393652491): The stoic reframes all setbacks as tests from the stoic gods. The point of reframing is not to suffer setbacks while remaining calm. The point is to experience setbacks without suffering.
 <!--
 - [A Guide to the Good Life](https://www.amazon.com/dp/0195374614): An introduction to Stoic thinking.
 - [Ego Is the Enemy](http://www.amazon.com/dp/1591847818)
@@ -52,7 +53,6 @@
 - [The Myth of Sisyphus](http://www.amazon.com/dp/0141023996): Life is meaningful to the extent it is lived with intention.
 - [The Obstacle Is The Way](http://www.amazon.com/dp/1591846358)
 - [The Self Illusion](http://www.amazon.com/dp/0199988781)
-- [The Stoic Challenge](http://www.amazon.com/dp/0393652491): The stoic reframes all setbacks as tests from the stoic gods. The point of reframing is not to suffer setbacks while remaining calm. The point is to experience setbacks without suffering.
 -->
 
 ### Productivity
