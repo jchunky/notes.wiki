@@ -3,6 +3,7 @@
 <!--
 - [Anathem](http://www.amazon.com/dp/0061694940)
 - [More Than Human](http://www.amazon.com/dp/0375703713)
+- [On Tyranny](https://www.amazon.com/dp/0804190119)
 - [The Gormenghast Novels](http://www.amazon.com/dp/0879516283)
 - [The Way of Kings](https://www.amazon.com/dp/0765326353)
 - [Wool](https://www.amazon.com/dp/0358447836)
@@ -13,7 +14,6 @@
 - [Sapiens](https://www.amazon.com/dp/0062316095): The history of humanity. The arrow of history. Impacted how I think about colonialism, religion, and money. 
 - [Zealot](https://www.amazon.com/dp/140006922X): The history of Jesus Christ and the creation of Christianity.
 <!--
-- [On Tyranny](https://www.amazon.com/dp/0804190119)
 - [The Lessons of History](http://www.amazon.com/dp/143914995X)
 -->
 
