@@ -17,14 +17,6 @@
 - [The Lessons of History](http://www.amazon.com/dp/143914995X)
 -->
 
-### Money
-- [Pound Foolish](https://www.amazon.com/dp/159184679X): The idea of "personal finance" is a myth propagated by the personal finance industry.
-- [The Index Card](https://www.amazon.com/dp/0143130528): The basics of personal finance.
-<!--
-- [The Wealthy Barber](http://www.amazon.com/dp/0761513116)
-- [Your Money or Your Life](http://www.amazon.com/dp/0143115766)
--->
-
 ### Philosophy
 - [A Guide to the Good Life](https://www.amazon.com/dp/0195374614): An introduction to Stoic thinking.
 - [12 Rules for Life](https://www.amazon.com/dp/0345816021): How to live well? Take on the maximum responsibility you can bear.
