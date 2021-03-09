@@ -27,7 +27,9 @@
 - [B4B](http://www.amazon.com/dp/0986046205)
 - [Radical Candor](https://www.amazon.com/dp/1250235375): The role of a leader is to cultivate leadership in everyone. Leadership is the ability to work collaboratively to create effective learning feedback cycles.
 - [The Five Dysfunctions of a Team](https://www.amazon.com/dp/0787960756): Many teams never overcome "avoid conflict". Only teams that can engage in catalytic conflict have a hope of becoming strong teams.
+- [The One Minute Manager](https://www.amazon.com/dp/8172234996): A recipe for how to do explicit contracting.
 - [The Phoenix Project](https://www.amazon.com/dp/1942788290): Slack: time waiting = time busy / time idle. Bottle neck. Kanban. WIP. Identify business goals. One-button deploy. One-button build. Pull.
+- [The Responsibility Virus](https://www.amazon.com/dp/0465044115): On the costs of avoiding uncomfortable conversations, and how to hold such conversations well.
 <!--
 - [Artful Making](http://www.amazon.com/dp/0130086959): "Mistake", "failure", and "experiment" are not useful words to artists.
 - [Collaboration Explained](http://www.amazon.com/dp/0321268776)
@@ -47,9 +49,7 @@
 - [The Effortless Experience](http://www.amazon.com/dp/1591845815)
 - [The Fifth Discipline](http://www.amazon.com/dp/0385517254): An introduction to systems thinking (i.e. how to manage middle-number systems effectively).
 - [The Innovator's Dilemma](http://www.amazon.com/dp/0062060244)
-- [The One Minute Manager](https://www.amazon.com/dp/8172234996): A recipe for how to do explicit contracting.
 - [The Opposable Mind](http://www.amazon.com/dp/1422139778): Distinguish between models and reality. Be explicit about models. Refine them based on data. Solicit the models of others.
-- [The Responsibility Virus](https://www.amazon.com/dp/0465044115): On the costs of avoiding uncomfortable conversations, and how to hold such conversations well.
 - [The Skilled Facilitator](http://www.amazon.com/dp/0787947237): The best way to improve how people make decisions is to serve as a model. Publicly declare observations and reasoning, and solicit feedback. It is essential for creating an environment that does not avoid conflict to name people specifically and publicly when undesirable behavior is observed. The only strategies that should be employed to influence others are those that can be publicly declared before using them, and they should be declared.
 - [Workplace Management](http://www.amazon.com/dp/0978638751)
 -->
@@ -58,8 +58,8 @@
 - Understand the nature of language
   - [Words in Context](https://www.amazon.com/dp/477002780X): Boundaries in the semantic landscape are, for the most part, arbitrary.
 - Write well
-  - [On Writing Well](https://www.amazon.com/dp/0060891548): Write for yourself.
   - [The Elements of Style](https://www.amazon.com/dp/0205313426): Writing style guide.
+  - [On Writing Well](https://www.amazon.com/dp/0060891548): Write for yourself.
 - Speak well
   - [Words That Work In Business](https://www.amazon.com/dp/1934336157): A simple recipe for how to apply Non-Violent Communication.
 - Present well
@@ -141,8 +141,8 @@
   - [How to Raise a Wild Child](https://www.amazon.com/dp/0544279328): This book made me appreciate the importance of getting outside every day with the kids.
   - [Let Them Eat Dirt](https://www.amazon.com/dp/1616206497)
 - Read to your child every day
-  - [Igniting a Passion for Reading](https://www.amazon.com/dp/1571103856): How to have children fall in love with books, and how to have them develop in their ability to think and talk about books.
   - [The Read-Aloud Handbook](https://www.amazon.com/dp/0143037390): Read to your child every day.
+  - [Igniting a Passion for Reading](https://www.amazon.com/dp/1571103856): How to have children fall in love with books, and how to have them develop in their ability to think and talk about books.
 - Parent as servant leader
   - [What Great Parents Do](https://www.amazon.com/dp/0399176691): A ton of tips and mental models to reframe parenting from controller to servant leader.
   - [Peaceful Parent, Happy Kids](https://www.amazon.com/dp/0399160280): No punishment, no yelling, rough housing, do over, explain reasoning.
@@ -177,9 +177,9 @@
   - [The Life-Changing Magic of Tidying Up](https://www.amazon.com/dp/1607747308): Minimalism plus optimizing for joy.
   - [Spark Joy](https://www.amazon.com/dp/1607749726): Optimize for joy. Most people have three categories: things you love, things you don't love, and things you have to keep. Marie Kondo refuses to accept the third category. This uncompromising attitude allows her to optimize for joy in creative and surprisingly effective ways.
 - Be intentional about your habits
-  - [Atomic Habits](https://www.amazon.com/dp/0735211299): Identity and habits form a feedback loop. Point and call: make all habits conscious. Inventory and evaluate all habits. Point and call. Habit stacking. One space, one use. Social norms. Fall in love with boredom.
   - [The Miracle Morning](https://www.amazon.com/dp/0979019710): Keep a metrics journal. Develop self-awareness. Change your relationship with yourself to intentionally become the person you want to be.
   - [Better Than Before](https://www.amazon.com/dp/0385348614): Know thyself. Do only once or every day.
+  - [Atomic Habits](https://www.amazon.com/dp/0735211299): Identity and habits form a feedback loop. Point and call: make all habits conscious. Inventory and evaluate all habits. Habit stacking. One space, one use. Social norms. Fall in love with boredom.
   - [Happier at Home](https://www.amazon.com/dp/0307886786)
 - Create a wealth of attention
   - [Ten Arguments for Deleting Your Social Media Accounts Right Now](http://www.amazon.com/dp/1250239087)
@@ -200,16 +200,16 @@
 ### Psychology
 - Understand the healthy and unhealthy patterns in the development of individuals
   - [The Developing Mind](https://www.amazon.com/dp/1572307404): The brain is principally a tool for social navigation. Consequently, the most influential stimulus in the development of a child is the quality of the emotional interaction the child has with adults.
-  - [The Road Less Traveled](http://www.amazon.com/dp/0743243153): On infatuation, love, and the development of ego boundaries.
   - [In the Realm of Hungry Ghosts](https://www.amazon.com/dp/155643880X): Functional differentiation is the ability to function depending on certain conditions in the environments. Basic differentiation is the ability to function independent of the environmental context. Lack of attunement in the first 3 years of life makes people vulnerable to addiction. Attunement happens when a child feels understood, accepted, mirrored. Bare attention. Counter will: we naturally resist external and internal imposition. Shame destroys motivation.
   - [When the Body Says No](https://www.amazon.com/dp/0470923350): If you don't say "no", your body will do so in the form of illness.
+  - [The Road Less Traveled](http://www.amazon.com/dp/0743243153): On infatuation, love, and the development of ego boundaries.
   - [Far From the Tree](https://www.amazon.com/dp/0743236718): This removed all fear I had of having children. This book shows that most people have a great capacity for meeting challenge. Challenge is something we work hard to avoid, but it can serve to give meaning to our lives.
 - Avoid deception
   - [Influence](https://www.amazon.com/dp/0062937650): Defense from reciprocation: distinguish between favor and compliance trick. Defense from consistency: follow your gut; tell person the trick they are employing; ask yourself if you would do the same thing if you could go back in time.
   - [Games Criminals Play](https://www.amazon.com/dp/0960522603): In any interaction, the person with the strongest agenda and preparation will determine the outcome. Any time you feel like you can't talk to someone (because of embarrassment or fear), you should immediately talk to someone to gain perspective and insight.
 - Avoid self-deception
-  - [The Moral Animal](https://www.amazon.com/dp/0679763996): Humans are built for self-deception.
   - [The Robot's Rebellion](https://www.amazon.com/dp/0226771253): Cognitive dissonance arises from the conflict between the organism and the replicators (genes and memes). Reason is the organism's defense against replicators.
+  - [The Moral Animal](https://www.amazon.com/dp/0679763996): Humans are built for self-deception.
 - Seek meaning, not happiness
   - [Stumbling on Happiness](http://www.amazon.com/dp/1400077427): On the futility of pursuing happiness.
   - [The Happiness Hypothesis](https://www.amazon.com/dp/0465028020): Cross-level coherence. Shame. Adversity is essential during teen years, detrimental any other time. Sense making.
