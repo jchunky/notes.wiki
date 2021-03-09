@@ -10,11 +10,11 @@
 -->
 
 ### Language 
-- [Phonics Pathways](https://www.amazon.ca/dp/1118022432) (age 5)
 - [Teach Your Child to Read in 100 Easy Lessons](https://www.amazon.ca/dp/0671631985) (age 5)
+- [Phonics Pathways](https://www.amazon.ca/dp/1118022432) (age 5)
+- [First Language Lessons](https://www.amazon.ca/s?k=first+language+lessons&i=stripbooks) (grades 1-4)
 - [Merriam-Webster Children's Dictionary](https://www.amazon.ca/dp/1465488820) (age 6)
 - [Merriam-Webster Collegiate Dictionary](https://www.amazon.ca/dp/0877798095)
-- [First Language Lessons](https://www.amazon.ca/s?k=first+language+lessons&i=stripbooks) (grades 1-4)
 <!--
 - [First Illustrated Grammar And Punctuation](https://www.amazon.ca/dp/1474924514) (age 8)
 - [Scholastic Pocket Dictionary of Synonyms, Antonyms, Homonyms](https://www.amazon.ca/dp/0545426677) (age 8)
@@ -25,8 +25,8 @@
 -->
 
 ### Math
-- [Jump at Home](https://www.amazon.ca/s?k=jump+at+home+john+mighton&i=stripbooks) (grades 1-8)
 - [Singapore Math](https://www.amazon.ca/s?i=stripbooks&rh=p_27%3ASingapore+Asian+Publishers) (grades 1-6)
+- [Jump at Home](https://www.amazon.ca/s?k=jump+at+home+john+mighton&i=stripbooks) (grades 1-8)
 <!--
 - [How to Be Good at Math](https://www.amazon.ca/dp/1465435751) (age 7)
 - [How to Be Good at Science](https://www.amazon.ca/dp/1465473599) (age 9)
