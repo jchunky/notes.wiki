@@ -39,16 +39,6 @@
 - [Who Owns the Future?](http://www.amazon.com/dp/1451654979)
 -->
 
-### Fiction
-- [Exhalation](https://www.amazon.com/dp/1101972084)
-<!--
-- [Anathem](http://www.amazon.com/dp/0061694940)
-- [More Than Human](http://www.amazon.com/dp/0375703713)
-- [The Gormenghast Novels](http://www.amazon.com/dp/0879516283)
-- [The Way of Kings](https://www.amazon.com/dp/0765326353)
-- [Wool](https://www.amazon.com/dp/0358447836)
--->
-
 ### Design
 - [A Pattern Language](https://www.amazon.com/dp/0195019199): How to resolve design forces to create habitable spaces.
 - [The Design of Everyday Things](https://www.amazon.com/dp/0465050654)
@@ -65,4 +55,14 @@
 - [The Non-Designer's Design Book](https://www.amazon.com/dp/0133966151)
 - [The Timeless Way of Building](http://www.amazon.com/dp/0195024028)
 - [Understanding Comics](https://www.amazon.com/dp/006097625X)
+-->
+
+### Fiction
+- [Exhalation](https://www.amazon.com/dp/1101972084)
+<!--
+- [Anathem](http://www.amazon.com/dp/0061694940)
+- [More Than Human](http://www.amazon.com/dp/0375703713)
+- [The Gormenghast Novels](http://www.amazon.com/dp/0879516283)
+- [The Way of Kings](https://www.amazon.com/dp/0765326353)
+- [Wool](https://www.amazon.com/dp/0358447836)
 -->
