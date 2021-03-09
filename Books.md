@@ -1,36 +1,9 @@
-### Design
-- [A Pattern Language](https://www.amazon.com/dp/0195019199): How to resolve design forces to create habitable spaces.
-- [The Design of Everyday Things](https://www.amazon.com/dp/0465050654)
-- Edward Tufte:
-  - [Beautiful Evidence](https://www.amazon.com/dp/0961392177)
-  - [Envisioning Information](http://www.amazon.com/dp/0961392118)
-  - [The Visual Display of Quantitative Information](https://www.amazon.com/dp/0961392142)
-  - [Visual Explanations](http://www.amazon.com/dp/0961392126)
-<!--
-- [Building the Cycling City](https://www.amazon.com/dp/1610918797)
-- [Don't Make Me Think](https://www.amazon.com/dp/0321965515)
-- [Grid Systems in Graphic Design](http://www.amazon.com/dp/3721201450)
-- [The Laws of Simplicity](http://www.amazon.com/dp/0262134721)
-- [The Non-Designer's Design Book](https://www.amazon.com/dp/0133966151)
-- [The Timeless Way of Building](http://www.amazon.com/dp/0195024028)
-- [Understanding Comics](https://www.amazon.com/dp/006097625X)
--->
-
-### Fiction
-- [Exhalation](https://www.amazon.com/dp/1101972084)
-<!--
-- [Anathem](http://www.amazon.com/dp/0061694940)
-- [More Than Human](http://www.amazon.com/dp/0375703713)
-- [The Gormenghast Novels](http://www.amazon.com/dp/0879516283)
-- [The Way of Kings](https://www.amazon.com/dp/0765326353)
-- [Wool](https://www.amazon.com/dp/0358447836)
--->
-
 ### History
-- [Homo Deus](https://www.amazon.com/dp/0062464310): The future of humanity. What holds humanities attention once war, disease, and poverty are overcome.
-- [On Tyranny](https://www.amazon.com/dp/0804190119)
+- [Origin Story](https://www.amazon.com/dp/0316392014): The drive toward systems of increasing complexity in history.
 - [Sapiens](https://www.amazon.com/dp/0062316095): The history of humanity. The arrow of history. Impacted how I think about colonialism, religion, and money. 
 - [Zealot](https://www.amazon.com/dp/140006922X): The history of Jesus Christ and the creation of Christianity.
+- [On Tyranny](https://www.amazon.com/dp/0804190119)
+- [Homo Deus](https://www.amazon.com/dp/0062464310): The future of humanity. What holds humanities attention once war, disease, and poverty are overcome.
 <!--
 - [The Lessons of History](http://www.amazon.com/dp/143914995X)
 -->
@@ -58,11 +31,38 @@
 ### Science
 - [Algorithms to Live By](https://www.amazon.com/dp/1250118360): How to apply computer algorithms to solve human problems.
 - [Arithmetic](https://www.amazon.com/dp/067423751X): The history of counting.
-- [Origin Story](https://www.amazon.com/dp/0316392014): The drive toward systems of increasing complexity in history.
 <!--
 - [Better](http://www.amazon.com/dp/0312427654): Once birth became a professional service, natural child birth was replaced with cesarians, since they scale better.
 - [Cosmos](http://www.amazon.com/dp/0345331354): War correlates with 2 things: the suppression of sexual behavior among adolescents and the absence of physical affection for the young.
 - [Science Matters](http://www.amazon.com/dp/0307454584)
 - [The Pattern on the Stone](http://www.amazon.com/dp/046502596X): Systems that result from design can be understood by studying the parts. Systems that result from evolution cannot be understood by that method.
 - [Who Owns the Future?](http://www.amazon.com/dp/1451654979)
+-->
+
+### Fiction
+- [Exhalation](https://www.amazon.com/dp/1101972084)
+<!--
+- [Anathem](http://www.amazon.com/dp/0061694940)
+- [More Than Human](http://www.amazon.com/dp/0375703713)
+- [The Gormenghast Novels](http://www.amazon.com/dp/0879516283)
+- [The Way of Kings](https://www.amazon.com/dp/0765326353)
+- [Wool](https://www.amazon.com/dp/0358447836)
+-->
+
+### Design
+- [A Pattern Language](https://www.amazon.com/dp/0195019199): How to resolve design forces to create habitable spaces.
+- [The Design of Everyday Things](https://www.amazon.com/dp/0465050654)
+- Edward Tufte:
+  - [Beautiful Evidence](https://www.amazon.com/dp/0961392177)
+  - [Envisioning Information](http://www.amazon.com/dp/0961392118)
+  - [The Visual Display of Quantitative Information](https://www.amazon.com/dp/0961392142)
+  - [Visual Explanations](http://www.amazon.com/dp/0961392126)
+<!--
+- [Building the Cycling City](https://www.amazon.com/dp/1610918797)
+- [Don't Make Me Think](https://www.amazon.com/dp/0321965515)
+- [Grid Systems in Graphic Design](http://www.amazon.com/dp/3721201450)
+- [The Laws of Simplicity](http://www.amazon.com/dp/0262134721)
+- [The Non-Designer's Design Book](https://www.amazon.com/dp/0133966151)
+- [The Timeless Way of Building](http://www.amazon.com/dp/0195024028)
+- [Understanding Comics](https://www.amazon.com/dp/006097625X)
 -->
