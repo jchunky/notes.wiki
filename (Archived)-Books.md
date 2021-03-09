@@ -1,202 +1,3 @@
-### Agile
-- [Extreme Programming Explained](http://www.amazon.com/dp/0321278658)
-- [The Art of Agile Development](http://www.amazon.com/dp/0596527675)
-<!--
-- [Agile Adoption Patterns](http://www.amazon.com/dp/0321514521)
-- [Agile Estimating and Planning](http://www.amazon.com/dp/0131479415)
-- [Agile Management for Software Engineering](http://www.amazon.com/dp/0131424602)
-- [Agile Retrospectives](http://www.amazon.com/dp/0977616649)
-- [Agile Software Development](http://www.amazon.com/dp/0321482751)
-- [Questioning Extreme Programming](http://www.amazon.com/dp/0201844575)
--->
-
-<!--
-### Art
-- [How to Draw Fantasy Art and RPG Maps](https://www.amazon.com/dp/1440340242)
--->
-
-<!--
-### Biography
-- [Educated](https://www.amazon.com/dp/0399590501)
-- [Hillbilly Elegy](https://www.amazon.com/dp/0062300547)
-- [The Autobiography of Benjamin Franklin](https://www.amazon.com/dp/1517387337)
-- [The Story of a Soul](https://www.amazon.com/dp/0935216588)
--->
-
-### Business
-- [B4B](http://www.amazon.com/dp/0986046205)
-- [Radical Candor](https://www.amazon.com/dp/1250235375): The role of a leader is to cultivate leadership in everyone. Leadership is the ability to work collaboratively to create effective learning feedback cycles.
-- [The Five Dysfunctions of a Team](https://www.amazon.com/dp/0787960756): Many teams never overcome "avoid conflict". Only teams that can engage in catalytic conflict have a hope of becoming strong teams.
-- [The One Minute Manager](https://www.amazon.com/dp/8172234996): A recipe for how to do explicit contracting.
-- [The Phoenix Project](https://www.amazon.com/dp/1942788290): Slack: time waiting = time busy / time idle. Bottle neck. Kanban. WIP. Identify business goals. One-button deploy. One-button build. Pull.
-- [The Responsibility Virus](https://www.amazon.com/dp/0465044115): On the costs of avoiding uncomfortable conversations, and how to hold such conversations well.
-<!--
-- [Artful Making](http://www.amazon.com/dp/0130086959): "Mistake", "failure", and "experiment" are not useful words to artists.
-- [Collaboration Explained](http://www.amazon.com/dp/0321268776)
-- [Commitment](http://www.amazon.com/dp/9082056909): [Read my review](http://jchunky.blogspot.com/2014/12/real-options.html).
-- [Drive](https://www.amazon.com/dp/1594488843): People are motivated by autonomy, mastery, purpose.
-- [Good to Great](http://www.amazon.com/dp/0066620996)
-- [Impact Mapping](http://www.amazon.com/dp/0955683645)
-- [Lean Enterprise](http://www.amazon.com/dp/1449368425)
-- [Moneyball](http://www.amazon.com/dp/0393324818)
-- [Radical Focus](http://www.amazon.com/dp/0996006028)
-- [Running Lean](http://www.amazon.com/dp/1449305172)
-- [Sprint](http://www.amazon.com/dp/150112174X)
-- [Strategic Selling](https://www.amazon.com/dp/044669519X): Identify Economic Buyer. Identify Win-Results. Identify Coach for sale. Can't sell to Even Keel or Overconfident. Only Growth or Problem. Don't bother talking about results that do not support people's wins. The most valuable thing you can give an economic buyer is knowledge to help him predict the future. For economic buyers, you sell the concept. Other buyers, you sell the product.
-- [The Adventures of Johnny Bunko](http://www.amazon.com/dp/1594482918): There is no plan. Think strengths, not weaknesses. It's not about you. Persistence trumps talent. Make excellent mistakes. Leave an imprint.
-- [The Back of the Napkin](http://www.amazon.com/dp/1591841992)
-- [The Design of Business](http://www.amazon.com/dp/1422177807): The Knowledge Funnel. Abductive reasoning.
-- [The Effortless Experience](http://www.amazon.com/dp/1591845815)
-- [The Fifth Discipline](http://www.amazon.com/dp/0385517254): An introduction to systems thinking (i.e. how to manage middle-number systems effectively).
-- [The Innovator's Dilemma](http://www.amazon.com/dp/0062060244)
-- [The Opposable Mind](http://www.amazon.com/dp/1422139778): Distinguish between models and reality. Be explicit about models. Refine them based on data. Solicit the models of others.
-- [The Skilled Facilitator](http://www.amazon.com/dp/0787947237): The best way to improve how people make decisions is to serve as a model. Publicly declare observations and reasoning, and solicit feedback. It is essential for creating an environment that does not avoid conflict to name people specifically and publicly when undesirable behavior is observed. The only strategies that should be employed to influence others are those that can be publicly declared before using them, and they should be declared.
-- [Workplace Management](http://www.amazon.com/dp/0978638751)
--->
-
-### Communication
-- Understand the nature of language
-  - [Words in Context](https://www.amazon.com/dp/477002780X): Boundaries in the semantic landscape are, for the most part, arbitrary.
-- Write well
-  - [The Elements of Style](https://www.amazon.com/dp/0205313426): Writing style guide.
-  - [On Writing Well](https://www.amazon.com/dp/0060891548): Write for yourself.
-- Speak well
-  - [Words That Work In Business](https://www.amazon.com/dp/1934336157): A simple recipe for how to apply Non-Violent Communication.
-- Present well
-  - [Made to Stick](https://www.amazon.com/dp/1400064287): How to present ideas in a compelling manner.
-<!--
-- [Crucial Conversations](http://www.amazon.com/dp/0071771328)
-- [Illuminate](https://www.amazon.com/dp/1101980168): How to use narrative to align and motivate people in a shared challenge.
-- [Nonviolent Communication](http://www.amazon.com/dp/189200528X)
-- [The Improv Handbook](http://www.amazon.com/dp/0826428584)
-- [True and False: Heresy and Common Sense for the Actor](http://www.amazon.com/dp/0679772642): Belief produces self-deception.
-- [Why Am I Afraid to Tell You Who I Am](http://www.amazon.com/dp/0883473232): Express "gut level" feelings and emotions as they are experienced.
-- [Writing Down the Bones](http://www.amazon.com/dp/0877733759)
--->
-
-<!--
-### Decision Making
-- [Flow](https://www.amazon.com/dp/0061339202)
-- [How to Decide](https://www.amazon.com/dp/0593418484)
-- [The Organized Mind](https://www.amazon.com/dp/060636823X)
-- [The Undoing Project](https://www.amazon.com/dp/0393354776)
-- [Thinking, Fast and Slow](https://www.amazon.com/dp/0374275637)
-- [Thinking in Bets](https://www.amazon.com/dp/0735216355): Make a decision as if you are betting all of your money on your choice. Don't take shortcuts based on your inborn biases and seek contrarian opinions and experienced counsel. Don't blame bad luck on bad outcomes; figure out how you could have made a better informed decision. Join groups with participants who have had similar experiences and expertise who can critique your choices and illuminate your blindspots.
-- [Why Smart People Make Big Money Mistakes and How to Correct Them](https://www.amazon.com/dp/1439163367)
--->
-
-<!--
-### Games
-- [Blood, Sweat, and Pixels](https://www.amazon.com/dp/0062651234)
-- [Designing Games](https://www.amazon.com/dp/1449337937)
-- [Dungeon Hacks](https://www.amazon.com/dp/069250186X)
-- [Dungeons & Dragons Art & Arcana](https://www.amazon.com/dp/0399580948)
-- [Dungeon Master's Guide 2 (4th Ed)](https://www.amazon.com/dp/078695244X)
-- [Eurogames](https://www.amazon.com/dp/0786467975)
-- [Hoyle's Rules of Games](https://www.amazon.com/dp/B01FODE2DI)
-- [Of Dice and Men](https://www.amazon.com/dp/1451640501)
-- [Rise of the Dungeon Master](https://www.amazon.com/dp/1568585594)
-- [Rules of Play](https://www.amazon.com/dp/0262240459)
-- [Stay Awhile and Listen](https://www.amazon.com/dp/0988409917)
-- [The Art of Game Design](https://www.amazon.com/dp/1138632058)
-- [The Civilized Guide to Tabletop Gaming](https://www.amazon.com/dp/1440597960)
-- [Theory of Fun for Game Design](https://www.amazon.com/dp/1449363210)
-- [Ultimate Book of Card Games](https://www.amazon.com/dp/0811866424)
--->
-
-### Health
-- Maintain proper posture
-  - [Becoming a Supple Leopard](https://www.amazon.com/dp/1628600837): Pain is a symptom of misuse.
-  - [Deskbound](http://www.amazon.com/dp/1628600586): Expensive chairs are a scam. The important thing is to not remain in one position for  long periods of time.
-- Eat well
-  - [In Defense of Food](https://www.amazon.com/dp/0143114964): Eat food. Not too much. Mostly plants.
-  - [Why We Get Fat](http://www.amazon.com/dp/0307474259)
-<!--
-- [Anticancer](http://www.amazon.com/dp/1554682223)
-- [Food: What the Heck Should I Eat](http://www.amazon.com/dp/0316338869)
-- [Food Rules](http://www.amazon.com/dp/1594203083)
-- [Ready to Run](http://www.amazon.com/dp/1628600098)
-- [The Protein Power Lifeplan](http://www.amazon.com/dp/0446678678)
-- [Wheat Belly](http://www.amazon.com/dp/1609614798)
-- [You Are Your Own Gym](http://www.amazon.com/dp/0345528581)
--->
-
-### Home Schooling
-- [Dumbing Us Down](https://www.amazon.com/dp/0865718547): Homeschooled kids in New York state are 5 to 10 years ahead of kids who go to public school.
-- [The Well-Trained Mind](https://www.amazon.com/dp/0393253627): Use classical education to home school your kids.
-
-### Money
-- [Pound Foolish](https://www.amazon.com/dp/159184679X): The idea of "personal finance" is a myth propagated by the personal finance industry.
-- [The Index Card](https://www.amazon.com/dp/0143130528): The basics of personal finance.
-<!--
-- [The Wealthy Barber](http://www.amazon.com/dp/0761513116)
-- [Your Money or Your Life](http://www.amazon.com/dp/0143115766)
--->
-
-### Parenting
-- Cultivate a growth mindset
-  - [Grit](https://www.amazon.com/dp/1501111108): How to cultivate persistence and hard work.
-  - [Mindset](https://www.amazon.com/dp/0345472322): Growth mindset vs fixed mindset. The consequences of calling your child "smart".
-- Spend time outside every day
-  - [How to Raise a Wild Child](https://www.amazon.com/dp/0544279328): This book made me appreciate the importance of getting outside every day with the kids.
-  - [Let Them Eat Dirt](https://www.amazon.com/dp/1616206497)
-- Read to your child every day
-  - [The Read-Aloud Handbook](https://www.amazon.com/dp/0143037390): Read to your child every day.
-  - [Igniting a Passion for Reading](https://www.amazon.com/dp/1571103856): How to have children fall in love with books, and how to have them develop in their ability to think and talk about books.
-- Parent as servant leader
-  - [What Great Parents Do](https://www.amazon.com/dp/0399176691): A ton of tips and mental models to reframe parenting from controller to servant leader.
-  - [Peaceful Parent, Happy Kids](https://www.amazon.com/dp/0399160280): No punishment, no yelling, rough housing, do over, explain reasoning.
-- Minimize screen time, maximize unsupervised outdoor play
-  - [The Coddling of the American Mind](https://www.amazon.com/dp/0735224919): The 3 Great Untruths: what doesn't kill you makes you weaker, always trust your feelings, and life is a battle between good people and evil people.
-<!--
-- [1-2-3 Magic](https://www.amazon.com/dp/0963386190): How to avoid throwing a tantrum yourself when your child is frustrating you. This book is less about discipline, and more about how you can allow your child to develop and take responsibility for their own behavior.
-- [Birth Story (Movie)](http://www.imdb.com/title/tt2395155): Origins of the modern midwifery movement in the United States.
-- [Bringing Up Bebe](https://www.amazon.com/dp/0143123580): How the French focus on socializing their children, and how the role of "Parent" does not dominate their identity the way it does for Americans.
-- [Hold On to Your Kids](https://www.amazon.com/dp/0375760288): How peer relationships take over parental relationships, and why this is a bad thing.
-- [How to Talk So Kids Will Listen](https://www.amazon.com/dp/0380811960): Ostensibly, a guide for parents on how to talk with their children. Really, it's about how to talk with human beings.
-- [Kids, Sex & Screens](https://www.amazon.com/dp/1592338526): How to cultivate strong boundaries in kids to protect them from online and offline threats and vulnerabilities.
-- [Little Rabbit's New Baby](http://www.amazon.com/dp/1561459151): A children's book to help the first child prepare for the arrival of the second child.
-- [Reclaiming Conversation](http://www.amazon.com/dp/1594205558)
-- [Self-Reg](http://www.amazon.com/dp/1594206090)
-- [Sign With Your Baby](http://www.amazon.com/dp/0966836774): Babies can learn sign language before their vocal cords are ready for speech.
-- [Simplicity Parenting](http://www.amazon.com/dp/B002LLRDS8): Children need lots of unstructured time. When it comes to toys, books, and structured activites, less is more. Children benefit from ritual.
-- [Sleeping with Your Baby](http://www.amazon.com/dp/1930775342)
-- [The Business of Being Born (Movie)](http://www.imdb.com/title/tt0995061): Shows the escalation of intervention in the modern medical system in the United States.
-- [The Continuum Concept](https://www.amazon.com/dp/0201050714): An account of how the Yequana South American Indians raise their children. The Yequana hold their children continuously for the first year. They don't protect their children, and they don't coerce or make decisions for their children. The impact of these behaviors on the children is remarkable.
-- [The New Basics](https://www.amazon.com/dp/0060535482)
-- [When Your Doctor is Wrong: Hepatitis B Vaccine and Autism](http://www.amazon.com/dp/1401029736)
--->
-
-### Productivity
-- Read well
-  - [Reading Smart](https://www.amazon.com/dp/1101882271)
-  - [The Well-Educated Mind](https://www.amazon.com/dp/039308096X): How to participate in the great human conversation. Keep a reading journal. Only write one sentence per chapter. Write a succinct and descriptive title for each book.
-  - [How to Read a Book](https://www.amazon.com/dp/0671212095): How to read non-fiction efficiently.
-- Eliminate clutter
-  - [Getting Things Done](http://www.amazon.com/dp/B00KWG9M2E): The brain is a poor tool for holding to do lists.
-  - [The Life-Changing Magic of Tidying Up](https://www.amazon.com/dp/1607747308): Minimalism plus optimizing for joy.
-  - [Spark Joy](https://www.amazon.com/dp/1607749726): Optimize for joy. Most people have three categories: things you love, things you don't love, and things you have to keep. Marie Kondo refuses to accept the third category. This uncompromising attitude allows her to optimize for joy in creative and surprisingly effective ways.
-- Be intentional about your habits
-  - [The Miracle Morning](https://www.amazon.com/dp/0979019710): Keep a metrics journal. Develop self-awareness. Change your relationship with yourself to intentionally become the person you want to be.
-  - [Better Than Before](https://www.amazon.com/dp/0385348614): Know thyself. Do only once or every day.
-  - [Atomic Habits](https://www.amazon.com/dp/0735211299): Identity and habits form a feedback loop. Point and call: make all habits conscious. Inventory and evaluate all habits. Habit stacking. One space, one use. Social norms. Fall in love with boredom.
-  - [Happier at Home](https://www.amazon.com/dp/0307886786)
-- Create a wealth of attention
-  - [Ten Arguments for Deleting Your Social Media Accounts Right Now](http://www.amazon.com/dp/1250239087)
-  - [Digital Minimalism](https://www.amazon.com/dp/0525536515): We are losing the capacity for solace. High quality leisure. Renunciation creates more well being than the benefits of what is being renounced. This is only true if the person renouncing has a clear picture of what they value, and how the act of renunciation is optimizing for what they value.
-  - [How to Do Nothing](https://www.amazon.com/dp/1612198554): Reframe: see that others may have a bad day or urgent needs. 3D Render. Digital news is context free: lacking connection to time and place. Self-discipline has no hope against the algorithms of social media; equally likely to use mindfulness to win against a chess AI. Manifest dismantling. Do-nothing farming.
-- Sleep well
-  - [Why We Sleep](https://www.amazon.com/dp/1501144324): Sleep 7 hours. Turn down the lights. No computer in the bedroom. Set a 10pm alarm to turn off lights. Each night of bad sleep is permanent harm. Nature has no defense against sleep deprivation.
-
-<!--
-- [Margin](http://www.amazon.com/dp/1576836827): The amount of genuine leisure available in a society is generally in inverse proportion to the amount of labor-saving machinery it employs. -- E. F. Schumacher
-- [Mini Habits](https://www.amazon.com/dp/1494882272)
-- [The Life-Changing Manga of Tidying Up](https://www.amazon.com/dp/0399580530)
-- [The Miracle Equation](http://www.amazon.com/dp/0593150848)
-- [The Miracle Morning for Addiction Recovery](http://www.amazon.com/dp/B07DWBQSY3)
-- [You Are Not a Gadget](https://www.amazon.com/dp/0307389979)
--->
-
 ### Psychology
 - Understand the healthy and unhealthy patterns in the development of individuals
   - [The Developing Mind](https://www.amazon.com/dp/1572307404): The brain is principally a tool for social navigation. Consequently, the most influential stimulus in the development of a child is the quality of the emotional interaction the child has with adults.
@@ -260,3 +61,203 @@
 - [The Way of the Superior Man](http://www.amazon.com/dp/1591792576)
 - [Willpower](http://www.amazon.com/dp/0143122231)
 -->
+
+### Health
+- Maintain proper posture
+  - [Becoming a Supple Leopard](https://www.amazon.com/dp/1628600837): Pain is a symptom of misuse.
+  - [Deskbound](http://www.amazon.com/dp/1628600586): Expensive chairs are a scam. The important thing is to not remain in one position for  long periods of time.
+- Eat well
+  - [In Defense of Food](https://www.amazon.com/dp/0143114964): Eat food. Not too much. Mostly plants.
+  - [Why We Get Fat](http://www.amazon.com/dp/0307474259)
+<!--
+- [Anticancer](http://www.amazon.com/dp/1554682223)
+- [Food: What the Heck Should I Eat](http://www.amazon.com/dp/0316338869)
+- [Food Rules](http://www.amazon.com/dp/1594203083)
+- [Ready to Run](http://www.amazon.com/dp/1628600098)
+- [The Protein Power Lifeplan](http://www.amazon.com/dp/0446678678)
+- [Wheat Belly](http://www.amazon.com/dp/1609614798)
+- [You Are Your Own Gym](http://www.amazon.com/dp/0345528581)
+-->
+
+### Money
+- [Pound Foolish](https://www.amazon.com/dp/159184679X): The idea of "personal finance" is a myth propagated by the personal finance industry.
+- [The Index Card](https://www.amazon.com/dp/0143130528): The basics of personal finance.
+<!--
+- [The Wealthy Barber](http://www.amazon.com/dp/0761513116)
+- [Your Money or Your Life](http://www.amazon.com/dp/0143115766)
+-->
+
+### Productivity
+- Read well
+  - [Reading Smart](https://www.amazon.com/dp/1101882271)
+  - [The Well-Educated Mind](https://www.amazon.com/dp/039308096X): How to participate in the great human conversation. Keep a reading journal. Only write one sentence per chapter. Write a succinct and descriptive title for each book.
+  - [How to Read a Book](https://www.amazon.com/dp/0671212095): How to read non-fiction efficiently.
+- Eliminate clutter
+  - [Getting Things Done](http://www.amazon.com/dp/B00KWG9M2E): The brain is a poor tool for holding to do lists.
+  - [The Life-Changing Magic of Tidying Up](https://www.amazon.com/dp/1607747308): Minimalism plus optimizing for joy.
+  - [Spark Joy](https://www.amazon.com/dp/1607749726): Optimize for joy. Most people have three categories: things you love, things you don't love, and things you have to keep. Marie Kondo refuses to accept the third category. This uncompromising attitude allows her to optimize for joy in creative and surprisingly effective ways.
+- Be intentional about your habits
+  - [The Miracle Morning](https://www.amazon.com/dp/0979019710): Keep a metrics journal. Develop self-awareness. Change your relationship with yourself to intentionally become the person you want to be.
+  - [Better Than Before](https://www.amazon.com/dp/0385348614): Know thyself. Do only once or every day.
+  - [Atomic Habits](https://www.amazon.com/dp/0735211299): Identity and habits form a feedback loop. Point and call: make all habits conscious. Inventory and evaluate all habits. Habit stacking. One space, one use. Social norms. Fall in love with boredom.
+  - [Happier at Home](https://www.amazon.com/dp/0307886786)
+- Create a wealth of attention
+  - [Ten Arguments for Deleting Your Social Media Accounts Right Now](http://www.amazon.com/dp/1250239087)
+  - [Digital Minimalism](https://www.amazon.com/dp/0525536515): We are losing the capacity for solace. High quality leisure. Renunciation creates more well being than the benefits of what is being renounced. This is only true if the person renouncing has a clear picture of what they value, and how the act of renunciation is optimizing for what they value.
+  - [How to Do Nothing](https://www.amazon.com/dp/1612198554): Reframe: see that others may have a bad day or urgent needs. 3D Render. Digital news is context free: lacking connection to time and place. Self-discipline has no hope against the algorithms of social media; equally likely to use mindfulness to win against a chess AI. Manifest dismantling. Do-nothing farming.
+- Sleep well
+  - [Why We Sleep](https://www.amazon.com/dp/1501144324): Sleep 7 hours. Turn down the lights. No computer in the bedroom. Set a 10pm alarm to turn off lights. Each night of bad sleep is permanent harm. Nature has no defense against sleep deprivation.
+
+<!--
+- [Margin](http://www.amazon.com/dp/1576836827): The amount of genuine leisure available in a society is generally in inverse proportion to the amount of labor-saving machinery it employs. -- E. F. Schumacher
+- [Mini Habits](https://www.amazon.com/dp/1494882272)
+- [The Life-Changing Manga of Tidying Up](https://www.amazon.com/dp/0399580530)
+- [The Miracle Equation](http://www.amazon.com/dp/0593150848)
+- [The Miracle Morning for Addiction Recovery](http://www.amazon.com/dp/B07DWBQSY3)
+- [You Are Not a Gadget](https://www.amazon.com/dp/0307389979)
+-->
+
+### Communication
+- Understand the nature of language
+  - [Words in Context](https://www.amazon.com/dp/477002780X): Boundaries in the semantic landscape are, for the most part, arbitrary.
+- Write well
+  - [The Elements of Style](https://www.amazon.com/dp/0205313426): Writing style guide.
+  - [On Writing Well](https://www.amazon.com/dp/0060891548): Write for yourself.
+- Speak well
+  - [Words That Work In Business](https://www.amazon.com/dp/1934336157): A simple recipe for how to apply Non-Violent Communication.
+- Present well
+  - [Made to Stick](https://www.amazon.com/dp/1400064287): How to present ideas in a compelling manner.
+<!--
+- [Crucial Conversations](http://www.amazon.com/dp/0071771328)
+- [Illuminate](https://www.amazon.com/dp/1101980168): How to use narrative to align and motivate people in a shared challenge.
+- [Nonviolent Communication](http://www.amazon.com/dp/189200528X)
+- [The Improv Handbook](http://www.amazon.com/dp/0826428584)
+- [True and False: Heresy and Common Sense for the Actor](http://www.amazon.com/dp/0679772642): Belief produces self-deception.
+- [Why Am I Afraid to Tell You Who I Am](http://www.amazon.com/dp/0883473232): Express "gut level" feelings and emotions as they are experienced.
+- [Writing Down the Bones](http://www.amazon.com/dp/0877733759)
+-->
+
+### Agile
+- [Extreme Programming Explained](http://www.amazon.com/dp/0321278658)
+- [The Art of Agile Development](http://www.amazon.com/dp/0596527675)
+<!--
+- [Agile Adoption Patterns](http://www.amazon.com/dp/0321514521)
+- [Agile Estimating and Planning](http://www.amazon.com/dp/0131479415)
+- [Agile Management for Software Engineering](http://www.amazon.com/dp/0131424602)
+- [Agile Retrospectives](http://www.amazon.com/dp/0977616649)
+- [Agile Software Development](http://www.amazon.com/dp/0321482751)
+- [Questioning Extreme Programming](http://www.amazon.com/dp/0201844575)
+-->
+
+### Business
+- [The Five Dysfunctions of a Team](https://www.amazon.com/dp/0787960756): Many teams never overcome "avoid conflict". Only teams that can engage in catalytic conflict have a hope of becoming strong teams.
+- [The One Minute Manager](https://www.amazon.com/dp/8172234996): A recipe for how to do explicit contracting.
+- [The Responsibility Virus](https://www.amazon.com/dp/0465044115): On the costs of avoiding uncomfortable conversations, and how to hold such conversations well.
+- [Radical Candor](https://www.amazon.com/dp/1250235375): The role of a leader is to cultivate leadership in everyone. Leadership is the ability to work collaboratively to create effective learning feedback cycles.
+- [B4B](http://www.amazon.com/dp/0986046205)
+- [The Phoenix Project](https://www.amazon.com/dp/1942788290): Slack: time waiting = time busy / time idle. Bottle neck. Kanban. WIP. Identify business goals. One-button deploy. One-button build. Pull.
+<!--
+- [Artful Making](http://www.amazon.com/dp/0130086959): "Mistake", "failure", and "experiment" are not useful words to artists.
+- [Collaboration Explained](http://www.amazon.com/dp/0321268776)
+- [Commitment](http://www.amazon.com/dp/9082056909): [Read my review](http://jchunky.blogspot.com/2014/12/real-options.html).
+- [Drive](https://www.amazon.com/dp/1594488843): People are motivated by autonomy, mastery, purpose.
+- [Good to Great](http://www.amazon.com/dp/0066620996)
+- [Impact Mapping](http://www.amazon.com/dp/0955683645)
+- [Lean Enterprise](http://www.amazon.com/dp/1449368425)
+- [Moneyball](http://www.amazon.com/dp/0393324818)
+- [Radical Focus](http://www.amazon.com/dp/0996006028)
+- [Running Lean](http://www.amazon.com/dp/1449305172)
+- [Sprint](http://www.amazon.com/dp/150112174X)
+- [Strategic Selling](https://www.amazon.com/dp/044669519X): Identify Economic Buyer. Identify Win-Results. Identify Coach for sale. Can't sell to Even Keel or Overconfident. Only Growth or Problem. Don't bother talking about results that do not support people's wins. The most valuable thing you can give an economic buyer is knowledge to help him predict the future. For economic buyers, you sell the concept. Other buyers, you sell the product.
+- [The Adventures of Johnny Bunko](http://www.amazon.com/dp/1594482918): There is no plan. Think strengths, not weaknesses. It's not about you. Persistence trumps talent. Make excellent mistakes. Leave an imprint.
+- [The Back of the Napkin](http://www.amazon.com/dp/1591841992)
+- [The Design of Business](http://www.amazon.com/dp/1422177807): The Knowledge Funnel. Abductive reasoning.
+- [The Effortless Experience](http://www.amazon.com/dp/1591845815)
+- [The Fifth Discipline](http://www.amazon.com/dp/0385517254): An introduction to systems thinking (i.e. how to manage middle-number systems effectively).
+- [The Innovator's Dilemma](http://www.amazon.com/dp/0062060244)
+- [The Opposable Mind](http://www.amazon.com/dp/1422139778): Distinguish between models and reality. Be explicit about models. Refine them based on data. Solicit the models of others.
+- [The Skilled Facilitator](http://www.amazon.com/dp/0787947237): The best way to improve how people make decisions is to serve as a model. Publicly declare observations and reasoning, and solicit feedback. It is essential for creating an environment that does not avoid conflict to name people specifically and publicly when undesirable behavior is observed. The only strategies that should be employed to influence others are those that can be publicly declared before using them, and they should be declared.
+- [Workplace Management](http://www.amazon.com/dp/0978638751)
+-->
+
+### Parenting
+- Cultivate a growth mindset
+  - [Grit](https://www.amazon.com/dp/1501111108): How to cultivate persistence and hard work.
+  - [Mindset](https://www.amazon.com/dp/0345472322): Growth mindset vs fixed mindset. The consequences of calling your child "smart".
+- Spend time outside every day
+  - [How to Raise a Wild Child](https://www.amazon.com/dp/0544279328): This book made me appreciate the importance of getting outside every day with the kids.
+  - [Let Them Eat Dirt](https://www.amazon.com/dp/1616206497)
+- Read to your child every day
+  - [The Read-Aloud Handbook](https://www.amazon.com/dp/0143037390): Read to your child every day.
+  - [Igniting a Passion for Reading](https://www.amazon.com/dp/1571103856): How to have children fall in love with books, and how to have them develop in their ability to think and talk about books.
+- Parent as servant leader
+  - [What Great Parents Do](https://www.amazon.com/dp/0399176691): A ton of tips and mental models to reframe parenting from controller to servant leader.
+  - [Peaceful Parent, Happy Kids](https://www.amazon.com/dp/0399160280): No punishment, no yelling, rough housing, do over, explain reasoning.
+- Minimize screen time, maximize unsupervised outdoor play
+  - [The Coddling of the American Mind](https://www.amazon.com/dp/0735224919): The 3 Great Untruths: what doesn't kill you makes you weaker, always trust your feelings, and life is a battle between good people and evil people.
+<!--
+- [1-2-3 Magic](https://www.amazon.com/dp/0963386190): How to avoid throwing a tantrum yourself when your child is frustrating you. This book is less about discipline, and more about how you can allow your child to develop and take responsibility for their own behavior.
+- [Birth Story (Movie)](http://www.imdb.com/title/tt2395155): Origins of the modern midwifery movement in the United States.
+- [Bringing Up Bebe](https://www.amazon.com/dp/0143123580): How the French focus on socializing their children, and how the role of "Parent" does not dominate their identity the way it does for Americans.
+- [Hold On to Your Kids](https://www.amazon.com/dp/0375760288): How peer relationships take over parental relationships, and why this is a bad thing.
+- [How to Talk So Kids Will Listen](https://www.amazon.com/dp/0380811960): Ostensibly, a guide for parents on how to talk with their children. Really, it's about how to talk with human beings.
+- [Kids, Sex & Screens](https://www.amazon.com/dp/1592338526): How to cultivate strong boundaries in kids to protect them from online and offline threats and vulnerabilities.
+- [Little Rabbit's New Baby](http://www.amazon.com/dp/1561459151): A children's book to help the first child prepare for the arrival of the second child.
+- [Reclaiming Conversation](http://www.amazon.com/dp/1594205558)
+- [Self-Reg](http://www.amazon.com/dp/1594206090)
+- [Sign With Your Baby](http://www.amazon.com/dp/0966836774): Babies can learn sign language before their vocal cords are ready for speech.
+- [Simplicity Parenting](http://www.amazon.com/dp/B002LLRDS8): Children need lots of unstructured time. When it comes to toys, books, and structured activites, less is more. Children benefit from ritual.
+- [Sleeping with Your Baby](http://www.amazon.com/dp/1930775342)
+- [The Business of Being Born (Movie)](http://www.imdb.com/title/tt0995061): Shows the escalation of intervention in the modern medical system in the United States.
+- [The Continuum Concept](https://www.amazon.com/dp/0201050714): An account of how the Yequana South American Indians raise their children. The Yequana hold their children continuously for the first year. They don't protect their children, and they don't coerce or make decisions for their children. The impact of these behaviors on the children is remarkable.
+- [The New Basics](https://www.amazon.com/dp/0060535482)
+- [When Your Doctor is Wrong: Hepatitis B Vaccine and Autism](http://www.amazon.com/dp/1401029736)
+-->
+
+### Home Schooling
+- [Dumbing Us Down](https://www.amazon.com/dp/0865718547): Homeschooled kids in New York state are 5 to 10 years ahead of kids who go to public school.
+- [The Well-Trained Mind](https://www.amazon.com/dp/0393253627): Use classical education to home school your kids.
+
+<!--
+### Art
+- [How to Draw Fantasy Art and RPG Maps](https://www.amazon.com/dp/1440340242)
+-->
+
+<!--
+### Biography
+- [Educated](https://www.amazon.com/dp/0399590501)
+- [Hillbilly Elegy](https://www.amazon.com/dp/0062300547)
+- [The Autobiography of Benjamin Franklin](https://www.amazon.com/dp/1517387337)
+- [The Story of a Soul](https://www.amazon.com/dp/0935216588)
+-->
+
+<!--
+### Decision Making
+- [Flow](https://www.amazon.com/dp/0061339202)
+- [How to Decide](https://www.amazon.com/dp/0593418484)
+- [The Organized Mind](https://www.amazon.com/dp/060636823X)
+- [The Undoing Project](https://www.amazon.com/dp/0393354776)
+- [Thinking, Fast and Slow](https://www.amazon.com/dp/0374275637)
+- [Thinking in Bets](https://www.amazon.com/dp/0735216355): Make a decision as if you are betting all of your money on your choice. Don't take shortcuts based on your inborn biases and seek contrarian opinions and experienced counsel. Don't blame bad luck on bad outcomes; figure out how you could have made a better informed decision. Join groups with participants who have had similar experiences and expertise who can critique your choices and illuminate your blindspots.
+- [Why Smart People Make Big Money Mistakes and How to Correct Them](https://www.amazon.com/dp/1439163367)
+-->
+
+<!--
+### Games
+- [Blood, Sweat, and Pixels](https://www.amazon.com/dp/0062651234)
+- [Designing Games](https://www.amazon.com/dp/1449337937)
+- [Dungeon Hacks](https://www.amazon.com/dp/069250186X)
+- [Dungeons & Dragons Art & Arcana](https://www.amazon.com/dp/0399580948)
+- [Dungeon Master's Guide 2 (4th Ed)](https://www.amazon.com/dp/078695244X)
+- [Eurogames](https://www.amazon.com/dp/0786467975)
+- [Hoyle's Rules of Games](https://www.amazon.com/dp/B01FODE2DI)
+- [Of Dice and Men](https://www.amazon.com/dp/1451640501)
+- [Rise of the Dungeon Master](https://www.amazon.com/dp/1568585594)
+- [Rules of Play](https://www.amazon.com/dp/0262240459)
+- [Stay Awhile and Listen](https://www.amazon.com/dp/0988409917)
+- [The Art of Game Design](https://www.amazon.com/dp/1138632058)
+- [The Civilized Guide to Tabletop Gaming](https://www.amazon.com/dp/1440597960)
+- [Theory of Fun for Game Design](https://www.amazon.com/dp/1449363210)
+- [Ultimate Book of Card Games](https://www.amazon.com/dp/0811866424)
+-->
+
