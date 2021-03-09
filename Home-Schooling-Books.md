@@ -43,16 +43,16 @@
 - [What Your Child Needs to Know](https://www.amazon.com/s?k=what+your+needs+to+know+hirsch&i=stripbooks-intl-ship) (Preschool to Grade 6)
 -->
 
-<!--
 ### Encyclopedias
-- [My Encyclopedia of Very Important Things](https://www.amazon.ca/dp/146544968X) (age 5)
 - [Natural History](https://www.amazon.ca/dp/0756667526) (age 5)
+- [Visual Encyclopedia](https://www.amazon.ca/dp/1465499946) (age 9)
+<!--
+- [My Encyclopedia of Very Important Things](https://www.amazon.ca/dp/146544968X) (age 5)
 - [One Million Things](https://www.amazon.ca/dp/146548051X) (age 5)
 - [The Arts](https://www.amazon.ca/dp/1465461787) (age 8)
 - [History Year by Year](https://www.amazon.ca/dp/1465414185) (age 9)
 - [Science Year by Year](https://www.amazon.ca/dp/1465457585) (age 9)
 - [Timelines of Everyone](https://www.amazon.ca/dp/1465499962) (age 9)
 - [Timelines of Everything](https://www.amazon.ca/dp/1465474935) (age 9)
-- [Visual Encyclopedia](https://www.amazon.ca/dp/1465499946) (age 9)
 - [Philosophy](https://www.amazon.ca/dp/0744029120) (age 11)
 -->
