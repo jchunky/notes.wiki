@@ -12,7 +12,7 @@
   - [The Robot's Rebellion](https://www.amazon.com/dp/0226771253): Cognitive dissonance arises from the conflict between the organism and the replicators (genes and memes). Reason is the organism's defense against replicators.
   - [The Moral Animal](https://www.amazon.com/dp/0679763996): Humans are built for self-deception.
 - Seek meaning, not happiness
-  - [Stumbling on Happiness](http://www.amazon.com/dp/1400077427): On the futility of pursuing happiness.
+  - [Stumbling on Happiness](http://www.amazon.com/dp/B01K18C2GK): On the futility of pursuing happiness.
   - [The Happiness Hypothesis](https://www.amazon.com/dp/0465028020): Cross-level coherence. Shame. Adversity is essential during teen years, detrimental any other time. Sense making.
 - Cultivate strong relationships
   - [Mating in Captivity](https://www.amazon.com/dp/0060753641): Affection/intimacy kill desire; flirt; maintain privacy/mystery; live apart. Lust is physiologically expensive; it dies once there are children. Parents invest their sensual energy into their children. Have dinner out, without kids, dress up, pay for babysitters. Engage in fantasy, assertiveness. Threat of infidelity feeds desire.
