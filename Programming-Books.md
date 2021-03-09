@@ -1,12 +1,17 @@
-### JavaScript
-- [Async JavaScript](https://www.amazon.com/dp/1937785270)
-- [Functional JavaScript](https://www.amazon.com/dp/1449360726)
+### Ruby 
+- [Head First Ruby](https://www.amazon.com/dp/1449372651)
+- [99 Bottles of OOP](https://www.sandimetz.com/99bottles)
+- [Practical Object-Oriented Design in Ruby](https://www.amazon.com/dp/0134456475). The goal of design is to reduce the cost of change. Interrogate. Cohesion. Depend on things that change less often. Hook methods. Shallow hierarchies. Let objects speak for themselves. No Services. Inheritance is evil; prefer composition. Use 'instance_double', not 'double'.
+- [Effective Testing with RSpec 3](https://www.amazon.com/dp/1680501984)
+- [Rails 5 Test Prescriptions](https://www.amazon.com/dp/1680502506)
 <!--
-- [Secrets of the JavaScript Ninja](https://www.amazon.com/dp/193398869X)
-- [JavaScript: The Good Parts](http://www.amazon.com/dp/0596517742)
+- [Design Patterns in Ruby](http://www.amazon.com/dp/0321490452)
+- [Eloquent Ruby](https://www.amazon.com/dp/0321584104)
+- [Metaprogramming Ruby 2](https://www.amazon.com/dp/1941222129)
+- [Rails AntiPatterns](http://www.amazon.com/dp/0321604814)
 -->
 
-### Miscellaneous
+### Design
 - [Refactoring](https://www.amazon.com/dp/0134757599)
 - [Head First Design Patterns](https://www.amazon.com/dp/149207800X)
 <!--
@@ -34,15 +39,10 @@
 - [Structure and Interpretation of Computer Programs](http://mitpress.mit.edu/sicp/full-text/book/book.html)
 -->
 
-### Ruby 
-- [Head First Ruby](https://www.amazon.com/dp/1449372651)
-- [99 Bottles of OOP](https://www.sandimetz.com/99bottles)
-- [Practical Object-Oriented Design in Ruby](https://www.amazon.com/dp/0134456475). The goal of design is to reduce the cost of change. Interrogate. Cohesion. Depend on things that change less often. Hook methods. Shallow hierarchies. Let objects speak for themselves. No Services. Inheritance is evil; prefer composition. Use 'instance_double', not 'double'.
-- [Effective Testing with RSpec 3](https://www.amazon.com/dp/1680501984)
-- [Rails 5 Test Prescriptions](https://www.amazon.com/dp/1680502506)
+### JavaScript
+- [Async JavaScript](https://www.amazon.com/dp/1937785270)
+- [Functional JavaScript](https://www.amazon.com/dp/1449360726)
 <!--
-- [Design Patterns in Ruby](http://www.amazon.com/dp/0321490452)
-- [Eloquent Ruby](https://www.amazon.com/dp/0321584104)
-- [Metaprogramming Ruby 2](https://www.amazon.com/dp/1941222129)
-- [Rails AntiPatterns](http://www.amazon.com/dp/0321604814)
+- [Secrets of the JavaScript Ninja](https://www.amazon.com/dp/193398869X)
+- [JavaScript: The Good Parts](http://www.amazon.com/dp/0596517742)
 -->
