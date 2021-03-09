@@ -7,8 +7,8 @@
 -->
 
 ### Miscellaneous
-- [Head First Design Patterns](https://www.amazon.com/dp/149207800X)
 - [Refactoring](https://www.amazon.com/dp/0134757599)
+- [Head First Design Patterns](https://www.amazon.com/dp/149207800X)
 <!--
 - [Implementation Patterns](http://www.amazon.com/dp/0321413091)
 - [Specification by Example](http://www.amazon.com/dp/1617290084)
