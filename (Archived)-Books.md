@@ -188,7 +188,7 @@
   - [How to Raise a Wild Child](https://www.amazon.com/dp/0544279328): This book made me appreciate the importance of getting outside every day with the kids.
   - [Let Them Eat Dirt](https://www.amazon.com/dp/1616206497)
 - Read to your child every day
-  - [The Read-Aloud Handbook](https://www.amazon.com/dp/0143037390): Read to your child every day.
+  - [The Read-Aloud Handbook](https://www.amazon.com/dp/0143133799): Read to your child every day.
   - [Igniting a Passion for Reading](https://www.amazon.com/dp/1571103856): How to have children fall in love with books, and how to have them develop in their ability to think and talk about books.
 - Parent as servant leader
   - [What Great Parents Do](https://www.amazon.com/dp/0399176691): A ton of tips and mental models to reframe parenting from controller to servant leader.
