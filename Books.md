@@ -9,9 +9,9 @@
 -->
 
 ### Philosophy
-- [A Guide to the Good Life](https://www.amazon.com/dp/0195374614): An introduction to Stoic thinking.
-- [12 Rules for Life](https://www.amazon.com/dp/0345816021): How to live well? Take on the maximum responsibility you can bear.
 - [The Stoic Challenge](http://www.amazon.com/dp/0393652491): The stoic reframes all setbacks as tests from the stoic gods. The point of reframing is not to suffer setbacks while remaining calm. The point is to experience setbacks without suffering.
+- [12 Rules for Life](https://www.amazon.com/dp/0345816021): How to live well? Take on the maximum responsibility you can bear.
+- [A Guide to the Good Life](https://www.amazon.com/dp/0195374614): An introduction to Stoic thinking.
 <!--
 - [Ego Is the Enemy](http://www.amazon.com/dp/1591847818)
 - [Everything Is F*cked](https://www.amazon.com/dp/0062888439): We are hardcoded for 7 happiness. I will never be happier than right now. Now is the happiest point of my life.
