@@ -43,10 +43,10 @@
 - [A Pattern Language](https://www.amazon.com/dp/0195019199): How to resolve design forces to create habitable spaces.
 - [The Design of Everyday Things](https://www.amazon.com/dp/0465050654)
 - Edward Tufte:
-  - [Beautiful Evidence](https://www.amazon.com/dp/0961392177)
-  - [Envisioning Information](http://www.amazon.com/dp/0961392118)
   - [The Visual Display of Quantitative Information](https://www.amazon.com/dp/0961392142)
+  - [Envisioning Information](http://www.amazon.com/dp/0961392118)
   - [Visual Explanations](http://www.amazon.com/dp/0961392126)
+  - [Beautiful Evidence](https://www.amazon.com/dp/0961392177)
 <!--
 - [Building the Cycling City](https://www.amazon.com/dp/1610918797)
 - [Don't Make Me Think](https://www.amazon.com/dp/0321965515)
