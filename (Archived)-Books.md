@@ -1,3 +1,48 @@
+### Health
+- Maintain proper posture
+  - [Becoming a Supple Leopard](https://www.amazon.com/dp/1628600837): Pain is a symptom of misuse.
+  - [Deskbound](http://www.amazon.com/dp/1628600586): Expensive chairs are a scam. The important thing is to not remain in one position for  long periods of time.
+- Eat well
+  - [In Defense of Food](https://www.amazon.com/dp/0143114964): Eat food. Not too much. Mostly plants.
+  - [Why We Get Fat](http://www.amazon.com/dp/0307474259)
+<!--
+- [Anticancer](http://www.amazon.com/dp/1554682223)
+- [Food: What the Heck Should I Eat](http://www.amazon.com/dp/0316338869)
+- [Food Rules](http://www.amazon.com/dp/1594203083)
+- [Ready to Run](http://www.amazon.com/dp/1628600098)
+- [The Protein Power Lifeplan](http://www.amazon.com/dp/0446678678)
+- [Wheat Belly](http://www.amazon.com/dp/1609614798)
+- [You Are Your Own Gym](http://www.amazon.com/dp/0345528581)
+-->
+
+### Communication
+- Understand the nature of language
+  - [Words in Context](https://www.amazon.com/dp/477002780X): Boundaries in the semantic landscape are, for the most part, arbitrary.
+- Write well
+  - [The Elements of Style](https://www.amazon.com/dp/0205313426): Writing style guide.
+  - [On Writing Well](https://www.amazon.com/dp/0060891548): Write for yourself.
+- Speak well
+  - [Words That Work In Business](https://www.amazon.com/dp/1934336157): A simple recipe for how to apply Non-Violent Communication.
+- Present well
+  - [Made to Stick](https://www.amazon.com/dp/1400064287): How to present ideas in a compelling manner.
+<!--
+- [Crucial Conversations](http://www.amazon.com/dp/0071771328)
+- [Illuminate](https://www.amazon.com/dp/1101980168): How to use narrative to align and motivate people in a shared challenge.
+- [Nonviolent Communication](http://www.amazon.com/dp/189200528X)
+- [The Improv Handbook](http://www.amazon.com/dp/0826428584)
+- [True and False: Heresy and Common Sense for the Actor](http://www.amazon.com/dp/0679772642): Belief produces self-deception.
+- [Why Am I Afraid to Tell You Who I Am](http://www.amazon.com/dp/0883473232): Express "gut level" feelings and emotions as they are experienced.
+- [Writing Down the Bones](http://www.amazon.com/dp/0877733759)
+-->
+
+### Money
+- [Pound Foolish](https://www.amazon.com/dp/159184679X): The idea of "personal finance" is a myth propagated by the personal finance industry.
+- [The Index Card](https://www.amazon.com/dp/0143130528): The basics of personal finance.
+<!--
+- [The Wealthy Barber](http://www.amazon.com/dp/0761513116)
+- [Your Money or Your Life](http://www.amazon.com/dp/0143115766)
+-->
+
 ### Psychology
 - Understand healthy and unhealthy patterns in psychological development
   - [The Developing Mind](https://www.amazon.com/dp/1572307404): The brain is principally a tool for social navigation. Consequently, the most influential stimulus in the development of a child is the quality of the emotional interaction the child has with adults.
@@ -62,31 +107,6 @@
 - [Willpower](http://www.amazon.com/dp/0143122231)
 -->
 
-### Health
-- Maintain proper posture
-  - [Becoming a Supple Leopard](https://www.amazon.com/dp/1628600837): Pain is a symptom of misuse.
-  - [Deskbound](http://www.amazon.com/dp/1628600586): Expensive chairs are a scam. The important thing is to not remain in one position for  long periods of time.
-- Eat well
-  - [In Defense of Food](https://www.amazon.com/dp/0143114964): Eat food. Not too much. Mostly plants.
-  - [Why We Get Fat](http://www.amazon.com/dp/0307474259)
-<!--
-- [Anticancer](http://www.amazon.com/dp/1554682223)
-- [Food: What the Heck Should I Eat](http://www.amazon.com/dp/0316338869)
-- [Food Rules](http://www.amazon.com/dp/1594203083)
-- [Ready to Run](http://www.amazon.com/dp/1628600098)
-- [The Protein Power Lifeplan](http://www.amazon.com/dp/0446678678)
-- [Wheat Belly](http://www.amazon.com/dp/1609614798)
-- [You Are Your Own Gym](http://www.amazon.com/dp/0345528581)
--->
-
-### Money
-- [Pound Foolish](https://www.amazon.com/dp/159184679X): The idea of "personal finance" is a myth propagated by the personal finance industry.
-- [The Index Card](https://www.amazon.com/dp/0143130528): The basics of personal finance.
-<!--
-- [The Wealthy Barber](http://www.amazon.com/dp/0761513116)
-- [Your Money or Your Life](http://www.amazon.com/dp/0143115766)
--->
-
 ### Productivity
 - Read well
   - [Reading Smart](https://www.amazon.com/dp/1101882271)
@@ -115,26 +135,6 @@
 - [The Miracle Equation](http://www.amazon.com/dp/0593150848)
 - [The Miracle Morning for Addiction Recovery](http://www.amazon.com/dp/B07DWBQSY3)
 - [You Are Not a Gadget](https://www.amazon.com/dp/0307389979)
--->
-
-### Communication
-- Understand the nature of language
-  - [Words in Context](https://www.amazon.com/dp/477002780X): Boundaries in the semantic landscape are, for the most part, arbitrary.
-- Write well
-  - [The Elements of Style](https://www.amazon.com/dp/0205313426): Writing style guide.
-  - [On Writing Well](https://www.amazon.com/dp/0060891548): Write for yourself.
-- Speak well
-  - [Words That Work In Business](https://www.amazon.com/dp/1934336157): A simple recipe for how to apply Non-Violent Communication.
-- Present well
-  - [Made to Stick](https://www.amazon.com/dp/1400064287): How to present ideas in a compelling manner.
-<!--
-- [Crucial Conversations](http://www.amazon.com/dp/0071771328)
-- [Illuminate](https://www.amazon.com/dp/1101980168): How to use narrative to align and motivate people in a shared challenge.
-- [Nonviolent Communication](http://www.amazon.com/dp/189200528X)
-- [The Improv Handbook](http://www.amazon.com/dp/0826428584)
-- [True and False: Heresy and Common Sense for the Actor](http://www.amazon.com/dp/0679772642): Belief produces self-deception.
-- [Why Am I Afraid to Tell You Who I Am](http://www.amazon.com/dp/0883473232): Express "gut level" feelings and emotions as they are experienced.
-- [Writing Down the Bones](http://www.amazon.com/dp/0877733759)
 -->
 
 ### Agile
