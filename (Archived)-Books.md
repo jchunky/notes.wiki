@@ -181,9 +181,6 @@
 -->
 
 ### Parenting
-- Cultivate a growth mindset
-  - [Grit](https://www.amazon.com/dp/1501111108): How to cultivate persistence and hard work.
-  - [Mindset](https://www.amazon.com/dp/0345472322): Growth mindset vs fixed mindset. The consequences of calling your child "smart".
 - Spend time outside every day
   - [How to Raise a Wild Child](https://www.amazon.com/dp/0544279328): This book made me appreciate the importance of getting outside every day with the kids.
   - [Let Them Eat Dirt](https://www.amazon.com/dp/1616206497)
@@ -195,6 +192,9 @@
   - [Peaceful Parent, Happy Kids](https://www.amazon.com/dp/0399160280): No punishment, no yelling, rough housing, do over, explain reasoning.
 - Minimize screen time, maximize unsupervised outdoor play
   - [The Coddling of the American Mind](https://www.amazon.com/dp/0735224919): The 3 Great Untruths: what doesn't kill you makes you weaker, always trust your feelings, and life is a battle between good people and evil people.
+- Cultivate a growth mindset
+  - [Grit](https://www.amazon.com/dp/1501111108): How to cultivate persistence and hard work.
+  - [Mindset](https://www.amazon.com/dp/0345472322): Growth mindset vs fixed mindset. The consequences of calling your child "smart".
 <!--
 - [1-2-3 Magic](https://www.amazon.com/dp/0963386190): How to avoid throwing a tantrum yourself when your child is frustrating you. This book is less about discipline, and more about how you can allow your child to develop and take responsibility for their own behavior.
 - [Birth Story (Movie)](http://www.imdb.com/title/tt2395155): Origins of the modern midwifery movement in the United States.
