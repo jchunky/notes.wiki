@@ -92,7 +92,7 @@
 - [You Are Not a Gadget](https://www.amazon.com/dp/0307389979)
 -->
 
-### Art
+### Drawing
 - [Drawing on the Dominant Eye](https://www.amazon.com/dp/0593329643): Drawing is about perception. Perception has five fundamental skills. These skills are essential for human development and problem solving.
 <!--
 - [How to Draw Fantasy Art and RPG Maps](https://www.amazon.com/dp/1440340242)
