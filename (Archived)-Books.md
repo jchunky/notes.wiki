@@ -64,7 +64,7 @@
 
 ### Productivity
 - Read well
-  - [Reading Smart](https://www.amazon.com/dp/1101882271)
+  - [Reading Smart](https://www.amazon.com/dp/1101882271): Fact questions vs theme questions. Pre-read. Mini-map: thesis, example of thesis, support thesis, attack thesis, different opinion of thesis. Read first chapter. Journalism: identify argument, facts, opinion. Poems: read aloud. Plays: prologue, conflict, climax, epilogue. Fiction: theme marking, images, characters. Humanities: translate technical terms into everyday language. Social sciences: trace theme, primary vs secondary facts. Natural sciences: highlight key words and ideas, translates technical terms into everyday language. Keep a journal for new words. Summarize each paragraph in the margins of the book.
   - [The Well-Educated Mind](https://www.amazon.com/dp/039308096X): How to participate in the great human conversation. Keep a reading journal. Only write one sentence per chapter. Write a succinct and descriptive title for each book.
   - [How to Read a Book](https://www.amazon.com/dp/0671212095): How to read non-fiction efficiently.
 - Eliminate clutter
@@ -189,6 +189,7 @@
   - [The Read-Aloud Handbook](https://www.amazon.com/dp/0143133799): Read to your child every day.
   - [Igniting a Passion for Reading](https://www.amazon.com/dp/1571103856): How to have children fall in love with books, and how to have them develop in their ability to think and talk about books.
 - Parent as servant leader
+  - [No-Drama Discipline](https://www.amazon.com/dp/1922247561): First connect, then redirect. Three questions: why did my child act this way? what lesson do i want to teach? how can I best teach it? Three mindsight outcomes: insight (help kids understand their own feelings and their responses to difficult situations), empathy (give kids practice reflecting on how their actions impact others), repair (ask kids what they can do to make things right).
   - [What Great Parents Do](https://www.amazon.com/dp/0399176691): A ton of tips and mental models to reframe parenting from controller to servant leader.
   - [Peaceful Parent, Happy Kids](https://www.amazon.com/dp/0399160280): No punishment, no yelling, rough housing, do over, explain reasoning.
 - Minimize screen time, maximize unsupervised outdoor play
