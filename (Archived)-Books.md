@@ -92,6 +92,12 @@
 - [You Are Not a Gadget](https://www.amazon.com/dp/0307389979)
 -->
 
+### Art
+- [Drawing on the Dominant Eye](https://www.amazon.com/dp/0593329643)
+<!--
+- [How to Draw Fantasy Art and RPG Maps](https://www.amazon.com/dp/1440340242)
+-->
+
 ### Health
 - Maintain proper posture
   - [Becoming a Supple Leopard](https://www.amazon.com/dp/1628600837): Pain is a symptom of misuse.
@@ -219,11 +225,6 @@
 ### Home Schooling
 - [Dumbing Us Down](https://www.amazon.com/dp/0865718547): Homeschooled kids in New York state are 5 to 10 years ahead of kids who go to public school.
 - [The Well-Trained Mind](https://www.amazon.com/dp/0393253627): Use classical education to home school your kids.
-
-<!--
-### Art
-- [How to Draw Fantasy Art and RPG Maps](https://www.amazon.com/dp/1440340242)
--->
 
 <!--
 ### Biography
