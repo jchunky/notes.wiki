@@ -145,10 +145,8 @@
 - [Your Money or Your Life](http://www.amazon.com/dp/0143115766)
 -->
 
-### Agile
-- [Extreme Programming Explained](http://www.amazon.com/dp/0321278658)
-- [The Art of Agile Development](http://www.amazon.com/dp/0596527675)
 <!--
+### Agile
 - [Agile Adoption Patterns](http://www.amazon.com/dp/0321514521)
 - [Agile Estimating and Planning](http://www.amazon.com/dp/0131479415)
 - [Agile Management for Software Engineering](http://www.amazon.com/dp/0131424602)
@@ -158,12 +156,20 @@
 -->
 
 ### Business
-- [The Five Dysfunctions of a Team](https://www.amazon.com/dp/0787960756): Many teams never overcome "avoid conflict". Only teams that can engage in catalytic conflict have a hope of becoming strong teams.
-- [The One Minute Manager](https://www.amazon.com/dp/8172234996): A recipe for how to do explicit contracting.
-- [The Responsibility Virus](https://www.amazon.com/dp/0465044107): On the costs of avoiding uncomfortable conversations, and how to hold such conversations well.
-- [Radical Candor](https://www.amazon.com/dp/1250235375): The role of a leader is to cultivate leadership in everyone. Leadership is the ability to work collaboratively to create effective learning feedback cycles.
-- [B4B](http://www.amazon.com/dp/0986046205)
-- [The Phoenix Project](https://www.amazon.com/dp/1942788290): Slack: time waiting = time busy / time idle. Bottle neck. Kanban. WIP. Identify business goals. One-button deploy. One-button build. Pull.
+- Build effective teams
+  - [Extreme Programming Explained](http://www.amazon.com/dp/0321278658)
+  - [The Art of Agile Development](http://www.amazon.com/dp/0596527675)
+  - [The Five Dysfunctions of a Team](https://www.amazon.com/dp/0787960756): Many teams never overcome "avoid conflict". Only teams that can engage in catalytic conflict have a hope of becoming strong teams.
+- Be explicit about responsibility and delegation levels
+  - [The One Minute Manager](https://www.amazon.com/dp/8172234996): A recipe for how to do explicit contracting.
+  - [The Responsibility Virus](https://www.amazon.com/dp/0465044107): On the costs of avoiding uncomfortable conversations, and how to hold such conversations well.
+- Cultivate leadership
+  - [Radical Candor](https://www.amazon.com/dp/1250235375): The role of a leader is to cultivate leadership in everyone. Leadership is the ability to work collaboratively to create effective learning feedback cycles.
+- Use data and short feedback cycles to drive innovation
+  - [B4B](http://www.amazon.com/dp/0986046205)
+  - [The Phoenix Project](https://www.amazon.com/dp/1942788290): Slack: time waiting = time busy / time idle. Bottle neck. Kanban. WIP. Identify business goals. One-button deploy. One-button build. Pull.
+- Have effective meetings
+  - [The Skilled Facilitator](http://www.amazon.com/dp/0787947237): The best way to improve how people make decisions is to serve as a model. Publicly declare observations and reasoning, and solicit feedback. It is essential for creating an environment that does not avoid conflict to name people specifically and publicly when undesirable behavior is observed. The only strategies that should be employed to influence others are those that can be publicly declared before using them, and they should be declared.
 <!--
 - [Artful Making](http://www.amazon.com/dp/0130086959): "Mistake", "failure", and "experiment" are not useful words to artists.
 - [Collaboration Explained](http://www.amazon.com/dp/0321268776)
@@ -184,7 +190,6 @@
 - [The Fifth Discipline](http://www.amazon.com/dp/0385517254): An introduction to systems thinking (i.e. how to manage middle-number systems effectively).
 - [The Innovator's Dilemma](http://www.amazon.com/dp/0062060244)
 - [The Opposable Mind](http://www.amazon.com/dp/1422139778): Distinguish between models and reality. Be explicit about models. Refine them based on data. Solicit the models of others.
-- [The Skilled Facilitator](http://www.amazon.com/dp/0787947237): The best way to improve how people make decisions is to serve as a model. Publicly declare observations and reasoning, and solicit feedback. It is essential for creating an environment that does not avoid conflict to name people specifically and publicly when undesirable behavior is observed. The only strategies that should be employed to influence others are those that can be publicly declared before using them, and they should be declared.
 - [Workplace Management](http://www.amazon.com/dp/0978638751)
 -->
 
