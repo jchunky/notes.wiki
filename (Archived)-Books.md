@@ -166,9 +166,9 @@
 - Cultivate leadership
   - [Radical Candor](https://www.amazon.com/dp/1250235375): The role of a leader is to cultivate leadership in everyone. Leadership is the ability to work collaboratively to create effective learning feedback cycles.
 - Use data and short feedback cycles to drive innovation
+  - [Lean Startup](http://www.amazon.com/dp/0307887898): Developing software is the most costly way to validate a business model. Be explicit about business model validation. Create short learning cycles for customer discovery. Use customer interviews, prototypes, concierge method, innovation accounting, MVP.
   - [B4B](http://www.amazon.com/dp/0986046205): Create pricing mechanism that ties customer's economic model to the service company's economic model. Use data to initiate and assess all projects.
   - [The Lean Enterprise](http://www.amazon.com/dp/1118852176): Teach everyone in the company innovation and business validation fundamental skills. Decentralize innovation. Drive all feature development based on data and validation.
-  - [Lean Startup](http://www.amazon.com/dp/0307887898): Developing software is the most costly way to validate a business model. Be explicit about business model validation. Create short learning cycles for customer discovery. Use customer interviews, prototypes, concierge method, innovation accounting, MVP.
   - [The Phoenix Project](https://www.amazon.com/dp/1942788290): Slack: time waiting = time busy / time idle. Bottle neck. Kanban. WIP. Identify business goals. One-button deploy. One-button build. Pull.
 - Have effective meetings
   - [The Skilled Facilitator](http://www.amazon.com/dp/0787947237): The best way to improve how people make decisions is to serve as a model. Publicly declare observations and reasoning, and solicit feedback. It is essential for creating an environment that does not avoid conflict to name people specifically and publicly when undesirable behavior is observed. The only strategies that should be employed to influence others are those that can be publicly declared before using them, and they should be declared.
