@@ -198,7 +198,7 @@
 ### Parenting
 - Spend time outside every day
   - [How to Raise a Wild Child](https://www.amazon.com/dp/0544279328): This book made me appreciate the importance of getting outside every day with the kids.
-  - [Let Them Eat Dirt](https://www.amazon.com/dp/1616206497)
+  - [Let Them Eat Dirt](https://www.amazon.com/dp/1616206497): Exposure to bacteria and microbes are essential for healthy digestive and immune system development.
 - Read to your child every day
   - [The Read-Aloud Handbook](https://www.amazon.com/dp/0143133799): Read to your child every day.
   - [Igniting a Passion for Reading](https://www.amazon.com/dp/1571103856): How to have children fall in love with books, and how to have them develop in their ability to think and talk about books.
