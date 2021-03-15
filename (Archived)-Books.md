@@ -83,7 +83,6 @@
   - [How to Do Nothing](https://www.amazon.com/dp/1612198554): Reframe: see that others may have a bad day or urgent needs. 3D Render. Digital news is context free: lacking connection to time and place. Self-discipline has no hope against the algorithms of social media; equally likely to use mindfulness to win against a chess AI. Manifest dismantling. Do-nothing farming.
 - Sleep well
   - [Why We Sleep](https://www.amazon.com/dp/1501144324): Sleep 7 hours. Turn down the lights. No computer in the bedroom. Set a 10pm alarm to turn off lights. Each night of bad sleep is permanent harm. Nature has no defense against sleep deprivation.
-
 <!--
 - [Margin](http://www.amazon.com/dp/1576836827): The amount of genuine leisure available in a society is generally in inverse proportion to the amount of labor-saving machinery it employs. -- E. F. Schumacher
 - [Mini Habits](https://www.amazon.com/dp/1494882272)
@@ -91,6 +90,17 @@
 - [The Miracle Equation](http://www.amazon.com/dp/0593150848)
 - [The Miracle Morning for Addiction Recovery](http://www.amazon.com/dp/B07DWBQSY3)
 - [You Are Not a Gadget](https://www.amazon.com/dp/0307389979)
+-->
+
+<!--
+### Critical Thinking
+- [Flow](https://www.amazon.com/dp/0061339202)
+- [How to Decide](https://www.amazon.com/dp/0593418484)
+- [The Organized Mind](https://www.amazon.com/dp/060636823X)
+- [The Undoing Project](https://www.amazon.com/dp/0393354776)
+- [Thinking, Fast and Slow](https://www.amazon.com/dp/0374275637)
+- [Thinking in Bets](https://www.amazon.com/dp/0735216355): Make a decision as if you are betting all of your money on your choice. Don't take shortcuts based on your inborn biases and seek contrarian opinions and experienced counsel. Don't blame bad luck on bad outcomes; figure out how you could have made a better informed decision. Join groups with participants who have had similar experiences and expertise who can critique your choices and illuminate your blindspots.
+- [Why Smart People Make Big Money Mistakes and How to Correct Them](https://www.amazon.com/dp/1439163367)
 -->
 
 ### Drawing
@@ -240,17 +250,6 @@
 - [Hillbilly Elegy](https://www.amazon.com/dp/0062300547)
 - [The Autobiography of Benjamin Franklin](https://www.amazon.com/dp/1517387337)
 - [The Story of a Soul](https://www.amazon.com/dp/0935216588)
--->
-
-<!--
-### Decision Making
-- [Flow](https://www.amazon.com/dp/0061339202)
-- [How to Decide](https://www.amazon.com/dp/0593418484)
-- [The Organized Mind](https://www.amazon.com/dp/060636823X)
-- [The Undoing Project](https://www.amazon.com/dp/0393354776)
-- [Thinking, Fast and Slow](https://www.amazon.com/dp/0374275637)
-- [Thinking in Bets](https://www.amazon.com/dp/0735216355): Make a decision as if you are betting all of your money on your choice. Don't take shortcuts based on your inborn biases and seek contrarian opinions and experienced counsel. Don't blame bad luck on bad outcomes; figure out how you could have made a better informed decision. Join groups with participants who have had similar experiences and expertise who can critique your choices and illuminate your blindspots.
-- [Why Smart People Make Big Money Mistakes and How to Correct Them](https://www.amazon.com/dp/1439163367)
 -->
 
 <!--
