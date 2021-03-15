@@ -18,6 +18,9 @@
   - [Mating in Captivity](https://www.amazon.com/dp/0060753641): Affection/intimacy kill desire; flirt; maintain privacy/mystery; live apart. Lust is physiologically expensive; it dies once there are children. Parents invest their sensual energy into their children. Have dinner out, without kids, dress up, pay for babysitters. Engage in fantasy, assertiveness. Threat of infidelity feeds desire.
   - [The State of Affairs](https://www.amazon.com/dp/0062322583): Once upon a time people never expected love in their marriage, and they sought it elsewhere. Now, people expect it, are disappointed when they don't find it, and then seek it elsewhere. In the past, people believed marriages took work. Now, because of the development of individuality, consumerism and a sense of entitlement to personal happiness, people are more likely to have affairs. Consensual open relationships are just as vulnerable to infidelity, because they are equally prone to the temptations of transgression. Sufferers hang on to the past. Builders seek security and safety. Explorers meet ambiguity, uncertainty and challenge with playfulness, vulnerability and communication. Trying to be vigilant does not reduce risk, it increases the allure of transgression. Great relationships have great communication and the ability to maintain spark by playing with the edge of transgression (e.g. flirting).
   - [Give and Take](https://www.amazon.com/dp/0670026557): The happiest and unhappiest people are both Givers. The unhappy ones give to everyone. The happy ones do not give to Takers. The Golden Rule: give to everyone, but cutoff Takers once you identify them. Givers ask for help easily. Givers see the best in people, and their expectations usually cause others to meet those expectations. Givers outperform others because they create networks of learning. Givers outperform others because they have stronger motivation (purpose beyond themselves). Cultivate activities outside of work, but related to the larger mission of work, to avoid burnout. One Taker will neutralize the presence of ten Givers. Givers are successful because the vast majority of people are Matchers. Matchers go out of their way to reward Givers and punish Takers. Matchers handicap themselves because they don't ask for help if they don't think they can reciprocate.
+<!--
+- [Flow](https://www.amazon.com/dp/0061339202)
+-->
 
 <!--
 ### Psychology - Developmental
@@ -94,13 +97,13 @@
 
 <!--
 ### Critical Thinking
-- [Flow](https://www.amazon.com/dp/0061339202)
-- [How to Decide](https://www.amazon.com/dp/0593418484)
-- [The Organized Mind](https://www.amazon.com/dp/060636823X)
-- [The Undoing Project](https://www.amazon.com/dp/0393354776)
-- [Thinking, Fast and Slow](https://www.amazon.com/dp/0374275637)
+- [Human Nature After Darwin](http://www.amazon.com/dp/0415212448): An introduction to critical thinking.
 - [Thinking in Bets](https://www.amazon.com/dp/0735216355): Make a decision as if you are betting all of your money on your choice. Don't take shortcuts based on your inborn biases and seek contrarian opinions and experienced counsel. Don't blame bad luck on bad outcomes; figure out how you could have made a better informed decision. Join groups with participants who have had similar experiences and expertise who can critique your choices and illuminate your blindspots.
+- [How to Decide](https://www.amazon.com/dp/0593418484)
 - [Why Smart People Make Big Money Mistakes and How to Correct Them](https://www.amazon.com/dp/1439163367)
+- [The Undoing Project](https://www.amazon.com/dp/0393354776)
+- [The Organized Mind](https://www.amazon.com/dp/060636823X)
+- [Thinking, Fast and Slow](https://www.amazon.com/dp/0374275637)
 -->
 
 ### Drawing
