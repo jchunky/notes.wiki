@@ -139,14 +139,13 @@
 
 ### Videos
 - [**Therapeutic Refactoring by Katrina Owen**](http://kytrinyx.com/talks/therapeutic-refactoring)
-- [**The Magic Tricks of Testing by Sandi Metz**](http://www.youtube.com/watch?v=URSWYvyc42M)
-- [**All the Little Things by Sandi Metz**](http://www.databasically.com/2014/06/23/all-the-little-things/)
 - [**Get a Whiff fo This by Sandi Metz**](https://www.youtube.com/watch?v=PJjHfa5yxlU)
   - [Reek](https://github.com/troessner/reek)
   - [Refactoring](https://www.amazon.com/dp/0134757599)
   - [Refactoring to Patterns](https://www.amazon.com/dp/0321213351)
   - [Smells to Refactorings](https://www.industriallogic.com/img/blog/2005/09/smellstorefactorings.pdf)
 - [**Refactoring Live: Primitive Obsession by James Dabbs**](https://www.youtube.com/watch?v=LhX5COR8WXc)
+- [All the Little Things by Sandi Metz](http://www.databasically.com/2014/06/23/all-the-little-things/)
 - [Boundaries by Gary Bernhardt](https://www.destroyallsoftware.com/talks/boundaries)
 - [Component-based Architectures in Ruby and Rails by Stephan Hagemann](https://www.youtube.com/watch?v=-54SDanDC00)
 - [Computer Science Basics by Briana Marie](https://www.youtube.com/playlist?list=PLWKjhJtqVAbmfoj2Th9fvxhHIeqFO7wOy)
@@ -158,6 +157,7 @@
 - [Tackling Complexity in the Heart of Software by Eric Evans](https://www.youtube.com/watch?v=kIKwPNKXaLU)
 - [Taming Monoliths Without Microservices by Kelly Sutton](https://www.youtube.com/watch?v=-ovkkvvTiRM)
 - [The Future of Programming by Bret Victor](https://www.youtube.com/watch?v=8pTEmbeENF4)
+- [The Magic Tricks of Testing by Sandi Metz](http://www.youtube.com/watch?v=URSWYvyc42M)
 - [The Soul of Erlang and Elixir by Saša Jurić](https://www.youtube.com/watch?v=JvBT4XBdoUE)
 - [Turbolinks 5: I Can’t Believe It’s Not Native! by Sam Stephenson](https://www.youtube.com/watch?v=SWEts0rlezA)
 - [Use "barewords" to embrace the true power of late-binding in Ruby by Avdi Grimm](https://www.rubytapas.com/2018/06/05/barewords/)
