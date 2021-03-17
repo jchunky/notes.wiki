@@ -1,6 +1,8 @@
+- [**Beyond Agile Programming by Kent Beck**](https://www.youtube.com/watch?v=d4qldY0g_dI)
 - [**Building Models Quickly and Carefully by George Fairbanks**](https://www.youtube.com/watch?v=ty7sV6Zp790)
 - [**Hacker School Social Rules**](https://www.recurse.com/manual#sub-sec-social-rules)
 - [**How to Split a User Story**](http://agileforall.com/wp-content/uploads/2012/01/Story-Splitting-Flowchart.pdf)
+- [**Seven Years Later: What the Agile Manifesto Left Out by Brian Marick**](https://www.youtube.com/watch?v=0U0cfejYMOI)
 - [**The Return of the Waterfall**](https://www.youtube.com/watch?v=w4IncnNVzMA)
 - [Agile is Dead - Pragmatic Dave Thomas](https://www.youtube.com/watch?v=a-BOSpxYJ9M)
 - [Broken Meetings](http://www.43folders.com/2010/10/06/broken-meetings)
