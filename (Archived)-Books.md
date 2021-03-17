@@ -172,6 +172,7 @@
 - Build effective teams
   - [The Five Dysfunctions of a Team](https://www.amazon.com/dp/0787960756): Many teams never overcome "avoid conflict". Only teams that can engage in catalytic conflict have a hope of becoming strong teams.
   - [The Art of Agile Development](http://www.amazon.com/dp/0596527675): Build self-managing software development teams.
+  - [User Story Mapping](http://www.amazon.com/dp/1491904909): Visualize the work.
   - [Extreme Programming Explained](http://www.amazon.com/dp/0321278658): Use test-driven development, pairing programming, refactoring, and simple design to build sustainable software.
 - Be explicit about responsibility and delegation levels
   - [The One Minute Manager](https://www.amazon.com/dp/8172234996): A recipe for how to do explicit contracting.
