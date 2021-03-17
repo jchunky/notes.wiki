@@ -140,7 +140,7 @@
 ### Videos
 - [**All the Little Things by Sandi Metz**](http://www.databasically.com/2014/06/23/all-the-little-things/)
 - [**Get a Whiff fo This by Sandi Metz**](https://www.youtube.com/watch?v=PJjHfa5yxlU)
-  -[Smells to Refactorings](https://www.industriallogic.com/img/blog/2005/09/smellstorefactorings.pdf)
+  - [Smells to Refactorings](https://www.industriallogic.com/img/blog/2005/09/smellstorefactorings.pdf)
 - [**Rules by Sandi Metz**](http://www.youtube.com/watch?v=npOGOmkxuio)
 - [**The Magic Tricks of Testing by Sandi Metz**](http://www.youtube.com/watch?v=URSWYvyc42M)
 - [**Therapeutic Refactoring by Katrina Owen**](http://kytrinyx.com/talks/therapeutic-refactoring)
