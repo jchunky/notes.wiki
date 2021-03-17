@@ -140,7 +140,6 @@
 ### Videos
 - [**Therapeutic Refactoring by Katrina Owen**](http://kytrinyx.com/talks/therapeutic-refactoring)
 - [**The Magic Tricks of Testing by Sandi Metz**](http://www.youtube.com/watch?v=URSWYvyc42M)
-- [**Rules by Sandi Metz**](http://www.youtube.com/watch?v=npOGOmkxuio)
 - [**All the Little Things by Sandi Metz**](http://www.databasically.com/2014/06/23/all-the-little-things/)
 - [**Get a Whiff fo This by Sandi Metz**](https://www.youtube.com/watch?v=PJjHfa5yxlU)
   - [Reek](https://github.com/troessner/reek)
@@ -155,6 +154,7 @@
 - [Modeling on the Right Side of the Brain by Nicholas Henry](https://www.youtube.com/watch?v=ABIvpz50cKU)
 - [Outside-In by Avdi Grimm](http://everydayrails.com/2014/01/15/outside-in-example-ruby-tapas.html)
 - [Refactoring from Good to Great by Ben Orenstein](https://www.youtube.com/watch?v=DC-pQPq0acs)
+- [Rules by Sandi Metz](http://www.youtube.com/watch?v=npOGOmkxuio)
 - [Tackling Complexity in the Heart of Software by Eric Evans](https://www.youtube.com/watch?v=kIKwPNKXaLU)
 - [Taming Monoliths Without Microservices by Kelly Sutton](https://www.youtube.com/watch?v=-ovkkvvTiRM)
 - [The Future of Programming by Bret Victor](https://www.youtube.com/watch?v=8pTEmbeENF4)
