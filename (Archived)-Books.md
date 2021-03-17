@@ -84,8 +84,6 @@
   - [Ten Arguments for Deleting Your Social Media Accounts Right Now](http://www.amazon.com/dp/1250239087)
   - [Digital Minimalism](https://www.amazon.com/dp/0525536515): We are losing the capacity for solace. High quality leisure. Renunciation creates more well being than the benefits of what is being renounced. This is only true if the person renouncing has a clear picture of what they value, and how the act of renunciation is optimizing for what they value.
   - [How to Do Nothing](https://www.amazon.com/dp/1612198554): Reframe: see that others may have a bad day or urgent needs. 3D Render. Digital news is context free: lacking connection to time and place. Self-discipline has no hope against the algorithms of social media; equally likely to use mindfulness to win against a chess AI. Manifest dismantling. Do-nothing farming.
-- Sleep well
-  - [Why We Sleep](https://www.amazon.com/dp/1501144324): Sleep 7 hours. Turn down the lights. No computer in the bedroom. Set a 10pm alarm to turn off lights. Each night of bad sleep is permanent harm. Nature has no defense against sleep deprivation.
 <!--
 - [Margin](http://www.amazon.com/dp/1576836827): The amount of genuine leisure available in a society is generally in inverse proportion to the amount of labor-saving machinery it employs. -- E. F. Schumacher
 - [Mini Habits](https://www.amazon.com/dp/1494882272)
@@ -119,6 +117,9 @@
 - Eat well
   - [In Defense of Food](https://www.amazon.com/dp/0143114964): Eat food. Not too much. Mostly plants.
   - [Why We Get Fat](http://www.amazon.com/dp/0307474259): Body weight is not determined by calorie intake. It's determined by insulin levels. Insulin levels are determined by the amount of sugar and carbs consumed.
+- Sleep well
+  - [Why We Sleep](https://www.amazon.com/dp/1501144324): Sleep 7 hours. Turn down the lights. No computer in the bedroom. Set a 10pm alarm to turn off lights. Each night of bad sleep is permanent harm. Nature has no defense against sleep deprivation.
+    - Has some [bad science](https://guzey.com/books/why-we-sleep/), but still a good read.
 <!--
 - [Anticancer](http://www.amazon.com/dp/1554682223)
 - [Food: What the Heck Should I Eat](http://www.amazon.com/dp/0316338869)
