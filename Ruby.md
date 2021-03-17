@@ -139,7 +139,7 @@
 
 ### Videos
 - [**Therapeutic Refactoring by Katrina Owen**](http://kytrinyx.com/talks/therapeutic-refactoring)
-- [**Get a Whiff fo This by Sandi Metz**](https://www.youtube.com/watch?v=PJjHfa5yxlU)
+- [**Get a Whiff of This by Sandi Metz**](https://www.youtube.com/watch?v=PJjHfa5yxlU)
   - [Reek](https://github.com/troessner/reek)
   - [Refactoring](https://www.amazon.com/dp/0134757599)
   - [Refactoring to Patterns](https://www.amazon.com/dp/0321213351)
