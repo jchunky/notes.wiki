@@ -139,13 +139,25 @@
 
 ### Videos
 - [**Therapeutic Refactoring by Katrina Owen**](http://kytrinyx.com/talks/therapeutic-refactoring)
+<!--
+- [**Overkill by Katrina Owen**](https://www.youtube.com/watch?v=GWEEPt8VvmU)
+- [**Succession by Katrina Owen**](https://www.youtube.com/watch?v=59YClXmkCVM)
+-->
+- [**The Magic Tricks of Testing by Sandi Metz**](http://www.youtube.com/watch?v=URSWYvyc42M)
+- [**All the Little Things by Sandi Metz**](http://www.databasically.com/2014/06/23/all-the-little-things/)
+<!--
+- [**Nothing is Something by Sandi Metz**](https://www.youtube.com/watch?v=29MAL8pJImQ)
+-->
 - [**Get a Whiff of This by Sandi Metz**](https://www.youtube.com/watch?v=PJjHfa5yxlU)
   - [Reek](https://github.com/troessner/reek)
   - [Refactoring](https://www.amazon.com/dp/0134757599)
   - [Refactoring to Patterns](https://www.amazon.com/dp/0321213351)
   - [Smells to Refactorings](https://www.industriallogic.com/img/blog/2005/09/smellstorefactorings.pdf)
+<!--
+- [**Go Ahead, Make a Mess by Sandi Metz**](https://www.youtube.com/watch?v=mpA2F1In41w)
+- [**Polly want a message by Sandi Metz**](https://www.youtube.com/watch?v=XXi_FBrZQiU)
+-->
 - [**Refactoring Live: Primitive Obsession by James Dabbs**](https://www.youtube.com/watch?v=LhX5COR8WXc)
-- [All the Little Things by Sandi Metz](http://www.databasically.com/2014/06/23/all-the-little-things/)
 - [Boundaries by Gary Bernhardt](https://www.destroyallsoftware.com/talks/boundaries)
 - [Component-based Architectures in Ruby and Rails by Stephan Hagemann](https://www.youtube.com/watch?v=-54SDanDC00)
 - [Computer Science Basics by Briana Marie](https://www.youtube.com/playlist?list=PLWKjhJtqVAbmfoj2Th9fvxhHIeqFO7wOy)
@@ -157,7 +169,6 @@
 - [Tackling Complexity in the Heart of Software by Eric Evans](https://www.youtube.com/watch?v=kIKwPNKXaLU)
 - [Taming Monoliths Without Microservices by Kelly Sutton](https://www.youtube.com/watch?v=-ovkkvvTiRM)
 - [The Future of Programming by Bret Victor](https://www.youtube.com/watch?v=8pTEmbeENF4)
-- [The Magic Tricks of Testing by Sandi Metz](http://www.youtube.com/watch?v=URSWYvyc42M)
 - [The Soul of Erlang and Elixir by Saša Jurić](https://www.youtube.com/watch?v=JvBT4XBdoUE)
 - [Turbolinks 5: I Can’t Believe It’s Not Native! by Sam Stephenson](https://www.youtube.com/watch?v=SWEts0rlezA)
 - [Use "barewords" to embrace the true power of late-binding in Ruby by Avdi Grimm](https://www.rubytapas.com/2018/06/05/barewords/)
