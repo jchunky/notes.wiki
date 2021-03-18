@@ -139,10 +139,8 @@
 
 ### Videos
 - [**Therapeutic Refactoring by Katrina Owen**](http://kytrinyx.com/talks/therapeutic-refactoring)
-<!--
 - [**Overkill by Katrina Owen**](https://www.youtube.com/watch?v=GWEEPt8VvmU)
 - [**Succession by Katrina Owen**](https://www.youtube.com/watch?v=59YClXmkCVM)
--->
 - [**The Magic Tricks of Testing by Sandi Metz**](http://www.youtube.com/watch?v=URSWYvyc42M)
 - [**All the Little Things by Sandi Metz**](http://www.databasically.com/2014/06/23/all-the-little-things/)
 <!--
