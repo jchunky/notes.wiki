@@ -143,9 +143,7 @@
 - [**Succession by Katrina Owen**](https://www.youtube.com/watch?v=59YClXmkCVM)
 - [**The Magic Tricks of Testing by Sandi Metz**](http://www.youtube.com/watch?v=URSWYvyc42M)
 - [**All the Little Things by Sandi Metz**](http://www.databasically.com/2014/06/23/all-the-little-things/)
-<!--
 - [**Nothing is Something by Sandi Metz**](https://www.youtube.com/watch?v=29MAL8pJImQ)
--->
 - [**Get a Whiff of This by Sandi Metz**](https://www.youtube.com/watch?v=PJjHfa5yxlU)
   - [Reek](https://github.com/troessner/reek)
   - [Refactoring](https://www.amazon.com/dp/0134757599)
