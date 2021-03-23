@@ -15,6 +15,7 @@
 
 ### Design
 - [Refactoring](https://www.amazon.com/dp/0134757599)
+- [Refactoring to Patterns](http://www.amazon.com/dp/0321213351)
 - [Head First Design Patterns](https://www.amazon.com/dp/149207800X)
 <!--
 - [Implementation Patterns](http://www.amazon.com/dp/0321413091)
@@ -35,7 +36,6 @@
 - [Objects on Rails](http://objectsonrails.com/)
 - [Rails As She Is Spoke](http://railsoopbook.com/)
 - [Rebuilding Rails](https://rebuilding-rails.com/)
-- [Refactoring to Patterns](http://www.amazon.com/dp/0321213351)
 - [Refactoring: Ruby Edition](http://www.amazon.com/dp/0321603508)
 - [Release It](http://www.amazon.com/dp/0978739213)
 - [Structure and Interpretation of Computer Programs](http://mitpress.mit.edu/sicp/full-text/book/book.html)
