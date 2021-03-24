@@ -151,7 +151,7 @@
 - [**Nothing is Something by Sandi Metz**](https://www.youtube.com/watch?v=29MAL8pJImQ)
   - [Code](https://exercism.io/my/tracks/ruby#exercise-house)
 - [**Get a Whiff of This by Sandi Metz**](https://www.youtube.com/watch?v=PJjHfa5yxlU)
-  - [Reek](https://github.com/troessner/reek)
+  - [Reek](https://github.com/troessner/reek/blob/master/docs/Code-Smells.md)
   - [Refactoring](https://www.amazon.com/dp/0134757599)
   - [Refactoring to Patterns](https://www.amazon.com/dp/0321213351)
   - [Smells to Refactorings](https://www.industriallogic.com/img/blog/2005/09/smellstorefactorings.pdf)
