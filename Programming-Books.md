@@ -5,6 +5,7 @@
 - [Refactoring in Ruby](https://www.amazon.com/dp/0321545044)
   - [Code samples](https://github.com/kevinrutherford/rrwb-code)
 - [Effective Testing with RSpec 3](https://www.amazon.com/dp/1680501984)
+  - [RSpec Cheat Sheet](https://kapeli.com/cheat_sheets/RSpec_Expectations.docset/Contents/Resources/Documents/index)
 - [Rails 5 Test Prescriptions](https://www.amazon.com/dp/1680502506)
 <!--
 - [Design Patterns in Ruby](http://www.amazon.com/dp/0321490452)
