@@ -226,6 +226,7 @@
 - Cultivate a growth mindset
   - [Grit](https://www.amazon.com/dp/1501111108): How to cultivate persistence and hard work.
   - [Mindset](https://www.amazon.com/dp/0345472322): Growth mindset vs fixed mindset. The consequences of calling your child "smart".
+  - [The Continuum Concept](https://www.amazon.com/dp/0201050714): An account of how the Yequana South American Indians raise their children. The Yequana hold their children continuously for the first year. They don't protect their children, and they don't coerce or make decisions for their children. The impact of these behaviors on the children is remarkable.
 <!--
 - [1-2-3 Magic](https://www.amazon.com/dp/0963386190): How to avoid throwing a tantrum yourself when your child is frustrating you. This book is less about discipline, and more about how you can allow your child to develop and take responsibility for their own behavior.
 - [Birth Story (Movie)](http://www.imdb.com/title/tt2395155): Origins of the modern midwifery movement in the United States.
@@ -240,7 +241,6 @@
 - [Simplicity Parenting](http://www.amazon.com/dp/B002LLRDS8): Children need lots of unstructured time. When it comes to toys, books, and structured activites, less is more. Children benefit from ritual.
 - [Sleeping with Your Baby](http://www.amazon.com/dp/1930775342)
 - [The Business of Being Born (Movie)](http://www.imdb.com/title/tt0995061): Shows the escalation of intervention in the modern medical system in the United States.
-- [The Continuum Concept](https://www.amazon.com/dp/0201050714): An account of how the Yequana South American Indians raise their children. The Yequana hold their children continuously for the first year. They don't protect their children, and they don't coerce or make decisions for their children. The impact of these behaviors on the children is remarkable.
 - [The New Basics](https://www.amazon.com/dp/0060535482)
 - [When Your Doctor is Wrong: Hepatitis B Vaccine and Autism](http://www.amazon.com/dp/1401029736)
 -->
