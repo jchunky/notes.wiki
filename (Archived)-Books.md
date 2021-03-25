@@ -218,10 +218,10 @@
   - [The Read-Aloud Handbook](https://www.amazon.com/dp/0143133799): Read to your child every day.
   - [Igniting a Passion for Reading](https://www.amazon.com/dp/1571103856): How to have children fall in love with books, and how to have them develop in their ability to think and talk about books.
 - Parent as servant leader
+  - [The Continuum Concept](https://www.amazon.com/dp/0201050714): An account of how the Yequana South American Indians raise their children. The Yequana hold their children continuously for the first year. They don't protect their children, and they don't coerce or make decisions for their children. The impact of these behaviors on the children is remarkable.
   - [No-Drama Discipline](https://www.amazon.com/dp/1922247561): First connect, then redirect. Three questions: why did my child act this way? what lesson do i want to teach? how can I best teach it? Three mindsight outcomes: insight (help kids understand their own feelings and their responses to difficult situations), empathy (give kids practice reflecting on how their actions impact others), repair (ask kids what they can do to make things right).
   - [What Great Parents Do](https://www.amazon.com/dp/0399176691): A ton of tips and mental models to reframe parenting from controller to servant leader.
   - [Peaceful Parent, Happy Kids](https://www.amazon.com/dp/0399160280): No punishment, no yelling, rough housing, do over, explain reasoning.
-  - [The Continuum Concept](https://www.amazon.com/dp/0201050714): An account of how the Yequana South American Indians raise their children. The Yequana hold their children continuously for the first year. They don't protect their children, and they don't coerce or make decisions for their children. The impact of these behaviors on the children is remarkable.
 - Minimize screen time, maximize unsupervised outdoor play
   - [The Coddling of the American Mind](https://www.amazon.com/dp/0735224919): The 3 Great Untruths: what doesn't kill you makes you weaker, always trust your feelings, and life is a battle between good people and evil people.
 - Cultivate a growth mindset
