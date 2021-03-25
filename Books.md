@@ -58,7 +58,7 @@
 -->
 
 ### Fiction
-- [Exhalation](https://www.amazon.com/dp/1101972084)
+- [Exhalation](https://www.amazon.com/dp/1101947888)
 <!--
 - [Anathem](http://www.amazon.com/dp/0061694940)
 - [More Than Human](http://www.amazon.com/dp/0375703713)
