@@ -106,7 +106,7 @@
 -->
 
 ### Drawing
-- [**Drawing on the Dominant Eye**](https://www.amazon.com/dp/0593329643): Drawing is about perception. Perception has five fundamental skills. These skills are essential for human development and problem solving.
+- [**Drawing on the Dominant Eye**](https://www.amazon.com/dp/0593329643): Drawing is about perception. Perception has five fundamental skills. These skills are essential for human development and problem solving. Identify and speak to the dominant eye of others. For hostile individuals, speak to the subdominant eye. 
 <!--
 - [How to Draw Fantasy Art and RPG Maps](https://www.amazon.com/dp/1440340242)
 -->
@@ -135,7 +135,7 @@
 - Understand the nature of language
   - [Words in Context](https://www.amazon.com/dp/477002780X): Boundaries in the semantic landscape are, for the most part, arbitrary.
 - Write well
-  - [**Writing to Persuade**](https://www.amazon.com/dp/1631493051): Summarize other people's work as deliberate practice.
+  - [**Writing to Persuade**](https://www.amazon.com/dp/1631493051): Summarize other people's work as deliberate practice. Be concise. Use conversational tone. Speak to the moral values of your audience. Be concrete. Be personal. Share your personal narrative. Be curious; ask questions. Avoid jargon. Edit. Set the frame.
   - [The Elements of Style](https://www.amazon.com/dp/0205313426): Writing style guide.
   - [**On Writing Well**](https://www.amazon.com/dp/0060891548): Write for yourself.
 - Speak well
