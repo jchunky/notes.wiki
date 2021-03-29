@@ -58,7 +58,7 @@
 -->
 
 ### Fiction
-- [**Exhalation**](https://www.amazon.com/dp/1101947888)
+- [**Exhalation**](https://www.amazon.com/dp/1101947888): Entropy. AI emergence as children being nurtured. Multiple dimensions as source of addiction. Self-deception in personal narratives.
 <!--
 - [Anathem](http://www.amazon.com/dp/0061694940)
 - [More Than Human](http://www.amazon.com/dp/0375703713)
