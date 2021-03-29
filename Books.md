@@ -1,18 +1,18 @@
 ### History
-- [Origin Story](https://www.amazon.com/dp/0316392014): The drive toward systems of increasing complexity in history.
-- [Sapiens](https://www.amazon.com/dp/0062316095): The history of humanity. The arrow of history. Impacted how I think about colonialism, religion, and money. 
+- [**Origin Story**](https://www.amazon.com/dp/0316392014): The drive toward systems of increasing complexity in history.
+- [**Sapiens**](https://www.amazon.com/dp/0062316095): The history of humanity. The arrow of history. Impacted how I think about colonialism, religion, and money. 
 - [Zealot](https://www.amazon.com/dp/140006922X): The history of Jesus Christ and the creation of Christianity.
-- [On Tyranny](https://www.amazon.com/dp/0804190119)
-- [Homo Deus](https://www.amazon.com/dp/0062464310): The future of humanity. What holds humanities attention once war, disease, and poverty are overcome.
+- [**On Tyranny**](https://www.amazon.com/dp/0804190119)
+- [**Homo Deus**](https://www.amazon.com/dp/0062464310): The future of humanity. What holds humanities attention once war, disease, and poverty are overcome.
 <!--
 - [The Lessons of History](http://www.amazon.com/dp/143914995X)
 -->
 
 ### Philosophy
-- [The Stoic Challenge](http://www.amazon.com/dp/0393652491): The stoic reframes all setbacks as tests from the stoic gods. The point of reframing is not to suffer setbacks while remaining calm. The point is to experience setbacks without suffering.
+- [**The Stoic Challenge**](http://www.amazon.com/dp/0393652491): The stoic reframes all setbacks as tests from the stoic gods. The point of reframing is not to suffer setbacks while remaining calm. The point is to experience setbacks without suffering.
 - [A Guide to the Good Life](https://www.amazon.com/dp/0195374614): An introduction to Stoic thinking.
-- [12 Rules for Life](https://www.amazon.com/dp/0345816021): How to live well? Take on the maximum responsibility you can bear.
-- [Beyond Order](https://www.amazon.com/dp/0593084640)
+- [**12 Rules for Life**](https://www.amazon.com/dp/0345816021): How to live well? Take on the maximum responsibility you can bear.
+- [**Beyond Order**](https://www.amazon.com/dp/0593084640)
 <!--
 - [Ego Is the Enemy](http://www.amazon.com/dp/1591847818)
 - [Everything Is F*cked](https://www.amazon.com/dp/0062888439): We are hardcoded for 7 happiness. I will never be happier than right now. Now is the happiest point of my life.
@@ -29,8 +29,8 @@
 -->
 
 ### Science
-- [Arithmetic](https://www.amazon.com/dp/067423751X): The history of counting.
-- [Algorithms to Live By](https://www.amazon.com/dp/1250118360): How to apply computer algorithms to solve human problems.
+- [**Arithmetic**](https://www.amazon.com/dp/067423751X): The history of counting.
+- [**Algorithms to Live By**](https://www.amazon.com/dp/1250118360): How to apply computer algorithms to solve human problems.
 <!--
 - [Better](http://www.amazon.com/dp/0312427654): Once birth became a professional service, natural child birth was replaced with cesarians, since they scale better.
 - [Cosmos](http://www.amazon.com/dp/0345331354): War correlates with 2 things: the suppression of sexual behavior among adolescents and the absence of physical affection for the young.
@@ -47,7 +47,7 @@
   - [Envisioning Information](http://www.amazon.com/dp/0961392118)
   - [Visual Explanations](http://www.amazon.com/dp/0961392126)
   - [Beautiful Evidence](https://www.amazon.com/dp/0961392177)
-- [Building the Cycling City](https://www.amazon.com/dp/1610918797)
+- [**Building the Cycling City**](https://www.amazon.com/dp/1610918797)
 <!--
 - [Don't Make Me Think](https://www.amazon.com/dp/0321965515)
 - [Grid Systems in Graphic Design](http://www.amazon.com/dp/3721201450)
@@ -58,7 +58,7 @@
 -->
 
 ### Fiction
-- [Exhalation](https://www.amazon.com/dp/1101947888)
+- [**Exhalation**](https://www.amazon.com/dp/1101947888)
 <!--
 - [Anathem](http://www.amazon.com/dp/0061694940)
 - [More Than Human](http://www.amazon.com/dp/0375703713)
