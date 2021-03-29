@@ -47,7 +47,7 @@
   - [Envisioning Information](http://www.amazon.com/dp/0961392118)
   - [Visual Explanations](http://www.amazon.com/dp/0961392126)
   - [Beautiful Evidence](https://www.amazon.com/dp/0961392177): Avoid PowerPoint.
-- [**Building the Cycling City**](https://www.amazon.com/dp/1610918797)
+- [**Building the Cycling City**](https://www.amazon.com/dp/1610918797): First, maximize pedestrian safety; next, cyclist safety; last, driver safety. 
 <!--
 - [Don't Make Me Think](https://www.amazon.com/dp/0321965515)
 - [Grid Systems in Graphic Design](http://www.amazon.com/dp/3721201450)
