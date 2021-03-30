@@ -6,7 +6,7 @@
   - [The Road Less Traveled](http://www.amazon.com/dp/0743238257): On infatuation, love, and the development of ego boundaries.
   - [Far From the Tree](https://www.amazon.com/dp/0743236718): This removed all fear I had of having children. This book shows that most people have a great capacity for meeting challenge. Challenge is something we work hard to avoid, but it can serve to give meaning to our lives.
 - Avoid deception
-  - [**Influence**](https://www.amazon.com/dp/0062937650): Defense from reciprocation: distinguish between favor and compliance trick. Defense from consistency: follow your gut; tell person the trick they are employing; ask yourself if you would do the same thing if you could go back in time.
+  - [Influence](https://www.amazon.com/dp/0062937650): Defense from reciprocation: distinguish between favor and compliance trick. Defense from consistency: follow your gut; tell person the trick they are employing; ask yourself if you would do the same thing if you could go back in time.
   - [Games Criminals Play](https://www.amazon.com/dp/0960522603): In any interaction, the person with the strongest agenda and preparation will determine the outcome. Any time you feel like you can't talk to someone (because of embarrassment or fear), you should immediately talk to someone to gain perspective and insight.
 - Avoid self-deception
   - [The Robot's Rebellion](https://www.amazon.com/dp/0226771253): Cognitive dissonance arises from the conflict between the organism and the replicators (genes and memes). Reason is the organism's defense against replicators.
@@ -15,7 +15,7 @@
   - [Stumbling on Happiness](http://www.amazon.com/dp/B01K18C2GK): On the futility of pursuing happiness.
   - [The Happiness Hypothesis](https://www.amazon.com/dp/0465028020): Cross-level coherence. Shame. Adversity is essential during teen years, detrimental any other time. Sense making.
 - Cultivate strong relationships
-  - [**Mating in Captivity**](https://www.amazon.com/dp/0060753641): Affection/intimacy kill desire; flirt; maintain privacy/mystery; live apart. Lust is physiologically expensive; it dies once there are children. Parents invest their sensual energy into their children. Have dinner out, without kids, dress up, pay for babysitters. Engage in fantasy, assertiveness. Threat of infidelity feeds desire.
+  - [Mating in Captivity](https://www.amazon.com/dp/0060753641): Affection/intimacy kill desire; flirt; maintain privacy/mystery; live apart. Lust is physiologically expensive; it dies once there are children. Parents invest their sensual energy into their children. Have dinner out, without kids, dress up, pay for babysitters. Engage in fantasy, assertiveness. Threat of infidelity feeds desire.
   - [**The State of Affairs**](https://www.amazon.com/dp/0062322583): Once upon a time people never expected love in their marriage, and they sought it elsewhere. Now, people expect it, are disappointed when they don't find it, and then seek it elsewhere. In the past, people believed marriages took work. Now, because of the development of individuality, consumerism and a sense of entitlement to personal happiness, people are more likely to have affairs. Consensual open relationships are just as vulnerable to infidelity, because they are equally prone to the temptations of transgression. Sufferers hang on to the past. Builders seek security and safety. Explorers meet ambiguity, uncertainty and challenge with playfulness, vulnerability and communication. Trying to be vigilant does not reduce risk, it increases the allure of transgression. Great relationships have great communication and the ability to maintain spark by playing with the edge of transgression (e.g. flirting).
   - [Give and Take](https://www.amazon.com/dp/0670026557): The happiest and unhappiest people are both Givers. The unhappy ones give to everyone. The happy ones do not give to Takers. The Golden Rule: give to everyone, but cutoff Takers once you identify them. Givers ask for help easily. Givers see the best in people, and their expectations usually cause others to meet those expectations. Givers outperform others because they create networks of learning. Givers outperform others because they have stronger motivation (purpose beyond themselves). Cultivate activities outside of work, but related to the larger mission of work, to avoid burnout. One Taker will neutralize the presence of ten Givers. Givers are successful because the vast majority of people are Matchers. Matchers go out of their way to reward Givers and punish Takers. Matchers handicap themselves because they don't ask for help if they don't think they can reciprocate.
 <!--
@@ -69,11 +69,11 @@
 ### Productivity
 - Read well
   - [**Reading Smart**](https://www.amazon.com/dp/1101882271): Fact questions vs theme questions. Pre-read. Mini-map: thesis, example of thesis, support thesis, attack thesis, different opinion of thesis. Read first chapter. Journalism: identify argument, facts, opinion. Poems: read aloud. Plays: prologue, conflict, climax, epilogue. Fiction: theme marking, images, characters. Humanities: translate technical terms into everyday language. Social sciences: trace theme, primary vs secondary facts. Natural sciences: highlight key words and ideas, translates technical terms into everyday language. Keep a journal for new words. Summarize each paragraph in the margins of the book.
-  - [**The Well-Educated Mind**](https://www.amazon.com/dp/039308096X): How to participate in the great human conversation. Keep a reading journal. Only write one sentence per chapter. Write a succinct and descriptive title for each book.
+  - [The Well-Educated Mind](https://www.amazon.com/dp/039308096X): How to participate in the great human conversation. Keep a reading journal. Only write one sentence per chapter. Write a succinct and descriptive title for each book.
   - [How to Read a Book](https://www.amazon.com/dp/0671212095): How to read non-fiction efficiently.
 - Eliminate clutter
   - [**The Bullet Journal Method**](http://www.amazon.com/dp/0525533338): Minimize number of words. One line per item. Habit tracking. Prefer concrete over abstract. Tremendous advise on how to live with intention. Success and improvement is empty and addictive if not connected to meaning and purpose. Pleasure used to be rare; now, it's a commodity. Contentedness is a byproduct of personal industry. Meaning is found in passion. Passion is found in curiosity. Safely indulge curiosity, try things on for size, without wasting time. Prefer small changes. Use the structure and urgency of time boxing to create flow. Focus on process, not goals/outcomes/achievements. Express gratitude: dig deep each day to find something new to be thankful for. Challenge yourself: what to learn, why, how, baby steps. Understand the value of mundane chores. Face challenge: 5 whys, brainstorm options, pick option based on enthusiasm, breakdown option into baby steps.
-  - [**Getting Things Done**](http://www.amazon.com/dp/0143126563): The brain is a poor tool for holding to do lists.
+  - [Getting Things Done](http://www.amazon.com/dp/0143126563): The brain is a poor tool for holding to do lists.
   - [The Life-Changing Magic of Tidying Up](https://www.amazon.com/dp/1607747308): Minimalism plus optimizing for joy.
   - [**Spark Joy**](https://www.amazon.com/dp/1607749726): Optimize for joy. Most people have three categories: things you love, things you don't love, and things you have to keep. Marie Kondo refuses to accept the third category. This uncompromising attitude allows her to optimize for joy in creative and surprisingly effective ways.
 - Be intentional about your habits
@@ -113,7 +113,7 @@
 
 ### Health
 - Maintain proper posture
-  - [**Becoming a Supple Leopard**](https://www.amazon.com/dp/1628600837): Pain is a symptom of misuse.
+  - [Becoming a Supple Leopard](https://www.amazon.com/dp/1628600837): Pain is a symptom of misuse.
   - [**Deskbound**](http://www.amazon.com/dp/1628600586): Expensive chairs are a scam. The important thing is to not remain in one position for  long periods of time.
 - Eat well
   - [In Defense of Food](https://www.amazon.com/dp/0143114964): Eat food. Not too much. Mostly plants.
@@ -136,10 +136,10 @@
   - [Words in Context](https://www.amazon.com/dp/477002780X): Boundaries in the semantic landscape are, for the most part, arbitrary.
 - Write well
   - [**Writing to Persuade**](https://www.amazon.com/dp/1631493051): Summarize other people's work as deliberate practice. Be concise. Use conversational tone. Speak to the moral values of your audience. Be concrete. Be personal. Share your personal narrative. Be curious; ask questions. Avoid jargon. Edit. Set the frame.
-  - [**The Elements of Style**](https://www.amazon.com/dp/0205313426): Writing style guide.
-  - [**On Writing Well**](https://www.amazon.com/dp/0060891548): Write for yourself.
+  - [The Elements of Style](https://www.amazon.com/dp/0205313426): Writing style guide.
+  - [On Writing Well](https://www.amazon.com/dp/0060891548): Write for yourself.
 - Speak well
-  - [**Words That Work In Business**](https://www.amazon.com/dp/1934336157): A simple recipe for how to apply Non-Violent Communication.
+  - [Words That Work In Business](https://www.amazon.com/dp/1934336157): A simple recipe for how to apply Non-Violent Communication.
 - Present well
   - [Made to Stick](https://www.amazon.com/dp/1400064287): How to present ideas in a compelling manner.
 <!--
@@ -185,7 +185,7 @@
   - [Lean Startup](http://www.amazon.com/dp/0307887898): Developing software is the most costly way to validate a business model. Be explicit about business model validation. Create short learning cycles for customer discovery. Use customer interviews, prototypes, concierge method, innovation accounting, MVP.
   - [B4B](http://www.amazon.com/dp/0986046205): Create pricing mechanism that ties customer's economic model to the service company's economic model. Use data to initiate and assess all projects.
   - [The Lean Enterprise](http://www.amazon.com/dp/1118852176): Teach everyone in the company innovation and business validation fundamental skills. Decentralize innovation. Drive all feature development based on data and validation.
-  - [**The Phoenix Project**](https://www.amazon.com/dp/1942788290): Slack: time waiting = time busy / time idle. Bottle neck. Kanban. WIP. Identify business goals. One-button deploy. One-button build. Pull.
+  - [The Phoenix Project](https://www.amazon.com/dp/1942788290): Slack: time waiting = time busy / time idle. Bottle neck. Kanban. WIP. Identify business goals. One-button deploy. One-button build. Pull.
 - Have effective meetings
   - [The Skilled Facilitator](http://www.amazon.com/dp/0787947237): The best way to improve how people make decisions is to serve as a model. Publicly declare observations and reasoning, and solicit feedback. It is essential for creating an environment that does not avoid conflict to name people specifically and publicly when undesirable behavior is observed. The only strategies that should be employed to influence others are those that can be publicly declared before using them, and they should be declared.
 <!--
@@ -216,11 +216,11 @@
   - [**How to Raise a Wild Child**](https://www.amazon.com/dp/0544279328): This book made me appreciate the importance of getting outside every day with the kids.
   - [**Let Them Eat Dirt**](https://www.amazon.com/dp/1616206497): Exposure to bacteria and microbes are essential for healthy digestive and immune system development.
 - Read to your child every day
-  - [**The Read-Aloud Handbook**](https://www.amazon.com/dp/0143133799): Read to your child every day.
+  - [The Read-Aloud Handbook](https://www.amazon.com/dp/0143133799): Read to your child every day.
   - [Igniting a Passion for Reading](https://www.amazon.com/dp/1571103856): How to have children fall in love with books, and how to have them develop in their ability to think and talk about books.
 - Parent as servant leader
   - [The Continuum Concept](https://www.amazon.com/dp/014019245X): An account of how the Yequana South American Indians raise their children. The Yequana hold their children continuously for the first year. They don't protect their children, and they don't coerce or make decisions for their children. The impact of these behaviors on the children is remarkable.
-  - [**No-Drama Discipline**](https://www.amazon.com/dp/1922247561): First connect, then redirect. Three questions: why did my child act this way? what lesson do i want to teach? how can I best teach it? Three mindsight outcomes: insight (help kids understand their own feelings and their responses to difficult situations), empathy (give kids practice reflecting on how their actions impact others), repair (ask kids what they can do to make things right).
+  - [No-Drama Discipline](https://www.amazon.com/dp/1922247561): First connect, then redirect. Three questions: why did my child act this way? what lesson do i want to teach? how can I best teach it? Three mindsight outcomes: insight (help kids understand their own feelings and their responses to difficult situations), empathy (give kids practice reflecting on how their actions impact others), repair (ask kids what they can do to make things right).
   - [**What Great Parents Do**](https://www.amazon.com/dp/0399176691): A ton of tips and mental models to reframe parenting from controller to servant leader.
   - [Peaceful Parent, Happy Kids](https://www.amazon.com/dp/0399160280): No punishment, no yelling, rough housing, do over, explain reasoning.
 - Minimize screen time, maximize unsupervised outdoor play
@@ -247,8 +247,8 @@
 -->
 
 ### Home Schooling
-- [**Dumbing Us Down**](https://www.amazon.com/dp/0865718547): Homeschooled kids in New York state are 5 to 10 years ahead of kids who go to public school.
-- [**The Well-Trained Mind**](https://www.amazon.com/dp/0393253627): Use classical education to home school your kids.
+- [Dumbing Us Down](https://www.amazon.com/dp/0865718547): Homeschooled kids in New York state are 5 to 10 years ahead of kids who go to public school.
+- [The Well-Trained Mind](https://www.amazon.com/dp/0393253627): Use classical education to home school your kids.
 
 <!--
 ### Biography
