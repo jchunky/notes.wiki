@@ -177,7 +177,7 @@
   - [User Story Mapping](http://www.amazon.com/dp/1491904909): Visualize the work.
   - [Extreme Programming Explained](http://www.amazon.com/dp/0321278658): Use test-driven development, pairing programming, refactoring, and simple design to build sustainable software.
 - Be explicit about responsibility and delegation levels
-  - [**The One Minute Manager**](https://www.amazon.com/dp/8172234996): A recipe for how to do explicit contracting.
+  - [The One Minute Manager](https://www.amazon.com/dp/8172234996): A recipe for how to do explicit contracting.
   - [The Responsibility Virus](https://www.amazon.com/dp/0465044107): On the costs of avoiding uncomfortable conversations, and how to hold such conversations well.
 - Cultivate leadership
   - [**Radical Candor**](https://www.amazon.com/dp/1250235375): The role of a leader is to cultivate leadership in everyone. Leadership is the ability to work collaboratively to create effective learning feedback cycles.
