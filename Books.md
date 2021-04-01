@@ -1,15 +1,15 @@
 ### History
-- [Origin Story](https://www.amazon.com/dp/0316392014): The drive toward systems of increasing complexity in history.
-- [**Sapiens**](https://www.amazon.com/dp/0062316095): The history of humanity. The arrow of history. Impacted how I think about colonialism, religion, and money. 
-- [**Zealot**](https://www.amazon.com/dp/140006922X): The history of Jesus Christ and the creation of Christianity.
-- [On Tyranny](https://www.amazon.com/dp/0804190119): On the patterns and presence of tyranny in the modern world.
+- [**Origin Story**](https://www.amazon.com/dp/0316392014): The drive toward systems of increasing complexity in history.
+- [Sapiens](https://www.amazon.com/dp/0062316095): The history of humanity. The arrow of history. Impacted how I think about colonialism, religion, and money. 
+- [Zealot](https://www.amazon.com/dp/140006922X): The history of Jesus Christ and the creation of Christianity.
+- [**On Tyranny**](https://www.amazon.com/dp/0804190119): On the patterns and presence of tyranny in the modern world.
 - [**Homo Deus**](https://www.amazon.com/dp/0062464310): The future of humanity. What holds humanities attention once war, disease, and poverty are overcome.
 <!--
 - [The Lessons of History](http://www.amazon.com/dp/143914995X)
 -->
 
 ### Philosophy
-- [The Stoic Challenge](http://www.amazon.com/dp/0393652491): The stoic reframes all setbacks as tests from the stoic gods. The point of reframing is not to suffer setbacks while remaining calm. The point is to experience setbacks without suffering.
+- [**The Stoic Challenge**](http://www.amazon.com/dp/0393652491): The stoic reframes all setbacks as tests from the stoic gods. The point of reframing is not to suffer setbacks while remaining calm. The point is to experience setbacks without suffering.
 - [A Guide to the Good Life](https://www.amazon.com/dp/0195374614): An introduction to Stoic thinking.
 - [**12 Rules for Life**](https://www.amazon.com/dp/0345816021): How to live well? Take on the maximum responsibility you can bear.
 - [**Beyond Order**](https://www.amazon.com/dp/0593084640): Play games so that others want to play with you. Nature is both provider and threat.
@@ -29,7 +29,7 @@
 -->
 
 ### Science
-- [Arithmetic](https://www.amazon.com/dp/067423751X): The history of counting.
+- [**Arithmetic**](https://www.amazon.com/dp/067423751X): The history of counting.
 - [**Algorithms to Live By**](https://www.amazon.com/dp/1250118360): How to apply computer algorithms to solve human problems.
 <!--
 - [Better](http://www.amazon.com/dp/0312427654): Once birth became a professional service, natural child birth was replaced with cesarians, since they scale better.
@@ -40,14 +40,14 @@
 -->
 
 ### Design
-- [**A Pattern Language**](https://www.amazon.com/dp/0195019199): How to resolve design forces to create habitable spaces.
+- [A Pattern Language](https://www.amazon.com/dp/0195019199): How to resolve design forces to create habitable spaces.
 - [The Design of Everyday Things](https://www.amazon.com/dp/0465050654): Design to maximize ease of user acquiring the same mental model as the designer.
 - Edward Tufte:
   - [The Visual Display of Quantitative Information](https://www.amazon.com/dp/0961392142)
   - [Envisioning Information](http://www.amazon.com/dp/0961392118)
   - [Visual Explanations](http://www.amazon.com/dp/0961392126)
   - [Beautiful Evidence](https://www.amazon.com/dp/0961392177): Avoid PowerPoint.
-- [Building the Cycling City](https://www.amazon.com/dp/1610918797): First, maximize pedestrian safety; next, cyclist safety; last, driver safety. 
+- [**Building the Cycling City**](https://www.amazon.com/dp/1610918797): First, maximize pedestrian safety; next, cyclist safety; last, driver safety. 
 <!--
 - [Don't Make Me Think](https://www.amazon.com/dp/0321965515)
 - [Grid Systems in Graphic Design](http://www.amazon.com/dp/3721201450)
