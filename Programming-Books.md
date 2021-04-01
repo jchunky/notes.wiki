@@ -1,15 +1,15 @@
 _Some of the links on this page are affiliate links. This means if you click on the link and purchase the item, I will receive an affiliate commission at no extra cost to you._
 
 ### Ruby 
-- [Head First Ruby](https://www.amazon.com/dp/1449372651)
+- [Head First Ruby](https://amzn.to/3uhWy6z)
 - [99 Bottles of OOP](https://www.sandimetz.com/99bottles)
   - [Code](https://exercism.io/my/tracks/ruby#exercise-beer-song)
-- [Practical Object-Oriented Design in Ruby](https://www.amazon.com/dp/0134456475). The goal of design is to reduce the cost of change. Interrogate. Cohesion. Depend on things that change less often. Hook methods. Shallow hierarchies. Let objects speak for themselves. No Services. Inheritance is evil; prefer composition. Use 'instance_double', not 'double'.
-- [Refactoring in Ruby](https://www.amazon.com/dp/0321545044)
+- [Practical Object-Oriented Design in Ruby](https://amzn.to/31GVbli). The goal of design is to reduce the cost of change. Interrogate. Cohesion. Depend on things that change less often. Hook methods. Shallow hierarchies. Let objects speak for themselves. No Services. Inheritance is evil; prefer composition. Use 'instance_double', not 'double'.
+- [Refactoring in Ruby](https://amzn.to/3fumNT7)
   - [Code](https://github.com/kevinrutherford/rrwb-code)
-- [Effective Testing with RSpec 3](https://www.amazon.com/dp/1680501984)
+- [Effective Testing with RSpec 3](https://amzn.to/3whupOx)
   - [RSpec Cheat Sheet](https://kapeli.com/cheat_sheets/RSpec_Expectations.docset/Contents/Resources/Documents/index)
-- [Rails 5 Test Prescriptions](https://www.amazon.com/dp/1680502506)
+- [Rails 5 Test Prescriptions](https://amzn.to/2PjqUqu)
 <!--
 - [Design Patterns in Ruby](http://www.amazon.com/dp/0321490452)
 - [Eloquent Ruby](https://www.amazon.com/dp/0321584104)
@@ -18,10 +18,10 @@ _Some of the links on this page are affiliate links. This means if you click on 
 -->
 
 ### Design
-- [Refactoring](https://www.amazon.com/dp/0134757599)
+- [Refactoring](https://amzn.to/3wk3di7)
   - [Code](https://github.com/jchunky/Theatrical-Players-Refactoring-Kata)
-- [Refactoring to Patterns](http://www.amazon.com/dp/0321213351)
-- [Head First Design Patterns](https://www.amazon.com/dp/149207800X)
+- [Refactoring to Patterns](https://amzn.to/31Ep3ik)
+- [Head First Design Patterns](https://amzn.to/2QTkM8B)
 <!--
 - [Implementation Patterns](http://www.amazon.com/dp/0321413091)
 - [Specification by Example](http://www.amazon.com/dp/1617290084)
@@ -47,8 +47,8 @@ _Some of the links on this page are affiliate links. This means if you click on 
 -->
 
 ### JavaScript
-- [Async JavaScript](https://www.amazon.com/dp/1937785270)
-- [Functional JavaScript](https://www.amazon.com/dp/1449360726)
+- [Async JavaScript](https://amzn.to/3fx6IMl)
+- [Functional JavaScript](https://amzn.to/3rHuUOr)
 <!--
 - [Secrets of the JavaScript Ninja](https://www.amazon.com/dp/193398869X)
 - [JavaScript: The Good Parts](http://www.amazon.com/dp/0596517742)
