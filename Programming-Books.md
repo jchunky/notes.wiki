@@ -1,3 +1,5 @@
+_Some of the links on this page are affiliate links. This means if you click on the link and purchase the item, I will receive an affiliate commission at no extra cost to you._
+
 ### Ruby 
 - [Head First Ruby](https://www.amazon.com/dp/1449372651)
 - [99 Bottles of OOP](https://www.sandimetz.com/99bottles)
