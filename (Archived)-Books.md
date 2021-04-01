@@ -138,7 +138,7 @@ _Some of the links on this page are affiliate links. This means if you click on 
   - [Words in Context](https://amzn.to/3rI9X5S): Boundaries in the semantic landscape are, for the most part, arbitrary.
 - Write well
   - [**Writing to Persuade**](https://amzn.to/3wbQe22): Summarize other people's work as deliberate practice. Be concise. Use conversational tone. Speak to the moral values of your audience. Be concrete. Be personal. Share your personal narrative. Be curious; ask questions. Avoid jargon. Edit. Set the frame.
-  - [The Elements of Style](https://amzn.to/3wi1Hgu): Writing style guide.
+  - [The Elements of Style](https://amzn.to/3cGG9Cv): Writing style guide.
   - [On Writing Well](https://amzn.to/3dojytz): Write for yourself.
 - Speak well
   - [Words That Work In Business](https://amzn.to/3wiNTT6): A simple recipe for how to apply Non-Violent Communication.
