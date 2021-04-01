@@ -1,20 +1,20 @@
 _Some of the links on this page are affiliate links. This means if you click on the link and purchase the item, I will receive an affiliate commission at no extra cost to you._
 
 ### History
-- [**Origin Story**](https://www.amazon.com/dp/0316392014): The drive toward systems of increasing complexity in history.
-- [Sapiens](https://www.amazon.com/dp/0062316095): The history of humanity. The arrow of history. Impacted how I think about colonialism, religion, and money. 
-- [Zealot](https://www.amazon.com/dp/140006922X): The history of Jesus Christ and the creation of Christianity.
-- [**On Tyranny**](https://www.amazon.com/dp/0804190119): On the patterns and presence of tyranny in the modern world.
-- [**Homo Deus**](https://www.amazon.com/dp/0062464310): The future of humanity. What holds humanities attention once war, disease, and poverty are overcome.
+- [**Origin Story**](https://amzn.to/2PsWS3x): The drive toward systems of increasing complexity in history.
+- [Sapiens](https://amzn.to/3uhXmbB): The history of humanity. The arrow of history. Impacted how I think about colonialism, religion, and money. 
+- [Zealot](https://amzn.to/3ucEBWL): The history of Jesus Christ and the creation of Christianity.
+- [**On Tyranny**](https://amzn.to/39yQL4u): On the patterns and presence of tyranny in the modern world.
+- [**Homo Deus**](https://amzn.to/3cEXHyU): The future of humanity. What holds humanities attention once war, disease, and poverty are overcome.
 <!--
 - [The Lessons of History](http://www.amazon.com/dp/143914995X)
 -->
 
 ### Philosophy
-- [**The Stoic Challenge**](http://www.amazon.com/dp/0393652491): The stoic reframes all setbacks as tests from the stoic gods. The point of reframing is not to suffer setbacks while remaining calm. The point is to experience setbacks without suffering.
-- [A Guide to the Good Life](https://www.amazon.com/dp/0195374614): An introduction to Stoic thinking.
-- [**12 Rules for Life**](https://www.amazon.com/dp/0345816021): How to live well? Take on the maximum responsibility you can bear.
-- [**Beyond Order**](https://www.amazon.com/dp/0593084640): Play games so that others want to play with you. Nature is both provider and threat.
+- [**The Stoic Challenge**](https://amzn.to/3fyjCtm): The stoic reframes all setbacks as tests from the stoic gods. The point of reframing is not to suffer setbacks while remaining calm. The point is to experience setbacks without suffering.
+- [A Guide to the Good Life](https://amzn.to/3rK5P5s): An introduction to Stoic thinking.
+- [**12 Rules for Life**](https://amzn.to/3mirJf5): How to live well? Take on the maximum responsibility you can bear.
+- [**Beyond Order**](https://amzn.to/3dnJNR3): Play games so that others want to play with you. Nature is both provider and threat.
 <!--
 - [Ego Is the Enemy](http://www.amazon.com/dp/1591847818)
 - [Everything Is F*cked](https://www.amazon.com/dp/0062888439): We are hardcoded for 7 happiness. I will never be happier than right now. Now is the happiest point of my life.
@@ -31,8 +31,8 @@ _Some of the links on this page are affiliate links. This means if you click on 
 -->
 
 ### Science
-- [**Arithmetic**](https://www.amazon.com/dp/067423751X): The history of counting.
-- [**Algorithms to Live By**](https://www.amazon.com/dp/1250118360): How to apply computer algorithms to solve human problems.
+- [**Arithmetic**](https://amzn.to/3dnJGF7): The history of counting.
+- [**Algorithms to Live By**](https://amzn.to/31CBpHR): How to apply computer algorithms to solve human problems.
 <!--
 - [Better](http://www.amazon.com/dp/0312427654): Once birth became a professional service, natural child birth was replaced with cesarians, since they scale better.
 - [Cosmos](http://www.amazon.com/dp/0345331354): War correlates with 2 things: the suppression of sexual behavior among adolescents and the absence of physical affection for the young.
@@ -42,14 +42,14 @@ _Some of the links on this page are affiliate links. This means if you click on 
 -->
 
 ### Design
-- [A Pattern Language](https://www.amazon.com/dp/0195019199): How to resolve design forces to create habitable spaces.
-- [The Design of Everyday Things](https://www.amazon.com/dp/0465050654): Design to maximize ease of user acquiring the same mental model as the designer.
+- [A Pattern Language](https://amzn.to/3mblFox): How to resolve design forces to create habitable spaces.
+- [The Design of Everyday Things](https://amzn.to/3cDTdZw): Design to maximize ease of user acquiring the same mental model as the designer.
 - Edward Tufte:
-  - [The Visual Display of Quantitative Information](https://www.amazon.com/dp/0961392142)
-  - [Envisioning Information](http://www.amazon.com/dp/0961392118)
-  - [Visual Explanations](http://www.amazon.com/dp/0961392126)
-  - [Beautiful Evidence](https://www.amazon.com/dp/0961392177): Avoid PowerPoint.
-- [**Building the Cycling City**](https://www.amazon.com/dp/1610918797): First, maximize pedestrian safety; next, cyclist safety; last, driver safety. 
+  - [The Visual Display of Quantitative Information](https://amzn.to/2PsXxC3)
+  - [Envisioning Information](https://amzn.to/3sKb5Y9)
+  - [Visual Explanations](https://amzn.to/3cEu2Wv)
+  - [Beautiful Evidence](https://amzn.to/3uhXXdl): Avoid PowerPoint.
+- [**Building the Cycling City**](https://amzn.to/39xKLJs): First, maximize pedestrian safety; next, cyclist safety; last, driver safety. 
 <!--
 - [Don't Make Me Think](https://www.amazon.com/dp/0321965515)
 - [Grid Systems in Graphic Design](http://www.amazon.com/dp/3721201450)
@@ -60,7 +60,7 @@ _Some of the links on this page are affiliate links. This means if you click on 
 -->
 
 ### Fiction
-- [**Exhalation**](https://www.amazon.com/dp/1101947888): Entropy. AI emergence as children being nurtured. Multiple dimensions as source of addiction. Self-deception in personal narratives. Evidence of both God and that we are not the center. Proof that we have no free will.
+- [**Exhalation**](https://amzn.to/3wg4QgR): Entropy. AI emergence as children being nurtured. Multiple dimensions as source of addiction. Self-deception in personal narratives. Evidence of both God and that we are not the center. Proof that we have no free will.
 <!--
 - [Anathem](http://www.amazon.com/dp/0061694940)
 - [More Than Human](http://www.amazon.com/dp/0375703713)
