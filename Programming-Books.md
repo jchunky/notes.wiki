@@ -1,6 +1,7 @@
 ### Ruby 
 - [Head First Ruby](https://www.amazon.com/dp/1449372651)
 - [99 Bottles of OOP](https://www.sandimetz.com/99bottles)
+  - [Code](https://exercism.io/my/tracks/ruby#exercise-beer-song)
 - [Practical Object-Oriented Design in Ruby](https://www.amazon.com/dp/0134456475). The goal of design is to reduce the cost of change. Interrogate. Cohesion. Depend on things that change less often. Hook methods. Shallow hierarchies. Let objects speak for themselves. No Services. Inheritance is evil; prefer composition. Use 'instance_double', not 'double'.
 - [Refactoring in Ruby](https://www.amazon.com/dp/0321545044)
   - [Code](https://github.com/kevinrutherford/rrwb-code)
