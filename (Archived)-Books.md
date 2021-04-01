@@ -2,7 +2,7 @@ _Some of the links on this page are affiliate links. This means if you click on 
 
 ### Psychology
 - Understand healthy and unhealthy patterns in psychological development
-  - [The Developing Mind](https://amzn.to/3md36jL): The brain is principally a tool for social navigation. Consequently, the most influential stimulus in the development of a child is the quality of the emotional interaction the child has with adults.
+  - [The Developing Mind](https://amzn.to/3cEKMgw): The brain is principally a tool for social navigation. Consequently, the most influential stimulus in the development of a child is the quality of the emotional interaction the child has with adults.
   - [In the Realm of Hungry Ghosts](https://amzn.to/2PiHCq0): Functional differentiation is the ability to function depending on certain conditions in the environments. Basic differentiation is the ability to function independent of the environmental context. Lack of attunement in the first 3 years of life makes people vulnerable to addiction. Attunement happens when a child feels understood, accepted, mirrored. Bare attention. Counter will: we naturally resist external and internal imposition. Shame destroys motivation.
   - [When the Body Says No](https://amzn.to/3dFjwOn): If you don't say "no", your body will do so in the form of illness.
   - [The Road Less Traveled](https://amzn.to/31ARkpV): On infatuation, love, and the development of ego boundaries.
