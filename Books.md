@@ -1,3 +1,5 @@
+_Some of the links on this page are affiliate links. This means if you click on the link and purchase the item, I will receive an affiliate commission at no extra cost to you._
+
 ### History
 - [**Origin Story**](https://www.amazon.com/dp/0316392014): The drive toward systems of increasing complexity in history.
 - [Sapiens](https://www.amazon.com/dp/0062316095): The history of humanity. The arrow of history. Impacted how I think about colonialism, religion, and money. 
