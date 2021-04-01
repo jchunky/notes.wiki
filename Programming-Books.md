@@ -16,7 +16,7 @@
 
 ### Design
 - [Refactoring](https://www.amazon.com/dp/0134757599)
-  - [Theatrical Players](https://github.com/jchunky/Theatrical-Players-Refactoring-Kata)
+  - [Code sample](https://github.com/jchunky/Theatrical-Players-Refactoring-Kata)
 - [Refactoring to Patterns](http://www.amazon.com/dp/0321213351)
 - [Head First Design Patterns](https://www.amazon.com/dp/149207800X)
 <!--
