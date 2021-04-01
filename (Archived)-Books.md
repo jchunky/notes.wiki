@@ -1,3 +1,5 @@
+_Some of the links on this page are affiliate links. This means if you click on the link and purchase the item, I will receive an affiliate commission at no extra cost to you._
+
 ### Psychology
 - Understand healthy and unhealthy patterns in psychological development
   - [The Developing Mind](https://www.amazon.com/dp/1572307404): The brain is principally a tool for social navigation. Consequently, the most influential stimulus in the development of a child is the quality of the emotional interaction the child has with adults.
