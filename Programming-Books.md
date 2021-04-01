@@ -3,7 +3,7 @@
 - [99 Bottles of OOP](https://www.sandimetz.com/99bottles)
 - [Practical Object-Oriented Design in Ruby](https://www.amazon.com/dp/0134456475). The goal of design is to reduce the cost of change. Interrogate. Cohesion. Depend on things that change less often. Hook methods. Shallow hierarchies. Let objects speak for themselves. No Services. Inheritance is evil; prefer composition. Use 'instance_double', not 'double'.
 - [Refactoring in Ruby](https://www.amazon.com/dp/0321545044)
-  - [Code samples](https://github.com/kevinrutherford/rrwb-code)
+  - [Code](https://github.com/kevinrutherford/rrwb-code)
 - [Effective Testing with RSpec 3](https://www.amazon.com/dp/1680501984)
   - [RSpec Cheat Sheet](https://kapeli.com/cheat_sheets/RSpec_Expectations.docset/Contents/Resources/Documents/index)
 - [Rails 5 Test Prescriptions](https://www.amazon.com/dp/1680502506)
@@ -16,7 +16,7 @@
 
 ### Design
 - [Refactoring](https://www.amazon.com/dp/0134757599)
-  - [Code sample](https://github.com/jchunky/Theatrical-Players-Refactoring-Kata)
+  - [Code](https://github.com/jchunky/Theatrical-Players-Refactoring-Kata)
 - [Refactoring to Patterns](http://www.amazon.com/dp/0321213351)
 - [Head First Design Patterns](https://www.amazon.com/dp/149207800X)
 <!--
