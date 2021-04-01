@@ -113,11 +113,11 @@
 
 ### Health
 - Maintain proper posture
-  - [Becoming a Supple Leopard](https://www.amazon.com/dp/1628600837): Pain is a symptom of misuse.
+  - [**Becoming a Supple Leopard**](https://www.amazon.com/dp/1628600837): Pain is a symptom of misuse.
   - [**Deskbound**](http://www.amazon.com/dp/1628600586): Expensive chairs are a scam. The important thing is to not remain in one position for  long periods of time.
 - Eat well
-  - [In Defense of Food](https://www.amazon.com/dp/0143114964): Eat food. Not too much. Mostly plants.
-  - [Why We Get Fat](http://www.amazon.com/dp/0307474259): Body weight is not determined by calorie intake. It's determined by insulin levels. Insulin levels are determined by the amount of sugar and carbs consumed.
+  - [**In Defense of Food**](https://www.amazon.com/dp/0143114964): Eat food. Not too much. Mostly plants.
+  - [**Why We Get Fat**](http://www.amazon.com/dp/0307474259): Body weight is not determined by calorie intake. It's determined by insulin levels. Insulin levels are determined by the amount of sugar and carbs consumed.
 - Sleep well
   - [**Why We Sleep**](https://www.amazon.com/dp/1501144324): Sleep 7 hours. Turn down the lights. No computer in the bedroom. Set a 10pm alarm to turn off lights. Each night of bad sleep is permanent harm. Nature has no defense against sleep deprivation.
     - Has some [bad science](https://guzey.com/books/why-we-sleep/), but still a good read.
