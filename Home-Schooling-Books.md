@@ -1,3 +1,5 @@
+_Some of the links on this page are affiliate links. This means if you click on the link and purchase the item, I will receive an affiliate commission at no extra cost to you._
+
 ### Activity Books
 - [Step-by-step Drawing Book](https://www.amazon.ca/dp/140956519X) (age 5)
 
