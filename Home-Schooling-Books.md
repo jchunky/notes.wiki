@@ -1,7 +1,7 @@
 _Some of the links on this page are affiliate links. This means if you click on the link and purchase the item, I will receive an affiliate commission at no extra cost to you._
 
 ### Activity Books
-- [Step-by-step Drawing Book](https://www.amazon.ca/dp/140956519X) (age 5)
+- [Step-by-step Drawing Book](https://amzn.to/3wl74vm) (age 5)
 
 <!--
 ### History
@@ -12,11 +12,11 @@ _Some of the links on this page are affiliate links. This means if you click on 
 -->
 
 ### Language 
-- [Teach Your Child to Read in 100 Easy Lessons](https://www.amazon.ca/dp/0671631985) (age 5)
-- [Phonics Pathways](https://www.amazon.ca/dp/1118022432) (age 5)
-- [First Language Lessons](https://www.amazon.ca/s?k=first+language+lessons&i=stripbooks) (grades 1-4)
-- [Merriam-Webster Children's Dictionary](https://www.amazon.ca/dp/1465488820) (age 6)
-- [Merriam-Webster Collegiate Dictionary](https://www.amazon.ca/dp/0877798095)
+- [Teach Your Child to Read in 100 Easy Lessons](https://amzn.to/3wsSZwe) (age 5)
+- [Phonics Pathways](https://amzn.to/3dtx3ID) (age 5)
+- [First Language Lessons](https://amzn.to/2OfkHeA) (grades 1-4)
+- [Merriam-Webster Children's Dictionary](https://amzn.to/39yIk9e) (age 6)
+- [Merriam-Webster Collegiate Dictionary](https://amzn.to/3drMu44)
 <!--
 - [First Illustrated Grammar And Punctuation](https://www.amazon.ca/dp/1474924514) (age 8)
 - [Scholastic Pocket Dictionary of Synonyms, Antonyms, Homonyms](https://www.amazon.ca/dp/0545426677) (age 8)
@@ -27,8 +27,8 @@ _Some of the links on this page are affiliate links. This means if you click on 
 -->
 
 ### Math
-- [Singapore Math](https://www.amazon.ca/s?i=stripbooks&rh=p_27%3ASingapore+Asian+Publishers) (grades 1-6)
-- [Jump at Home](https://www.amazon.ca/s?k=jump+at+home+john+mighton&i=stripbooks) (grades 1-8)
+- [Singapore Math](https://amzn.to/3cGkUkj) (grades 1-6)
+- [Jump at Home](https://amzn.to/3fxcLkb) (grades 1-8)
 <!--
 - [How to Be Good at Math](https://www.amazon.ca/dp/1465435751) (age 7)
 - [How to Be Good at Science](https://www.amazon.ca/dp/1465473599) (age 9)
@@ -46,8 +46,8 @@ _Some of the links on this page are affiliate links. This means if you click on 
 -->
 
 ### Encyclopedias
-- [Natural History](https://www.amazon.ca/dp/0756667526) (age 5)
-- [Visual Encyclopedia](https://www.amazon.ca/dp/1465499946) (age 9)
+- [Natural History](https://amzn.to/31zB3BQ) (age 5)
+- [Visual Encyclopedia](https://amzn.to/3wfpuhc) (age 9)
 <!--
 - [My Encyclopedia of Very Important Things](https://www.amazon.ca/dp/146544968X) (age 5)
 - [One Million Things](https://www.amazon.ca/dp/146548051X) (age 5)
