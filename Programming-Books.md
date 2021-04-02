@@ -5,7 +5,7 @@ _Some of the links on this page are affiliate links. This means if you click on 
 - [99 Bottles of OOP](https://www.sandimetz.com/99bottles)
   - [Code](https://exercism.io/my/tracks/ruby#exercise-beer-song)
 - [Practical Object-Oriented Design in Ruby](https://amzn.to/31GVbli). The goal of design is to reduce the cost of change. Interrogate. Cohesion. Depend on things that change less often. Hook methods. Shallow hierarchies. Let objects speak for themselves. No Services. Inheritance is evil; prefer composition. Use 'instance_double', not 'double'.
-  - [Code](https://github.com/skmetz/poodr)
+  - [Code](https://github.com/skmetz/poodr2)
 - [Refactoring in Ruby](https://amzn.to/3fumNT7)
   - [Code](https://github.com/kevinrutherford/rrwb-code)
 - [Effective Testing with RSpec 3](https://amzn.to/3whupOx)
