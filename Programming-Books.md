@@ -8,6 +8,8 @@ _Some of the links on this page are affiliate links. This means if you click on 
   - [Code](https://github.com/skmetz/poodr2)
 - [Refactoring in Ruby](https://amzn.to/3fumNT7)
   - [Code](https://github.com/kevinrutherford/rrwb-code)
+- [Refactoring: Ruby Edition](https://amzn.to/3uhG0vc)
+  - [Code](https://github.com/chap/Refactoring-Ruby-Edition/commit/93be77f185b5aac232bbec72100e8c81e3edf3b4)
 - [Effective Testing with RSpec 3](https://amzn.to/3whupOx)
   - [RSpec Cheat Sheet](https://kapeli.com/cheat_sheets/RSpec_Expectations.docset/Contents/Resources/Documents/index)
 - [Rails 5 Test Prescriptions](https://amzn.to/2PjqUqu)
@@ -42,7 +44,6 @@ _Some of the links on this page are affiliate links. This means if you click on 
 - [Objects on Rails](http://objectsonrails.com/)
 - [Rails As She Is Spoke](http://railsoopbook.com/)
 - [Rebuilding Rails](https://rebuilding-rails.com/)
-- [Refactoring: Ruby Edition](http://www.amazon.com/dp/0321603508)
 - [Release It](http://www.amazon.com/dp/0978739213)
 - [Structure and Interpretation of Computer Programs](http://mitpress.mit.edu/sicp/full-text/book/book.html)
 -->
