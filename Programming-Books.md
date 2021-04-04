@@ -1,18 +1,16 @@
-_Some of the links on this page are affiliate links. This means if you click on the link and purchase the item, I will receive an affiliate commission at no extra cost to you._
-
 ### Ruby 
-- [Head First Ruby](https://amzn.to/3uhWy6z)
+- [Head First Ruby](https://www.amazon.com/dp/1449372651)
 - [99 Bottles of OOP](https://www.sandimetz.com/99bottles)
   - [Code](https://exercism.io/my/tracks/ruby#exercise-beer-song)
-- [Practical Object-Oriented Design in Ruby](https://amzn.to/31GVbli). The goal of design is to reduce the cost of change. Interrogate. Cohesion. Depend on things that change less often. Hook methods. Shallow hierarchies. Let objects speak for themselves. No Services. Inheritance is evil; prefer composition. Use 'instance_double', not 'double'.
+- [Practical Object-Oriented Design in Ruby](https://www.amazon.com/dp/0134456475). The goal of design is to reduce the cost of change. Interrogate. Cohesion. Depend on things that change less often. Hook methods. Shallow hierarchies. Let objects speak for themselves. No Services. Inheritance is evil; prefer composition. Use 'instance_double', not 'double'.
   - [Code](https://github.com/skmetz/poodr2)
-- [Refactoring in Ruby](https://amzn.to/3fumNT7)
+- [Refactoring in Ruby](https://www.amazon.com/dp/0321545044)
   - [Code](https://github.com/jchunky/rrwb-code)
-- [Refactoring: Ruby Edition](https://amzn.to/3uhG0vc)
+- [Refactoring: Ruby Edition](https://www.amazon.com/dp/0321984137)
   - [Code](https://github.com/chap/Refactoring-Ruby-Edition/commit/93be77f185b5aac232bbec72100e8c81e3edf3b4)
-- [Effective Testing with RSpec 3](https://amzn.to/3whupOx)
+- [Effective Testing with RSpec 3](https://www.amazon.com/dp/1680501984)
   - [RSpec Cheat Sheet](https://kapeli.com/cheat_sheets/RSpec_Expectations.docset/Contents/Resources/Documents/index)
-- [Rails 5 Test Prescriptions](https://amzn.to/2PjqUqu)
+- [Rails 5 Test Prescriptions](https://www.amazon.com/dp/1680502506)
 <!--
 - [Design Patterns in Ruby](http://www.amazon.com/dp/0321490452)
 - [Eloquent Ruby](https://www.amazon.com/dp/0321584104)
@@ -21,10 +19,10 @@ _Some of the links on this page are affiliate links. This means if you click on 
 -->
 
 ### Design
-- [Refactoring](https://amzn.to/3wk3di7)
+- [Refactoring](https://www.amazon.com/dp/0134757599)
   - [Code](https://github.com/jchunky/Theatrical-Players-Refactoring-Kata)
-- [Refactoring to Patterns](https://amzn.to/31Ep3ik)
-- [Head First Design Patterns](https://amzn.to/2QTkM8B)
+- [Refactoring to Patterns](http://www.amazon.com/dp/0321213351)
+- [Head First Design Patterns](https://www.amazon.com/dp/149207800X)
 <!--
 - [Implementation Patterns](http://www.amazon.com/dp/0321413091)
 - [Specification by Example](http://www.amazon.com/dp/1617290084)
@@ -49,8 +47,8 @@ _Some of the links on this page are affiliate links. This means if you click on 
 -->
 
 ### JavaScript
-- [Async JavaScript](https://amzn.to/3fx6IMl)
-- [Functional JavaScript](https://amzn.to/3rHuUOr)
+- [Async JavaScript](https://www.amazon.com/dp/1937785270)
+- [Functional JavaScript](https://www.amazon.com/dp/1449360726)
 <!--
 - [Secrets of the JavaScript Ninja](https://www.amazon.com/dp/193398869X)
 - [JavaScript: The Good Parts](http://www.amazon.com/dp/0596517742)
