@@ -78,7 +78,7 @@
   - [**Spark Joy**](https://www.amazon.com/dp/1607749726): Optimize for joy. Most people have three categories: things you love, things you don't love, and things you have to keep. Marie Kondo refuses to accept the third category. This uncompromising attitude allows her to optimize for joy in creative and surprisingly effective ways.
 - Be intentional about your habits
   - [The Miracle Morning](https://www.amazon.com/dp/0979019710): Keep a metrics journal. Develop self-awareness. Change your relationship with yourself to intentionally become the person you want to be.
-  - [**Better Than Before**](https://www.amazon.com/dp/0385348614): Know thyself. Do only once or every day.
+  - [Better Than Before](https://www.amazon.com/dp/0385348614): Know thyself. Do only once or every day.
   - [**Atomic Habits**](https://www.amazon.com/dp/0735211299): Identity and habits form a feedback loop. Point and call: make all habits conscious. Inventory and evaluate all habits. Habit stacking. One space, one use. Social norms. Fall in love with boredom.
   - [Happier at Home](https://www.amazon.com/dp/0307886786): Identify your personal principles. Stay true to yourself. Experiment.
 - Create a wealth of attention
@@ -215,7 +215,7 @@
 
 ### Parenting
 - Spend time outside every day
-  - [**How to Raise a Wild Child**](https://www.amazon.com/dp/0544279328): This book made me appreciate the importance of getting outside every day with the kids.
+  - [How to Raise a Wild Child](https://www.amazon.com/dp/0544279328): This book made me appreciate the importance of getting outside every day with the kids.
   - [**Let Them Eat Dirt**](https://www.amazon.com/dp/1616206497): Exposure to bacteria and microbes are essential for healthy digestive and immune system development.
 - Read to your child every day
   - [The Read-Aloud Handbook](https://www.amazon.com/dp/0143133799): Read to your child every day.
