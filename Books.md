@@ -13,6 +13,7 @@
 - [A Guide to the Good Life](https://www.amazon.com/dp/0195374614): An introduction to Stoic thinking.
 - [**12 Rules for Life**](https://www.amazon.com/dp/0345816021): How to live well? Take on the maximum responsibility you can bear.
 - [**Beyond Order**](https://www.amazon.com/dp/0593084640): Play games so that others want to play with you. Nature is both provider and threat.
+- [Meditations](http://www.amazon.com/dp/B011T85VDC): Assess the ethical value of all habits. Change your motivation to align with ethical value. Work continuously to close the gap between behavior and ethical value.
 <!--
 - [Ego Is the Enemy](http://www.amazon.com/dp/1591847818)
 - [Everything Is F*cked](https://www.amazon.com/dp/0062888439): We are hardcoded for 7 happiness. I will never be happier than right now. Now is the happiest point of my life.
