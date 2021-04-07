@@ -5,6 +5,7 @@
   - [When the Body Says No](https://www.amazon.com/dp/0470923350): If you don't say "no", your body will do so in the form of illness.
   - [The Road Less Traveled](http://www.amazon.com/dp/0743238257): On infatuation, love, and the development of ego boundaries.
   - [Far From the Tree](https://www.amazon.com/dp/0743236718): This removed all fear I had of having children. This book shows that most people have a great capacity for meeting challenge. Challenge is something we work hard to avoid, but it can serve to give meaning to our lives.
+  - [Braving the Wilderness](https://www.amazon.com/dp/0812985818): Acknowledge your pain, gain empathy.
 - Avoid deception
   - [Influence](https://www.amazon.com/dp/0062937650): Defense from reciprocation: distinguish between favor and compliance trick. Defense from consistency: follow your gut; tell person the trick they are employing; ask yourself if you would do the same thing if you could go back in time.
   - [Games Criminals Play](https://www.amazon.com/dp/0960522603): In any interaction, the person with the strongest agenda and preparation will determine the outcome. Any time you feel like you can't talk to someone (because of embarrassment or fear), you should immediately talk to someone to gain perspective and insight.
@@ -252,13 +253,11 @@
 - [Dumbing Us Down](https://www.amazon.com/dp/0865718547): Homeschooled kids in New York state are 5 to 10 years ahead of kids who go to public school.
 - [The Well-Trained Mind](https://www.amazon.com/dp/0393253627): Use classical education to home school your kids.
 
-<!--
 ### Biography
-- [Educated](https://www.amazon.com/dp/0399590501)
-- [Hillbilly Elegy](https://www.amazon.com/dp/0062300547)
+- [**Educated**](https://www.amazon.com/dp/0399590501)
+- [**Hillbilly Elegy**](https://www.amazon.com/dp/0062300547)
 - [The Autobiography of Benjamin Franklin](https://www.amazon.com/dp/1517387337)
 - [The Story of a Soul](https://www.amazon.com/dp/0935216588)
--->
 
 <!--
 ### Games
