@@ -257,7 +257,7 @@
 - [**Educated**](https://www.amazon.com/dp/0399590501)
 - [**Hillbilly Elegy**](https://www.amazon.com/dp/0062300547)
 - [The Autobiography of Benjamin Franklin](https://www.amazon.com/dp/0393935612)
-- [The Story of a Soul](https://www.amazon.com/dp/0935216588)
+- [The Story of a Soul](https://www.amazon.com/dp/0385029039)
 
 <!--
 ### Games
