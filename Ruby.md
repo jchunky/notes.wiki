@@ -162,6 +162,7 @@
 - [Boundaries by Gary Bernhardt](https://www.destroyallsoftware.com/talks/boundaries)
 - [Component-based Architectures in Ruby and Rails by Stephan Hagemann](https://www.youtube.com/watch?v=-54SDanDC00)
 - [Computer Science Basics by Briana Marie](https://www.youtube.com/playlist?list=PLWKjhJtqVAbmfoj2Th9fvxhHIeqFO7wOy)
+- [Don't Settle for Poor Names (or for Poor Design) by Alistair McKinnell](https://www.youtube.com/watch?v=j5o-lUF_nJs)
 - [Inventing on Principle by Bret Victor](https://www.youtube.com/watch?v=PUv66718DII)
 - [Modeling on the Right Side of the Brain by Nicholas Henry](https://www.youtube.com/watch?v=ABIvpz50cKU)
 - [Outside-In by Avdi Grimm](http://everydayrails.com/2014/01/15/outside-in-example-ruby-tapas.html)
