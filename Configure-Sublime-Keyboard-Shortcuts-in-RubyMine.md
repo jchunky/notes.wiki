@@ -1,6 +1,6 @@
 | Action | RubyMine Shortcut | Sublime/Custom Shortcut |
 | --- | --- | --- |
-| Delete Line | &#x2318; Delete | &#x21E7; &#x2303; K |
+| Delete Line | &#x2318; &#x232B; | &#x21E7; &#x2303; K |
 | Duplicate Line or Selection | &#x2318; D | &#x2325; D |
 | Go to File | &#x21E7; &#x2318; O | &#x2318; T |
 | Indent Line or Selection | &#x21E5; | &#x2318; ] |
