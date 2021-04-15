@@ -51,7 +51,6 @@
   - [The Design of Everyday Things](https://www.amazon.com/dp/0465050654): Design to maximize ease of user acquiring the same mental model as the designer.
   - [Don't Make Me Think](https://www.amazon.com/dp/0321965515)
   - [The Non-Designer's Design Book](https://www.amazon.com/dp/0133966151)
-  - [Lean UX](https://www.amazon.com/dp/1491953608)
 - [**Building the Cycling City**](https://www.amazon.com/dp/1610918797): First, maximize pedestrian safety; next, cyclist safety; last, driver safety. 
 <!--
 - [Grid Systems in Graphic Design](http://www.amazon.com/dp/3721201450)
@@ -262,6 +261,7 @@
   - [**Radical Candor**](https://www.amazon.com/dp/1250235375): The role of a leader is to cultivate leadership in everyone. Leadership is the ability to work collaboratively to create effective learning feedback cycles.
 - Use data and short feedback cycles to drive innovation
   - [Lean Startup](http://www.amazon.com/dp/0307887898): Developing software is the most costly way to validate a business model. Be explicit about business model validation. Create short learning cycles for customer discovery. Use customer interviews, prototypes, concierge method, innovation accounting, MVP.
+  - [Lean UX](https://www.amazon.com/dp/1491953608)
   - [B4B](http://www.amazon.com/dp/0986046205): Create pricing mechanism that ties customer's economic model to the service company's economic model. Use data to initiate and assess all projects.
   - [The Lean Enterprise](http://www.amazon.com/dp/1118852176): Teach everyone in the company innovation and business validation fundamental skills. Decentralize innovation. Drive all feature development based on data and validation.
   - [The Phoenix Project](https://www.amazon.com/dp/1942788290): Slack: time waiting = time busy / time idle. Bottle neck. Kanban. WIP. Identify business goals. One-button deploy. One-button build. Pull.
