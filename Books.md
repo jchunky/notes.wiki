@@ -4,7 +4,7 @@
 - [Zealot](https://www.amazon.com/dp/140006922X): The history of Jesus Christ and the creation of Christianity.
 - [**Homo Deus<!--2017-->**](https://www.amazon.com/dp/0062464310): The future of humanity. What holds humanities attention once war, disease, and poverty are overcome.
 <!--
-- [**On Tyranny<!--2017-->**](https://www.amazon.com/dp/0804190119): On the patterns and presence of tyranny in the modern world.
+- [On Tyranny](https://www.amazon.com/dp/0804190119): On the patterns and presence of tyranny in the modern world.
 - [The Lessons of History](http://www.amazon.com/dp/143914995X)
 -->
 
