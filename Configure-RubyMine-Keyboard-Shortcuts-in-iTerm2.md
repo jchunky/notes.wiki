@@ -5,7 +5,7 @@
   1. Remove entry for &#x2325;&#x2190;
   1. Remove entry for &#x2325;&#x2192;
 
-  NOTE: The above steps are necessary to allow the &#x2325;&#x2190; and &#x2325;&#x2192; shortcuts to work.
+  NOTE: The above steps are necessary to allow the &#x2325;&#x2190; and &#x2325;&#x2192; shortcuts in the next step to work.
 
 ### 2. iTerm2 Preferences -> Keys -> Key Bindings
 
