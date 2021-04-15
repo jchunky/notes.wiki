@@ -3,8 +3,8 @@
 | Delete Line | &#x2318; Delete | &#x21E7; &#x2303; K |
 | Duplicate Line or Selection | &#x2318; D | &#x2325; D |
 | Go to File | &#x21E7; &#x2318; O | &#x2318; T |
-| Indent Line or Selection | Indent | &#x2318; ] |
-| Unindent Line or Selection | &#x21E7; Indent | &#x2318; [ |
+| Indent Line or Selection | &#x21E5; | &#x2318; ] |
+| Unindent Line or Selection | &#x21E7; &#x21E5; | &#x2318; [ |
 | Join Lines | &#x2303; &#x21E7; J | &#x2318; J |
 | Move Caret to Text End | fn &#x2318; &#x2192; | &#x2318; &#x2193; |
 | Move Caret to Text End with Selection | &#x21E7; fn &#x2318; &#x2192; | &#x21E7; &#x2318; &#x2193; |
