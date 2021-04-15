@@ -17,6 +17,6 @@
 | Extract Module | | F7 |
 | Add Selection for Next Occurrence | &#x2303; G | &#x2318; D |
 | Unselect Occurrence | &#x21E7; &#x2303; G | &#x21E7; &#x2318; D |
-| Select All Occurrences | &#x21E7; &#x2303; G | &#x2325; &#x2318; D |
+| Select All Occurrences | &#x2318; &#x2303; G | &#x2325; &#x2318; D |
 | Add Carets to Ends of Selected Lines | &#x21E7; &#x2325; G | &#x21E7; &#x2325; D |
 
