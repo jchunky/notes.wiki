@@ -158,7 +158,7 @@
 - [**Go Ahead, Make a Mess by Sandi Metz**](https://www.youtube.com/watch?v=mpA2F1In41w)
 - [**Polly want a message by Sandi Metz**](https://www.youtube.com/watch?v=XXi_FBrZQiU)
 - [**Refactoring Live: Primitive Obsession by James Dabbs**](https://www.youtube.com/watch?v=LhX5COR8WXc)
-  - [Code](https://github.com/jamesdabbs/greatbook)
+  - [Code](https://github.com/jchunky/greatbook)
 - [Boundaries by Gary Bernhardt](https://www.destroyallsoftware.com/talks/boundaries)
 - [Component-based Architectures in Ruby and Rails by Stephan Hagemann](https://www.youtube.com/watch?v=-54SDanDC00)
 - [Computer Science Basics by Briana Marie](https://www.youtube.com/playlist?list=PLWKjhJtqVAbmfoj2Th9fvxhHIeqFO7wOy)
