@@ -2,19 +2,19 @@
 | --- | --- | --- |
 | Delete Line | <Command+Delete> | <Control+Shift+K> |
 | Duplicate Line or Selection | <Command+D> | <Option+D> |
-| Extract Module | | \<F7\> |
 | Go to File | <Shift+Command+O> | <Command+T> |
 | Indent Line or Selection | \<Indent\> | <Command+]> |
 | Unindent Line or Selection | <Shift+Indent> | <Command+[> |
 | Join Lines | <Control+Shift+J> | <Command+J> |
-| Sort Lines | | \<F5\> |
 | Move Caret to Text End | <Command+Right> | <Command+Down> |
 | Move Caret to Text End with Selection | <Shift+Command+Right> | <Shift+Command+Down> |
 | Move Caret to Text Start | <Command+Left> | <Command+Up> |
 | Move Caret to Text Start with Selection | <Shift+Command+Left> | <Shift+Command+Up> |
 | Move Line Down | <Option+Shift+Down> | <Control+Command+Down> |
 | Move Line Up | <Option+Shift+Up> | <Control+Command+Up> |
+| Sort Lines | | \<F5\> |
 | Rename | <Shift+F6> | \<F6\> |
+| Extract Module | | \<F7\> |
 | Add Selection for Next Occurrence | <Control+G> | <Command+D> |
 | Unselect Occurrence | <Control+Shift+G> | <Shift+Command+D> |
 | Select All Occurrences | <Control+Shift+G> | <Option+Command+D> |
