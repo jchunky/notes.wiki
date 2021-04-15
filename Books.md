@@ -47,7 +47,7 @@
   - [Envisioning Information](http://www.amazon.com/dp/0961392118)
   - [Visual Explanations](http://www.amazon.com/dp/0961392126)
   - [Beautiful Evidence](https://www.amazon.com/dp/0961392177): Avoid PowerPoint.
-- Application Design
+- Application Design:
   - [The Design of Everyday Things](https://www.amazon.com/dp/0465050654): Design to maximize ease of user acquiring the same mental model as the designer.
   - [Don't Make Me Think](https://www.amazon.com/dp/0321965515)
   - [The Non-Designer's Design Book](https://www.amazon.com/dp/0133966151)
