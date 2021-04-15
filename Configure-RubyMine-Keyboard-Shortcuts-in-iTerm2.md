@@ -2,8 +2,8 @@
 
 ### 1. iTerm2 Preferences -> Profiles -> Keys
 
-  1. Remove entry for &#x2325;&#x2190;
-  1. Remove entry for &#x2325;&#x2192;
+  1. Remove entry for <kbd>option</kbd> <kbd>&larr;</kbd>
+  1. Remove entry for <kbd>option</kbd> <kbd>&rarr;</kbd>
 
   NOTE: The above steps are necessary to allow the corresponding shortcuts in the next step to work.
 
