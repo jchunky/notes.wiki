@@ -1,22 +1,22 @@
 | Action | RubyMine Shortcut | Sublime/Custom Shortcut |
 | --- | --- | --- |
-| Delete Line | &#x2318; &#x232B; | &#x21E7; &#x2303; K |
-| Duplicate Line or Selection | &#x2318; D | &#x2325; D |
-| Go to File | &#x21E7; &#x2318; O | &#x2318; T |
-| Indent Line or Selection | &#x21E5; | &#x2318; ] |
-| Unindent Line or Selection | &#x21E7; &#x21E5; | &#x2318; [ |
-| Join Lines | &#x2303; &#x21E7; J | &#x2318; J |
-| Move Caret to Text End | fn &#x2318; &#x2192; | &#x2318; &#x2193; |
-| Move Caret to Text End with Selection | &#x21E7; fn &#x2318; &#x2192; | &#x21E7; &#x2318; &#x2193; |
-| Move Caret to Text Start | fn &#x2318; &#x2190; | &#x2318; &#x2191; |
-| Move Caret to Text Start with Selection | &#x21E7; fn &#x2318; &#x2190; | &#x21E7; &#x2318; &#x2191; |
-| Move Line Down | &#x21E7; &#x2325; &#x2193; | &#x2303; &#x2318; &#x2193; |
-| Move Line Up | &#x21E7; &#x2325; &#x2191; | &#x2303; &#x2318; &#x2191; |
-| Sort Lines | | F5 |
-| Rename | &#x21E7; F6 | F6 |
-| Extract Module | | F7 |
-| Add Selection for Next Occurrence | &#x2303; G | &#x2318; D |
-| Unselect Occurrence | &#x21E7; &#x2303; G | &#x21E7; &#x2318; D |
-| Select All Occurrences | &#x2318; &#x2303; G | &#x2325; &#x2318; D |
-| Add Carets to Ends of Selected Lines | &#x21E7; &#x2325; G | &#x21E7; &#x2325; D |
+| Delete Line | <kbd>command</kbd> <kbd>delete</kbd> | <kbd>shift</kbd> <kbd>control</kbd> <kbd>K</kbd> |
+| Duplicate Line or Selection | <kbd>command</kbd> <kbd>D</kbd> | <kbd>option</kbd> <kbd>D</kbd> |
+| Go to File | <kbd>shift</kbd> <kbd>command</kbd> <kbd>O</kbd> | <kbd>command</kbd> <kbd>T</kbd> |
+| Indent Line or Selection | <kbd>tab</kbd> | <kbd>command</kbd> <kbd>]</kbd> |
+| Unindent Line or Selection | <kbd>shift</kbd> <kbd>tab</kbd> | <kbd>command</kbd> <kbd>[</kbd> |
+| Join Lines | <kbd>control</kbd> <kbd>shift</kbd> <kbd>J</kbd> | <kbd>command</kbd> <kbd>J</kbd> |
+| Move Caret to Text End | <kbd>fn</kbd> <kbd>command</kbd> <kbd>&rarr;</kbd> | <kbd>command</kbd> <kbd>&darr;</kbd> |
+| Move Caret to Text End with Selection | <kbd>shift</kbd> <kbd>fn</kbd> <kbd>command</kbd> <kbd>&rarr;</kbd> | <kbd>shift</kbd> <kbd>command</kbd> <kbd>&darr;</kbd> |
+| Move Caret to Text Start | <kbd>fn</kbd> <kbd>command</kbd> <kbd>&larr;</kbd> | <kbd>command</kbd> <kbd>&uarr;</kbd> |
+| Move Caret to Text Start with Selection | <kbd>shift</kbd> <kbd>fn</kbd> <kbd>command</kbd> <kbd>&larr;</kbd> | <kbd>shift</kbd> <kbd>command</kbd> <kbd>&uarr;</kbd> |
+| Move Line Down | <kbd>shift</kbd> <kbd>option</kbd> <kbd>&darr;</kbd> | <kbd>control</kbd> <kbd>command</kbd> <kbd>&darr;</kbd> |
+| Move Line Up | <kbd>shift</kbd> <kbd>option</kbd> <kbd>&uarr;</kbd> | <kbd>control</kbd> <kbd>command</kbd> <kbd>&uarr;</kbd> |
+| Sort Lines | | <kbd>F5</kbd> |
+| Rename | <kbd>shift</kbd> <kbd>F6</kbd> | <kbd>F6</kbd> |
+| Extract Module | | <kbd>F7</kbd> |
+| Add Selection for Next Occurrence | <kbd>control</kbd> <kbd>G</kbd> | <kbd>command</kbd> <kbd>D</kbd> |
+| Unselect Occurrence | <kbd>shift</kbd> <kbd>control</kbd> <kbd>G</kbd> | <kbd>shift</kbd> <kbd>command</kbd> <kbd>D</kbd> |
+| Select All Occurrences | <kbd>command</kbd> <kbd>control</kbd> <kbd>G</kbd> | <kbd>option</kbd> <kbd>command</kbd> <kbd>D</kbd> |
+| Add Carets to Ends of Selected Lines | <kbd>shift</kbd> <kbd>option</kbd> <kbd>G</kbd> | <kbd>shift</kbd> <kbd>option</kbd> <kbd>D</kbd> |
 
