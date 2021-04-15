@@ -4,7 +4,7 @@
 | Duplicate Line or Selection | <Command+D> | <Option+D> |
 | Extract Module | | \<F7\> |
 | Go to File | <Shift+Command+O> | <Command+T> |
-| Indent Line or Selection | <Indent> | <Command+]> |
+| Indent Line or Selection | \<Indent\> | <Command+]> |
 | Unindent Line or Selection | <Shift+Indent> | <Command+[> |
 | Join Lines | <Control+Shift+J> | <Command+J> |
 | Sort Lines | | \<F5\> |
