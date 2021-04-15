@@ -305,8 +305,8 @@
 - Minimize screen time, maximize unsupervised outdoor play
   - [**The Coddling of the American Mind<!--2018-->**](https://www.amazon.com/dp/0735224919): The 3 Great Untruths: what doesn't kill you makes you weaker, always trust your feelings, and life is a battle between good people and evil people.
 - Cultivate a growth mindset
-  - [**Grit<!--2016-->**](https://www.amazon.com/dp/1501111108): How to cultivate persistence and hard work.
   - [Mindset](https://www.amazon.com/dp/0345472322): Growth mindset vs fixed mindset. The consequences of calling your child "smart".
+  - [**Grit<!--2016-->**](https://www.amazon.com/dp/1501111108): How to cultivate persistence and hard work.
 <!--
 - [1-2-3 Magic](https://www.amazon.com/dp/0963386190): How to avoid throwing a tantrum yourself when your child is frustrating you. This book is less about discipline, and more about how you can allow your child to develop and take responsibility for their own behavior.
 - [Birth Story (Movie)](http://www.imdb.com/title/tt2395155): Origins of the modern midwifery movement in the United States.
@@ -330,10 +330,10 @@
 - [The Well-Trained Mind](https://www.amazon.com/dp/0393253627): Use classical education to home school your kids.
 
 ### Biography
-- [**Educated<!--2018-->**](https://www.amazon.com/dp/0399590501)
-- [**Hillbilly Elegy<!--2016-->**](https://www.amazon.com/dp/0062300547)
 - [The Autobiography of Benjamin Franklin](https://www.amazon.com/dp/0393935612)
 - [The Story of a Soul](https://www.amazon.com/dp/0385029039)
+- [**Hillbilly Elegy<!--2016-->**](https://www.amazon.com/dp/0062300547)
+- [**Educated<!--2018-->**](https://www.amazon.com/dp/0399590501)
 
 <!--
 ### Games
