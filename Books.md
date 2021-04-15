@@ -1,19 +1,19 @@
 ### History
-- [**Origin Story**](https://www.amazon.com/dp/0316392014): The drive toward systems of increasing complexity in history.
-- [Sapiens](https://www.amazon.com/dp/0062316095): The history of humanity. The arrow of history. Impacted how I think about colonialism, religion, and money. 
+- [**Origin Story<!--2018-->**](https://www.amazon.com/dp/0316392014): The drive toward systems of increasing complexity in history.
+- [Sapiens](https://www.amazon.com/dp/0062316095): The history of humanity. The arrow of history. Impacted how I think about colonialism, religion, and money.
 - [Zealot](https://www.amazon.com/dp/140006922X): The history of Jesus Christ and the creation of Christianity.
-- [**Homo Deus**](https://www.amazon.com/dp/0062464310): The future of humanity. What holds humanities attention once war, disease, and poverty are overcome.
+- [**Homo Deus<!--2017-->**](https://www.amazon.com/dp/0062464310): The future of humanity. What holds humanities attention once war, disease, and poverty are overcome.
 <!--
-- [**On Tyranny**](https://www.amazon.com/dp/0804190119): On the patterns and presence of tyranny in the modern world.
+- [**On Tyranny<!--2017-->**](https://www.amazon.com/dp/0804190119): On the patterns and presence of tyranny in the modern world.
 - [The Lessons of History](http://www.amazon.com/dp/143914995X)
 -->
 
 ### Philosophy
 - [Meditations](http://www.amazon.com/dp/B011T85VDC): Assess the ethical value of all habits. Change your motivation to align with ethical value. Work continuously to close the gap between behavior and ethical value. True freedom is liberation from error and passion. Think deeply, make pictures, name things, strip away until only the essential is left and identified.
 - [A Guide to the Good Life](https://www.amazon.com/dp/0195374614): An introduction to Stoic thinking.
-- [**The Stoic Challenge**](http://www.amazon.com/dp/0393652491): The stoic reframes all setbacks as tests from the stoic gods. The point of reframing is not to suffer setbacks while remaining calm. The point is to experience setbacks without suffering.
-- [**12 Rules for Life**](https://www.amazon.com/dp/0345816021): How to live well? Take on the maximum responsibility you can bear.
-- [**Beyond Order**](https://www.amazon.com/dp/0593084640): Play games so that others want to play with you. Nature is both provider and threat.
+- [**The Stoic Challenge<!--2019-->**](http://www.amazon.com/dp/0393652491): The stoic reframes all setbacks as tests from the stoic gods. The point of reframing is not to suffer setbacks while remaining calm. The point is to experience setbacks without suffering.
+- [**12 Rules for Life<!--2018-->**](https://www.amazon.com/dp/0345816021): How to live well? Take on the maximum responsibility you can bear.
+- [**Beyond Order<!--2021-->**](https://www.amazon.com/dp/0593084640): Play games so that others want to play with you. Nature is both provider and threat.
 <!--
 - [Ego Is the Enemy](http://www.amazon.com/dp/1591847818)
 - [Everything Is F*cked](https://www.amazon.com/dp/0062888439): We are hardcoded for 7 happiness. I will never be happier than right now. Now is the happiest point of my life.
@@ -30,8 +30,8 @@
 -->
 
 ### Science
-- [**Arithmetic**](https://www.amazon.com/dp/067423751X): The history of counting.
-- [**Algorithms to Live By**](https://www.amazon.com/dp/1250118360): How to apply computer algorithms to solve human problems.
+- [**Arithmetic<!--2017-->**](https://www.amazon.com/dp/067423751X): The history of counting.
+- [**Algorithms to Live By<!--2016-->**](https://www.amazon.com/dp/1250118360): How to apply computer algorithms to solve human problems.
 <!--
 - [Better](http://www.amazon.com/dp/0312427654): Once birth became a professional service, natural child birth was replaced with cesarians, since they scale better.
 - [Cosmos](http://www.amazon.com/dp/0345331354): War correlates with 2 things: the suppression of sexual behavior among adolescents and the absence of physical affection for the young.
@@ -51,7 +51,7 @@
   - [The Design of Everyday Things](https://www.amazon.com/dp/0465050654): Design to maximize ease of user acquiring the same mental model as the designer.
   - [Don't Make Me Think](https://www.amazon.com/dp/0321965515)
   - [The Non-Designer's Design Book](https://www.amazon.com/dp/0133966151)
-- [**Building the Cycling City**](https://www.amazon.com/dp/1610918797): First, maximize pedestrian safety; next, cyclist safety; last, driver safety. 
+- [**Building the Cycling City<!--2018-->**](https://www.amazon.com/dp/1610918797): First, maximize pedestrian safety; next, cyclist safety; last, driver safety.
 <!--
 - [Grid Systems in Graphic Design](http://www.amazon.com/dp/3721201450)
 - [The Laws of Simplicity](http://www.amazon.com/dp/0262134721)
@@ -60,7 +60,7 @@
 -->
 
 ### Fiction
-- [**Exhalation**](https://www.amazon.com/dp/1101947888): Entropy. AI emergence as children being nurtured. Multiple dimensions as source of addiction. Self-deception in personal narratives. Evidence of both God and that we are not the center. Proof that we have no free will.
+- [**Exhalation<!--2019-->**](https://www.amazon.com/dp/1101947888): Entropy. AI emergence as children being nurtured. Multiple dimensions as source of addiction. Self-deception in personal narratives. Evidence of both God and that we are not the center. Proof that we have no free will.
 <!--
 - [Anathem](http://www.amazon.com/dp/0061694940)
 - [More Than Human](http://www.amazon.com/dp/0375703713)
@@ -87,13 +87,13 @@
   - [The Happiness Hypothesis](https://www.amazon.com/dp/0465028020): Cross-level coherence. Shame. Adversity is essential during teen years, detrimental any other time. Sense making.
 - Cultivate strong relationships
   - [Mating in Captivity](https://www.amazon.com/dp/0060753641): Affection/intimacy kill desire; flirt; maintain privacy/mystery; live apart. Lust is physiologically expensive; it dies once there are children. Parents invest their sensual energy into their children. Have dinner out, without kids, dress up, pay for babysitters. Engage in fantasy, assertiveness. Threat of infidelity feeds desire.
-  - [**The State of Affairs**](https://www.amazon.com/dp/0062322583): Once upon a time people never expected love in their marriage, and they sought it elsewhere. Now, people expect it, are disappointed when they don't find it, and then seek it elsewhere. In the past, people believed marriages took work. Now, because of the development of individuality, consumerism and a sense of entitlement to personal happiness, people are more likely to have affairs. Consensual open relationships are just as vulnerable to infidelity, because they are equally prone to the temptations of transgression. Sufferers hang on to the past. Builders seek security and safety. Explorers meet ambiguity, uncertainty and challenge with playfulness, vulnerability and communication. Trying to be vigilant does not reduce risk, it increases the allure of transgression. Great relationships have great communication and the ability to maintain spark by playing with the edge of transgression (e.g. flirting).
+  - [**The State of Affairs<!--2017-->**](https://www.amazon.com/dp/0062322583): Once upon a time people never expected love in their marriage, and they sought it elsewhere. Now, people expect it, are disappointed when they don't find it, and then seek it elsewhere. In the past, people believed marriages took work. Now, because of the development of individuality, consumerism and a sense of entitlement to personal happiness, people are more likely to have affairs. Consensual open relationships are just as vulnerable to infidelity, because they are equally prone to the temptations of transgression. Sufferers hang on to the past. Builders seek security and safety. Explorers meet ambiguity, uncertainty and challenge with playfulness, vulnerability and communication. Trying to be vigilant does not reduce risk, it increases the allure of transgression. Great relationships have great communication and the ability to maintain spark by playing with the edge of transgression (e.g. flirting).
   - [Give and Take](https://www.amazon.com/dp/0670026557): The happiest and unhappiest people are both Givers. The unhappy ones give to everyone. The happy ones do not give to Takers. The Golden Rule: give to everyone, but cutoff Takers once you identify them. Givers ask for help easily. Givers see the best in people, and their expectations usually cause others to meet those expectations. Givers outperform others because they create networks of learning. Givers outperform others because they have stronger motivation (purpose beyond themselves). Cultivate activities outside of work, but related to the larger mission of work, to avoid burnout. One Taker will neutralize the presence of ten Givers. Givers are successful because the vast majority of people are Matchers. Matchers go out of their way to reward Givers and punish Takers. Matchers handicap themselves because they don't ask for help if they don't think they can reciprocate.
 <!--
-- [**Braving the Wilderness**](https://www.amazon.com/dp/0812995848): Acknowledge your pain, gain empathy. 
-  - High lonesome: Civility and tolerance. Lack of tolerance for vulnerable, tough conversations is driving our self-sorting and disconnection. 
-  - People are hard to hate close up, move in: Tell me more. Listen. Move conversations up a level. Talk about why someone feels their point is important. Dig into the real root of disagreement. Emotion behind answers hurts problem solving. 
-  - Hold hands, with strangers: Collective moments of joy and pain. Joy: concerts, plays, sports. Pain: funerals. Common enemy intimacy, gossip, hate. Face-to-face contact. 
+- [**Braving the Wilderness<!--2017-->**](https://www.amazon.com/dp/0812995848): Acknowledge your pain, gain empathy.
+  - High lonesome: Civility and tolerance. Lack of tolerance for vulnerable, tough conversations is driving our self-sorting and disconnection.
+  - People are hard to hate close up, move in: Tell me more. Listen. Move conversations up a level. Talk about why someone feels their point is important. Dig into the real root of disagreement. Emotion behind answers hurts problem solving.
+  - Hold hands, with strangers: Collective moments of joy and pain. Joy: concerts, plays, sports. Pain: funerals. Common enemy intimacy, gossip, hate. Face-to-face contact.
   - Strong back, soft front, wild heart: Foreboding joy vs gratitude.
 - [A Whole New Mind](https://www.amazon.com/dp/1573223085)
 - [Flow](https://www.amazon.com/dp/0061339202)
@@ -144,24 +144,24 @@
 
 ### Productivity
 - Read well
-  - [**Reading Smart**](https://www.amazon.com/dp/1101882271): Fact questions vs theme questions. Pre-read. Mini-map: thesis, example of thesis, support thesis, attack thesis, different opinion of thesis. Read first chapter. Journalism: identify argument, facts, opinion. Poems: read aloud. Plays: prologue, conflict, climax, epilogue. Fiction: theme marking, images, characters. Humanities: translate technical terms into everyday language. Social sciences: trace theme, primary vs secondary facts. Natural sciences: highlight key words and ideas, translates technical terms into everyday language. Keep a journal for new words. Summarize each paragraph in the margins of the book.
+  - [**Reading Smart<!--2016-->**](https://www.amazon.com/dp/1101882271): Fact questions vs theme questions. Pre-read. Mini-map: thesis, example of thesis, support thesis, attack thesis, different opinion of thesis. Read first chapter. Journalism: identify argument, facts, opinion. Poems: read aloud. Plays: prologue, conflict, climax, epilogue. Fiction: theme marking, images, characters. Humanities: translate technical terms into everyday language. Social sciences: trace theme, primary vs secondary facts. Natural sciences: highlight key words and ideas, translates technical terms into everyday language. Keep a journal for new words. Summarize each paragraph in the margins of the book.
   - [The Well-Educated Mind](https://www.amazon.com/dp/039308096X): How to participate in the great human conversation. Keep a reading journal. Only write one sentence per chapter. Write a succinct and descriptive title for each book.
   - [How to Read a Book](https://www.amazon.com/dp/0671212095): How to read non-fiction efficiently.
 - Eliminate clutter
-  - [**The Bullet Journal Method**](http://www.amazon.com/dp/0525533338): Minimize number of words. One line per item. Habit tracking. Prefer concrete over abstract. Tremendous advise on how to live with intention. Success and improvement is empty and addictive if not connected to meaning and purpose. Pleasure used to be rare; now, it's a commodity. Contentedness is a byproduct of personal industry. Meaning is found in passion. Passion is found in curiosity. Safely indulge curiosity, try things on for size, without wasting time. Prefer small changes. Use the structure and urgency of time boxing to create flow. Focus on process, not goals/outcomes/achievements. Express gratitude: dig deep each day to find something new to be thankful for. Challenge yourself: what to learn, why, how, baby steps. Understand the value of mundane chores. Face challenge: 5 whys, brainstorm options, pick option based on enthusiasm, breakdown option into baby steps. Wabi-sabi: celebrate imperfection.
+  - [**The Bullet Journal Method<!--2018-->**](http://www.amazon.com/dp/0525533338): Minimize number of words. One line per item. Habit tracking. Prefer concrete over abstract. Tremendous advise on how to live with intention. Success and improvement is empty and addictive if not connected to meaning and purpose. Pleasure used to be rare; now, it's a commodity. Contentedness is a byproduct of personal industry. Meaning is found in passion. Passion is found in curiosity. Safely indulge curiosity, try things on for size, without wasting time. Prefer small changes. Use the structure and urgency of time boxing to create flow. Focus on process, not goals/outcomes/achievements. Express gratitude: dig deep each day to find something new to be thankful for. Challenge yourself: what to learn, why, how, baby steps. Understand the value of mundane chores. Face challenge: 5 whys, brainstorm options, pick option based on enthusiasm, breakdown option into baby steps. Wabi-sabi: celebrate imperfection.
   - [Getting Things Done](http://www.amazon.com/dp/0143126563): The brain is a poor tool for holding to do lists.
   - [The Life-Changing Magic of Tidying Up](https://www.amazon.com/dp/1607747308): Minimalism plus optimizing for joy.
-  - [**Spark Joy**](https://www.amazon.com/dp/1607749726): Optimize for joy. Most people have three categories: things you love, things you don't love, and things you have to keep. Marie Kondo refuses to accept the third category. This uncompromising attitude allows her to optimize for joy in creative and surprisingly effective ways.
+  - [**Spark Joy<!--2016-->**](https://www.amazon.com/dp/1607749726): Optimize for joy. Most people have three categories: things you love, things you don't love, and things you have to keep. Marie Kondo refuses to accept the third category. This uncompromising attitude allows her to optimize for joy in creative and surprisingly effective ways.
 - Be intentional about your habits
   - [The Miracle Morning](https://www.amazon.com/dp/0979019710): Keep a metrics journal. Develop self-awareness. Change your relationship with yourself to intentionally become the person you want to be.
   - [Better Than Before](https://www.amazon.com/dp/0385348614): Know thyself. Do only once or every day.
-  - [**Atomic Habits**](https://www.amazon.com/dp/0735211299): Identity and habits form a feedback loop. Point and call: make all habits conscious. Inventory and evaluate all habits. Habit stacking. One space, one use. Social norms. Fall in love with boredom.
+  - [**Atomic Habits<!--2018-->**](https://www.amazon.com/dp/0735211299): Identity and habits form a feedback loop. Point and call: make all habits conscious. Inventory and evaluate all habits. Habit stacking. One space, one use. Social norms. Fall in love with boredom.
   - [Happier at Home](https://www.amazon.com/dp/0307886786): Identify your personal principles. Stay true to yourself. Experiment.
 - Create a wealth of attention
-  - [**Ten Arguments for Deleting Your Social Media Accounts Right Now**](http://www.amazon.com/dp/1250239087)
-  - [**Digital Minimalism**](https://www.amazon.com/dp/0525536515): We are losing the capacity for solace. High quality leisure. Renunciation creates more well being than the benefits of what is being renounced. This is only true if the person renouncing has a clear picture of what they value, and how the act of renunciation is optimizing for what they value.
-  - [**How to Do Nothing**](https://www.amazon.com/dp/1612198554): Reframe: see that others may have a bad day or urgent needs. 3D Render. Digital news is context free: lacking connection to time and place. Self-discipline has no hope against the algorithms of social media; equally likely to use mindfulness to win against a chess AI. Manifest dismantling. Do-nothing farming.
-  - [**A World Without Email**](https://www.amazon.com/dp/0525536558): Technological determinism. Collaborative pacing. Autonomy. Tragedy of the commons.
+  - [**Ten Arguments for Deleting Your Social Media Accounts Right Now<!--2018-->**](http://www.amazon.com/dp/1250239087)
+  - [**Digital Minimalism<!--2019-->**](https://www.amazon.com/dp/0525536515): We are losing the capacity for solace. High quality leisure. Renunciation creates more well being than the benefits of what is being renounced. This is only true if the person renouncing has a clear picture of what they value, and how the act of renunciation is optimizing for what they value.
+  - [**How to Do Nothing<!--2019-->**](https://www.amazon.com/dp/1612198554): Reframe: see that others may have a bad day or urgent needs. 3D Render. Digital news is context free: lacking connection to time and place. Self-discipline has no hope against the algorithms of social media; equally likely to use mindfulness to win against a chess AI. Manifest dismantling. Do-nothing farming.
+  - [**A World Without Email<!--2021-->**](https://www.amazon.com/dp/0525536558): Technological determinism. Collaborative pacing. Autonomy. Tragedy of the commons.
 <!--
 - [Margin](http://www.amazon.com/dp/1576836827): The amount of genuine leisure available in a society is generally in inverse proportion to the amount of labor-saving machinery it employs. -- E. F. Schumacher
 - [Mini Habits](https://www.amazon.com/dp/1494882272)
@@ -184,7 +184,7 @@
 -->
 
 ### Drawing
-- [**Drawing on the Dominant Eye**](https://www.amazon.com/dp/0593329643): Drawing is about perception. Perception has five fundamental skills. These skills are essential for human development and problem solving. Identify and speak to the dominant eye of others. For hostile individuals, speak to the subdominant eye. 
+- [**Drawing on the Dominant Eye<!--2020-->**](https://www.amazon.com/dp/0593329643): Drawing is about perception. Perception has five fundamental skills. These skills are essential for human development and problem solving. Identify and speak to the dominant eye of others. For hostile individuals, speak to the subdominant eye.
 <!--
 - [How to Draw Fantasy Art and RPG Maps](https://www.amazon.com/dp/1440340242)
 -->
@@ -192,12 +192,12 @@
 ### Health
 - Maintain proper posture
   - [Becoming a Supple Leopard](https://www.amazon.com/dp/1628600837): Pain is a symptom of misuse.
-  - [**Deskbound**](http://www.amazon.com/dp/1628600586): Expensive chairs are a scam. The important thing is to not remain in one position for  long periods of time.
+  - [Deskbound<!--2015-->](http://www.amazon.com/dp/1628600586): Expensive chairs are a scam. The important thing is to not remain in one position for  long periods of time.
 - Eat well
   - [In Defense of Food](https://www.amazon.com/dp/0143114964): Eat food. Not too much. Mostly plants.
   - [Why We Get Fat](http://www.amazon.com/dp/0307474259): Body weight is not determined by calorie intake. It's determined by insulin levels. Insulin levels are determined by the amount of sugar and carbs consumed.
 - Sleep well
-  - [**Why We Sleep**](https://www.amazon.com/dp/1501144324): Sleep 7 hours. Turn down the lights. No computer in the bedroom. Set a 10pm alarm to turn off lights. Each night of bad sleep is permanent harm. Nature has no defense against sleep deprivation.
+  - [**Why We Sleep<!--2017-->**](https://www.amazon.com/dp/1501144324): Sleep 7 hours. Turn down the lights. No computer in the bedroom. Set a 10pm alarm to turn off lights. Each night of bad sleep is permanent harm. Nature has no defense against sleep deprivation.
     - Has some [bad science](https://guzey.com/books/why-we-sleep/), but still a good read.
 <!--
 - [Anticancer](http://www.amazon.com/dp/1554682223)
@@ -213,7 +213,7 @@
 - Understand the nature of language
   - [Words in Context](https://www.amazon.com/dp/477002780X): Boundaries in the semantic landscape are, for the most part, arbitrary.
 - Write well
-  - [**Writing to Persuade**](https://www.amazon.com/dp/1631493051): Summarize other people's work as deliberate practice. Be concise. Use conversational tone. Speak to the moral values of your audience. Be concrete. Be personal. Share your personal narrative. Be curious; ask questions. Avoid jargon. Edit. Set the frame.
+  - [**Writing to Persuade<!--2019-->**](https://www.amazon.com/dp/1631493051): Summarize other people's work as deliberate practice. Be concise. Use conversational tone. Speak to the moral values of your audience. Be concrete. Be personal. Share your personal narrative. Be curious; ask questions. Avoid jargon. Edit. Set the frame.
   - [The Elements of Style](https://www.amazon.com/dp/B0915N24Y7): Writing style guide.
   - [On Writing Well](https://www.amazon.com/dp/0060891548): Write for yourself.
 - Speak well
@@ -232,7 +232,7 @@
 
 ### Money
 - [Pound Foolish](https://www.amazon.com/dp/159184679X): The idea of "personal finance" is a myth propagated by the personal finance industry.
-- [**The Index Card**](https://www.amazon.com/dp/0143130528): The basics of personal finance.
+- [**The Index Card<!--2016-->**](https://www.amazon.com/dp/0143130528): The basics of personal finance.
 <!--
 - [The Wealthy Barber](http://www.amazon.com/dp/0761513116)
 - [Your Money or Your Life](http://www.amazon.com/dp/0143115766)
@@ -258,7 +258,7 @@
   - [The One Minute Manager](https://www.amazon.com/dp/8172234996): A recipe for how to do explicit contracting.
   - [The Responsibility Virus](https://www.amazon.com/dp/0465044107): On the costs of avoiding uncomfortable conversations, and how to hold such conversations well.
 - Cultivate leadership
-  - [**Radical Candor**](https://www.amazon.com/dp/1250235375): The role of a leader is to cultivate leadership in everyone. Leadership is the ability to work collaboratively to create effective learning feedback cycles.
+  - [**Radical Candor<!--2017-->**](https://www.amazon.com/dp/1250235375): The role of a leader is to cultivate leadership in everyone. Leadership is the ability to work collaboratively to create effective learning feedback cycles.
 - Use data and short feedback cycles to drive innovation
   - [Lean Startup](http://www.amazon.com/dp/0307887898): Developing software is the most costly way to validate a business model. Be explicit about business model validation. Create short learning cycles for customer discovery. Use customer interviews, prototypes, concierge method, innovation accounting, MVP.
   - [Lean UX](https://www.amazon.com/dp/1491953608)
@@ -293,19 +293,19 @@
 ### Parenting
 - Spend time outside every day
   - [How to Raise a Wild Child](https://www.amazon.com/dp/0544279328): This book made me appreciate the importance of getting outside every day with the kids.
-  - [**Let Them Eat Dirt**](https://www.amazon.com/dp/1616206497): Exposure to bacteria and microbes are essential for healthy digestive and immune system development.
+  - [**Let Them Eat Dirt<!--2016-->**](https://www.amazon.com/dp/1616206497): Exposure to bacteria and microbes are essential for healthy digestive and immune system development.
 - Read to your child every day
   - [The Read-Aloud Handbook](https://www.amazon.com/dp/0143133799): Read to your child every day.
   - [Igniting a Passion for Reading](https://www.amazon.com/dp/1571103856): How to have children fall in love with books, and how to have them develop in their ability to think and talk about books.
 - Parent as servant leader
   - [The Continuum Concept](https://www.amazon.com/dp/014019245X): An account of how the Yequana South American Indians raise their children. The Yequana hold their children continuously for the first year. They don't protect their children, and they don't coerce or make decisions for their children. The impact of these behaviors on the children is remarkable.
   - [No-Drama Discipline](https://www.amazon.com/dp/1922247561): First connect, then redirect. Three questions: why did my child act this way? what lesson do i want to teach? how can I best teach it? Three mindsight outcomes: insight (help kids understand their own feelings and their responses to difficult situations), empathy (give kids practice reflecting on how their actions impact others), repair (ask kids what they can do to make things right).
-  - [**What Great Parents Do**](https://www.amazon.com/dp/0399176691): A ton of tips and mental models to reframe parenting from controller to servant leader.
+  - [**What Great Parents Do<!--2016-->**](https://www.amazon.com/dp/0399176691): A ton of tips and mental models to reframe parenting from controller to servant leader.
   - [Peaceful Parent, Happy Kids](https://www.amazon.com/dp/0399160280): No punishment, no yelling, rough housing, do over, explain reasoning.
 - Minimize screen time, maximize unsupervised outdoor play
-  - [**The Coddling of the American Mind**](https://www.amazon.com/dp/0735224919): The 3 Great Untruths: what doesn't kill you makes you weaker, always trust your feelings, and life is a battle between good people and evil people.
+  - [**The Coddling of the American Mind<!--2018-->**](https://www.amazon.com/dp/0735224919): The 3 Great Untruths: what doesn't kill you makes you weaker, always trust your feelings, and life is a battle between good people and evil people.
 - Cultivate a growth mindset
-  - [**Grit**](https://www.amazon.com/dp/1501111108): How to cultivate persistence and hard work.
+  - [**Grit<!--2016-->**](https://www.amazon.com/dp/1501111108): How to cultivate persistence and hard work.
   - [Mindset](https://www.amazon.com/dp/0345472322): Growth mindset vs fixed mindset. The consequences of calling your child "smart".
 <!--
 - [1-2-3 Magic](https://www.amazon.com/dp/0963386190): How to avoid throwing a tantrum yourself when your child is frustrating you. This book is less about discipline, and more about how you can allow your child to develop and take responsibility for their own behavior.
@@ -330,8 +330,8 @@
 - [The Well-Trained Mind](https://www.amazon.com/dp/0393253627): Use classical education to home school your kids.
 
 ### Biography
-- [**Educated**](https://www.amazon.com/dp/0399590501)
-- [**Hillbilly Elegy**](https://www.amazon.com/dp/0062300547)
+- [**Educated<!--2018-->**](https://www.amazon.com/dp/0399590501)
+- [**Hillbilly Elegy<!--2016-->**](https://www.amazon.com/dp/0062300547)
 - [The Autobiography of Benjamin Franklin](https://www.amazon.com/dp/0393935612)
 - [The Story of a Soul](https://www.amazon.com/dp/0385029039)
 
