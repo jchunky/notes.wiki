@@ -6,10 +6,10 @@
 | Indent Line or Selection | \<Indent\> | <Command+]> |
 | Unindent Line or Selection | <Shift+Indent> | <Command+[> |
 | Join Lines | <Control+Shift+J> | <Command+J> |
-| Move Caret to Text End | <Command+Right> | <Command+Down> |
-| Move Caret to Text End with Selection | <Shift+Command+Right> | <Shift+Command+Down> |
-| Move Caret to Text Start | <Command+Left> | <Command+Up> |
-| Move Caret to Text Start with Selection | <Shift+Command+Left> | <Shift+Command+Up> |
+| Move Caret to Text End | <Function+Command+Right> | <Command+Down> |
+| Move Caret to Text End with Selection | <Shift+Function+Command+Right> | <Shift+Command+Down> |
+| Move Caret to Text Start | <Function+Command+Left> | <Command+Up> |
+| Move Caret to Text Start with Selection | <Shift+Function+Command+Left> | <Shift+Command+Up> |
 | Move Line Down | <Option+Shift+Down> | <Control+Command+Down> |
 | Move Line Up | <Option+Shift+Up> | <Control+Command+Up> |
 | Sort Lines | | \<F5\> |
