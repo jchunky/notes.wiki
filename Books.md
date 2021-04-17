@@ -253,6 +253,8 @@
   - [The Art of Agile Development](http://www.amazon.com/dp/0596527675): Build self-managing software development teams.
   - [User Story Mapping](http://www.amazon.com/dp/1491904909): Visualize the work.
   - [Extreme Programming Explained](http://www.amazon.com/dp/0321278658): Use test-driven development, pairing programming, refactoring, and simple design to build sustainable software.
+  - [**Nine Lies About Work<!--2019-->**](https://www.amazon.com/dp/1633696308)
+  - [**A World Without Email<!--2021-->**](https://www.amazon.com/dp/0525536558): Technological determinism. Collaborative pacing. Autonomy. Tragedy of the commons.
 - Be explicit about responsibility and delegation levels
   - [The One Minute Manager](https://www.amazon.com/dp/8172234996): A recipe for how to do explicit contracting.
   - [The Responsibility Virus](https://www.amazon.com/dp/0465044107): On the costs of avoiding uncomfortable conversations, and how to hold such conversations well.
@@ -266,8 +268,6 @@
   - [The Phoenix Project](https://www.amazon.com/dp/1942788290): Slack: time waiting = time busy / time idle. Bottle neck. Kanban. WIP. Identify business goals. One-button deploy. One-button build. Pull.
 - Have effective meetings
   - [The Skilled Facilitator](http://www.amazon.com/dp/1119064392): The best way to improve how people make decisions is to serve as a model. Publicly declare observations and reasoning, and solicit feedback. It is essential for creating an environment that does not avoid conflict to name people specifically and publicly when undesirable behavior is observed. The only strategies that should be employed to influence others are those that can be publicly declared before using them, and they should be declared.
-  - [**A World Without Email<!--2021-->**](https://www.amazon.com/dp/0525536558): Technological determinism. Collaborative pacing. Autonomy. Tragedy of the commons.
-  - [**Nine Lies About Work<!--2019-->**](https://www.amazon.com/dp/1633696308)
 <!--
 - [Artful Making](http://www.amazon.com/dp/0130086959): "Mistake", "failure", and "experiment" are not useful words to artists.
 - [Collaboration Explained](http://www.amazon.com/dp/0321268776)
