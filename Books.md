@@ -326,10 +326,6 @@
 - [When Your Doctor is Wrong: Hepatitis B Vaccine and Autism](http://www.amazon.com/dp/1401029736)
 -->
 
-### Home Schooling
-- [Dumbing Us Down](https://www.amazon.com/dp/0865718547): Homeschooled kids in New York state are 5 to 10 years ahead of kids who go to public school.
-- [The Well-Trained Mind](https://www.amazon.com/dp/0393253627): Use classical education to home school your kids.
-
 ### Biography
 - [The Autobiography of Benjamin Franklin](https://www.amazon.com/dp/0393935612)
 - [The Story of a Soul](https://www.amazon.com/dp/0385029039)
