@@ -1,11 +1,11 @@
 ```
 ⌘ - Command
-⌥ - Option
-⇧ - Shift
 ⌃ - Control
 ⌫ - Delete
-⇥ - Tab
 ⎋ - Escape
+⌥ - Option
+⇧ - Shift
+⇥ - Tab
 ← - Left
 → - Right
 ↑ - Up
