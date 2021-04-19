@@ -6,7 +6,7 @@
 | Delete | ⌫ | 
 | Escape | ⎋ | 
 | Option | ⌥ | 
-| Return | ↩︎ | 
+| Return | ⏎ | 
 | Shift | ⇧ | 
 | Tab | ⇥ | 
 | Left | ← | 
