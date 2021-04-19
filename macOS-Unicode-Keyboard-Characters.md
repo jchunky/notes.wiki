@@ -1,4 +1,4 @@
-| Description | Unicode Character |
+| Keyboard Key | Unicode Character |
 | --- | --- |
 | Caps Lock | ⇪ | 
 | Command | ⌘ | 
