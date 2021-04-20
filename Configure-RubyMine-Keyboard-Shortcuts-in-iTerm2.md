@@ -11,10 +11,6 @@
 
 Import [Key Mappings](https://drive.google.com/file/d/18qaMkLM_48U5Aku1r_aQrT_bZgKoW48R/view?usp=sharing).
 
-OR
-
-Add the following shortcuts:
-
   | Description | Keyboard Shortcut | Action | Code |
   | --- | --- | --- | --- |
   | Delete line | ⌘ ⌫ | Send Hex Code | 0x15 |
