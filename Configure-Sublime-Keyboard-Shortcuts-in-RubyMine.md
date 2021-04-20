@@ -1,4 +1,4 @@
-RubyMine -> File -> Manage IDE Settings -> Import Settings -> [Custom RubyMine Keymap](https://drive.google.com/file/d/1HjO5INiNAOBQOfgCvOq2dZBPbg8aboIZ/view?usp=sharing)
+RubyMine -> File -> Manage IDE Settings -> Import Settings -> [rubymine_settings_keymaps.zip](https://drive.google.com/file/d/1HjO5INiNAOBQOfgCvOq2dZBPbg8aboIZ/view?usp=sharing)
 
 | Action | RubyMine Shortcut | Sublime/Custom Shortcut |
 | --- | --- | --- |
