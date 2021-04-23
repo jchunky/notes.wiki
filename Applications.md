@@ -82,7 +82,7 @@
   defaults write com.apple.finder WarnOnEmptyTrash -bool false
 
   # Disable dock (set dock autohide delay to 1000 seconds; reboot required)
-  defaults write com.apple.dock autohide-delay -float 1000
+  defaults write com.apple.dock autohide-delay -float 1000; killall Dock
 
   # Disable popup showing accented characters when holding down a key
   defaults write -g ApplePressAndHoldEnabled -bool false
