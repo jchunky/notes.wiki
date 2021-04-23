@@ -1,2 +1,2 @@
-- [HyperNormalisation (2016) by Adam Curtis](https://www.youtube.com/watch?v=thLgkQBFTPw&t=12s)
-- [Why We Won't Raise Our Kids in Suburbia (and moved to the Netherlands instead)](https://www.youtube.com/watch?v=ul_xzyCDT98)
+- [HyperNormalisation](https://www.youtube.com/watch?v=thLgkQBFTPw&t=12s)
+- [Why We Won't Raise Our Kids in Suburbia](https://www.youtube.com/watch?v=ul_xzyCDT98)
