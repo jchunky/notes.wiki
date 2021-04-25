@@ -7,7 +7,7 @@
 - [Refactoring in Ruby](https://www.amazon.com/dp/0321545044)
   - [Code](https://github.com/jchunky/rrwb-code)
 - [Refactoring: Ruby Edition](https://www.amazon.com/dp/0321984137)
-  - [Code](https://github.com/chap/Refactoring-Ruby-Edition/commit/93be77f185b5aac232bbec72100e8c81e3edf3b4)
+  - [Code](https://github.com/chap/Refactoring-Ruby-Edition/blob/88a5e906e58477b89ec5fdd41c45e9300c73beed/chapter_1.rb)
 - [Effective Testing with RSpec 3](https://www.amazon.com/dp/1680501984)
   - [RSpec Cheat Sheet](https://kapeli.com/cheat_sheets/RSpec_Expectations.docset/Contents/Resources/Documents/index)
 - [Rails 5 Test Prescriptions](https://www.amazon.com/dp/1680502506)
