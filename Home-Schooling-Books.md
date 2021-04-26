@@ -1,7 +1,7 @@
 ### Pedagogy
 - [Dumbing Us Down](https://www.amazon.com/dp/0865718547): Homeschooled kids in New York state are 5 to 10 years ahead of kids who go to public school.
 - [The Well-Trained Mind](https://www.amazon.com/dp/0393253627): Use classical education to home school your kids.
-- [A Mathematician's Lament](https://www.amazon.com/dp/1934137170): Mathematics is the art of explanation.
+- [A Mathematician's Lament](https://www.amazon.com/dp/1934137170): Mathematics is the art of explanation. Conjecture. Counterexample.
 
 ### Activity Books
 - [Step-by-step Drawing Book](https://www.amazon.com/dp/140956519X) (age 5)
