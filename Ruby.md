@@ -17,7 +17,8 @@
 -->
 
 ### Gems
-- [reek](https://github.com/troessner/reek/blob/master/docs/Code-Smells.md)
+- [reek](https://github.com/troessner/reek)
+  - [Code Smells](https://github.com/troessner/reek/blob/master/docs/Code-Smells.md)
 - [rubocop](https://github.com/rubocop-hq/rubocop)
 - [whats_up](https://github.com/brymck/whats_up)
 <!--
@@ -151,7 +152,8 @@
 - [**Nothing is Something by Sandi Metz**](https://www.youtube.com/watch?v=29MAL8pJImQ)
   - [Code](https://exercism.io/my/tracks/ruby#exercise-house)
 - [**Get a Whiff of This by Sandi Metz**](https://www.youtube.com/watch?v=PJjHfa5yxlU)
-  - [Reek](https://github.com/troessner/reek/blob/master/docs/Code-Smells.md)
+  - [Code Smells](https://github.com/troessner/reek/blob/master/docs/Code-Smells.md)
+  - [Reek](https://github.com/troessner/reek)
   - [Refactoring](https://www.amazon.com/dp/0134757599)
   - [Refactoring to Patterns](https://www.amazon.com/dp/0321213351)
   - [Smells to Refactorings](https://www.industriallogic.com/img/blog/2005/09/smellstorefactorings.pdf)
