@@ -14,7 +14,6 @@
   - [RSpec Cheat Sheet](https://kapeli.com/cheat_sheets/RSpec_Expectations.docset/Contents/Resources/Documents/index)
 - [Rails 5 Test Prescriptions](https://www.amazon.com/dp/1680502506)
 <!--
-- [Design Patterns in Ruby](http://www.amazon.com/dp/0321490452)
 - [Eloquent Ruby](https://www.amazon.com/dp/0321584104)
 - [Metaprogramming Ruby 2](https://www.amazon.com/dp/1941222129)
 - [Rails AntiPatterns](http://www.amazon.com/dp/0321604814)
