@@ -6,6 +6,8 @@
   - [Code](https://github.com/skmetz/poodr2)
 - [Refactoring in Ruby](https://www.amazon.com/dp/0321545044)
   - [Code](https://github.com/jchunky/rrwb-code)
+- [Design Patterns in Ruby](https://www.amazon.com/dp/0321490452)
+  - [Reference](https://github.com/davidgf/design-patterns-in-ruby)
 - [Refactoring: Ruby Edition](https://www.amazon.com/dp/0321984137)
   - [Code](https://github.com/chap/Refactoring-Ruby-Edition/blob/88a5e906e58477b89ec5fdd41c45e9300c73beed/chapter_1.rb)
 - [Effective Testing with RSpec 3](https://www.amazon.com/dp/1680501984)
