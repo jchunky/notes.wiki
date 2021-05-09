@@ -17,12 +17,12 @@
 -->
 
 ### Gems
-- [reek](https://github.com/troessner/reek)
-  - [Code Smells](https://github.com/troessner/reek/blob/master/docs/Code-Smells.md)
 - [rubocop](https://github.com/rubocop-hq/rubocop)
 - [whats_up](https://github.com/brymck/whats_up)
 <!--
 - [guard](https://github.com/guard/guard)
+- [reek](https://github.com/troessner/reek)
+  - [Code Smells](https://github.com/troessner/reek/blob/master/docs/Code-Smells.md)
 -->
 
 ### Katas
