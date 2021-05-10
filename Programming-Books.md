@@ -2,14 +2,14 @@
 - [Head First Ruby](https://www.amazon.com/dp/1449372651)
 - [99 Bottles of OOP](https://www.sandimetz.com/99bottles)
   - [Code](https://exercism.io/my/tracks/ruby#exercise-beer-song)
-- [Practical Object-Oriented Design in Ruby](https://www.amazon.com/dp/0134456475). The goal of design is to reduce the cost of change. Interrogate. Cohesion. Depend on things that change less often. Hook methods. Shallow hierarchies. Let objects speak for themselves. No Services. Inheritance is evil; prefer composition. Use 'instance_double', not 'double'.
-  - [Code](https://github.com/skmetz/poodr2)
+- [Refactoring: Ruby Edition](https://www.amazon.com/dp/0321984137)
+  - [Code](https://github.com/chap/Refactoring-Ruby-Edition/blob/88a5e906e58477b89ec5fdd41c45e9300c73beed/chapter_1.rb)
 - [Refactoring in Ruby](https://www.amazon.com/dp/0321545044)
   - [Code](https://github.com/jchunky/rrwb-code)
 - [Design Patterns in Ruby](https://www.amazon.com/dp/0321490452)
   - [Reference](https://github.com/davidgf/design-patterns-in-ruby)
-- [Refactoring: Ruby Edition](https://www.amazon.com/dp/0321984137)
-  - [Code](https://github.com/chap/Refactoring-Ruby-Edition/blob/88a5e906e58477b89ec5fdd41c45e9300c73beed/chapter_1.rb)
+- [Practical Object-Oriented Design in Ruby](https://www.amazon.com/dp/0134456475). The goal of design is to reduce the cost of change. Interrogate. Cohesion. Depend on things that change less often. Hook methods. Shallow hierarchies. Let objects speak for themselves. No Services. Inheritance is evil; prefer composition. Use 'instance_double', not 'double'.
+  - [Code](https://github.com/skmetz/poodr2)
 - [Effective Testing with RSpec 3](https://www.amazon.com/dp/1680501984)
   - [RSpec Cheat Sheet](https://kapeli.com/cheat_sheets/RSpec_Expectations.docset/Contents/Resources/Documents/index)
 - [Rails 5 Test Prescriptions](https://www.amazon.com/dp/1680502506)
