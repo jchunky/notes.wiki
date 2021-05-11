@@ -9,7 +9,7 @@
 * [[Programming]]
 
 ### Miscellaneous
-* [[Applications]]
 * [[Books]]
-* [[Home Schooling Books]]
 * [[Videos]]
+* [[Applications]]
+* [[Home Schooling Books]]
