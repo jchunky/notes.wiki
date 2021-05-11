@@ -3,6 +3,7 @@
 * [[Books]]
 * [[Home Schooling Books]]
 * [[Javascript]]
+* [[Product Discovery]]
 * [[Programming]]
 * [[Programming Books]]
 * [[Ruby]]
