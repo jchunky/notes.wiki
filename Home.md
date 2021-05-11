@@ -1,10 +1,13 @@
-* [[Agile]]
+### Miscellaneous
 * [[Applications]]
 * [[Books]]
 * [[Home Schooling Books]]
-* [[Javascript]]
-* [[Product Discovery]]
-* [[Programming]]
-* [[Programming Books]]
-* [[Ruby]]
 * [[Videos]]
+### Business
+  * [[Agile]]
+  * [[Product Discovery]]
+### Programming
+  * [[Javascript]]
+  * [[Programming]]
+  * [[Programming Books]]
+  * [[Ruby]]
