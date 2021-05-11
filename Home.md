@@ -1,17 +1,15 @@
-### Books
-* [[Books]]
-* [[Home Schooling Books]]
-* [[Programming Books]]
-
 ### Business
 * [[Product Discovery]]
 * [[Agile]]
 
 ### Programming
 * [[Ruby]]
+* [[Programming Books]]
 * [[Javascript]]
 * [[Programming]]
 
 ### Miscellaneous
 * [[Applications]]
+* [[Books]]
+* [[Home Schooling Books]]
 * [[Videos]]
