@@ -127,7 +127,6 @@
 - [Remove .DS_Store files from a Git repository](https://stackoverflow.com/questions/107701#6701239)
 -->
 
-<!--
 ### Security Tips
 - [Use an ad blocker.](https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm?hl=en)
 - [Use a password manager.](https://1password.com/)
@@ -138,7 +137,6 @@
 - Encrypt hard drives.
 - Setup non-admin accounts for family and children.
 - Turn on Safe Search in Google.
--->
 
 <!--
 ### Safari Extensions
