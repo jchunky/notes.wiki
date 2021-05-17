@@ -262,7 +262,7 @@
   - [The One Minute Manager](https://www.amazon.com/dp/8172234996): A recipe for how to do explicit contracting.
   - [The Responsibility Virus](https://www.amazon.com/dp/0465044107): On the costs of avoiding uncomfortable conversations, and how to hold such conversations well.
 - Cultivate leadership
-  - [Rework](https://www.amazon.com/dp/0307463745): The principles of 37signals.
+  - [Rework](https://www.amazon.com/dp/0307463745): Principles for business success from the makers of Basecamp.
   - [**Radical Candor<!--2017-->**](https://www.amazon.com/dp/1250235375): The role of a leader is to cultivate leadership in everyone. Leadership is the ability to work collaboratively to create effective learning feedback cycles.
   - [**Nine Lies About Work<!--2019-->**](https://www.amazon.com/dp/1633696308): Why corporate management is ineffective. How, instead, to cultivate great teams.
 - Use data and short feedback cycles to drive innovation
