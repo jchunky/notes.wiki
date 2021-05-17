@@ -25,7 +25,7 @@
 - [Refactoring to Patterns](http://www.amazon.com/dp/0321213351)
 - [Head First Design Patterns](https://www.amazon.com/dp/149207800X)
 - [xUnit Test Patterns](https://www.amazon.com/dp/0131495054)
-- [Good Habits for Great Coding](https://www.amazon.com/dp/1484234588)
+- [Good Habits for Great Coding](https://www.amazon.com/dp/1484234588): Criteria: speed, readability, memory, understanding, translating, using. Technology: hardware, software, algorithms. Step-wise refinement: the goal is that the program reads top-down. Do the right thing (equally concerned with completeness, consistency, correctness, ease-of-use, and simplicity of software design) vs worse is better (simplicity of design is primary). Simplicity primary argues that all other positive attributes become more likely to evolve from a simple design kept simple than from a first attempt at perfection.
 <!--
 - [Implementation Patterns](http://www.amazon.com/dp/0321413091)
 - [Specification by Example](http://www.amazon.com/dp/1617290084)
