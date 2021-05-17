@@ -25,6 +25,7 @@
 - [Refactoring to Patterns](http://www.amazon.com/dp/0321213351)
 - [Head First Design Patterns](https://www.amazon.com/dp/149207800X)
 - [xUnit Test Patterns](https://www.amazon.com/dp/0131495054)
+- [Good Habits for Great Coding](https://www.amazon.com/dp/1484234588)
 <!--
 - [Implementation Patterns](http://www.amazon.com/dp/0321413091)
 - [Specification by Example](http://www.amazon.com/dp/1617290084)
