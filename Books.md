@@ -31,7 +31,6 @@
 
 ### Science
 - [**Arithmetic<!--2017-->**](https://www.amazon.com/dp/067423751X): The history of counting.
-- [**Algorithms to Live By<!--2016-->**](https://www.amazon.com/dp/1250118360): How to apply computer algorithms to solve human problems.
 <!--
 - [Better](http://www.amazon.com/dp/0312427654): Once birth became a professional service, natural child birth was replaced with cesarians, since they scale better.
 - [Cosmos](http://www.amazon.com/dp/0345331354): War correlates with 2 things: the suppression of sexual behavior among adolescents and the absence of physical affection for the young.
@@ -176,6 +175,9 @@
 ### Critical Thinking
 - [Human Nature After Darwin](http://www.amazon.com/dp/0415212448): An introduction to critical thinking.
 - [Bad Arguments](http://www.amazon.com/dp/1615192255)
+
+### Decision Making 
+- [**Algorithms to Live By<!--2016-->**](https://www.amazon.com/dp/1250118360): How to apply computer algorithms to solve human problems.
 <!--
 - [Thinking in Bets](https://www.amazon.com/dp/0735216355): Make a decision as if you are betting all of your money on your choice. Don't take shortcuts based on your inborn biases and seek contrarian opinions and experienced counsel. Don't blame bad luck on bad outcomes; figure out how you could have made a better informed decision. Join groups with participants who have had similar experiences and expertise who can critique your choices and illuminate your blindspots.
 - [How to Decide](https://www.amazon.com/dp/0593418484)
