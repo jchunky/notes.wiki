@@ -20,18 +20,18 @@
 -->
 
 ### Design
-- [Refactoring<!--1999-->](https://www.amazon.com/dp/0134757599)
-  - [Code](https://github.com/jchunky/Theatrical-Players-Refactoring-Kata)
-- [xUnit Test Patterns<!--2003-->](https://www.amazon.com/dp/0131495054)
-- [Head First Design Patterns<!--2004-->](https://www.amazon.com/dp/149207800X)
-- [Refactoring to Patterns<!--2004-->](http://www.amazon.com/dp/0321213351)
 - [Good Habits for Great Coding<!--2018-->](https://www.amazon.com/dp/1484234588): Criteria: speed, readability, memory, understanding, translating, using. Technology: hardware, software, algorithms. Step-wise refinement: the goal is that the program reads top-down. Do the right thing (equally concerned with completeness, consistency, correctness, ease-of-use, and simplicity of software design) vs worse is better (simplicity of design is primary). The philosophy of making simplicity primary argues that all other positive attributes become more likely to evolve from a simple design kept simple than from a first attempt at perfection. Avoid arguments, rarely criticize, offer sincere -- and only sincere -- compliments, and let other people do much of the talking. Four kinds of bugs: compile and logic errors, readability and style errors, functionality errors, interface errors. Do many exercises (specific technique) and at least one problem (broad goal, many techniques, very little spelled out). Problem solving: look for patterns, observations, relationships; work related, but easier problems; come to the problem with a history of trying to work challenging problems. Practice effectively: imitation and memorization; work out many challenging problems by yourself; reflect on the result and the experience; associate with smart people and get them to talk shop. What are the important problems of your field? What important problems are you working on?
 <!--
 - [Structure and Interpretation of Computer Programs<!--1984->](http://mitpress.mit.edu/sicp/full-text/book/book.html)
+- [Refactoring<!--1999-->](https://www.amazon.com/dp/0134757599)
+  - [Code](https://github.com/jchunky/Theatrical-Players-Refactoring-Kata)
 - [Streamlined Object Modeling<!--2001->](http://www.amazon.com/dp/0130668397)
 - [Test Driven Development<!--2002->](http://www.amazon.com/dp/0321146530)
 - [Domain-Driven Design<!--2003->](http://www.amazon.com/dp/0321125215)
+- [xUnit Test Patterns<!--2003-->](https://www.amazon.com/dp/0131495054)
 - [Hackers and Painters<!--2004->](http://www.amazon.com/dp/1449389554)
+- [Head First Design Patterns<!--2004-->](https://www.amazon.com/dp/149207800X)
+- [Refactoring to Patterns<!--2004-->](http://www.amazon.com/dp/0321213351)
 - [Working Effectively with Legacy Code<!--2004->](http://www.amazon.com/dp/0131177052)
 - [Implementation Patterns<!--2006->](http://www.amazon.com/dp/0321413091)
 - [Implementing Lean Software Development<!--2006->](http://www.amazon.com/dp/0321437381)
