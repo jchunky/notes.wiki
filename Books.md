@@ -266,8 +266,6 @@
 - Cultivate leadership
   - [**Radical Candor<!--2017-->**](https://www.amazon.com/dp/1250235375): The role of a leader is to cultivate leadership in everyone. Leadership is the ability to work collaboratively to create effective learning feedback cycles.
   - [**Nine Lies About Work<!--2019-->**](https://www.amazon.com/dp/1633696308): Why corporate management is ineffective. How, instead, to cultivate great teams.
-- Be principled
-  - [Rework<!--2010-->](https://www.amazon.com/dp/0307463745): Principles for business success from the founders of Basecamp. Say no by default. Let your customers outgrow you. Be at-home good. Marketing is not a department. Hire managers of one. Hire great writers. Test-drive employees. Don't scar on the first cut.
 - Use data and short feedback cycles to drive innovation
   - [Lean Startup<!--2011-->](http://www.amazon.com/dp/0307887898): Developing software is the most costly way to validate a business model. Be explicit about business model validation. Create short learning cycles for customer discovery. Use customer interviews, prototypes, concierge method, innovation accounting, MVP.
   - [B4B<!--2013-->](http://www.amazon.com/dp/0986046205): Create pricing mechanism that ties customer's economic model to the service company's economic model. Use data to initiate and assess all projects.
@@ -275,6 +273,8 @@
   - [The Lean Enterprise<!--2014-->](http://www.amazon.com/dp/1118852176): Teach everyone in the company innovation and business validation fundamental skills. Decentralize innovation. Drive all feature development based on data and validation.
 - Have effective meetings
   - [The Skilled Facilitator<!--2002-->](http://www.amazon.com/dp/1119064392): The best way to improve how people make decisions is to serve as a model. Publicly declare observations and reasoning, and solicit feedback. It is essential for creating an environment that does not avoid conflict to name people specifically and publicly when undesirable behavior is observed. The only strategies that should be employed to influence others are those that can be publicly declared before using them, and they should be declared.
+- Be principled
+  - [Rework<!--2010-->](https://www.amazon.com/dp/0307463745): Principles for business success from the founders of Basecamp. Say no by default. Let your customers outgrow you. Be at-home good. Marketing is not a department. Hire managers of one. Hire great writers. Test-drive employees. Don't scar on the first cut.
 <!--
 - [Artful Making](http://www.amazon.com/dp/0130086959): "Mistake", "failure", and "experiment" are not useful words to artists.
 - [Collaboration Explained](http://www.amazon.com/dp/0321268776)
