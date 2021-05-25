@@ -339,6 +339,7 @@
 - [The Story of a Soul<!--1898-->](https://www.amazon.com/dp/0385029039)
 - [**Hillbilly Elegy<!--2016-->**](https://www.amazon.com/dp/0062300547)
 - [**Educated<!--2018-->**](https://www.amazon.com/dp/0399590501)
+- [**Make Life Beautiful<!--2020-->**](https://www.amazon.com/dp/0785233873)
 
 <!--
 ### Games
