@@ -275,6 +275,7 @@
   - [The Skilled Facilitator<!--2002-->](http://www.amazon.com/dp/1119064392): The best way to improve how people make decisions is to serve as a model. Publicly declare observations and reasoning, and solicit feedback. It is essential for creating an environment that does not avoid conflict to name people specifically and publicly when undesirable behavior is observed. The only strategies that should be employed to influence others are those that can be publicly declared before using them, and they should be declared.
 - Be principled
   - [Rework<!--2010-->](https://www.amazon.com/dp/0307463745): Principles for business success from the founders of Basecamp. Say no by default. Let your customers outgrow you. Be at-home good. Marketing is not a department. Hire managers of one. Hire great writers. Test-drive employees. Don't scar on the first cut.
+  - [Remote<!--2013-->](https://www.amazon.com/dp/0804137501)
 <!--
 - [Artful Making](http://www.amazon.com/dp/0130086959): "Mistake", "failure", and "experiment" are not useful words to artists.
 - [Collaboration Explained](http://www.amazon.com/dp/0321268776)
