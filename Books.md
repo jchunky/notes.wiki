@@ -77,6 +77,7 @@
   - [When the Body Says No<!--2003-->](https://www.amazon.com/dp/0470923350): If you don't say "no", your body will do so in the form of illness.
   - [In the Realm of Hungry Ghosts<!--2007-->](https://www.amazon.com/dp/155643880X): Functional differentiation is the ability to function depending on certain conditions in the environments. Basic differentiation is the ability to function independent of the environmental context. Lack of attunement in the first 3 years of life makes people vulnerable to addiction. Attunement happens when a child feels understood, accepted, mirrored. Bare attention. Counter will: we naturally resist external and internal imposition. Shame destroys motivation.
   - [Far From the Tree<!--2012-->](https://www.amazon.com/dp/0743236718): This removed all fear I had of having children. This book shows that most people have a great capacity for meeting challenge. Challenge is something we work hard to avoid, but it can serve to give meaning to our lives.
+  - [**Your Move<!--2019-->**](https://www.amazon.com/dp/1999439546): What board games teach us about life.
   - [**Your Turn<!--2021-->**](https://www.amazon.com/dp/1250137772): How to be an adult.
 - Avoid deception
   - [Games Criminals Play<!--1981-->](https://www.amazon.com/dp/0960522603): In any interaction, the person with the strongest agenda and preparation will determine the outcome. Any time you feel like you can't talk to someone (because of embarrassment or fear), you should immediately talk to someone to gain perspective and insight.
