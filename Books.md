@@ -308,7 +308,7 @@
 - Read to your child every day
   - [The Read-Aloud Handbook<!--1982-->](https://www.amazon.com/dp/0143133799): Read to your child every day.
   - [Igniting a Passion for Reading<!--2009-->](https://www.amazon.com/dp/1571103856): How to have children fall in love with books, and how to have them develop in their ability to think and talk about books.
-  - [**The Read-Aloud Family<!--2018-->**](https://www.amazon.com/dp/0310350328): More modern version of 'The Read-Aloud Handbook'.
+  - [**The Read-Aloud Family<!--2018-->**](https://www.amazon.com/dp/0310350328): More modern version of 'The Read-Aloud Handbook'. Reference stories, create memories. Stories give children practice in being brave. Read for pleasure. Spend time with kids. Lighter books are fine. Let them fidget. No right answers. Focus on questions, not answers. Reading journals. Ten questions: desire, decisions, like, most, remind, fear, change, surprised, reminds of you, remember. Read slower. Repetition. Read picture books even when the child is older. Avoid beginning readers. Age 8-12: read-aloud more, read different genres. 
 - Parent as servant leader
   - [The Continuum Concept<!--1975-->](https://www.amazon.com/dp/014019245X): An account of how the Yequana South American Indians raise their children. The Yequana hold their children continuously for the first year. They don't protect their children, and they don't coerce or make decisions for their children. The impact of these behaviors on the children is remarkable.
   - [Peaceful Parent, Happy Kids<!--2012-->](https://www.amazon.com/dp/0399160280): No punishment, no yelling, rough housing, do over, explain reasoning.
