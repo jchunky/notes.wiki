@@ -27,7 +27,7 @@
   - [[Configure RubyMine Keyboard Shortcuts in iTerm2]]
 - [RubyMine](https://www.jetbrains.com/ruby/): Ruby IDE.
   - [[Configure Sublime Keyboard Shortcuts in RubyMine]]
-  - Disable extraneous RubyMine plugins.
+  - Disable extraneous RubyMine plugins
   - [Enable mnemonics](https://stackoverflow.com/questions/44542792/how-to-access-mnemonics-in-intellij-2017-on-mac/44543906#44543906): For enabling keyboard shortcuts in dialog prompts during refactoring.
   - [entr](#developer-setup): Use to run tests.
   - [File Watcher](https://www.jetbrains.com/help/ruby/using-file-watchers.html): Create [a File Watcher to format Ruby on save](https://drive.google.com/file/d/1wymnwG_ZO5nj32Rhkh_vMN3JdQWSltW2/view?usp=sharing) using [a script which calls RuboCop](https://github.com/jchunky/dotfiles/blob/main/.bin/format_ruby). A script is necessary to ensure that 'bundle exec' is used to call RuboCop. You can make the File Watcher global across projects.
@@ -67,9 +67,9 @@
 - Exclude home directory from Spotlight (eliminate needless indexing).
 - [Three Finger Drag](https://support.apple.com/en-ca/HT204609): System Preferences -> Accessibility -> Mouse & Trackpad -> Trackpad Options -> Enable dragging -> three finger drag.
 - Big Sur:
-  - Show Battery percentage.
-  - Turn off Transparency in Accessibility options.
-  - Turn off sound on startup.
+  - Show Battery percentage
+  - Turn off Transparency in Accessibility options
+  - Turn off sound on startup
 - Miscellaneous:
   ```
   # Disable power chime
@@ -128,15 +128,15 @@
 -->
 
 ### Security Tips
-- [Use an ad blocker.](https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm?hl=en)
-- [Use a password manager.](https://1password.com/)
-- [Generate strong unique passwords for each site.](https://1password.com/password-generator/)
-- [Check if you have an account that has been compromised.](https://haveibeenpwned.com/)
-- [Learn the basics of computer security.](https://www.sans.org/security-awareness-training/ouch-newsletter) 
-- Use two-factor authentication.
-- Encrypt hard drives.
-- Setup non-admin accounts for family and children.
-- Turn on Safe Search in Google.
+- [Use an ad blocker](https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm?hl=en)
+- [Use a password manager](https://1password.com/)
+- [Generate strong unique passwords for each site](https://1password.com/password-generator/)
+- [Check if you have an account that has been compromised](https://haveibeenpwned.com/)
+- [Learn the basics of computer security](https://www.sans.org/security-awareness-training/ouch-newsletter) 
+- Use two-factor authentication
+- Encrypt hard drives
+- Setup non-admin accounts for family and children
+- Turn on Safe Search in Google
 
 <!--
 ### Safari Extensions
