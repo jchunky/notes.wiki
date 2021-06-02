@@ -35,6 +35,7 @@
   - [entr](#developer-setup): Use to run tests.
   - [File Watcher](https://www.jetbrains.com/help/ruby/using-file-watchers.html): Create [a File Watcher to format Ruby on save](https://drive.google.com/file/d/1wymnwG_ZO5nj32Rhkh_vMN3JdQWSltW2/view?usp=sharing) using [a script which calls RuboCop](https://github.com/jchunky/dotfiles/blob/main/.bin/format_ruby). A script is necessary to ensure that 'bundle exec' is used to call RuboCop. You can make the File Watcher global across projects.
   - [Prettier RubyMine plugin](https://www.jetbrains.com/help/ruby/prettier.html): Format JavaScript on save.
+- [Sublime Text](http://www.sublimetext.com/): My preferred text editor.
 
 <!--
 - [Anonymouse](http://anonymouse.org/anonwww.html): Surf anonymously. Good for checking domain name registration.
@@ -51,7 +52,6 @@
 - [PosteRazor](http://posterazor.sourceforge.net/): Posterize an image (i.e. convert an image into a multi-page PDF).
 - [Postgres.app](http://postgresapp.com/): Simple Mac Postgres server.
 - [Scroll Reverser](https://pilotmoon.com/scrollreverser/): Quickly toggle scroll direction.
-- [Sublime Text](http://www.sublimetext.com/): My preferred text editor.
 - [UMLGraph](http://www.umlgraph.org/): Declarative drawing of UML diagrams.
   - [Ant build file for UMLGraph](http://gist.github.com/326158)
   - UMLGraph recognizes [X-Windows Colors](http://cubit.sandia.gov/help-version8.1/Appendix/X-Windows_Colors.html).
