@@ -3,7 +3,6 @@
 - [Chrome Theme Creator](https://www.themebeta.com/chrome-theme-creator-online.html)
 - [Ghostery](https://chrome.google.com/webstore/detail/ghostery-%E2%80%93-privacy-ad-blo/mlomiejdfkolichcflejclcbmpeaniij?hl=en): Ad blocker.
 - [Mediumship](https://github.com/swapagarwal/mediumship): Disable Medium paywall.
-- [How to Disable and Remove the Google Chrome Reading List](https://www.howtogeek.com/719439/how-to-disable-and-remove-the-google-chrome-reading-list/)
 - [Open Slack in Browser, not App](https://chrome.google.com/webstore/detail/open-slack-in-browser-not/jkgehijlkoolgcjifalbiicaomkngakb?hl=en)
 - [Stylus](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne): Use this [instead of Stylish.](https://news.ycombinator.com/item?id=17447816)
 - [uBlock Origin](https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm?hl=en): Ad blocker.
@@ -18,6 +17,7 @@
 - [Bartender](http://www.macbartender.com/): Menu bar item control.
 - [GitX](https://github.com/rowanj/gitx): `brew cask install rowanj-gitx`
 - [Gmail Search Operators](https://support.google.com/mail/answer/7190?hl=en): In particular, `{}` braces for "OR", and `has:nouserlabels` are very useful for custom filters.
+- [How to Disable and Remove the Google Chrome Reading List](https://www.howtogeek.com/719439/how-to-disable-and-remove-the-google-chrome-reading-list/)
 - [KeepingYouAwake](https://github.com/newmarcel/KeepingYouAwake#keepingyouawake): Keep Mac awake.
 - [pgAdmin](https://www.pgadmin.org/): SQL client.
 - [Sourcetree](https://www.sourcetreeapp.com/): Git client.
