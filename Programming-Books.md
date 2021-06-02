@@ -9,9 +9,9 @@
 - [Refactoring in Ruby<!--2009-->](https://www.amazon.com/dp/0321545044)
   - [Code](https://github.com/jchunky/rrwb-code)
   - [Reference](https://docs.google.com/spreadsheets/d/1LaZZSj-O5Pq94RWJP_26BQaaHoVeaxLoAsGpQNcC9kU/edit?usp=sharing)
+- [Metaprogramming Ruby 2<!--2014-->](https://www.amazon.com/dp/1941222129)
 - [Practical Object-Oriented Design in Ruby<!--2012-->](https://www.amazon.com/dp/0134456475). The goal of design is to reduce the cost of change. Interrogate. Cohesion. Depend on things that change less often. Hook methods. Shallow hierarchies. Let objects speak for themselves. No Services. Inheritance is evil; prefer composition. Use 'instance_double', not 'double'.
   - [Code](https://github.com/skmetz/poodr2)
-- [Metaprogramming Ruby 2<!--2014-->](https://www.amazon.com/dp/1941222129)
 <!--
 - [Rails AntiPatterns<!--2010->](http://www.amazon.com/dp/0321604814)
 - [Eloquent Ruby<!--2011->](https://www.amazon.com/dp/0321584104)
