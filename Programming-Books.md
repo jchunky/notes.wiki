@@ -11,10 +11,10 @@
   - [Reference](https://docs.google.com/spreadsheets/d/1LaZZSj-O5Pq94RWJP_26BQaaHoVeaxLoAsGpQNcC9kU/edit?usp=sharing)
 - [Practical Object-Oriented Design in Ruby<!--2012-->](https://www.amazon.com/dp/0134456475). The goal of design is to reduce the cost of change. Interrogate. Cohesion. Depend on things that change less often. Hook methods. Shallow hierarchies. Let objects speak for themselves. No Services. Inheritance is evil; prefer composition. Use 'instance_double', not 'double'.
   - [Code](https://github.com/skmetz/poodr2)
+- [Metaprogramming Ruby 2<!--2014->](https://www.amazon.com/dp/1941222129)
 <!--
 - [Rails AntiPatterns<!--2010->](http://www.amazon.com/dp/0321604814)
 - [Eloquent Ruby<!--2011->](https://www.amazon.com/dp/0321584104)
-- [Metaprogramming Ruby 2<!--2014->](https://www.amazon.com/dp/1941222129)
 - [Effective Testing with RSpec 3<!--2017->](https://www.amazon.com/dp/1680501984)
   - [RSpec Cheat Sheet](https://kapeli.com/cheat_sheets/RSpec_Expectations.docset/Contents/Resources/Documents/index)
 - [Rails 5 Test Prescriptions<!--2017->](https://www.amazon.com/dp/1680502506)
