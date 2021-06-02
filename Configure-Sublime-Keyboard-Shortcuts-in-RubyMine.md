@@ -7,7 +7,7 @@ RubyMine -> File -> Manage IDE Settings -> Import Settings -> [rubymine_settings
 | Go to File | ⇧ ⌘ O | ⌘ T |
 | Indent Line or Selection | ⇥ | ⌘ ] |
 | Unindent Line or Selection | ⇧ ⇥ | ⌘ [ |
-| Join Lines | ⌃ ⇧ J | ⌘ ⇧ J |
+| Join Lines | ⌃ ⇧ J | ⌘ J |
 | Move Caret to Text End | fn ⌘ → | ⌘ ↓ |
 | Move Caret to Text End with Selection | ⇧ fn ⌘ → | ⇧ ⌘ ↓ |
 | Move Caret to Text Start | fn ⌘ ← | ⌘ ↑ |
