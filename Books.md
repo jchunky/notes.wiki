@@ -198,6 +198,7 @@
   - [Becoming a Supple Leopard<!--2013-->](https://www.amazon.com/dp/1628600837): Pain is a symptom of misuse.
   - [Deskbound<!--2015-->](http://www.amazon.com/dp/1628600586): Expensive chairs are a scam. The important thing is to not remain in one position for  long periods of time.
 - Eat well
+  - [The Omnivore's Dilemma<!--2006-->](https://www.amazon.com/dp/1594200823): Prefer local. Prefer grass-fed beef. Prefer free-range chickens. Prefer organic. 
   - [In Defense of Food<!--2008-->](https://www.amazon.com/dp/0143114964): Eat food. Not too much. Mostly plants.
   - [Why We Get Fat<!--2010-->](http://www.amazon.com/dp/0307474259): Body weight is not determined by calorie intake. It's determined by insulin levels. Insulin levels are determined by the amount of sugar and carbs consumed.
 - Sleep well
