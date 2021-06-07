@@ -279,7 +279,7 @@
   - [**It Doesn't Have to Be Crazy at Work<!--2018-->**](https://www.amazon.com/dp/0062874780): No goals. Don't negotiate salary. Library rules. No dreadlines: respect dates, cut scope. Disagree and commit. Narrow as you go. Do nothing by default. Escape collaborative pacing: 1-hour response time is enough. Ask "What will it take?"; decide if it's worth it. Do fewer things: processing checks vs credit cards. Team of three. Six-week projects, no interruptions. May-Sep: 4-day weeks. Be profitable: otherwise you're burning money and people. Reject per-seat pricing: so you can say no to problem customers. Launch and learn. No roadmaps. Two tokens: no big deal, end of the world. Don't chase growth, scale back.
   - [**Nine Lies About Work<!--2019-->**](https://www.amazon.com/dp/1633696308): Why corporate management is ineffective. How, instead, to cultivate great teams.
 - Understand your industry
-  - [**Retail Therapy<!--2019-->**](https://www.amazon.com/dp/1472965108): How e-commerce and Millennials are destroying the retail industry. Use stores to funnel customers to online. Use stores to create communities. Company must be virtuous. Retails must create private labels. Brands must sell direct to consumers.
+  - [**Retail Therapy<!--2019-->**](https://www.amazon.com/dp/1472965108): How e-commerce and Millennials are destroying the retail industry. Use stores to funnel customers to online. Use stores to create communities. Company must be virtuous. Retailers must create private labels. Brands must sell direct to consumers.
 <!--
 - [Artful Making](http://www.amazon.com/dp/0130086959): "Mistake", "failure", and "experiment" are not useful words to artists.
 - [Collaboration Explained](http://www.amazon.com/dp/0321268776)
