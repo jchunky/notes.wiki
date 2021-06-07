@@ -176,7 +176,7 @@
 - [Rules by Sandi Metz](http://www.youtube.com/watch?v=npOGOmkxuio)
 - [Tackling Complexity in the Heart of Software by Eric Evans](https://www.youtube.com/watch?v=kIKwPNKXaLU)
 - [Taming Monoliths Without Microservices by Kelly Sutton](https://www.youtube.com/watch?v=-ovkkvvTiRM)
-- [The documentation system](https://documentation.divio.com/)
+- [The Documentation System](https://documentation.divio.com/#video-presentation)
 - [The Future of Programming by Bret Victor](https://www.youtube.com/watch?v=8pTEmbeENF4)
 - [The Soul of Erlang and Elixir by Saša Jurić](https://www.youtube.com/watch?v=JvBT4XBdoUE)
 - [Tidy First? by Kent Beck](https://www.youtube.com/watch?v=BFFY9Zor6zw)
