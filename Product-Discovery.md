@@ -8,3 +8,11 @@
 - [Critical Thinking for Product Teams (2017)](https://www.youtube.com/watch?v=b2rkjweC3i0)
 - [Continuous Discovery for Successful Product Teams at Product Faculty (2020)](https://www.youtube.com/watch?v=J-ln_An2cv0)
 -->
+
+### Articles by Teresa Torres
+- [Why This Opportunity Solution Tree is Changing the Way Product Teams Work (2016)](https://www.producttalk.org/2016/08/opportunity-solution-tree/)
+- [Prioritize Opportunities, Not Solutions (2019)](https://www.producttalk.org/2019/02/prioritize-opportunities/)
+- [Engaging Stakeholders with Opportunity Solution Trees: 3 Tactics to Try (2019)](https://www.producttalk.org/2019/06/engaging-stakeholders/)
+<!--
+- [Show Your Work: How to Justify Your Decisions & Get Stakeholder Buy-In (2019)](https://www.producttalk.org/2019/08/show-your-work/)
+-->
