@@ -10,6 +10,7 @@
 
 ### Philosophy
 - [Meditations<!--180-->](http://www.amazon.com/dp/B011T85VDC): Assess the ethical value of all habits. Change your motivation to align with ethical value. Work continuously to close the gap between behavior and ethical value. True freedom is liberation from error and passion. <!-- Think deeply, make pictures, name things, strip away until only the essential is left and identified. -->
+- [The Four Agreements<!--1997-->](http://www.amazon.com/dp/1878424319): Be impeccable with your word. Don't take anything personally. Don't make assumptions. Always do your best.
 - [A Guide to the Good Life<!--2008-->](https://www.amazon.com/dp/0195374614): An introduction to Stoic thinking.
 - [**12 Rules for Life<!--2018-->**](https://www.amazon.com/dp/0345816021): How to live well? Take on the maximum responsibility you can bear.
 - [**The Stoic Challenge<!--2019-->**](http://www.amazon.com/dp/0393652491): The stoic reframes all setbacks as tests from the stoic gods. The point of reframing is not to suffer setbacks while remaining calm. The point is to experience setbacks without suffering.
@@ -73,7 +74,6 @@
 ### Psychology
 - Understand healthy and unhealthy patterns in psychological development
   - [The Road Less Traveled<!--1978-->](http://www.amazon.com/dp/0743238257): On infatuation, love, and the development of ego boundaries.
-  - [The Four Agreements<!--1997-->](http://www.amazon.com/dp/1878424319): Be impeccable with your word. Don't take anything personally. Don't make assumptions. Always do your best.
   - [The Developing Mind<!--1999-->](https://www.amazon.com/dp/1462542751): The brain is principally a tool for social navigation. Consequently, the most influential stimulus in the development of a child is the quality of the emotional interaction the child has with adults.
   - [When the Body Says No<!--2003-->](https://www.amazon.com/dp/0470923350): If you don't say "no", your body will do so in the form of illness.
   - [In the Realm of Hungry Ghosts<!--2007-->](https://www.amazon.com/dp/155643880X): <!-- Functional differentiation is the ability to function depending on certain conditions in the environments. Basic differentiation is the ability to function independent of the environmental context. --> Lack of attunement in the first 3 years of life makes people vulnerable to addiction. Attunement happens when a child feels understood, accepted, mirrored. Bare attention. Counter will: we naturally resist external and internal imposition. Shame destroys motivation.
