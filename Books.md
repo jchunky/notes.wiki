@@ -200,12 +200,12 @@
   - [Becoming a Supple Leopard<!--2013-->](https://www.amazon.com/dp/1628600837): Pain is a symptom of misuse.
   - [Deskbound<!--2015-->](http://www.amazon.com/dp/1628600586): Expensive chairs are a scam. The important thing is to not remain in one position for  long periods of time.
 - Eat well
-  - [French Women Don't Get Fat<!--2004-->](https://www.amazon.com/dp/1400042127): Eat only at the table, only sitting down. Never eat out of cartons. Use real plates and decent napkin. Eat slowly, chew properly. Do not watch television or read the paper. Eat three meals. Don't eat between meals. Drink water frequently. Eat fresh fruits. Prepare your own meals. Shun prepared and processed foods. Don't stock offenders at home. Take stairs. Use weights in later life.  
+  - [French Women Don't Get Fat<!--2004-->](https://www.amazon.com/dp/1400042127): Eat only at the table, only sitting down. Never eat out of cartons. Use real plates and decent napkin. Eat slowly, chew properly. Do not watch television or read the paper. Eat three meals. Don't eat between meals. Drink water frequently. Eat fresh fruits. Prepare your own meals. Shun prepared and processed foods. Don't stock offenders at home. Take stairs. Use weights in later life. Only eat meat 2 to 3 times a week. 
   - [The Omnivore's Dilemma<!--2006-->](https://www.amazon.com/dp/1594200823): Prefer local. Prefer grass-fed beef. Prefer free-range chickens. Prefer organic. 
   - [In Defense of Food<!--2008-->](https://www.amazon.com/dp/0143114964): Eat food. Not too much. Mostly plants.
   - [The End of Overeating<!--2009-->](https://www.amazon.com/dp/0771095538): Eat at mealtimes. Don't snack. Don't eat while doing something else, like watching TV.
   - [Why We Get Fat<!--2010-->](http://www.amazon.com/dp/0307474259): Body weight is not determined by calorie intake. It's determined by insulin levels. Insulin levels are determined by the amount of sugar and carbs consumed.
-  - [**Fast Carbs, Slow Carbs<!--2020-->**](http://www.amazon.com/dp/0062996975): Avoid processed foods, processed meat, bread, breakfast cereals, pop, juice, smoothies. Eat mostly plants.
+  - [**Fast Carbs, Slow Carbs<!--2020-->**](http://www.amazon.com/dp/0062996975): Avoid processed foods, processed meat, bread, breakfast cereals, pop, juice, smoothies. Eat mostly plants. Carbs cause high blood sugar levels, which cause diabetes. Saturated fats cause high cholesterol blood levels, which cause cardiovascular disease.
 - Sleep well
   - [**Why We Sleep<!--2017-->**](https://www.amazon.com/dp/1501144324): Sleep 7 hours. Turn down the lights. No computer in the bedroom. Set a 10pm alarm to turn off lights. Each night of bad sleep is permanent harm. Nature has no defense against sleep deprivation.
     - Has some [bad science](https://guzey.com/books/why-we-sleep/), but still a good read.
