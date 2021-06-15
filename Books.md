@@ -205,6 +205,7 @@
   - [In Defense of Food<!--2008-->](https://www.amazon.com/dp/0143114964): Eat food. Not too much. Mostly plants.
   - [The End of Overeating<!--2009-->](https://www.amazon.com/dp/0771095538): Eat at mealtimes. Don't snack. Don't eat while doing something else, like watching TV.
   - [Why We Get Fat<!--2010-->](http://www.amazon.com/dp/0307474259): Body weight is not determined by calorie intake. It's determined by insulin levels. Insulin levels are determined by the amount of sugar and carbs consumed.
+  - [Fast Carbs, Slow Carbs<!--2021-->](http://www.amazon.com/dp/0307474259): Avoid processed foods, processed meat, bread, breakfast cereals, pop, juice, smoothies. Eat mostly plants.
 - Sleep well
   - [**Why We Sleep<!--2017-->**](https://www.amazon.com/dp/1501144324): Sleep 7 hours. Turn down the lights. No computer in the bedroom. Set a 10pm alarm to turn off lights. Each night of bad sleep is permanent harm. Nature has no defense against sleep deprivation.
     - Has some [bad science](https://guzey.com/books/why-we-sleep/), but still a good read.
