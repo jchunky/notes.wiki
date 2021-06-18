@@ -1,7 +1,6 @@
 ### Articles
 - [**Hacker School Social Rules**](https://www.recurse.com/manual#sub-sec-social-rules)
 - [**How to Split a User Story**](http://agileforall.com/wp-content/uploads/2012/01/Story-Splitting-Flowchart.pdf)
-- [Broken Meetings](http://www.43folders.com/2010/10/06/broken-meetings)
 - [Four Laws Of Software Economics](https://www.mironov.com/4laws1/)
 - [How Spotify builds products](https://www.slideshare.net/ssuser6cf9c3/how-spotifybuildsproducts)
 - [Intention Driven Pairing](https://www.slideshare.net/psobocinski/intention-driven-pairing-a-daily-workflow-for-effective-pairing)
@@ -22,6 +21,7 @@
 - [**Seven Years Later: What the Agile Manifesto Left Out by Brian Marick**](https://www.youtube.com/watch?v=0U0cfejYMOI)
 - [**The Return of the Waterfall**](https://www.youtube.com/watch?v=w4IncnNVzMA)
 - [Agile is Dead - Pragmatic Dave Thomas](https://www.youtube.com/watch?v=a-BOSpxYJ9M)
+- [Broken Meetings](http://www.43folders.com/2010/10/06/broken-meetings)
 - [David Heinemeier Hansson on Digital Security, Company Culture, and the Value of Schooling](https://tim.blog/2018/06/19/the-tim-ferriss-show-transcripts-david-heinemeier-hansson)
 - [Design Dead Core](http://www.youtube.com/watch?v=IyNPeTn8fpo&t=40m20s): Watch 40:20 to 45:06.
 - [How to Create a Culture of Self-Management](https://www.youtube.com/watch?v=ZwvqD8Dpk68)
