@@ -185,8 +185,6 @@
 - [Use "barewords" to embrace the true power of late-binding in Ruby by Avdi Grimm](https://www.rubytapas.com/2018/06/05/barewords/)
 - [What it Means to Have Good Test Covearage, and why it Matters by Arjun Sharma](https://www.youtube.com/watch?v=rbWUxRNawIw)
 - [Functional Principles for OO Development by Jessica Kerr](http://www.youtube.com/watch?v=tq5SQ4W3gRI)
-- [Katrina Owen - Overkill](https://www.youtube.com/watch?reload=9&v=GWEEPt8VvmU)
-- [Katrina Owen - Succession](https://www.youtube.com/watch?v=59YClXmkCVM)
 -->
 
 <!--
