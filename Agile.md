@@ -2,18 +2,20 @@
 - [**Hacker School Social Rules**](https://www.recurse.com/manual#sub-sec-social-rules)
 - [**How to Split a User Story**](http://1qtspv2a8qad3nf2xr3pzat3-wpengine.netdna-ssl.com/wp-content/uploads/2020/10/HW-Story-Splitting-Flowchart.pdf)
 - [Four Laws Of Software Economics](https://www.mironov.com/4laws1/)
-- [How Spotify builds products](https://www.slideshare.net/ssuser6cf9c3/how-spotifybuildsproducts)
-- [Intention Driven Pairing](https://www.slideshare.net/psobocinski/intention-driven-pairing-a-daily-workflow-for-effective-pairing)
 - [Introducing Example Mapping](https://cucumber.io/blog/2015/12/08/example-mapping-introduction)
 - [Lean Inception](https://martinfowler.com/articles/lean-inception/)
 - [Minimum Loveable Product](http://futureofwork.nobl.io/future-of-work/start-with-a-skateboard-how-spotify-builds-products)
-- [Scaling agile without the scaling framework](https://www.slideshare.net/agilebydesign/scaling-agile-without-the-scaling-framework)
 - [Strategies for Learning from Failure](https://hbr.org/2011/04/strategies-for-learning-from-failure)
 - [The Set-Up-To-Fail Syndrome](https://hbr.org/1998/03/the-set-up-to-fail-syndrome)
 - [The Talent Curse](https://hbr.org/2017/05/the-talent-curse)
 - [User Story Mapping](https://www.amazon.com/dp/1491904909)
-- [What do you mean when you say "leadership"?](https://www.slideshare.net/jchyip/agile-toronto-2016-what-do-you-mean-when-you-say-leadership)
 - [Why profits matter (and value investing is not dead)](https://lt3000.blogspot.com/2019/08/why-profits-matter.html)
+<!--
+- [How Spotify builds products](https://www.slideshare.net/ssuser6cf9c3/how-spotifybuildsproducts)
+- [Intention Driven Pairing](https://www.slideshare.net/psobocinski/intention-driven-pairing-a-daily-workflow-for-effective-pairing)
+- [Scaling agile without the scaling framework](https://www.slideshare.net/agilebydesign/scaling-agile-without-the-scaling-framework)
+- [What do you mean when you say "leadership"?](https://www.slideshare.net/jchyip/agile-toronto-2016-what-do-you-mean-when-you-say-leadership)
+-->
 
 ### Video
 - [**Beyond Agile Programming by Kent Beck**](https://www.youtube.com/watch?v=d4qldY0g_dI)
