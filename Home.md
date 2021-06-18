@@ -1,14 +1,9 @@
-### Business
-* [[Product Discovery]]
-
-### Programming
-* [[Programming Books]]
-* [[Ruby]]
-
-### Miscellaneous
 * [[Applications]]
 * [[Books]]
 * [[Home Schooling Books]]
+* [[Product Discovery]]
+* [[Programming Books]]
+* [[Ruby]]
 * [[Security]]
 * [[Videos]]
 
