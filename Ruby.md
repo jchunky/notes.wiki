@@ -58,6 +58,7 @@
   - [Code Smells](https://refactoring.guru/refactoring/smells)
   - [Refactorings](https://refactoring.guru/refactoring/techniques)
   - [Design Patterns](https://refactoring.guru/design-patterns/ruby)
+- [Semantic Commit Messages](https://gist.github.com/joshbuchea/6f47e86d2510bce28f8e7f42ae84c716)
 - [Stop including Enumerable, return Enumerator instead](http://blog.arkency.com/2014/01/ruby-to-enum-for-enumerator/)
 - [Strong Migrations](https://github.com/ankane/strong_migrations)
 - [The Exhaustive Guide to Rails Time Zones](http://danilenko.org/2012/7/6/rails_timezones/)
