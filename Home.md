@@ -1,4 +1,4 @@
-## Business
+### Business
 * [[Product Discovery]]
 
 ### Programming
