@@ -1,23 +1,13 @@
-- [**Beyond Agile Programming by Kent Beck**](https://www.youtube.com/watch?v=d4qldY0g_dI)
-- [**Building Models Quickly and Carefully by George Fairbanks**](https://www.youtube.com/watch?v=ty7sV6Zp790)
+### Articles
 - [**Hacker School Social Rules**](https://www.recurse.com/manual#sub-sec-social-rules)
 - [**How to Split a User Story**](http://agileforall.com/wp-content/uploads/2012/01/Story-Splitting-Flowchart.pdf)
-- [**Seven Years Later: What the Agile Manifesto Left Out by Brian Marick**](https://www.youtube.com/watch?v=0U0cfejYMOI)
-- [**The Return of the Waterfall**](https://www.youtube.com/watch?v=w4IncnNVzMA)
-- [Agile is Dead - Pragmatic Dave Thomas](https://www.youtube.com/watch?v=a-BOSpxYJ9M)
 - [Broken Meetings](http://www.43folders.com/2010/10/06/broken-meetings)
-- [David Heinemeier Hansson on Digital Security, Company Culture, and the Value of Schooling](https://tim.blog/2018/06/19/the-tim-ferriss-show-transcripts-david-heinemeier-hansson)
-- [Design Dead Core](http://www.youtube.com/watch?v=IyNPeTn8fpo&t=40m20s): Watch 40:20 to 45:06.
 - [Four Laws Of Software Economics](https://www.mironov.com/4laws1/)
 - [How Spotify builds products](https://www.slideshare.net/ssuser6cf9c3/how-spotifybuildsproducts)
-- [How to Create a Culture of Self-Management](https://www.youtube.com/watch?v=ZwvqD8Dpk68)
 - [Intention Driven Pairing](https://www.slideshare.net/psobocinski/intention-driven-pairing-a-daily-workflow-for-effective-pairing)
 - [Introducing Example Mapping](https://cucumber.io/blog/2015/12/08/example-mapping-introduction)
 - [Lean Inception](https://martinfowler.com/articles/lean-inception/)
 - [Minimum Loveable Product](http://futureofwork.nobl.io/future-of-work/start-with-a-skateboard-how-spotify-builds-products)
-- [Modern Agile](https://www.youtube.com/watch?v=CKu8vjnlaCk)
-- [Revitalizing a Cross-Functional Product Organization](http://www.se-radio.net/2018/10/se-radio-episode-340)
-- [SaaS Cautionary Tale](https://www.youtube.com/watch?v=3ew3CTAq4P4)
 - [Scaling agile without the scaling framework](https://www.slideshare.net/agilebydesign/scaling-agile-without-the-scaling-framework)
 - [Strategies for Learning from Failure](https://hbr.org/2011/04/strategies-for-learning-from-failure)
 - [The Set-Up-To-Fail Syndrome](https://hbr.org/1998/03/the-set-up-to-fail-syndrome)
@@ -25,6 +15,19 @@
 - [User Story Mapping](https://www.amazon.com/dp/1491904909)
 - [What do you mean when you say "leadership"?](https://www.slideshare.net/jchyip/agile-toronto-2016-what-do-you-mean-when-you-say-leadership)
 - [Why profits matter (and value investing is not dead)](https://lt3000.blogspot.com/2019/08/why-profits-matter.html)
+
+### Video
+- [**Beyond Agile Programming by Kent Beck**](https://www.youtube.com/watch?v=d4qldY0g_dI)
+- [**Building Models Quickly and Carefully by George Fairbanks**](https://www.youtube.com/watch?v=ty7sV6Zp790)
+- [**Seven Years Later: What the Agile Manifesto Left Out by Brian Marick**](https://www.youtube.com/watch?v=0U0cfejYMOI)
+- [**The Return of the Waterfall**](https://www.youtube.com/watch?v=w4IncnNVzMA)
+- [Agile is Dead - Pragmatic Dave Thomas](https://www.youtube.com/watch?v=a-BOSpxYJ9M)
+- [David Heinemeier Hansson on Digital Security, Company Culture, and the Value of Schooling](https://tim.blog/2018/06/19/the-tim-ferriss-show-transcripts-david-heinemeier-hansson)
+- [Design Dead Core](http://www.youtube.com/watch?v=IyNPeTn8fpo&t=40m20s): Watch 40:20 to 45:06.
+- [How to Create a Culture of Self-Management](https://www.youtube.com/watch?v=ZwvqD8Dpk68)
+- [Modern Agile](https://www.youtube.com/watch?v=CKu8vjnlaCk)
+- [Revitalizing a Cross-Functional Product Organization](http://www.se-radio.net/2018/10/se-radio-episode-340)
+- [SaaS Cautionary Tale](https://www.youtube.com/watch?v=3ew3CTAq4P4)
 
 <!--
 - [12 Signs You’re Working in a Feature Factory](https://hackernoon.com/44a5b938d6a2)
