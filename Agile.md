@@ -1,6 +1,6 @@
 ### Articles
 - [**Hacker School Social Rules**](https://www.recurse.com/manual#sub-sec-social-rules)
-- [**How to Split a User Story**](http://agileforall.com/wp-content/uploads/2012/01/Story-Splitting-Flowchart.pdf)
+- [**How to Split a User Story**](http://1qtspv2a8qad3nf2xr3pzat3-wpengine.netdna-ssl.com/wp-content/uploads/2020/10/HW-Story-Splitting-Flowchart.pdf)
 - [Four Laws Of Software Economics](https://www.mironov.com/4laws1/)
 - [How Spotify builds products](https://www.slideshare.net/ssuser6cf9c3/how-spotifybuildsproducts)
 - [Intention Driven Pairing](https://www.slideshare.net/psobocinski/intention-driven-pairing-a-daily-workflow-for-effective-pairing)
