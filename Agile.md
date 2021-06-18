@@ -17,7 +17,7 @@
 - [What do you mean when you say "leadership"?](https://www.slideshare.net/jchyip/agile-toronto-2016-what-do-you-mean-when-you-say-leadership)
 -->
 
-### Video
+### Videos
 - [**Beyond Agile Programming by Kent Beck**](https://www.youtube.com/watch?v=d4qldY0g_dI)
 - [**Building Models Quickly and Carefully by George Fairbanks**](https://www.youtube.com/watch?v=ty7sV6Zp790)
 - [**Seven Years Later: What the Agile Manifesto Left Out by Brian Marick**](https://www.youtube.com/watch?v=0U0cfejYMOI)
