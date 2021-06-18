@@ -1,6 +1,0 @@
-- [egghead.io](https://egghead.io/)
-- [JavaScript Style Guide](https://github.com/airbnb/javascript)
-- [Thinking in React](https://facebook.github.io/react/docs/thinking-in-react.html)
-- [A cartoon guide to Flux](https://code-cartoons.com/a-cartoon-guide-to-flux-6157355ab207#.4o5km3l1z)
-- [A cartoon intro to Redux](https://code-cartoons.com/a-cartoon-intro-to-redux-3afb775501a6#.wd4ki5nom)
-- [TodoMVC](http://todomvc.com/)
