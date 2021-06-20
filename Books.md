@@ -351,6 +351,7 @@
 ### Biography
 - [The Autobiography of Benjamin Franklin<!--1791-->](https://www.amazon.com/dp/0393935612)
 - [The Story of a Soul<!--1898-->](https://www.amazon.com/dp/0385029039)
+- [Words of the Dragon<!--1997-->](https://www.amazon.com/dp/0804850003)
 - [**Hillbilly Elegy<!--2016-->**](https://www.amazon.com/dp/0062300547)
 - [**Educated<!--2018-->**](https://www.amazon.com/dp/0399590501)
 - [**Make Life Beautiful<!--2020-->**](https://www.amazon.com/dp/0785233873)
