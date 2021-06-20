@@ -180,6 +180,7 @@
 ### Critical Thinking
 - [Human Nature After Darwin<!--1999-->](http://www.amazon.com/dp/0415212448): An introduction to critical thinking.
 - [**Algorithms to Live By<!--2016-->**](https://www.amazon.com/dp/1250118360): How to apply computer algorithms to solve human problems.
+- [**Framers<!--2021-->**](https://www.amazon.com/dp/0593182596): Causality, counterfactuals, constraints.
 <!--
 - [Bad Arguments<!--2013->](http://www.amazon.com/dp/1615192255)
 - [Thinking in Bets](https://www.amazon.com/dp/0735216355): Make a decision as if you are betting all of your money on your choice. Don't take shortcuts based on your inborn biases and seek contrarian opinions and experienced counsel. Don't blame bad luck on bad outcomes; figure out how you could have made a better informed decision. Join groups with participants who have had similar experiences and expertise who can critique your choices and illuminate your blindspots.
