@@ -7,6 +7,7 @@
 - [Lean Inception](https://martinfowler.com/articles/lean-inception/)
 - [Minimum Loveable Product](http://futureofwork.nobl.io/future-of-work/start-with-a-skateboard-how-spotify-builds-products)
 - [Strategies for Learning from Failure](https://hbr.org/2011/04/strategies-for-learning-from-failure)
+- [The Four Elements of Simple Design](https://blog.jbrains.ca/permalink/the-four-elements-of-simple-design)
 - [The Set-Up-To-Fail Syndrome](https://hbr.org/1998/03/the-set-up-to-fail-syndrome)
 - [The Talent Curse](https://hbr.org/2017/05/the-talent-curse)
 - [Why Profits Matter](https://lt3000.blogspot.com/2019/08/why-profits-matter.html)
