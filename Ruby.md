@@ -146,6 +146,7 @@
 
 ### Videos
 - [How to Code](https://www.youtube.com/watch?v=GU5j6sfPMeg)
+- [Computer Science Basics by Briana Marie](https://www.youtube.com/playlist?list=PLWKjhJtqVAbmfoj2Th9fvxhHIeqFO7wOy)
 - [Therapeutic Refactoring by Katrina Owen](http://kytrinyx.com/talks/therapeutic-refactoring)
   - [Code](https://github.com/jchunky/exos/blob/master/xyz/namer.rb)
 - [Overkill by Katrina Owen](https://www.youtube.com/watch?v=GWEEPt8VvmU)
@@ -170,7 +171,6 @@
 <!--
 - [Boundaries by Gary Bernhardt](https://www.destroyallsoftware.com/talks/boundaries)
 - [Component-based Architectures in Ruby and Rails by Stephan Hagemann](https://www.youtube.com/watch?v=-54SDanDC00)
-- [Computer Science Basics by Briana Marie](https://www.youtube.com/playlist?list=PLWKjhJtqVAbmfoj2Th9fvxhHIeqFO7wOy)
 - [Don't Settle for Poor Names (or for Poor Design) by Alistair McKinnell](https://www.youtube.com/watch?v=j5o-lUF_nJs)
 - [Inventing on Principle by Bret Victor](https://www.youtube.com/watch?v=PUv66718DII)
 - [Modeling on the Right Side of the Brain by Nicholas Henry](https://www.youtube.com/watch?v=ABIvpz50cKU)
