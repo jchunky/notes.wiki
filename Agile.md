@@ -9,7 +9,7 @@
 - [Strategies for Learning from Failure](https://hbr.org/2011/04/strategies-for-learning-from-failure)
 - [The Set-Up-To-Fail Syndrome](https://hbr.org/1998/03/the-set-up-to-fail-syndrome)
 - [The Talent Curse](https://hbr.org/2017/05/the-talent-curse)
-- [Why profits matter (and value investing is not dead)](https://lt3000.blogspot.com/2019/08/why-profits-matter.html)
+- [Why profits matter](https://lt3000.blogspot.com/2019/08/why-profits-matter.html)
 <!--
 - [How Spotify builds products](https://www.slideshare.net/ssuser6cf9c3/how-spotifybuildsproducts)
 - [Intention Driven Pairing](https://www.slideshare.net/psobocinski/intention-driven-pairing-a-daily-workflow-for-effective-pairing)
