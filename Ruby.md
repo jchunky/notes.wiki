@@ -145,6 +145,7 @@
 -->
 
 ### Videos
+- [How to Code](https://www.youtube.com/watch?v=GU5j6sfPMeg)
 - [Therapeutic Refactoring by Katrina Owen](http://kytrinyx.com/talks/therapeutic-refactoring)
   - [Code](https://github.com/jchunky/exos/blob/master/xyz/namer.rb)
 - [Overkill by Katrina Owen](https://www.youtube.com/watch?v=GWEEPt8VvmU)
