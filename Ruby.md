@@ -146,7 +146,7 @@
 
 ### Videos
 - [How to Code](https://www.youtube.com/watch?v=GU5j6sfPMeg)
-- [Computer Science Basics](https://www.youtube.com/playlist?list=PLWKjhJtqVAbmfoj2Th9fvxhHIeqFO7wOy)
+- [Computer Basics](https://www.youtube.com/playlist?list=PLWKjhJtqVAbmfoj2Th9fvxhHIeqFO7wOy)
 - [Therapeutic Refactoring](http://kytrinyx.com/talks/therapeutic-refactoring)
   - [Code](https://github.com/jchunky/exos/blob/master/xyz/namer.rb)
 - [Overkill](https://www.youtube.com/watch?v=GWEEPt8VvmU)
