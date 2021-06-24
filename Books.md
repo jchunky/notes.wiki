@@ -204,6 +204,7 @@
 - Eat well
   - [French Women Don't Get Fat<!--2004-->](https://www.amazon.com/dp/1400042127): Eat only at the table, only sitting down. Never eat out of cartons. Use real plates and decent napkin. Eat slowly, chew properly. Do not watch television or read the paper. Eat three meals. Don't eat between meals. Drink water frequently. Eat fresh fruits. Prepare your own meals. Shun prepared and processed foods. Don't stock offenders at home. Only eat meat 2 to 3 times a week. <!-- Take stairs. Use weights in later life. -->
   - [The Omnivore's Dilemma<!--2006-->](https://www.amazon.com/dp/1594200823): Prefer local. Prefer grass-fed beef. Prefer free-range chickens. Prefer organic. 
+  - [Waistland<!--2007-->](https://www.amazon.com/dp/0393062163)
   - [In Defense of Food<!--2008-->](https://www.amazon.com/dp/0143114964): Eat food. Not too much. Mostly plants.
   - [The End of Overeating<!--2009-->](https://www.amazon.com/dp/0771095538): Eat at mealtimes. Don't snack. Don't eat while doing something else, like watching TV.
   - [Why We Get Fat<!--2010-->](http://www.amazon.com/dp/0307474259): Body weight is not determined by calorie intake. It's determined by insulin levels. Insulin levels are determined by the amount of sugar and carbs consumed.
