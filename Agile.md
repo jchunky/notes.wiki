@@ -42,13 +42,13 @@
 
 ### Videos
 - [**Why Agile**](https://www.youtube.com/watch?v=y7oj27Vq57I)
-- [**Beyond Agile Programming by Kent Beck**](https://www.youtube.com/watch?v=d4qldY0g_dI)
-- [**Building Models Quickly and Carefully by George Fairbanks**](https://www.youtube.com/watch?v=ty7sV6Zp790)
-- [**Seven Years Later: What the Agile Manifesto Left Out by Brian Marick**](https://www.youtube.com/watch?v=0U0cfejYMOI)
+- [**Beyond Agile Programming**](https://www.youtube.com/watch?v=d4qldY0g_dI)
+- [**Building Models Quickly and Carefully**](https://www.youtube.com/watch?v=ty7sV6Zp790)
+- [**Seven Years Later: What the Agile Manifesto Left Out**](https://www.youtube.com/watch?v=0U0cfejYMOI)
 - [**The Return of the Waterfall**](https://www.youtube.com/watch?v=w4IncnNVzMA)
-- [Agile is Dead - Pragmatic Dave Thomas](https://www.youtube.com/watch?v=a-BOSpxYJ9M)
+- [Agile is Dead](https://www.youtube.com/watch?v=a-BOSpxYJ9M)
 - [Broken Meetings](http://www.43folders.com/2010/10/06/broken-meetings)
-- [David Heinemeier Hansson on Digital Security, Company Culture, and the Value of Schooling](https://tim.blog/2018/06/19/the-tim-ferriss-show-transcripts-david-heinemeier-hansson)
+- [Digital Security, Company Culture, and the Value of Schooling](https://tim.blog/2018/06/19/the-tim-ferriss-show-transcripts-david-heinemeier-hansson)
 - [Design Dead Core](http://www.youtube.com/watch?v=IyNPeTn8fpo&t=40m20s): Watch 40:20 to 45:06.
 - [How to Create a Culture of Self-Management](https://www.youtube.com/watch?v=ZwvqD8Dpk68)
 - [Modern Agile](https://www.youtube.com/watch?v=CKu8vjnlaCk)
@@ -56,7 +56,7 @@
 - [SaaS Cautionary Tale](https://www.youtube.com/watch?v=3ew3CTAq4P4)
 <!--
 - [James Shore - Kanban, Lean, and Large-Scale](http://www.youtube.com/watch?v=5_lUo8u_FcI)
-- [Large Agile Software Development with Bas Vodde](http://www.se-radio.net/2011/01/episode-170-large-agile-software-development-with-bas-vodde/)
+- [Large Agile Software Development](http://www.se-radio.net/2011/01/episode-170-large-agile-software-development-with-bas-vodde/)
 - [Nordstrom Innovation Lab: Sunglass iPad App Case Study](https://www.youtube.com/watch?v=szr0ezLyQHY)
 - [The ScrumMaster - How to develop a team](https://www.youtube.com/watch?v=yuHuSHoZlmk)
 -->
