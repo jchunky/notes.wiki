@@ -1,3 +1,13 @@
+### Books
+- [Refactoring JavaScript<!--2017-->](https://www.amazon.com/dp/1491964928)
+- [Rediscovering JavaScript<!--2018-->](https://www.amazon.com/dp/1680505467)
+<!--
+- [JavaScript: The Good Parts<!--2008->](http://www.amazon.com/dp/0596517742)
+- [Secrets of the JavaScript Ninja<!--2008->](https://www.amazon.com/dp/193398869X)
+- [Async JavaScript<!--2012->](https://www.amazon.com/dp/1937785270)
+- [Functional JavaScript<!--2013->](https://www.amazon.com/dp/1449360726)
+-->
+
 ### Practice
 - [Codecademy](http://www.codecademy.com)
 - [Exercism](http://exercism.io/)
