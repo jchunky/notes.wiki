@@ -57,17 +57,19 @@
 - Commit Messages
   - [Semantic Commit Messages](https://gist.github.com/joshbuchea/6f47e86d2510bce28f8e7f42ae84c716)
   - [The seven rules of a great Git commit message](https://chris.beams.io/posts/git-commit/#seven-rules)
+- Rails
+  - [Strong Migrations](https://github.com/ankane/strong_migrations)
+  - [The Exhaustive Guide to Rails Time Zones](http://danilenko.org/2012/7/6/rails_timezones/)
+  - [Using Models in Your Migrations](https://guides.rubyonrails.org/v3.2/migrations.html#using-models-in-your-migrations)
 - [Refactoring Guru](https://refactoring.guru/)
   - [Code Smells](https://refactoring.guru/refactoring/smells)
   - [Refactorings](https://refactoring.guru/refactoring/techniques)
   - [Design Patterns](https://refactoring.guru/design-patterns/ruby)
-- [RSpec Cheat Sheet](https://kapeli.com/cheat_sheets/RSpec_Expectations.docset/Contents/Resources/Documents/index)
+- RSpec
+  - [RSpec Cheat Sheet](https://kapeli.com/cheat_sheets/RSpec_Expectations.docset/Contents/Resources/Documents/index)
+  - [Write Detailed RSpec Example Descriptions](https://www.tomdalling.com/blog/mentoring/write-detailed-rspec-example-descriptions/)
 - [Stop including Enumerable, return Enumerator instead](http://blog.arkency.com/2014/01/ruby-to-enum-for-enumerator/)
-- [Strong Migrations](https://github.com/ankane/strong_migrations)
-- [The Exhaustive Guide to Rails Time Zones](http://danilenko.org/2012/7/6/rails_timezones/)
 - [The magic behind 'map(&:to_s)'](https://www.reddit.com/r/learnprogramming/comments/2eh35a/piece_of_trivia_about_your_favorite_programming/cjzjkcf/)
-- [Using Models in Your Migrations](https://guides.rubyonrails.org/v3.2/migrations.html#using-models-in-your-migrations)
-- [Write Detailed RSpec Example Descriptions](https://www.tomdalling.com/blog/mentoring/write-detailed-rspec-example-descriptions/)
 <!--
 - [Kent Beck's Four Hats](http://moleseyhill.com/blog/2009/05/18/kent-becks-four-hats/)
 - [How to use ActiveSupport::Dependencies.autoload_paths](https://gist.github.com/jugyo/2624955)
