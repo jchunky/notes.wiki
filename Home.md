@@ -2,7 +2,6 @@
 * [[Product Discovery]]
 
 ### Programming
-* [[Programming Books]]
 * [[Ruby]]
 
 ### Miscellaneous
