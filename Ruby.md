@@ -58,6 +58,7 @@
   - [Code Smells](https://refactoring.guru/refactoring/smells)
   - [Refactorings](https://refactoring.guru/refactoring/techniques)
   - [Design Patterns](https://refactoring.guru/design-patterns/ruby)
+- [RSpec Cheat Sheet](https://kapeli.com/cheat_sheets/RSpec_Expectations.docset/Contents/Resources/Documents/index)
 - [Semantic Commit Messages](https://gist.github.com/joshbuchea/6f47e86d2510bce28f8e7f42ae84c716)
 - [Stop including Enumerable, return Enumerator instead](http://blog.arkency.com/2014/01/ruby-to-enum-for-enumerator/)
 - [Strong Migrations](https://github.com/ankane/strong_migrations)
