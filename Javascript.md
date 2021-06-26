@@ -15,7 +15,6 @@
 - [Functional Programming in Javascript](http://reactivex.io/learnrx/)
   - [Functional Programming in Javascript (lectures)](https://www.youtube.com/watch?v=LB4lhFJBBq0)
 - [Javascript Katas](https://jskatas.org/)
-- [Mostly Adequate Guide to Functional Programming](https://drboolean.gitbooks.io/mostly-adequate-guide-old/content/)
 <!--
 - [Exercism Mentor Notes](https://github.com/exercism/website-copy/tree/master/tracks)
 -->
@@ -26,6 +25,7 @@
 
 ### Reference
 - [Javascript Allonge](https://leanpub.com/javascriptallongesix/read)
+- [Mostly Adequate Guide to Functional Programming](https://drboolean.gitbooks.io/mostly-adequate-guide-old/content/)
 - [Web Developer Roadmap](https://github.com/kamranahmedse/developer-roadmap)
 <!--
 - [eslint-plugin-lodash-fp](https://github.com/jfmengels/eslint-plugin-lodash-fp)
