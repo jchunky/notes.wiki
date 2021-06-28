@@ -201,8 +201,8 @@
 
 ### Health
 - Exercise
-  - [Body by Science<!--2009-->](https://www.amazon.com/dp/0071597174): Big-Five workout: seated row, chest press, pulldown, overhead press, leg press. Three sets of ten reps. Move slowly (5 seconds up, 5 seconds down per rep). Don't hold your breath. Do the Big-Five workout once every seven days.
-  - [**The Time-Saver's Workout<!--2019-->**](https://www.amazon.com/dp/1510733302): Big-Five workout: seated row, chest press, pulldown, overhead press, leg press. Three sets of ten reps. Move slowly (5 seconds up, 5 seconds down per rep). Don't hold your breath. Do the Big-Five workout once every seven days.
+  - [Body by Science<!--2009-->](https://www.amazon.com/dp/0071597174): Big-Five workout: seated row, chest press, pulldown, overhead press, leg press. Move slowly (5 seconds up, 5 seconds down per rep). Don't hold your breath. Do the Big-Five workout once every seven days.
+  - [**The Time-Saver's Workout<!--2019-->**](https://www.amazon.com/dp/1510733302): Three sets of ten reps. 
 - Maintain proper posture
   - [Becoming a Supple Leopard<!--2013-->](https://www.amazon.com/dp/1628600837): Pain is a symptom of misuse.
   - [Deskbound<!--2015-->](http://www.amazon.com/dp/1628600586): Expensive chairs are a scam. The important thing is to not remain in one position for  long periods of time.
