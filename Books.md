@@ -184,7 +184,7 @@
 ### Critical Thinking
 - [Human Nature After Darwin<!--1999-->](http://www.amazon.com/dp/0415212448): An introduction to critical thinking.
 - [**Algorithms to Live By<!--2016-->**](https://www.amazon.com/dp/1250118360): How to apply computer algorithms to solve human problems.
-- [**What's Your Problem<!--2020-->**](https://www.amazon.com/dp/1633697223): Examine bright spots. Have you already solved the problem at least once? Are there positive outliers in our group? Who else deals with this type of problem? Can we broadcast the problem widely?
+- [**What's Your Problem<!--2020-->**](https://www.amazon.com/dp/1633697223): Examine bright spots (e.g. no serious discussions after 10pm). Have you already solved the problem at least once? (e.g. invite junior partners to long-term goal brainstorming) Are there positive outliers in our group? Who else deals with this type of problem? (e.g. recruiting analysts from hospitality industry) Can we broadcast the problem widely? (e.g. 5 employees provide solutions for laminate glue)
 - [**Framers<!--2021-->**](https://www.amazon.com/dp/0593182596): Causality, counterfactuals, constraints.
 <!--
 - [Bad Arguments<!--2013->](http://www.amazon.com/dp/1615192255)
