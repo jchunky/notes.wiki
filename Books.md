@@ -65,18 +65,18 @@
 ### Fiction
 - [**Exhalation<!--2019-->**](https://www.amazon.com/dp/1101947888): Entropy. AI emergence as children being nurtured. Multiple dimensions as source of addiction. Self-deception in personal narratives. Evidence of both God and that we are not the center. Proof that we have no free will.
 <!--
-- [More Than Human<!--1953-->](http://www.amazon.com/dp/0375703713)
-- [The Gormenghast Novels<!--1959-->](http://www.amazon.com/dp/0879516283)
-- [The Shadow of the Wind<!--2001-->]()
-- [Stories of Your Life and Others<!--2002-->]()
-- [Anathem<!--2008-->](http://www.amazon.com/dp/0061694940)
-- [The Way of Kings<!--2010-->](https://www.amazon.com/dp/0765326353)
-- [Wool<!--2012-->](https://www.amazon.com/dp/0358447836)
-- [Vicious<!--2013-->]()
-- [The Emperor's Blades<!--2014-->]()
-- [Spinning Silver<!--2018-->]()
-- [One Word Kill<!--2019-->]()
-- [Instant Karma<!--2020-->]()
+- [More Than Human<!--1953->](http://www.amazon.com/dp/0375703713)
+- [The Gormenghast Novels<!--1959->](http://www.amazon.com/dp/0879516283)
+- [The Shadow of the Wind<!--2001->]()
+- [Stories of Your Life and Others<!--2002->]()
+- [Anathem<!--2008->](http://www.amazon.com/dp/0061694940)
+- [The Way of Kings<!--2010->](https://www.amazon.com/dp/0765326353)
+- [Wool<!--2012->](https://www.amazon.com/dp/0358447836)
+- [Vicious<!--2013->]()
+- [The Emperor's Blades<!--2014->]()
+- [Spinning Silver<!--2018->]()
+- [One Word Kill<!--2019->]()
+- [Instant Karma<!--2020->]()
 -->
 
 ### Psychology
