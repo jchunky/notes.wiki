@@ -65,40 +65,51 @@
 ### Fiction
 - [**Exhalation<!--2019-->**](https://www.amazon.com/dp/1101947888): Entropy. AI emergence as children being nurtured. Multiple dimensions as source of addiction. Self-deception in personal narratives. Evidence of both God and that we are not the center. Proof that we have no free will.
 <!--
+### Fiction
+- [Pride and Prejudice<!--1813->]()
+- [Middlemarch<!--1871->]()
 - [The Little Prince<!--1943->]()
-- [More Than Human<!--1953->](http://www.amazon.com/dp/0375703713)
-- [The Gormenghast Novels<!--1959->](http://www.amazon.com/dp/0879516283)
-- [Stranger in a Strange Land<!--1961->]()
 - [A Clockwork Orange<!--1962->]()
-- [Dune<!--1965->]()
 - [Jonathan Livingston Seagull<!--1970->]()
-- [The Dispossessed<!--1974->]()
-- [Neuromancer<!--1984->]()
-- [Ender's Game<!--1985->]()
 - [In the Skin of a Lion<!--1985->]()
 - [Possession<!--1990->]()
 - [The Giver<!--1993->]()
-- [Diamond Age<!--1995->]()
 - [Alias Grace<!--1996->]()
 - [The Shadow of the Wind<!--2001->]()
-- [Stories of Your Life and Others<!--2002->]()
+- [The Curious Incident of the Dog in the Night-Time<!--2003->]()
+- [The Night Circus<!--2011->]()
+- [Instant Karma<!--2020->]()
+-->
+<!--
+### Fantasy
+- [The Gormenghast Novels<!--1959->](http://www.amazon.com/dp/0879516283)
 - [Mistborn<!--2002->]()
 - [The Lies of Locke Lamora<!--2006->]()
 - [The Name of the Wind<!--2007->]()
-- [Anathem<!--2008->](http://www.amazon.com/dp/0061694940)
 - [The Way of Kings<!--2010->](https://www.amazon.com/dp/0765326353)
-- [Ready Player One<!--2011->]()
 - [The Emperor's Soul<!--2012->]()
-- [Wool<!--2012->](https://www.amazon.com/dp/0358447836)
 - [Vicious<!--2013->]()
-- [Red Rising<!--2014->]()
 - [The Emperor's Blades<!--2014->]()
 - [A Darker Shade of Magic<!--2015->]()
 - [Six of Crows<!--2015->]()
 - [Uprooted<!--2018->]()
 - [Spinning Silver<!--2018->]()
+-->
+<!--
+### Science Fiction
+- [More Than Human<!--1953->](http://www.amazon.com/dp/0375703713)
+- [Stranger in a Strange Land<!--1961->]()
+- [Dune<!--1965->]()
+- [The Dispossessed<!--1974->]()
+- [Neuromancer<!--1984->]()
+- [Ender's Game<!--1985->]()
+- [Diamond Age<!--1995->]()
+- [Stories of Your Life and Others<!--2002->]()
+- [Anathem<!--2008->](http://www.amazon.com/dp/0061694940)
+- [Ready Player One<!--2011->]()
+- [Wool<!--2012->](https://www.amazon.com/dp/0358447836)
+- [Red Rising<!--2014->]()
 - [One Word Kill<!--2019->]()
-- [Instant Karma<!--2020->]()
 -->
 
 ### Psychology
