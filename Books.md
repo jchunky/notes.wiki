@@ -72,6 +72,7 @@
 - [A Clockwork Orange<!--1962->]()
 - [Dune<!--1965->]()
 - [Jonathan Livingston Seagull<!--1970->]()
+- [The Dispossessed<!--1974->]()
 - [Neuromancer<!--1984->]()
 - [Ender's Game<!--1985->]()
 - [In the Skin of a Lion<!--1985->]()
@@ -90,16 +91,13 @@
 - [The Emperor's Soul<!--2012->]()
 - [Wool<!--2012->](https://www.amazon.com/dp/0358447836)
 - [Vicious<!--2013->]()
-- [Milk and Honey<!--2014->]()
 - [Red Rising<!--2014->]()
 - [The Emperor's Blades<!--2014->]()
 - [A Darker Shade of Magic<!--2015->]()
 - [Six of Crows<!--2015->]()
-- [The Sun and Her Flowers<!--2017->]()
 - [Uprooted<!--2018->]()
 - [Spinning Silver<!--2018->]()
 - [One Word Kill<!--2019->]()
-- [Home Body<!--2020->]()
 - [Instant Karma<!--2020->]()
 -->
 
@@ -415,4 +413,11 @@
 - [The Civilized Guide to Tabletop Gaming](https://www.amazon.com/dp/1440597960)
 - [Theory of Fun for Game Design](https://www.amazon.com/dp/1449363210)
 - [Ultimate Book of Card Games](https://www.amazon.com/dp/0811866424)
+-->
+
+<!--
+### Poetry
+- [Milk and Honey<!--2014->]()
+- [The Sun and Her Flowers<!--2017->]()
+- [Home Body<!--2020->]()
 -->
