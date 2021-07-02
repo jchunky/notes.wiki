@@ -100,7 +100,7 @@
 - [The Emperor's Blades<!--2014->]()
 - [A Darker Shade of Magic<!--2015->]()
 - [Six of Crows<!--2015->]()
-- [Uprooted<!--2018->]()
+- [Uprooted<!--2015->]()
 - [Spinning Silver<!--2018->]()
 -->
 <!--
