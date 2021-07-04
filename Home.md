@@ -1,7 +1,9 @@
 ### Business
+* [[Agile]]
 * [[Product Discovery]]
 
 ### Programming
+* [[Javascript]]
 * [[Ruby]]
 
 ### Miscellaneous
@@ -12,7 +14,5 @@
 * [[Videos]]
 
 ### Archived
-* [[Agile]]
-* [[Javascript]]
 * [[Programming]]
 * [[Windows]]
