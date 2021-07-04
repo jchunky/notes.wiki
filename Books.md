@@ -410,6 +410,7 @@
 - [The Autobiography of Benjamin Franklin<!--1791-->](https://www.amazon.com/dp/0393935612)
 - [The Story of a Soul<!--1898-->](https://www.amazon.com/dp/0385029039)
 - [Words of the Dragon<!--1997-->](https://www.amazon.com/dp/0804850003)
+- [Eat Me<!--2008-->](https://www.amazon.com/dp/0307264939)
 - [Hillbilly Elegy<!--2016-->](https://www.amazon.com/dp/0062300547)
 - [Arbitrary Stupid Goal<!--2017-->](https://www.amazon.com/dp/0374105863)
 - [Educated<!--2018-->](https://www.amazon.com/dp/0399590501)
