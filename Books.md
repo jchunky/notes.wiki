@@ -281,7 +281,7 @@
 - Understand the nature of language
   - [Words in Context<!--1973-->](https://www.amazon.com/dp/477002780X): Boundaries in the semantic landscape are, for the most part, arbitrary.
 - Write well
-  - [The Elements of Style<!--1918-->](https://www.amazon.com/dp/B0989XTSJ7): Writing style guide.
+  - [The Elements of Style<!--1918-->](https://www.amazon.com/dp/0205313426): Writing style guide.
   - [On Writing Well<!--1976-->](https://www.amazon.com/dp/0060891548): Write for yourself.
   - [Writing to Persuade<!--2019-->](https://www.amazon.com/dp/1631493051): Summarize other people's work as deliberate practice. Be concise. Use conversational tone. Speak to the moral values of your audience. Be concrete. Be personal. Share your personal narrative. Be curious; ask questions. Avoid jargon. Edit. Set the frame.
 - Speak well
