@@ -223,7 +223,7 @@ Once upon a time people never expected love in their marriage, and they sought i
   - [How to Read a Book<!--1940-->](https://www.amazon.com/dp/0671212095): How to read non-fiction efficiently.
   - [The Well-Educated Mind<!--2003-->](https://www.amazon.com/dp/039308096X): How to participate in the great human conversation. Keep a reading journal. Only write one sentence per chapter. Write a succinct and descriptive title for each book.
   - [**Reading Smart<!--2016-->**](https://www.amazon.com/dp/1101882271): <details><summary>
-More modern version of 'How to Read a Book'. Read first chapter. Plays: prologue, conflict, climax, epilogue. Natural sciences: highlight key words and ideas, translates technical terms into everyday language. Keep a journal for new words. Summarize each paragraph in the margins of the book. </summary> 
+Read first chapter. Plays: prologue, conflict, climax, epilogue. Natural sciences: highlight key words and ideas, translates technical terms into everyday language. Keep a journal for new words. Summarize each paragraph in the margins of the book. </summary> 
 Fact questions vs theme questions. Pre-read. Mini-map: thesis, example of thesis, support thesis, attack thesis, different opinion of thesis. Journalism: identify argument, facts, opinion. Poems: read aloud. Fiction: theme marking, images, characters. Humanities: translate technical terms into everyday language. Social sciences: trace theme, primary vs secondary facts.
   </details>
 
@@ -232,7 +232,7 @@ Fact questions vs theme questions. Pre-read. Mini-map: thesis, example of thesis
   - [The Life-Changing Magic of Tidying Up<!--2011-->](https://www.amazon.com/dp/1607747308): Minimalism plus optimizing for joy.
   - [Spark Joy<!--2016-->](https://www.amazon.com/dp/1607749726): Optimize for joy. Most people have three categories: things you love, things you don't love, and things you have to keep. Marie Kondo refuses to accept the third category. This uncompromising attitude allows her to optimize for joy in creative and surprisingly effective ways.
   - [The Bullet Journal Method<!--2018-->](http://www.amazon.com/dp/0525533338): <details><summary>
-More modern version of 'Getting Things Done'. Minimize number of words. One line per item. Habit tracking. Prefer concrete over abstract.</summary> 
+Minimize number of words. One line per item. Habit tracking. Prefer concrete over abstract.</summary> 
 Tremendous advise on how to live with intention. Success and improvement is empty and addictive if not connected to meaning and purpose. Pleasure used to be rare; now, it's a commodity. Contentedness is a byproduct of personal industry. Meaning is found in passion. Passion is found in curiosity. Safely indulge curiosity, try things on for size, without wasting time. Prefer small changes. Use the structure and urgency of time boxing to create flow. Focus on process, not goals/outcomes/achievements. Express gratitude: dig deep each day to find something new to be thankful for. Challenge yourself: what to learn, why, how, baby steps. Understand the value of mundane chores. Face challenge: 5 whys, brainstorm options, pick option based on enthusiasm, breakdown option into baby steps. Wabi-sabi: celebrate imperfection.
   </details>
 
@@ -452,7 +452,7 @@ Library rules. Ask "What will it take?"; decide if it's worth it. May-Sep: 4-day
   - [The Read-Aloud Handbook<!--1982-->](https://www.amazon.com/dp/0143133799): Read to your child every day.
   - [Igniting a Passion for Reading<!--2009-->](https://www.amazon.com/dp/1571103856): How to have children fall in love with books, and how to have them develop in their ability to think and talk about books.
   - [**The Read-Aloud Family<!--2018-->**](https://www.amazon.com/dp/0310350328): <details><summary>
-More modern version of 'The Read-Aloud Handbook'. Read for pleasure. Spend time with kids. Lighter books are fine. Let them fidget. No right answers. Focus on questions, not answers. Reading journals. Ten questions: desire, decisions, like, most, remind, fear, change, surprised, reminds of you, remember. Read slower. Repetition. Avoid beginning readers. </summary> 
+Read for pleasure. Spend time with kids. Lighter books are fine. Let them fidget. No right answers. Focus on questions, not answers. Reading journals. Ten questions: desire, decisions, like, most, remind, fear, change, surprised, reminds of you, remember. Read slower. Repetition. Avoid beginning readers. </summary> 
 Reference stories, create memories. Stories give children practice in being brave. Read picture books even when the child is older. Age 8-12: read-aloud more, read different genres.
   </details>
 
