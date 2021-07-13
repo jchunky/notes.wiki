@@ -1,11 +1,11 @@
 ### History
 - [**Sapiens<!--2011-->**](https://www.amazon.com/dp/0062316095): The history of humanity. The arrow of history. Impacted how I think about colonialism, religion, and money.
 - [Zealot<!--2013-->](https://www.amazon.com/dp/140006922X): The history of Jesus Christ and the creation of Christianity.
-- [Homo Deus<!--2017-->](https://www.amazon.com/dp/0062464310): The future of humanity. What holds humanities attention once war, disease, and poverty are overcome.
 - [Origin Story<!--2018-->](https://www.amazon.com/dp/0316392014): The drive toward systems of increasing complexity in history.
 <!--
 - [On Tyranny](https://www.amazon.com/dp/0804190119): On the patterns and presence of tyranny in the modern world.
 - [The Lessons of History](http://www.amazon.com/dp/143914995X)
+- [Homo Deus<!--2017->](https://www.amazon.com/dp/0062464310): The future of humanity. What holds humanities attention once war, disease, and poverty are overcome.
 -->
 
 ### Philosophy
