@@ -132,8 +132,8 @@ Etiology vs teleology. Freedom is being disliked by other people. Listen to the 
   - [The Developing Mind<!--1999-->](https://www.amazon.com/dp/1462542751): The brain is principally a tool for social navigation. Consequently, the most influential stimulus in the development of a child is the quality of the emotional interaction the child has with adults.
   - [When the Body Says No<!--2003-->](https://www.amazon.com/dp/0470923350): If you don't say "no", your body will do so in the form of illness.
   - [In the Realm of Hungry Ghosts<!--2007-->](https://www.amazon.com/dp/155643880X): <details><summary>
-Lack of attunement in the first 3 years of life makes people vulnerable to addiction. Attunement happens when a child feels understood, accepted, mirrored. Bare attention. Counter will: we naturally resist external and internal imposition. Shame destroys motivation.</summary> 
-Functional differentiation is the ability to function depending on certain conditions in the environments. Basic differentiation is the ability to function independent of the environmental context.
+Lack of attunement in the first 3 years of life makes people vulnerable to addiction. Attunement happens when a child feels understood, accepted, mirrored. </summary> 
+Bare attention. Counter will: we naturally resist external and internal imposition. Shame destroys motivation. Functional differentiation is the ability to function depending on certain conditions in the environments. Basic differentiation is the ability to function independent of the environmental context.
   </details>
 
   - [Far From the Tree<!--2012-->](https://www.amazon.com/dp/0743236718): This removed all fear I had of having children. This book shows that most people have a great capacity for meeting challenge. Challenge is something we work hard to avoid, but it can serve to give meaning to our lives.
