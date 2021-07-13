@@ -223,7 +223,7 @@ Once upon a time people never expected love in their marriage, and they sought i
   - [How to Read a Book<!--1940-->](https://www.amazon.com/dp/0671212095): How to read non-fiction efficiently.
   - [The Well-Educated Mind<!--2003-->](https://www.amazon.com/dp/039308096X): How to participate in the great human conversation. Keep a reading journal. Only write one sentence per chapter. Write a succinct and descriptive title for each book.
   - [**Reading Smart<!--2016-->**](https://www.amazon.com/dp/1101882271): <details><summary>
-Read first chapter of each book.</summary> 
+For each book, read first chapter, then last, then rest.</summary> 
 Fact questions vs theme questions. Pre-read. Summarize each paragraph in the margins of the book. Keep a journal for new words. Mini-map: thesis, example of thesis, support thesis, attack thesis, different opinion of thesis. Plays: prologue, conflict, climax, epilogue. Natural sciences: highlight key words and ideas, translates technical terms into everyday language. Journalism: identify argument, facts, opinion. Poems: read aloud. Fiction: theme marking, images, characters. Humanities: translate technical terms into everyday language. Social sciences: trace theme, primary vs secondary facts.
   </details>
 
