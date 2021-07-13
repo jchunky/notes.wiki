@@ -9,7 +9,10 @@
 -->
 
 ### Philosophy
-- [Meditations<!--180-->](http://www.amazon.com/dp/B011T85VDC): Assess the ethical value of all habits. Change your motivation to align with ethical value. Work continuously to close the gap between behavior and ethical value. True freedom is liberation from error and passion. Think deeply, make pictures, name things, strip away until only the essential is left and identified.
+- [Meditations<!--180-->](http://www.amazon.com/dp/B011T85VDC): <details><summary>
+Assess the ethical value of all habits. Change your motivation to align with ethical value. Work continuously to close the gap between behavior and ethical value. True freedom is liberation from error and passion.</summary> 
+Think deeply, make pictures, name things, strip away until only the essential is left and identified.
+  </details>
 - [The Four Agreements<!--1997-->](http://www.amazon.com/dp/1878424319): Be impeccable with your word. Don't take anything personally. Don't make assumptions. Always do your best.
 - [A Guide to the Good Life<!--2008-->](https://www.amazon.com/dp/0195374614): An introduction to Stoic thinking.
 - [**The Courage to Be Disliked<!--2013-->**](https://www.amazon.com/dp/1501197274): <details><summary>
@@ -304,7 +307,11 @@ Exercising when stressed will decrease your health. Some people (due to their ge
   - [Becoming a Supple Leopard<!--2013-->](https://www.amazon.com/dp/1628600837): Pain is a symptom of misuse.
   - [Deskbound<!--2015-->](http://www.amazon.com/dp/1628600586): Expensive chairs are a scam. The important thing is to not remain in one position for  long periods of time.
 - Eat well
-  - [French Women Don't Get Fat<!--2004-->](https://www.amazon.com/dp/1400042127): Eat only at the table, only sitting down. Never eat out of cartons. Use real plates and decent napkin. Eat slowly, chew properly. Do not watch television or read the paper. Eat three meals. Don't eat between meals. Drink water frequently. Eat fresh fruits. Prepare your own meals. Shun prepared and processed foods. Don't stock offenders at home. Only eat meat 2 to 3 times a week. Take stairs. Use weights in later life.
+  - [French Women Don't Get Fat<!--2004-->](https://www.amazon.com/dp/1400042127): <details><summary>
+Eat only at the table, only sitting down. Never eat out of cartons. Use real plates and decent napkin. Eat slowly, chew properly. Do not watch television or read the paper. Eat three meals. Don't eat between meals. Drink water frequently. Eat fresh fruits. Prepare your own meals. Shun prepared and processed foods. Don't stock offenders at home. Only eat meat 2 to 3 times a week.</summary> 
+Take stairs. Use weights in later life.
+  </details> 
+
   - [The Omnivore's Dilemma<!--2006-->](https://www.amazon.com/dp/1594200823): Prefer local. Prefer grass-fed beef. Prefer free-range chickens. Prefer organic. 
   - [**Waistland<!--2007-->**](https://www.amazon.com/dp/0393062163): Children benefit more from less competitive physical activity. Anorexics benefit from exercise, since it helps them reframe weight gain. Exercise one hour every day. The cuckoo egg receives more attention because it is bigger. We crave suburbs and lawns because they mimic the savannahs, but the suburbs are unhealthy because no one walks.  
   - [In Defense of Food<!--2008-->](https://www.amazon.com/dp/0143114964): Eat food. Not too much. Mostly plants.
