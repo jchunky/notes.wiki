@@ -66,6 +66,7 @@
   - [Refactorings](https://refactoring.guru/refactoring/techniques)
   - [Design Patterns](https://refactoring.guru/design-patterns/ruby)
 - RSpec
+  - [Better Specs](https://www.betterspecs.org/)
   - [RSpec Cheat Sheet](https://kapeli.com/cheat_sheets/RSpec_Expectations.docset/Contents/Resources/Documents/index)
   - [Write Detailed RSpec Example Descriptions](https://www.tomdalling.com/blog/mentoring/write-detailed-rspec-example-descriptions/)
 - [Stop including Enumerable, return Enumerator instead](http://blog.arkency.com/2014/01/ruby-to-enum-for-enumerator/)
