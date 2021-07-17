@@ -519,3 +519,11 @@ Reference stories, create memories. Stories give children practice in being brav
 - [The Sun and Her Flowers<!--2017->]()
 - [Home Body<!--2020->]()
 -->
+
+<!--
+### Graphic Novels
+- [Understanding Comics<!--1993-->](https://www.amazon.com/dp/006097625X)
+- [The Adventures of Johnny Bunko<!--2008-->](https://www.amazon.com/dp/1594482918)
+- [The Life-Changing Manga of Tidying Up<!--2017-->](https://www.amazon.com/dp/0399580530)
+- [Sapiens<!--2020-->](https://www.amazon.com/dp/0063055082)
+-->
