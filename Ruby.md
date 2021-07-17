@@ -167,13 +167,6 @@
 - [Nothing is Something](https://www.youtube.com/watch?v=29MAL8pJImQ)
   - [Code](https://exercism.io/my/tracks/ruby#exercise-house)
 - [Get a Whiff of This](https://www.youtube.com/watch?v=PJjHfa5yxlU)
-<!--
-  - [Code Smells](https://refactoring.guru/refactoring/smells)
-  - [Reek](https://github.com/troessner/reek)
-  - [Refactoring](https://www.amazon.com/dp/0134757599)
-  - [Refactoring to Patterns](https://www.amazon.com/dp/0321213351)
-  - [Smells to Refactorings](https://www.industriallogic.com/img/blog/2005/09/smellstorefactorings.pdf)
--->
 - [Go Ahead, Make a Mess](https://www.youtube.com/watch?v=mpA2F1In41w)
 - [Polly want a message](https://www.youtube.com/watch?v=XXi_FBrZQiU)
 - [Primitive Obsession](https://www.youtube.com/watch?v=LhX5COR8WXc)
@@ -183,6 +176,7 @@
 - [Component-based Architectures in Ruby and Rails by Stephan Hagemann](https://www.youtube.com/watch?v=-54SDanDC00)
 - [Don't Settle for Poor Names (or for Poor Design) by Alistair McKinnell](https://www.youtube.com/watch?v=j5o-lUF_nJs)
 - [Feature Branching is Evil](https://www.youtube.com/watch?v=h4DM-Wa0aDQ)
+- [Functional Principles for OO Development by Jessica Kerr](http://www.youtube.com/watch?v=tq5SQ4W3gRI)
 - [Inventing on Principle by Bret Victor](https://www.youtube.com/watch?v=PUv66718DII)
 - [Modeling on the Right Side of the Brain by Nicholas Henry](https://www.youtube.com/watch?v=ABIvpz50cKU)
 - [Outside-In by Avdi Grimm](http://everydayrails.com/2014/01/15/outside-in-example-ruby-tapas.html)
@@ -197,7 +191,12 @@
 - [Turbolinks 5: I Can’t Believe It’s Not Native! by Sam Stephenson](https://www.youtube.com/watch?v=SWEts0rlezA)
 - [Use "barewords" to embrace the true power of late-binding in Ruby by Avdi Grimm](https://www.rubytapas.com/2018/06/05/barewords/)
 - [What it Means to Have Good Test Covearage, and why it Matters by Arjun Sharma](https://www.youtube.com/watch?v=rbWUxRNawIw)
-- [Functional Principles for OO Development by Jessica Kerr](http://www.youtube.com/watch?v=tq5SQ4W3gRI)
+- [Get a Whiff of This](https://www.youtube.com/watch?v=PJjHfa5yxlU)
+  - [Code Smells](https://refactoring.guru/refactoring/smells)
+  - [Reek](https://github.com/troessner/reek)
+  - [Refactoring](https://www.amazon.com/dp/0134757599)
+  - [Refactoring to Patterns](https://www.amazon.com/dp/0321213351)
+  - [Smells to Refactorings](https://www.industriallogic.com/img/blog/2005/09/smellstorefactorings.pdf)
 -->
 
 ### Books
