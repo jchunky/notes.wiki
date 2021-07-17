@@ -527,3 +527,15 @@ Reference stories, create memories. Stories give children practice in being brav
 - [The Life-Changing Manga of Tidying Up<!--2017->](https://www.amazon.com/dp/0399580530)
 - [Sapiens<!--2020->](https://www.amazon.com/dp/0063055082)
 -->
+
+<!--
+### Young Reader's Edition
+- [Your food is fooling you<!--2012->](https://www.amazon.com/dp/1596438312)
+- [The omnivore's dilemma<!--2015->](https://www.amazon.com/dp/1101993839)
+- [Elon Musk<!--2017->](https://www.amazon.com/dp/0062463276)
+- [Startalk<!--2018->](https://www.amazon.com/dp/1426330871)
+- [Charles Darwin's On the origin of species<!--2018->](https://www.amazon.com/dp/1481462490)
+- [How we got to now<!--2018->](https://www.amazon.com/dp/0425287785)
+- [Shoe dog<!--2019->](https://www.amazon.com/dp/1534401199)
+- [The disappearing spoon<!--2019->](https://www.amazon.com/dp/0316388270)
+-->
