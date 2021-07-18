@@ -539,3 +539,10 @@ Reference stories, create memories. Stories give children practice in being brav
 - [Shoe dog<!--2019->](https://www.amazon.com/dp/1534401199)
 - [The disappearing spoon<!--2019->](https://www.amazon.com/dp/0316388270)
 -->
+
+<!--
+### Children's Books for Adults
+- [At the Back of the North Wind<!--1864->](https://www.amazon.com/dp/B0991CCFYX)
+- [The Wonder Clock<!--1887->](https://www.amazon.com/dp/048621446X)
+- [The Veil of Snows<!--1997->](https://www.amazon.com/dp/0670874914)
+-->
