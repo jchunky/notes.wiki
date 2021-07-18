@@ -226,7 +226,6 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
 Read first chapter.</summary> 
 Fact questions vs theme questions. Pre-read. Summarize each paragraph in the margins of the book. Keep a journal for new words. Mini-map: thesis, example of thesis, support thesis, attack thesis, different opinion of thesis. Plays: prologue, conflict, climax, epilogue. Natural sciences: highlight key words and ideas, translates technical terms into everyday language. Journalism: identify argument, facts, opinion. Poems: read aloud. Fiction: theme marking, images, characters. Humanities: translate technical terms into everyday language. Social sciences: trace theme, primary vs secondary facts.
   </details>
-
 - Eliminate clutter
   - [Getting Things Done<!--2001-->](http://www.amazon.com/dp/0143126563): The brain is a poor tool for holding to do lists.
   - [The Life-Changing Magic of Tidying Up<!--2011-->](https://www.amazon.com/dp/1607747308): Minimalism plus optimizing for joy.
@@ -235,7 +234,6 @@ Fact questions vs theme questions. Pre-read. Summarize each paragraph in the mar
 Minimize number of words. One line per item. Habit tracking. Prefer concrete over abstract.</summary> 
 Success and improvement is empty and addictive if not connected to meaning and purpose. Pleasure used to be rare; now, it's a commodity. Contentedness is a byproduct of personal industry. Meaning is found in passion. Passion is found in curiosity. Safely indulge curiosity, try things on for size, without wasting time. Prefer small changes. Use the structure and urgency of time boxing to create flow. Focus on process, not goals/outcomes/achievements. Express gratitude: dig deep each day to find something new to be thankful for. Challenge yourself: what to learn, why, how, baby steps. Understand the value of mundane chores. Face challenge: 5 whys, brainstorm options, pick option based on enthusiasm, breakdown option into baby steps. Wabi-sabi: celebrate imperfection.
   </details>
-
 - Be intentional about your habits
   - [**Supernormal Stimuli<!--2010-->**](https://www.amazon.com/dp/039306848X): <details><summary>
 Make the ordinary seem strange. Agriculture, population density, territoriality, capitalism, consumerism. Television is addictive because we are hardwired to seek adventure, athletics and social interaction, and to avoid expending unnecessary physical energy. Internet and television create attention deficit disorder and low frustration response.</summary> 
@@ -272,7 +270,6 @@ Solve the simplest, easiest, and most valuable problem. In order to move fast, I
 Causality, counterfactuals, constraints. Metaphor. Visualization. Understanding intent and what others expect from us. People learn more effectively by explaining rather than describing. As parents, we need to share our reasoning, and invite our children to share their reasoning.</summary> 
 How to choose constraints: mutability, minimal change, consistency. How to reframe: repertoire, repurpose, reinvent. How to learn reframing: broadening the range of frames in our own repertoire, engaging in cognitive foraging, and practicing the clean-slate strategy. Dialectical education: every subject taught from at least two contrasting points of view. For framing to be successful, what is required is agility of mind. Camden police identity reframed from warrior to guardian. When reframing is necessary, participants must think alone before bringing ideas to the group. Three qualities Apple looks for in managers: area knowledge, command of details, willingness to debate. The only bad frame is one that denies other frames. Such frames are bad because they reduce frame plurality. That is why virtue signaling, identity politics, and cancel culture are bad. The Rise of the Creative Class: three elements of success: technology, talent, tolerance. Representative democracy diminishes frame pluralism.
   </details> 
-
 <!--
 - [Bad Arguments<!--2013->](http://www.amazon.com/dp/1615192255)
 - [Thinking in Bets](https://www.amazon.com/dp/0735216355): Make a decision as if you are betting all of your money on your choice. Don't take shortcuts based on your inborn biases and seek contrarian opinions and experienced counsel. Don't blame bad luck on bad outcomes; figure out how you could have made a better informed decision. Join groups with participants who have had similar experiences and expertise who can critique your choices and illuminate your blindspots.
@@ -379,7 +376,6 @@ Take stairs. Use weights in later life.
 Technological determinism. Collaborative pacing. Autonomy. Short message protocol: short reply or schedule meeting. Pair programming: accountability, no goofing. Budget attention: requests that exceed budget must confront other stakeholders. Explicitly contract deep-to-shallow ratios.</summary> 
 Tragedy of the commons. Allow everyone to improve system. Create seamless interface. Accumulate idiosyncratic credits by always delivering. Kanban. Deep thinking each day (1.5 hours for everyone, 3 hours for managers). Work execution vs production process. Use systems to manage projects. Instead of corporate management, build effective teams. "To Discuss" column (replace email with face-to-face). "Waiting to Hear Back" column (capture who and next action). Personal Kanban: WIP limit of 3. 30x Rule: spend 30x effort to train someone else as to do the task yourself. For all repeated tasks, schedule/structure/automate them. Office hours. Client portal. Weekly status meetings. Escalation protocols. Fire problem clients. Non personal emails. Status meeting protocol: replace weekly 1-on-1's with daily scrum. Productivity Puzzle: personal computers did not lead to increased productivity.  Computers led to reduced support staff and increased administrative work. Say "no" to the non-essential. Make time: escape digital addiction. Outsource what you don't do well. Take on more accountability for increased autonomy. Google Design Sprints: focused time without being plugged into the hyperactive hive mind. Peer review quota. Meeting budgets. Hire support staff. Make support requests transactional. Prefer systems that require in-person resolution. Invisible UI for submitting support requests. Put all support staff announcements in a weekly company newsletter. Simulate your own support staff: schedule, separate emails.
   </details> 
-
 - Be explicit about responsibility and delegation levels
   - [The One Minute Manager<!--1981-->](https://www.amazon.com/dp/8172234996): A recipe for how to do explicit contracting.
   - [The Responsibility Virus<!--1990-->](https://www.amazon.com/dp/0465044107): On the costs of avoiding uncomfortable conversations, and how to hold such conversations well.
@@ -396,7 +392,6 @@ No broken windows on personal communication patterns (sarcasm, passive aggressiv
 No goals. Don't negotiate salary. No dreadlines: respect dates, cut scope. Disagree and commit. Narrow as you go. Do nothing by default. Escape collaborative pacing: 1-hour response time is enough. Do fewer things: processing checks vs credit cards. Team of three. Six-week projects, no interruptions. Be profitable: otherwise you're burning money and people. Reject per-seat pricing: so you can say no to problem customers.</summary> 
 Library rules. Ask "What will it take?"; decide if it's worth it. May-Sep: 4-day weeks. Launch and learn. No roadmaps. Two tokens: no big deal, end of the world. Don't chase growth, scale back.
   </details>
-
 - Understand your industry
   - [**Retail Therapy<!--2019-->**](https://www.amazon.com/dp/1472965108): How e-commerce and Millennials are destroying the retail industry. Use stores to funnel customers to online. Use stores to create communities. Company must be virtuous. Retailers must create private labels. Brands must sell direct to consumers.
 <!--
@@ -445,7 +440,6 @@ It is essential for creating an environment that does not avoid conflict to name
 Read for pleasure. Spend time with kids. Lighter books are fine. Let them fidget. No right answers. Focus on questions, not answers. Reading journals. Ten questions: desire, decisions, like, most, remind, fear, change, surprised, reminds of you, remember. Read slower. Repetition. Avoid beginning readers. </summary> 
 Reference stories, create memories. Stories give children practice in being brave. Read picture books even when the child is older. Age 8-12: read-aloud more, read different genres.
   </details>
-
 - Parent as servant leader
   - [The Continuum Concept<!--1975-->](https://www.amazon.com/dp/014019245X): An account of how the Yequana South American Indians raise their children. The Yequana hold their children continuously for the first year. They don't protect their children, and they don't coerce or make decisions for their children. The impact of these behaviors on the children is remarkable.
   - [No-Drama Discipline<!--2014-->](https://www.amazon.com/dp/1922247561): First connect, then redirect. Three questions: why did my child act this way? what lesson do you want to teach? how can you best teach it? Three mindsight outcomes: insight (help kids understand their own feelings and their responses to difficult situations), empathy (give kids practice reflecting on how their actions impact others), repair (ask kids what they can do to make things right). 
