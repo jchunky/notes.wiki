@@ -147,7 +147,7 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
   - [Games Criminals Play<!--1981-->](https://www.amazon.com/dp/0960522603): In any interaction, the person with the strongest agenda and preparation will determine the outcome. Any time you feel like you can't talk to someone (because of embarrassment or fear), you should immediately talk to someone to gain perspective and insight.
   - [Influence<!--1984-->](https://www.amazon.com/dp/0062937650): Defense from reciprocation: distinguish between favor and compliance trick. Defense from consistency: follow your gut; tell person the trick they are employing; ask yourself if you would do the same thing if you could go back in time.
 - Avoid self-deception
-  - [Sperm Wars<!--1964-->](http://www.amazon.com/dp/1560258489): We are built for opportunistic infidelity, and opportunistic rape. Homosexuality receives hostility, since it confers reproductive advantage.
+  - [Sperm Wars<!--1964-->](http://www.amazon.com/dp/1541675428): We are built for opportunistic infidelity, and opportunistic rape. Homosexuality receives hostility, since it confers reproductive advantage.
   - [The Red Queen<!--1993-->](http://www.amazon.com/dp/0060556579): How to account for sex? Answer: parasites. The cost of the brain is tremendous. The only advantage is the red queen race of sexual selection: humor and foreplay. Brains are like peacock's feathers: arbitrary, perverse, and conferring no relative advantage.
   - [The Moral Animal<!--1994-->](https://www.amazon.com/dp/0679763996): Humans are built for self-deception.
   - [The Handicap Principle<!--1997-->](http://www.amazon.com/dp/0195129148): An explanation of waste in animal behavior. Altruism is a means of expressing social rank.
