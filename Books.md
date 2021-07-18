@@ -24,7 +24,6 @@ Etiology vs teleology. Freedom is being disliked by other people. Listen to the 
 - [Beyond Order<!--2021-->](https://www.amazon.com/dp/0593084640): Play games so that others want to play with you. Nature is both provider and threat.
 <!--
 - [Ego Is the Enemy](http://www.amazon.com/dp/1591847818)
-- [Everything Is F*cked<!--2019->](https://www.amazon.com/dp/0062888439): We are hardcoded for 7 happiness. You will never be happier than right now. Now is the happiest point of my life.
 - [Godel, Escher, Bach](http://www.amazon.com/dp/0465026567)
 - [How to Think More About Sex](http://www.amazon.com/dp/125003065X)
 - [I Am a Strange Loop](http://www.amazon.com/dp/0465030785): Self-consciousness arises in the species as soon as individuals start to model the internal states of others. At this point, individuals begin to model themselves. Godel's Incompleteness Theorem, which applies to all artificial models that support self-reference, applies to self-definition. Consequently, our description of ourselves cannot be both complete and consistent.
@@ -151,6 +150,7 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
   - [The Moral Animal<!--1994-->](https://www.amazon.com/dp/0679763996): Humans are built for self-deception.
   - [The Handicap Principle<!--1997-->](http://www.amazon.com/dp/0195129148): An explanation of waste in animal behavior. Altruism is a means of expressing social rank.
   - [The Robot's Rebellion<!--2004-->](https://www.amazon.com/dp/0226771253): Cognitive dissonance arises from the conflict between the organism and the replicators (genes and memes). Reason is the organism's defense against replicators.
+  - [Everything Is F*cked<!--2019-->](https://www.amazon.com/dp/0062888439): We are hardcoded for 7 happiness. You will never be happier than right now. Now is the happiest point of my life.
 - Seek meaning, not happiness
   - [Stumbling on Happiness<!--2006-->](http://www.amazon.com/dp/B01K18C2GK): On the futility of pursuing happiness.
   - [The Happiness Hypothesis<!--2006-->](https://www.amazon.com/dp/0465028020): Cross-level coherence. Shame. Adversity is essential during teen years, detrimental any other time. Sense making.
@@ -240,6 +240,7 @@ Hunter-gatherer woman's body and mind both mature at 18. Because of diet, a mode
 
   - [Happier at Home<!--2012-->](https://www.amazon.com/dp/0307886786): Identify your personal principles. Stay true to yourself. Experiment.
   - [So Good They Can't Ignore You<!--2012-->](https://www.amazon.com/dp/1455509124): Deliberate practice. Build rare and valuable skills. Don't acquire responsibility too quickly. People will try to keep you on a traditional path. Do what people are willing to pay you for. Focus on just beyond the current cutting edge. Place little bets, working one-month prototypes. Projects are successful if they compel people to remark about them, and they are launched in a venue conducive to such remarking.
+  - [The Miracle Morning<!--2012-->](https://www.amazon.com/dp/0979019710): Keep a metrics journal. Develop self-awareness. Change your relationship with yourself to intentionally become the person you want to be.
   - [Better Than Before<!--2015-->](https://www.amazon.com/dp/0385348614): Know thyself. Do only once or every day.
   - [**Atomic Habits<!--2018-->**](https://www.amazon.com/dp/0735211299): Identity and habits form a feedback loop. Point and call: make all habits conscious. Inventory and evaluate all habits. Habit stacking. One space, one use. Social norms. Fall in love with boredom.
 - Create a wealth of attention
@@ -250,7 +251,6 @@ Hunter-gatherer woman's body and mind both mature at 18. Because of diet, a mode
 - [Digital Barbarism<!--2009->](https://www.amazon.com/dp/0061733113)
 - [Margin](http://www.amazon.com/dp/1576836827): The amount of genuine leisure available in a society is generally in inverse proportion to the amount of labor-saving machinery it employs. -- E. F. Schumacher
 - [Mini Habits](https://www.amazon.com/dp/1494882272)
-- [The Miracle Morning<!--2012->](https://www.amazon.com/dp/0979019710): Keep a metrics journal. Develop self-awareness. Change your relationship with yourself to intentionally become the person you want to be.
 - [The Life-Changing Manga of Tidying Up](https://www.amazon.com/dp/0399580530)
 - [The Miracle Equation](http://www.amazon.com/dp/0593150848)
 - [The Miracle Morning for Addiction Recovery](http://www.amazon.com/dp/B07DWBQSY3)
@@ -375,6 +375,7 @@ Spiritual violence of pointless work: aggression and deception. Bullshit jobs ar
 - Build effective teams
   - [Extreme Programming Explained<!--1999-->](http://www.amazon.com/dp/0321278658): Use test-driven development, pairing programming, refactoring, and simple design to build sustainable software.
   - [The Five Dysfunctions of a Team<!--2002-->](https://www.amazon.com/dp/0787960756): Many teams never overcome "avoid conflict". Only teams that can engage in catalytic conflict have a hope of becoming strong teams.
+  - [**Nine Lies About Work<!--2019-->**](https://www.amazon.com/dp/1633696308): Why corporate management is ineffective. How, instead, to cultivate great teams.
   - [**A World Without Email<!--2021-->**](https://www.amazon.com/dp/0525536558): <details><summary>
 Technological determinism. Collaborative pacing. Autonomy. Short message protocol: short reply or schedule meeting. Pair programming: accountability, no goofing. Budget attention: requests that exceed budget must confront other stakeholders. Explicitly contract deep-to-shallow ratios.</summary> 
 Tragedy of the commons. Allow everyone to improve system. Create seamless interface. Accumulate idiosyncratic credits by always delivering. Kanban. Deep thinking each day (1.5 hours for everyone, 3 hours for managers). Work execution vs production process. Use systems to manage projects. Instead of corporate management, build effective teams. "To Discuss" column (replace email with face-to-face). "Waiting to Hear Back" column (capture who and next action). Personal Kanban: WIP limit of 3. 30x Rule: spend 30x effort to train someone else as to do the task yourself. For all repeated tasks, schedule/structure/automate them. Office hours. Client portal. Weekly status meetings. Escalation protocols. Fire problem clients. Non personal emails. Status meeting protocol: replace weekly 1-on-1's with daily scrum. Productivity Puzzle: personal computers did not lead to increased productivity.  Computers led to reduced support staff and increased administrative work. Say "no" to the non-essential. Make time: escape digital addiction. Outsource what you don't do well. Take on more accountability for increased autonomy. Google Design Sprints: focused time without being plugged into the hyperactive hive mind. Peer review quota. Meeting budgets. Hire support staff. Make support requests transactional. Prefer systems that require in-person resolution. Invisible UI for submitting support requests. Put all support staff announcements in a weekly company newsletter. Simulate your own support staff: schedule, separate emails.
@@ -385,7 +386,7 @@ Tragedy of the commons. Allow everyone to improve system. Create seamless interf
   - [The Responsibility Virus<!--1990-->](https://www.amazon.com/dp/0465044107): On the costs of avoiding uncomfortable conversations, and how to hold such conversations well.
 - Use data and short feedback cycles to drive innovation
   - [Lean Startup<!--2011-->](http://www.amazon.com/dp/0307887898): Developing software is the most costly way to validate a business model. Be explicit about business model validation. Create short learning cycles for customer discovery. Use customer interviews, prototypes, concierge method, innovation accounting, MVP.
-- Be principled
+- Favor simplicity
   - [Rework<!--2010-->](https://www.amazon.com/dp/0307463745): Principles for business success from the founders of Basecamp. Say no by default. Let your customers outgrow you. Be at-home good. Marketing is not a department. Hire managers of one. Hire great writers. Test-drive employees. Don't scar on the first cut.
   - [Remote<!--2013-->](https://www.amazon.com/dp/0804137501): <details><summary>
 Hire candidates for trial runs to determine skill. Equal pay for equal work. Everyone has access by default to everything they need. You can't control people's motivations with punishment or rewards. Instead, encourage people to work on stuff they like and care about, with people they like and care about.</summary> 
@@ -397,7 +398,6 @@ No goals. Don't negotiate salary. No dreadlines: respect dates, cut scope. Disag
 Library rules. Ask "What will it take?"; decide if it's worth it. May-Sep: 4-day weeks. Launch and learn. No roadmaps. Two tokens: no big deal, end of the world. Don't chase growth, scale back.
   </details>
 
-  - [**Nine Lies About Work<!--2019-->**](https://www.amazon.com/dp/1633696308): Why corporate management is ineffective. How, instead, to cultivate great teams.
 - Understand your industry
   - [**Retail Therapy<!--2019-->**](https://www.amazon.com/dp/1472965108): How e-commerce and Millennials are destroying the retail industry. Use stores to funnel customers to online. Use stores to create communities. Company must be virtuous. Retailers must create private labels. Brands must sell direct to consumers.
 <!--
