@@ -142,7 +142,6 @@ We're hard-wired to reject bad deals to avoid a reputation of being an easy mark
 In real life, people are selfless in the face of tragedy. Unstable equilibrium (Monopoly, retail, advertising, WW2, climate change); stable equilibrium (whale hunting, WW1). Social justice does not inspire curiosity about other cultures; stories of challenges faced, and overcome, do. Scattegories is politics. Scrabble is pedantry. Success is trying hard and forgiving yourself when you come up short. All games exist in an imaginary world; different genres ask different "what if" questions.
   </details> 
 
-  - [**Your Turn<!--2021-->**](https://www.amazon.com/dp/1250137772): How to be an adult. The difference between a child and an adult is that an adult holds himself accountable. How to mature = have to + learn + want; the problem is that helicopter parents eliminate the "have to". Flashlight: hand (intention), beam (attention), spotlight (awareness).
 - Avoid deception
   - [Games Criminals Play<!--1981-->](https://www.amazon.com/dp/0960522603): In any interaction, the person with the strongest agenda and preparation will determine the outcome. Any time you feel like you can't talk to someone (because of embarrassment or fear), you should immediately talk to someone to gain perspective and insight.
   - [Influence<!--1984-->](https://www.amazon.com/dp/0062937650): Defense from reciprocation: distinguish between favor and compliance trick. Defense from consistency: follow your gut; tell person the trick they are employing; ask yourself if you would do the same thing if you could go back in time.
@@ -176,6 +175,7 @@ Once upon a time people never expected love in their marriage, and they sought i
   - Strong back, soft front, wild heart: Foreboding joy vs gratitude.
 - [A Whole New Mind](https://www.amazon.com/dp/1573223085)
 - [Flow](https://www.amazon.com/dp/0061339202)
+- [Your Turn<!--2021->](https://www.amazon.com/dp/1250137772): How to be an adult. The difference between a child and an adult is that an adult holds himself accountable. How to mature = have to + learn + want; the problem is that helicopter parents eliminate the "have to". Flashlight: hand (intention), beam (attention), spotlight (awareness).
 -->
 
 <!--
@@ -240,17 +240,17 @@ Hunter-gatherer woman's body and mind both mature at 18. Because of diet, a mode
 
   - [Happier at Home<!--2012-->](https://www.amazon.com/dp/0307886786): Identify your personal principles. Stay true to yourself. Experiment.
   - [So Good They Can't Ignore You<!--2012-->](https://www.amazon.com/dp/1455509124): Deliberate practice. Build rare and valuable skills. Don't acquire responsibility too quickly. People will try to keep you on a traditional path. Do what people are willing to pay you for. Focus on just beyond the current cutting edge. Place little bets, working one-month prototypes. Projects are successful if they compel people to remark about them, and they are launched in a venue conducive to such remarking.
-  - [The Miracle Morning<!--2012-->](https://www.amazon.com/dp/0979019710): Keep a metrics journal. Develop self-awareness. Change your relationship with yourself to intentionally become the person you want to be.
   - [Better Than Before<!--2015-->](https://www.amazon.com/dp/0385348614): Know thyself. Do only once or every day.
-  - [**Atomic Habits<!--2018-->**](https://www.amazon.com/dp/0735211299): Identity and habits form a feedback loop. Point and call: make all habits conscious. Inventory and evaluate all habits. Habit stacking. One space, one use. Social norms. Fall in love with boredom.
 - Create a wealth of attention
   - [Ten Arguments for Deleting Your Social Media Accounts Right Now<!--2018-->](http://www.amazon.com/dp/1250239087)
+  - [Atomic Habits<!--2018-->](https://www.amazon.com/dp/0735211299): Identity and habits form a feedback loop. Point and call: make all habits conscious. Inventory and evaluate all habits. Habit stacking. One space, one use. Social norms. Fall in love with boredom.
   - [**Digital Minimalism<!--2019-->**](https://www.amazon.com/dp/0525536515): We are losing the capacity for solace. High quality leisure. Renunciation creates more well being than the benefits of what is being renounced. This is only true if the person renouncing has a clear picture of what they value, and how the act of renunciation is optimizing for what they value.
   - [How to Do Nothing<!--2019-->](https://www.amazon.com/dp/1612198554): Reframe: see that others may have a bad day or urgent needs. 3D Render. Digital news is context free: lacking connection to time and place. Self-discipline has no hope against the algorithms of social media; equally likely to use mindfulness to win against a chess AI. Manifest dismantling. Do-nothing farming.
 <!--
 - [Digital Barbarism<!--2009->](https://www.amazon.com/dp/0061733113)
 - [Margin](http://www.amazon.com/dp/1576836827): The amount of genuine leisure available in a society is generally in inverse proportion to the amount of labor-saving machinery it employs. -- E. F. Schumacher
 - [Mini Habits](https://www.amazon.com/dp/1494882272)
+- [The Miracle Morning<!--2012->](https://www.amazon.com/dp/0979019710): Keep a metrics journal. Develop self-awareness. Change your relationship with yourself to intentionally become the person you want to be.
 - [The Life-Changing Manga of Tidying Up](https://www.amazon.com/dp/0399580530)
 - [The Miracle Equation](http://www.amazon.com/dp/0593150848)
 - [The Miracle Morning for Addiction Recovery](http://www.amazon.com/dp/B07DWBQSY3)
@@ -264,7 +264,6 @@ Solve the simplest, easiest, and most valuable problem. In order to move fast, I
 ### Critical Thinking
 - [Human Nature After Darwin<!--1999-->](http://www.amazon.com/dp/0415212448): An introduction to critical thinking.
 - [Algorithms to Live By<!--2016-->](https://www.amazon.com/dp/1250118360): How to apply computer algorithms to solve human problems.
-- [What's Your Problem<!--2020-->](https://www.amazon.com/dp/1633697223): Examine bright spots (e.g. no serious topics after 10pm). Have you already solved the problem at least once? (e.g. hotels got higher ratings if they handled problems well, include talented associates in long-term goal brainstorming) Are there positive outliers in our group? (e.g. teachers helped kids solve their parent's problems) Who else deals with this type of problem? (e.g. recruiting analysts from hospitality industry) Can we broadcast the problem widely? (e.g. 5 employees provide solutions for laminate glue)
 - [**Framers<!--2021-->**](https://www.amazon.com/dp/0593182596): <details><summary>
 Causality, counterfactuals, constraints. Metaphor. Visualization. Understanding intent and what others expect from us. People learn more effectively by explaining rather than describing. As parents, we need to share our reasoning, and invite our children to share their reasoning.</summary> 
 How to choose constraints: mutability, minimal change, consistency. How to reframe: repertoire, repurpose, reinvent. How to learn reframing: broadening the range of frames in our own repertoire, engaging in cognitive foraging, and practicing the clean-slate strategy. Dialectical education: every subject taught from at least two contrasting points of view. For framing to be successful, what is required is agility of mind. Camden police identity reframed from warrior to guardian. When reframing is necessary, participants must think alone before bringing ideas to the group. Three qualities Apple looks for in managers: area knowledge, command of details, willingness to debate. The only bad frame is one that denies other frames. Such frames are bad because they reduce frame plurality. That is why virtue signaling, identity politics, and cancel culture are bad. The Rise of the Creative Class: three elements of success: technology, talent, tolerance. Representative democracy diminishes frame pluralism.
@@ -274,6 +273,7 @@ How to choose constraints: mutability, minimal change, consistency. How to refra
 - [Bad Arguments<!--2013->](http://www.amazon.com/dp/1615192255)
 - [Thinking in Bets](https://www.amazon.com/dp/0735216355): Make a decision as if you are betting all of your money on your choice. Don't take shortcuts based on your inborn biases and seek contrarian opinions and experienced counsel. Don't blame bad luck on bad outcomes; figure out how you could have made a better informed decision. Join groups with participants who have had similar experiences and expertise who can critique your choices and illuminate your blindspots.
 - [How to Decide](https://www.amazon.com/dp/0593418484)
+- [What's Your Problem<!--2020->](https://www.amazon.com/dp/1633697223): Examine bright spots (e.g. no serious topics after 10pm). Have you already solved the problem at least once? (e.g. hotels got higher ratings if they handled problems well, include talented associates in long-term goal brainstorming) Are there positive outliers in our group? (e.g. teachers helped kids solve their parent's problems) Who else deals with this type of problem? (e.g. recruiting analysts from hospitality industry) Can we broadcast the problem widely? (e.g. 5 employees provide solutions for laminate glue)
 - [Why Smart People Make Big Money Mistakes and How to Correct Them](https://www.amazon.com/dp/1439163367)
 - [The Undoing Project](https://www.amazon.com/dp/0393354776)
 - [The Organized Mind](https://www.amazon.com/dp/060636823X)
@@ -375,9 +375,6 @@ Spiritual violence of pointless work: aggression and deception. Bullshit jobs ar
 - Build effective teams
   - [Extreme Programming Explained<!--1999-->](http://www.amazon.com/dp/0321278658): Use test-driven development, pairing programming, refactoring, and simple design to build sustainable software.
   - [The Five Dysfunctions of a Team<!--2002-->](https://www.amazon.com/dp/0787960756): Many teams never overcome "avoid conflict". Only teams that can engage in catalytic conflict have a hope of becoming strong teams.
-  - [The Art of Agile Development<!--2007-->](http://www.amazon.com/dp/0596527675): Build self-managing software development teams.
-  - [User Story Mapping<!--2012-->](http://www.amazon.com/dp/1491904909): Visualize the work.
-  - [Beyond Legacy Code<!--2015-->](https://www.amazon.com/dp/1680500791): A modern introduction to Extreme Programming. Answer What, Why and Who before How.
   - [**A World Without Email<!--2021-->**](https://www.amazon.com/dp/0525536558): <details><summary>
 Technological determinism. Collaborative pacing. Autonomy. Short message protocol: short reply or schedule meeting. Pair programming: accountability, no goofing. Budget attention: requests that exceed budget must confront other stakeholders. Explicitly contract deep-to-shallow ratios.</summary> 
 Tragedy of the commons. Allow everyone to improve system. Create seamless interface. Accumulate idiosyncratic credits by always delivering. Kanban. Deep thinking each day (1.5 hours for everyone, 3 hours for managers). Work execution vs production process. Use systems to manage projects. Instead of corporate management, build effective teams. "To Discuss" column (replace email with face-to-face). "Waiting to Hear Back" column (capture who and next action). Personal Kanban: WIP limit of 3. 30x Rule: spend 30x effort to train someone else as to do the task yourself. For all repeated tasks, schedule/structure/automate them. Office hours. Client portal. Weekly status meetings. Escalation protocols. Fire problem clients. Non personal emails. Status meeting protocol: replace weekly 1-on-1's with daily scrum. Productivity Puzzle: personal computers did not lead to increased productivity.  Computers led to reduced support staff and increased administrative work. Say "no" to the non-essential. Make time: escape digital addiction. Outsource what you don't do well. Take on more accountability for increased autonomy. Google Design Sprints: focused time without being plugged into the hyperactive hive mind. Peer review quota. Meeting budgets. Hire support staff. Make support requests transactional. Prefer systems that require in-person resolution. Invisible UI for submitting support requests. Put all support staff announcements in a weekly company newsletter. Simulate your own support staff: schedule, separate emails.
@@ -386,20 +383,8 @@ Tragedy of the commons. Allow everyone to improve system. Create seamless interf
 - Be explicit about responsibility and delegation levels
   - [The One Minute Manager<!--1981-->](https://www.amazon.com/dp/8172234996): A recipe for how to do explicit contracting.
   - [The Responsibility Virus<!--1990-->](https://www.amazon.com/dp/0465044107): On the costs of avoiding uncomfortable conversations, and how to hold such conversations well.
-- Cultivate leadership
-  - [Radical Candor<!--2017-->](https://www.amazon.com/dp/1250235375): The role of a leader is to cultivate leadership in everyone. Leadership is the ability to work collaboratively to create effective learning feedback cycles.
 - Use data and short feedback cycles to drive innovation
   - [Lean Startup<!--2011-->](http://www.amazon.com/dp/0307887898): Developing software is the most costly way to validate a business model. Be explicit about business model validation. Create short learning cycles for customer discovery. Use customer interviews, prototypes, concierge method, innovation accounting, MVP.
-  - [Lean UX<!--2012-->](http://www.amazon.com/dp/1491953608): Use 'UX Debt' to overcome resistance to cleaning up broken journey maps. Have customers create their own journey maps. Use a 2-day Service Definition Workshop to contract between team and client. Use Experience Stories (current situation, friction, ideal experience) to ensure team doesn't lose sight of the main problem.
-  - [B4B<!--2013-->](http://www.amazon.com/dp/0986046205): Create pricing mechanism that ties customer's economic model to the service company's economic model. Use data to initiate and assess all projects.
-  - [The Phoenix Project<!--2013-->](https://www.amazon.com/dp/1942788290): Slack: time waiting = time busy / time idle. Bottle neck. Kanban. WIP. Identify business goals. One-button deploy. One-button build. Pull.
-  - [The Lean Enterprise<!--2014-->](http://www.amazon.com/dp/1118852176): Teach everyone in the company innovation and business validation fundamental skills. Decentralize innovation. Drive all feature development based on data and validation.
-- Have effective meetings
-  - [The Skilled Facilitator<!--2002-->](http://www.amazon.com/dp/1119064392): <details><summary>
-The best way to improve how people make decisions is to serve as a model. Publicly declare observations and reasoning, and solicit feedback. The only strategies that should be employed to influence others are those that can be publicly declared before using them, and they should be declared.</summary> 
-It is essential for creating an environment that does not avoid conflict to name people specifically and publicly when undesirable behavior is observed.
-  </details>
-
 - Be principled
   - [Rework<!--2010-->](https://www.amazon.com/dp/0307463745): Principles for business success from the founders of Basecamp. Say no by default. Let your customers outgrow you. Be at-home good. Marketing is not a department. Hire managers of one. Hire great writers. Test-drive employees. Don't scar on the first cut.
   - [Remote<!--2013-->](https://www.amazon.com/dp/0804137501): <details><summary>
@@ -417,25 +402,36 @@ Library rules. Ask "What will it take?"; decide if it's worth it. May-Sep: 4-day
   - [**Retail Therapy<!--2019-->**](https://www.amazon.com/dp/1472965108): How e-commerce and Millennials are destroying the retail industry. Use stores to funnel customers to online. Use stores to create communities. Company must be virtuous. Retailers must create private labels. Brands must sell direct to consumers.
 <!--
 - [Artful Making](http://www.amazon.com/dp/0130086959): "Mistake", "failure", and "experiment" are not useful words to artists.
+- [B4B<!--2013->](http://www.amazon.com/dp/0986046205): Create pricing mechanism that ties customer's economic model to the service company's economic model. Use data to initiate and assess all projects.
+- [Beyond Legacy Code<!--2015->](https://www.amazon.com/dp/1680500791): A modern introduction to Extreme Programming. Answer What, Why and Who before How.
 - [Collaboration Explained](http://www.amazon.com/dp/0321268776)
 - [Commitment](http://www.amazon.com/dp/9082056909): [Read my review](http://jchunky.blogspot.com/2014/12/real-options.html).
 - [Drive](https://www.amazon.com/dp/1594488843): People are motivated by autonomy, mastery, purpose.
 - [Good to Great](http://www.amazon.com/dp/0066620996)
 - [Impact Mapping](http://www.amazon.com/dp/0955683645)
 - [Lean Enterprise](http://www.amazon.com/dp/1449368425)
-- [Lean UX](https://www.amazon.com/dp/1491953608)
+- [Lean UX<!--2012->](http://www.amazon.com/dp/1491953608): Use 'UX Debt' to overcome resistance to cleaning up broken journey maps. Have customers create their own journey maps. Use a 2-day Service Definition Workshop to contract between team and client. Use Experience Stories (current situation, friction, ideal experience) to ensure team doesn't lose sight of the main problem.
 - [Moneyball](http://www.amazon.com/dp/0393324818)
+- [Radical Candor<!--2017->](https://www.amazon.com/dp/1250235375): The role of a leader is to cultivate leadership in everyone. Leadership is the ability to work collaboratively to create effective learning feedback cycles.
 - [Radical Focus](http://www.amazon.com/dp/0996006028)
 - [Running Lean](http://www.amazon.com/dp/1449305172)
 - [Sprint](http://www.amazon.com/dp/150112174X)
 - [Strategic Selling](https://www.amazon.com/dp/044669519X): Identify Economic Buyer. Identify Win-Results. Identify Coach for sale. Can't sell to Even Keel or Overconfident. Only Growth or Problem. Don't bother talking about results that do not support people's wins. The most valuable thing you can give an economic buyer is knowledge to help him predict the future. For economic buyers, you sell the concept. Other buyers, you sell the product.
 - [The Adventures of Johnny Bunko](http://www.amazon.com/dp/1594482918): There is no plan. Think strengths, not weaknesses. It's not about you. Persistence trumps talent. Make excellent mistakes. Leave an imprint.
+- [The Art of Agile Development<!--2007->](http://www.amazon.com/dp/0596527675): Build self-managing software development teams.
 - [The Back of the Napkin](http://www.amazon.com/dp/1591841992)
 - [The Design of Business](http://www.amazon.com/dp/1422177807): The Knowledge Funnel. Abductive reasoning.
 - [The Effortless Experience](http://www.amazon.com/dp/1591845815)
 - [The Fifth Discipline](http://www.amazon.com/dp/0385517254): An introduction to systems thinking (i.e. how to manage middle-number systems effectively).
 - [The Innovator's Dilemma](http://www.amazon.com/dp/0062060244)
+- [The Lean Enterprise<!--2014->](http://www.amazon.com/dp/1118852176): Teach everyone in the company innovation and business validation fundamental skills. Decentralize innovation. Drive all feature development based on data and validation.
 - [The Opposable Mind](http://www.amazon.com/dp/1422139778): Distinguish between models and reality. Be explicit about models. Refine them based on data. Solicit the models of others.
+- [The Phoenix Project<!--2013->](https://www.amazon.com/dp/1942788290): Slack: time waiting = time busy / time idle. Bottle neck. Kanban. WIP. Identify business goals. One-button deploy. One-button build. Pull.
+- [The Skilled Facilitator<!--2002->](http://www.amazon.com/dp/1119064392): <details><summary>
+The best way to improve how people make decisions is to serve as a model. Publicly declare observations and reasoning, and solicit feedback. The only strategies that should be employed to influence others are those that can be publicly declared before using them, and they should be declared.</summary> 
+It is essential for creating an environment that does not avoid conflict to name people specifically and publicly when undesirable behavior is observed.
+  </details>
+- [User Story Mapping<!--2012->](http://www.amazon.com/dp/1491904909): Visualize the work.
 - [Workplace Management](http://www.amazon.com/dp/0978638751)
 -->
 
@@ -453,9 +449,7 @@ Reference stories, create memories. Stories give children practice in being brav
 
 - Parent as servant leader
   - [The Continuum Concept<!--1975-->](https://www.amazon.com/dp/014019245X): An account of how the Yequana South American Indians raise their children. The Yequana hold their children continuously for the first year. They don't protect their children, and they don't coerce or make decisions for their children. The impact of these behaviors on the children is remarkable.
-  - [Peaceful Parent, Happy Kids<!--2012-->](https://www.amazon.com/dp/0399160280): No punishment, no yelling, rough housing, do over, explain reasoning.
   - [No-Drama Discipline<!--2014-->](https://www.amazon.com/dp/1922247561): First connect, then redirect. Three questions: why did my child act this way? what lesson do you want to teach? how can you best teach it? Three mindsight outcomes: insight (help kids understand their own feelings and their responses to difficult situations), empathy (give kids practice reflecting on how their actions impact others), repair (ask kids what they can do to make things right). 
-  - [**What Great Parents Do<!--2016-->**](https://www.amazon.com/dp/0399176691): A ton of tips and mental models to reframe parenting from controller to servant leader.
 - Minimize screen time, maximize unsupervised outdoor play
   - [**The Coddling of the American Mind<!--2018-->**](https://www.amazon.com/dp/0735224919): The 3 Great Untruths: what doesn't kill you makes you weaker, always trust your feelings, and life is a battle between good people and evil people.
 - Cultivate a growth mindset
@@ -469,6 +463,7 @@ Reference stories, create memories. Stories give children practice in being brav
 - [How to Talk So Kids Will Listen](https://www.amazon.com/dp/0380811960): Ostensibly, a guide for parents on how to talk with their children. Really, it's about how to talk with human beings.
 - [Kids, Sex & Screens](https://www.amazon.com/dp/1592338526): How to cultivate strong boundaries in kids to protect them from online and offline threats and vulnerabilities.
 - [Little Rabbit's New Baby](http://www.amazon.com/dp/1561459151): A children's book to help the first child prepare for the arrival of the second child.
+- [Peaceful Parent, Happy Kids<!--2012->](https://www.amazon.com/dp/0399160280): No punishment, no yelling, rough housing, do over, explain reasoning.
 - [Reclaiming Conversation](http://www.amazon.com/dp/1594205558)
 - [Self-Reg](http://www.amazon.com/dp/1594206090)
 - [Sign With Your Baby](http://www.amazon.com/dp/0966836774): Babies can learn sign language before their vocal cords are ready for speech.
@@ -476,6 +471,7 @@ Reference stories, create memories. Stories give children practice in being brav
 - [Sleeping with Your Baby](http://www.amazon.com/dp/1930775342)
 - [The Business of Being Born (Movie)](http://www.imdb.com/title/tt0995061): Shows the escalation of intervention in the modern medical system in the United States.
 - [The New Basics](https://www.amazon.com/dp/0060535482)
+- [What Great Parents Do<!--2016->](https://www.amazon.com/dp/0399176691): A ton of tips and mental models to reframe parenting from controller to servant leader.
 - [When Your Doctor is Wrong: Hepatitis B Vaccine and Autism](http://www.amazon.com/dp/1401029736)
 -->
 
