@@ -150,7 +150,7 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
   - [The Moral Animal<!--1994-->](https://www.amazon.com/dp/0679763996): Humans are built for self-deception.
   - [The Handicap Principle<!--1997-->](http://www.amazon.com/dp/0195129148): An explanation of waste in animal behavior. Altruism is a means of expressing social rank.
   - [The Robot's Rebellion<!--2004-->](https://www.amazon.com/dp/0226771253): Cognitive dissonance arises from the conflict between the organism and the replicators (genes and memes). Reason is the organism's defense against replicators.
-  - [Everything Is F*cked<!--2019-->](https://www.amazon.com/dp/0062888439): We are hardcoded for 7 happiness. You will never be happier than right now. Now is the happiest point of my life.
+  - [Everything Is F*cked<!--2019-->](https://www.amazon.com/dp/0062888439): We are hardcoded for 7 happiness. You will never be happier than right now. Now is the happiest point of your life.
 - Seek meaning, not happiness
   - [Stumbling on Happiness<!--2006-->](http://www.amazon.com/dp/B01K18C2GK): On the futility of pursuing happiness.
   - [The Happiness Hypothesis<!--2006-->](https://www.amazon.com/dp/0465028020): Cross-level coherence. Shame. Adversity is essential during teen years, detrimental any other time. Sense making.
