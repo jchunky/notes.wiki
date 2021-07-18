@@ -7,6 +7,7 @@ Spiritual violence of pointless work: aggression and deception. Bullshit jobs ar
   </details> 
 
 - [Origin Story<!--2018-->](https://www.amazon.com/dp/0316392014): The drive toward systems of increasing complexity in history.
+- [**The Coddling of the American Mind<!--2018-->**](https://www.amazon.com/dp/0735224919): The 3 Great Untruths: what doesn't kill you makes you weaker, always trust your feelings, and life is a battle between good people and evil people. Minimize screen time, maximize unsupervised outdoor play.
 <!--
 - [On Tyranny](https://www.amazon.com/dp/0804190119): On the patterns and presence of tyranny in the modern world.
 - [The Lessons of History](http://www.amazon.com/dp/143914995X)
@@ -449,8 +450,6 @@ Reference stories, create memories. Stories give children practice in being brav
 - Parent as servant leader
   - [The Continuum Concept<!--1975-->](https://www.amazon.com/dp/014019245X): An account of how the Yequana South American Indians raise their children. The Yequana hold their children continuously for the first year. They don't protect their children, and they don't coerce or make decisions for their children. The impact of these behaviors on the children is remarkable.
   - [No-Drama Discipline<!--2014-->](https://www.amazon.com/dp/1922247561): First connect, then redirect. Three questions: why did my child act this way? what lesson do you want to teach? how can you best teach it? Three mindsight outcomes: insight (help kids understand their own feelings and their responses to difficult situations), empathy (give kids practice reflecting on how their actions impact others), repair (ask kids what they can do to make things right). 
-- Minimize screen time, maximize unsupervised outdoor play
-  - [**The Coddling of the American Mind<!--2018-->**](https://www.amazon.com/dp/0735224919): The 3 Great Untruths: what doesn't kill you makes you weaker, always trust your feelings, and life is a battle between good people and evil people.
 - Cultivate a growth mindset
   - [Mindset<!--2006-->](https://www.amazon.com/dp/0345472322): Growth mindset vs fixed mindset. The consequences of calling your child "smart".
   - [Grit<!--2016-->](https://www.amazon.com/dp/1501111108): How to cultivate persistence and hard work.
