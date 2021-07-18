@@ -542,7 +542,7 @@ Reference stories, create memories. Stories give children practice in being brav
 
 <!--
 ### Children's Books for Adults
-- [At the Back of the North Wind<!--1864->](https://www.amazon.com/dp/B0991CCFYX)
+- [At the Back of the North Wind<!--1864->](https://www.amazon.com/dp/0375413359)
 - [The Wonder Clock<!--1887->](https://www.amazon.com/dp/048621446X)
 - [The Veil of Snows<!--1997->](https://www.amazon.com/dp/0670874914)
 -->
