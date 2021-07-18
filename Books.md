@@ -147,7 +147,10 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
   - [Games Criminals Play<!--1981-->](https://www.amazon.com/dp/0960522603): In any interaction, the person with the strongest agenda and preparation will determine the outcome. Any time you feel like you can't talk to someone (because of embarrassment or fear), you should immediately talk to someone to gain perspective and insight.
   - [Influence<!--1984-->](https://www.amazon.com/dp/0062937650): Defense from reciprocation: distinguish between favor and compliance trick. Defense from consistency: follow your gut; tell person the trick they are employing; ask yourself if you would do the same thing if you could go back in time.
 - Avoid self-deception
+  - [Sperm Wars<!--1964-->](http://www.amazon.com/dp/1560258489): We are built for opportunistic infidelity, and opportunistic rape. Homosexuality receives hostility, since it confers reproductive advantage.
+  - [The Red Queen<!--1993-->](http://www.amazon.com/dp/0060556579): How to account for sex? Answer: parasites. The cost of the brain is tremendous. The only advantage is the red queen race of sexual selection: humor and foreplay. Brains are like peacock's feathers: arbitrary, perverse, and conferring no relative advantage.
   - [The Moral Animal<!--1994-->](https://www.amazon.com/dp/0679763996): Humans are built for self-deception.
+  - [The Handicap Principle<!--1997-->](http://www.amazon.com/dp/0195129148): An explanation of waste in animal behavior. Altruism is a means of expressing social rank.
   - [The Robot's Rebellion<!--2004-->](https://www.amazon.com/dp/0226771253): Cognitive dissonance arises from the conflict between the organism and the replicators (genes and memes). Reason is the organism's defense against replicators.
 - Seek meaning, not happiness
   - [Stumbling on Happiness<!--2006-->](http://www.amazon.com/dp/B01K18C2GK): On the futility of pursuing happiness.
@@ -186,13 +189,6 @@ Once upon a time people never expected love in their marriage, and they sought i
 - [The 48 Laws of Power](http://www.amazon.com/dp/0140280197): What history teaches us about power in human relationships.
 - [The Eight Concepts of Bowen Theory](http://www.amazon.com/dp/097634551X)
 - [The Gifts of Imperfection](http://www.amazon.com/dp/159285849X)
--->
-
-<!--
-### Psychology - Evolutionary
-- [Sperm Wars](http://www.amazon.com/dp/1560258489): We are built for opportunistic infidelity, and opportunistic rape. Homosexuality receives hostility, since it confers reproductive advantage.
-- [The Handicap Principle](http://www.amazon.com/dp/0195129148): An explanation of waste in animal behavior. Altruism is a means of expressing social rank.
-- [The Red Queen](http://www.amazon.com/dp/0060556579): How to account for sex? Answer: parasites. The cost of the brain is tremendous. The only advantage is the red queen race of sexual selection: humor and foreplay. Brains are like peacock's feathers: arbitrary, perverse, and conferring no relative advantage.
 -->
 
 <!--
