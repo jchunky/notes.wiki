@@ -207,13 +207,13 @@
   - [Reference](https://github.com/davidgf/design-patterns-in-ruby)
 - [Refactoring: Ruby Edition<!--2009-->](https://www.amazon.com/dp/0321984137)
   - [Code](https://github.com/chap/Refactoring-Ruby-Edition/blob/88a5e906e58477b89ec5fdd41c45e9300c73beed/chapter_1.rb)
+- [Ruby on Rails Tutorial<!--2020-->](https://www.amazon.com/dp/0136702651)
+- [Metaprogramming Ruby 2<!--2014-->](https://pragprog.com/titles/ppmetr2/metaprogramming-ruby-2/)
+- [Practical Object-Oriented Design in Ruby<!--2012-->](https://www.amazon.com/dp/0134456475): The goal of design is to reduce the cost of change. Interrogate. Cohesion. Depend on things that change less often. Hook methods. Shallow hierarchies. Let objects speak for themselves. No Services. Inheritance is evil; prefer composition. Use 'instance_double', not 'double'.
+  - [Code](https://github.com/skmetz/poodr2)
 - [Refactoring in Ruby<!--2009-->](https://www.informit.com/store/refactoring-in-ruby-9780132651400)
   - [Code](https://github.com/jchunky/rrwb-code)
   - [Reference](https://docs.google.com/spreadsheets/d/1LaZZSj-O5Pq94RWJP_26BQaaHoVeaxLoAsGpQNcC9kU/edit?usp=sharing)
-- [Metaprogramming Ruby 2<!--2014-->](https://pragprog.com/titles/ppmetr2/metaprogramming-ruby-2/)
-- [Ruby on Rails Tutorial<!--2020-->](https://www.amazon.com/dp/0136702651)
-- [Practical Object-Oriented Design in Ruby<!--2012-->](https://www.amazon.com/dp/0134456475): The goal of design is to reduce the cost of change. Interrogate. Cohesion. Depend on things that change less often. Hook methods. Shallow hierarchies. Let objects speak for themselves. No Services. Inheritance is evil; prefer composition. Use 'instance_double', not 'double'.
-  - [Code](https://github.com/skmetz/poodr2)
 <!--
 - [**Agile Web Development with Rails 6<!--2005->**](https://www.amazon.com/dp/1680506706)
 - [**Beginning Rails 6<!--2007->**](https://www.amazon.com/dp/1484257154)
