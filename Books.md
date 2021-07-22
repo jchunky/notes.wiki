@@ -74,61 +74,6 @@ Etiology vs teleology. Freedom is being disliked by other people. Listen to the 
 
 ### Fiction
 - [**Exhalation<!--2019-->**](https://www.amazon.com/dp/1101947888): Entropy. AI emergence as children being nurtured. Multiple dimensions as source of addiction. Self-deception in personal narratives. Evidence of both God and that we are not the center. Proof that we have no free will.
-<!--
-### Fiction
-- [Pride and Prejudice<!--1813->]()
-- [Middlemarch<!--1871->]()
-- [The Little Prince<!--1943->]()
-- [A Clockwork Orange<!--1962->]()
-- [One Hundred Years of Solitude<!--1967->]()
-- [Jonathan Livingston Seagull<!--1970->]()
-- [Midnight's Children<!--1981->]()
-- [In the Skin of a Lion<!--1985->]()
-- [The Alchemist<!--1988->]()
-- [Possession<!--1990->]()
-- [A Suitable Boy<!--1993->]()
-- [The Giver<!--1993->]()
-- [Alias Grace<!--1996->]()
-- [Memoirs of a Geisha<!--1997->]()
-- [The Life of Pi<!--2001->]()
-- [The Shadow of the Wind<!--2001->]()
-- [The Curious Incident of the Dog in the Night-Time<!--2003->]()
-- [The Kite Runner<!--2003->]()
-- [The Time Traveller's Wife<!--2003->]()
-- [The Night Circus<!--2011->]()
-- [Instant Karma<!--2020->]()
--->
-<!--
-### Fantasy
-- [The Gormenghast Novels<!--1959->](http://www.amazon.com/dp/0879516283)
-- [Mistborn<!--2002->]()
-- [The Lies of Locke Lamora<!--2006->]()
-- [The Name of the Wind<!--2007->]()
-- [The Way of Kings<!--2010->](https://www.amazon.com/dp/0765326353)
-- [The Emperor's Soul<!--2012->]()
-- [Vicious<!--2013->]()
-- [The Emperor's Blades<!--2014->]()
-- [A Darker Shade of Magic<!--2015->]()
-- [Six of Crows<!--2015->]()
-- [Uprooted<!--2015->]()
-- [Spinning Silver<!--2018->]()
--->
-<!--
-### Science Fiction
-- [More Than Human<!--1953->](http://www.amazon.com/dp/0375703713)
-- [Stranger in a Strange Land<!--1961->]()
-- [Dune<!--1965->]()
-- [The Dispossessed<!--1974->]()
-- [Neuromancer<!--1984->]()
-- [Ender's Game<!--1985->]()
-- [Diamond Age<!--1995->]()
-- [Stories of Your Life and Others<!--2002->]()
-- [Anathem<!--2008->](http://www.amazon.com/dp/0061694940)
-- [Ready Player One<!--2011->]()
-- [Wool<!--2012->](https://www.amazon.com/dp/0358447836)
-- [Red Rising<!--2014->]()
-- [One Word Kill<!--2019->]()
--->
 
 ### Psychology
 - Understand healthy and unhealthy patterns in psychological development
@@ -244,6 +189,11 @@ Hunter-gatherer woman's body and mind both mature at 18. Because of diet, a mode
   - [So Good They Can't Ignore You<!--2012-->](https://www.amazon.com/dp/1455509124): Deliberate practice. Build rare and valuable skills. Don't acquire responsibility too quickly. People will try to keep you on a traditional path. Do what people are willing to pay you for. Focus on just beyond the current cutting edge. Place little bets, working one-month prototypes. Projects are successful if they compel people to remark about them, and they are launched in a venue conducive to such remarking.
   - [The Miracle Morning<!--2012-->](https://www.amazon.com/dp/0979019710): Keep a metrics journal. Develop self-awareness. Change your relationship with yourself to intentionally become the person you want to be.
   - [Better Than Before<!--2015-->](https://www.amazon.com/dp/0385348614): Know thyself. Do only once or every day.
+  - [Tools of Titans<!--2016->](https://www.amazon.com/dp/1328683788): <details><summary>
+End showers with cold water. Calm is contagious. Practice going first. No, that doesn't work for me. If you get the answer, you should hang up the phone. Is that a dream or a goal? Do less than you can. Just note gone. The single decision.</summary> 
+Solve the simplest, easiest, and most valuable problem. In order to move fast, I expect you'll make some foot faults. I'm okay with an error rate of 10 to 20% if it means you can move fast. Best employees don't just accept the strategy you hand them; they suggest modifications. Seek a single reason for a potentially expensive action. Can you accomplish a 10-year plan in 6 months? What do you believe that other people think is insane? Trust and attention - these are the scarce items in a post-scarcity world. To do something great, start extremely small. Parenting: look children in the eye, talk to them, solve interesting problems. Don't explain when saying "no". Employer criteria: technical founder, eager to use product, b2c or small-business focused product, more than 100k active users or 10k paying customers; privately-owned, less than $10M valuation. Favor systems over goals. Double or triple threat: be in top 25% of two or three different skills. Only launch a new product if it creates a new category. Copyright your faults. 1000 true fans. The rule of 3 and 10. Put the biggest stones in first. "I don't understand." The canvas strategy: make your boss look good; allow them to focus on their strengths. Edit for you, then fans, then haters. Lower the threshold for maintaining a habit. Stop doing the things you love to do the one thing that matters the most. Don't seek patterns; seek inspiration in the unexpected. Think in 10x versus 10%. Make commitments in a high-energy state to avoid backing out in a low-energy state. Domino foods: chickpeas, peanut butter, salted cashews, alcohol.
+  </details> 
+
   - [**Atomic Habits<!--2018-->**](https://www.amazon.com/dp/0735211299): Identity and habits form a feedback loop. Point and call: make all habits conscious. Inventory and evaluate all habits. Habit stacking. One space, one use. Social norms. Fall in love with boredom.
 - Create a wealth of attention
   - [Ten Arguments for Deleting Your Social Media Accounts Right Now<!--2018-->](http://www.amazon.com/dp/1250239087)
@@ -257,10 +207,6 @@ Hunter-gatherer woman's body and mind both mature at 18. Because of diet, a mode
 - [The Miracle Equation](http://www.amazon.com/dp/0593150848)
 - [The Miracle Morning for Addiction Recovery](http://www.amazon.com/dp/B07DWBQSY3)
 - [You Are Not a Gadget](https://www.amazon.com/dp/0307389979)
-- [Tools of Titans<!--2016->](https://www.amazon.com/dp/1328683788): <details><summary>
-End showers with cold water. Calm is contagious. Practice going first. No, that doesn't work for me. If you get the answer, you should hang up the phone. Is that a dream or a goal? Do less than you can. Just note gone. The single decision.</summary> 
-Solve the simplest, easiest, and most valuable problem. In order to move fast, I expect you'll make some foot faults. I'm okay with an error rate of 10 to 20% if it means you can move fast. Best employees don't just accept the strategy you hand them; they suggest modifications. Seek a single reason for a potentially expensive action. Can you accomplish a 10-year plan in 6 months? What do you believe that other people think is insane? Trust and attention - these are the scarce items in a post-scarcity world. To do something great, start extremely small. Parenting: look children in the eye, talk to them, solve interesting problems. Don't explain when saying "no". Employer criteria: technical founder, eager to use product, b2c or small-business focused product, more than 100k active users or 10k paying customers; privately-owned, less than $10M valuation. Favor systems over goals. Double or triple threat: be in top 25% of two or three different skills. Only launch a new product if it creates a new category. Copyright your faults. 1000 true fans. The rule of 3 and 10. Put the biggest stones in first. "I don't understand." The canvas strategy: make your boss look good; allow them to focus on their strengths. Edit for you, then fans, then haters. Lower the threshold for maintaining a habit. Stop doing the things you love to do the one thing that matters the most. Don't seek patterns; seek inspiration in the unexpected. Think in 10x versus 10%. Make commitments in a high-energy state to avoid backing out in a low-energy state. Domino foods: chickpeas, peanut butter, salted cashews, alcohol.
-  </details> 
 -->
 
 ### Critical Thinking
@@ -499,6 +445,64 @@ Reference stories, create memories. Stories give children practice in being brav
 - [Milk and Honey<!--2014->]()
 - [The Sun and Her Flowers<!--2017->]()
 - [Home Body<!--2020->]()
+-->
+
+<!--
+### Fiction
+- [Pride and Prejudice<!--1813->]()
+- [Middlemarch<!--1871->]()
+- [The Little Prince<!--1943->]()
+- [A Clockwork Orange<!--1962->]()
+- [One Hundred Years of Solitude<!--1967->]()
+- [Jonathan Livingston Seagull<!--1970->]()
+- [Midnight's Children<!--1981->]()
+- [In the Skin of a Lion<!--1985->]()
+- [The Alchemist<!--1988->]()
+- [Possession<!--1990->]()
+- [A Suitable Boy<!--1993->]()
+- [The Giver<!--1993->]()
+- [Alias Grace<!--1996->]()
+- [Memoirs of a Geisha<!--1997->]()
+- [The Life of Pi<!--2001->]()
+- [The Shadow of the Wind<!--2001->]()
+- [The Curious Incident of the Dog in the Night-Time<!--2003->]()
+- [The Kite Runner<!--2003->]()
+- [The Time Traveller's Wife<!--2003->]()
+- [The Night Circus<!--2011->]()
+- [Instant Karma<!--2020->]()
+-->
+
+<!--
+### Fantasy
+- [The Gormenghast Novels<!--1959->](http://www.amazon.com/dp/0879516283)
+- [Mistborn<!--2002->]()
+- [The Lies of Locke Lamora<!--2006->]()
+- [The Name of the Wind<!--2007->]()
+- [The Way of Kings<!--2010->](https://www.amazon.com/dp/0765326353)
+- [The Emperor's Soul<!--2012->]()
+- [Vicious<!--2013->]()
+- [The Emperor's Blades<!--2014->]()
+- [A Darker Shade of Magic<!--2015->]()
+- [Six of Crows<!--2015->]()
+- [Uprooted<!--2015->]()
+- [Spinning Silver<!--2018->]()
+-->
+
+<!--
+### Science Fiction
+- [More Than Human<!--1953->](http://www.amazon.com/dp/0375703713)
+- [Stranger in a Strange Land<!--1961->]()
+- [Dune<!--1965->]()
+- [The Dispossessed<!--1974->]()
+- [Neuromancer<!--1984->]()
+- [Ender's Game<!--1985->]()
+- [Diamond Age<!--1995->]()
+- [Stories of Your Life and Others<!--2002->]()
+- [Anathem<!--2008->](http://www.amazon.com/dp/0061694940)
+- [Ready Player One<!--2011->]()
+- [Wool<!--2012->](https://www.amazon.com/dp/0358447836)
+- [Red Rising<!--2014->]()
+- [One Word Kill<!--2019->]()
 -->
 
 <!--
