@@ -120,11 +120,6 @@ Once upon a time people never expected love in their marriage, and they sought i
   - Strong back, soft front, wild heart: Foreboding joy vs gratitude.
 - [A Whole New Mind](https://www.amazon.com/dp/1573223085)
 - [Flow](https://www.amazon.com/dp/0061339202)
-- [Your Move<!--2019->](https://www.amazon.com/dp/1999439546): <details><summary>
-We're hard-wired to reject bad deals to avoid a reputation of being an easy mark. Rules: no cheating, try to win, don't be an ass. Unstable vs. stable equilibrium. Elitism is a negative force. Political correctness is a toxic reaction to online anonymity. Social justice does not inspire curiosity about other cultures.</summary> 
-In real life, people are selfless in the face of tragedy. Unstable equilibrium (Monopoly, retail, advertising, WW2, climate change); stable equilibrium (whale hunting, WW1). Social justice does not inspire curiosity about other cultures; stories of challenges faced, and overcome, do. Scattegories is politics. Scrabble is pedantry. Success is trying hard and forgiving yourself when you come up short. All games exist in an imaginary world; different genres ask different "what if" questions.
-  </details> 
-- [Your Turn<!--2021->](https://www.amazon.com/dp/1250137772): How to be an adult. The difference between a child and an adult is that an adult holds himself accountable. How to mature = have to + learn + want; the problem is that helicopter parents eliminate the "have to". Flashlight: hand (intention), beam (attention), spotlight (awareness).
 -->
 
 <!--
@@ -264,7 +259,6 @@ Take stairs. Use weights in later life.
   - [**Why We Sleep<!--2017-->**](https://www.amazon.com/dp/1501144324): Sleep 7 hours. Turn down the lights. No computer in the bedroom. Set a 10pm alarm to turn off lights. Each night of bad sleep is permanent harm. Nature has no defense against sleep deprivation.
     - Has some [bad science](https://guzey.com/books/why-we-sleep/), but still a good read.
 <!--
-- [Successful Aging<!--2020->](https://www.amazon.com/dp/1524744182)
 - [Anticancer](http://www.amazon.com/dp/1554682223)
 - [Food: What the Heck Should I Eat](http://www.amazon.com/dp/0316338869)
 - [Food Rules](http://www.amazon.com/dp/1594203083)
@@ -390,6 +384,7 @@ Reference stories, create memories. Stories give children practice in being brav
 - Parent as servant leader
   - [The Continuum Concept<!--1975-->](https://www.amazon.com/dp/014019245X): An account of how the Yequana South American Indians raise their children. The Yequana hold their children continuously for the first year. They don't protect their children, and they don't coerce or make decisions for their children. The impact of these behaviors on the children is remarkable.
   - [No-Drama Discipline<!--2014-->](https://www.amazon.com/dp/1922247561): First connect, then redirect. Three questions: why did my child act this way? what lesson do you want to teach? how can you best teach it? Three mindsight outcomes: insight (help kids understand their own feelings and their responses to difficult situations), empathy (give kids practice reflecting on how their actions impact others), repair (ask kids what they can do to make things right). 
+  - [What Great Parents Do<!--2016->](https://www.amazon.com/dp/0399176691): A ton of tips and mental models to reframe parenting from controller to servant leader.
 - Cultivate a growth mindset
   - [Mindset<!--2006-->](https://www.amazon.com/dp/0345472322): Growth mindset vs fixed mindset. The consequences of calling your child "smart".
   - [Grit<!--2016-->](https://www.amazon.com/dp/1501111108): How to cultivate persistence and hard work.
@@ -409,7 +404,6 @@ Reference stories, create memories. Stories give children practice in being brav
 - [Sleeping with Your Baby](http://www.amazon.com/dp/1930775342)
 - [The Business of Being Born (Movie)](http://www.imdb.com/title/tt0995061): Shows the escalation of intervention in the modern medical system in the United States.
 - [The New Basics](https://www.amazon.com/dp/0060535482)
-- [What Great Parents Do<!--2016->](https://www.amazon.com/dp/0399176691): A ton of tips and mental models to reframe parenting from controller to servant leader.
 - [When Your Doctor is Wrong: Hepatitis B Vaccine and Autism](http://www.amazon.com/dp/1401029736)
 -->
 
@@ -532,4 +526,14 @@ Reference stories, create memories. Stories give children practice in being brav
 - [At the Back of the North Wind<!--1864->](https://www.amazon.com/dp/0375413359)
 - [The Wonder Clock<!--1887->](https://www.amazon.com/dp/048621446X)
 - [The Veil of Snows<!--1997->](https://www.amazon.com/dp/0670874914)
+-->
+
+<!-- 
+### Generalist Books
+- [Your Move<!--2019->](https://www.amazon.com/dp/1999439546): <details><summary>
+We're hard-wired to reject bad deals to avoid a reputation of being an easy mark. Rules: no cheating, try to win, don't be an ass. Unstable vs. stable equilibrium. Elitism is a negative force. Political correctness is a toxic reaction to online anonymity. Social justice does not inspire curiosity about other cultures.</summary> 
+In real life, people are selfless in the face of tragedy. Unstable equilibrium (Monopoly, retail, advertising, WW2, climate change); stable equilibrium (whale hunting, WW1). Social justice does not inspire curiosity about other cultures; stories of challenges faced, and overcome, do. Scattegories is politics. Scrabble is pedantry. Success is trying hard and forgiving yourself when you come up short. All games exist in an imaginary world; different genres ask different "what if" questions.
+  </details> 
+- [Successful Aging<!--2020->](https://www.amazon.com/dp/1524744182)
+- [Your Turn<!--2021->](https://www.amazon.com/dp/1250137772): How to be an adult. The difference between a child and an adult is that an adult holds himself accountable. How to mature = have to + learn + want; the problem is that helicopter parents eliminate the "have to". Flashlight: hand (intention), beam (attention), spotlight (awareness).
 -->
