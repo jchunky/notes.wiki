@@ -86,17 +86,17 @@ Bare attention. Counter will: we naturally resist external and internal impositi
   </details>
 
   - [Far From the Tree<!--2012-->](https://www.amazon.com/dp/0743236718): This removed all fear I had of having children. This book shows that most people have a great capacity for meeting challenge. Challenge is something we work hard to avoid, but it can serve to give meaning to our lives.
-  - [Your Move<!--2019->](https://www.amazon.com/dp/1999439546): <details><summary>
+  - [Your Move<!--2019-->](https://www.amazon.com/dp/1999439546): <details><summary>
 We're hard-wired to reject bad deals to avoid a reputation of being an easy mark. Rules: no cheating, try to win, don't be an ass. Unstable vs. stable equilibrium. Elitism is a negative force. Political correctness is a toxic reaction to online anonymity. Social justice does not inspire curiosity about other cultures.</summary> 
 In real life, people are selfless in the face of tragedy. Unstable equilibrium (Monopoly, retail, advertising, WW2, climate change); stable equilibrium (whale hunting, WW1). Social justice does not inspire curiosity about other cultures; stories of challenges faced, and overcome, do. Scattegories is politics. Scrabble is pedantry. Success is trying hard and forgiving yourself when you come up short. All games exist in an imaginary world; different genres ask different "what if" questions.
 </details> 
 
-  - [Successful Aging<!--2020->](https://www.amazon.com/dp/1524744182): <details><summary>
+  - [Successful Aging<!--2020-->](https://www.amazon.com/dp/1524744182): <details><summary>
 COACH: Curiosity, Openness, Associations, Conscientiousness, Healthy.</summary> 
 Big Five dimensions of personality: extraversion, agreeableness, conscientiousness, emotional stability vs neuroticism, openness to experience + intellect (imagination). Conscientiousness, Agreeableness, Emotional stability is tendency toward reducing unwanted drama. Openness and Extraversion reflect a general tendency to explore and engage with possibilities. Favor people who are curious, open, honest over smart. Avoid angry people. You can be too Open. Compassion: avoid feeling anger, suspicion, distrust; practice patience, tolerance, compassion; avoid thinking of yourself as privileged or special. You can experience too much stress reduction. Personality is changeable. Memories are not accurate; we confabulate to make a coherent narrative. Use memory tricks (put umbrella by door).
 </details> 
 
-  - [Your Turn<!--2021->](https://www.amazon.com/dp/1250137772): How to be an adult. The difference between a child and an adult is that an adult holds himself accountable. How to mature = have to + learn + want; the problem is that helicopter parents eliminate the "have to". Flashlight: hand (intention), beam (attention), spotlight (awareness).
+  - [Your Turn<!--2021-->](https://www.amazon.com/dp/1250137772): How to be an adult. The difference between a child and an adult is that an adult holds himself accountable. How to mature = have to + learn + want; the problem is that helicopter parents eliminate the "have to". Flashlight: hand (intention), beam (attention), spotlight (awareness).
 - Avoid deception
   - [Games Criminals Play<!--1981-->](https://www.amazon.com/dp/0960522603): In any interaction, the person with the strongest agenda and preparation will determine the outcome. Any time you feel like you can't talk to someone (because of embarrassment or fear), you should immediately talk to someone to gain perspective and insight.
   - [Influence<!--1984-->](https://www.amazon.com/dp/0062937650): Defense from reciprocation: distinguish between favor and compliance trick. Defense from consistency: follow your gut; tell person the trick they are employing; ask yourself if you would do the same thing if you could go back in time.
