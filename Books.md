@@ -86,7 +86,10 @@ Bare attention. Counter will: we naturally resist external and internal impositi
   </details>
 
   - [Far From the Tree<!--2012-->](https://www.amazon.com/dp/0743236718): This removed all fear I had of having children. This book shows that most people have a great capacity for meeting challenge. Challenge is something we work hard to avoid, but it can serve to give meaning to our lives.
-  - [Achieve Your Potential with Positive Psychology<!--2014-->](https://www.amazon.com/dp/144419092X)
+  - [Achieve Your Potential with Positive Psychology<!--2014-->](https://www.amazon.com/dp/144419092X): Reset buttons. Hedonic adaptation. Hedonic treadmill. Gratitude. Savoring. Daily vacation: be a tourist, learn history of city, recite poem. WIST: work, intimacy, spirituality, transcendence (children, memes, kindness). Values: wisdom, courage, love, justice, temperance, transcendence. Practical wisdom is a foundational virtue. Virtue lies in the golden mean between two excesses. Zest, hope, and curiosity are important values. SMART+ goals: positive, challenging, feedback. Developing pathways. Defensive pessimism. Developing motivation. Learned optimism (permanent, personal, pervasive). Growth mindset. Perfectionism, workaholism. There is no one meaning. Three routes to meaning: creations, experience, attitude (surviving wife). <details><summary>
+</summary> 
+  </details> 
+
   - [Your Move<!--2019-->](https://www.amazon.com/dp/1999439546): <details><summary>
 We're hard-wired to reject bad deals to avoid a reputation of being an easy mark. Rules: no cheating, try to win, don't be an ass. Unstable vs. stable equilibrium. Elitism is a negative force. Political correctness is a toxic reaction to online anonymity. Social justice does not inspire curiosity about other cultures.</summary> 
 In real life, people are selfless in the face of tragedy. Unstable equilibrium (Monopoly, retail, advertising, WW2, climate change); stable equilibrium (whale hunting, WW1). Social justice does not inspire curiosity about other cultures; stories of challenges faced, and overcome, do. Scattegories is politics. Scrabble is pedantry. Success is trying hard and forgiving yourself when you come up short. All games exist in an imaginary world; different genres ask different "what if" questions.
