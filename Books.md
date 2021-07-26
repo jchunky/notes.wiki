@@ -222,7 +222,11 @@ Seek a single reason for a potentially expensive action. Can you accomplish a 10
 ### Critical Thinking
 - [Human Nature After Darwin<!--1999-->](http://www.amazon.com/dp/0415212448): An introduction to critical thinking.
 - [Algorithms to Live By<!--2016-->](https://www.amazon.com/dp/1250118360): How to apply computer algorithms to solve human problems.
-- [Super Thinking<!--2019-->](https://www.amazon.com/dp/0525533583)
+- [Super Thinking<!--2019-->](https://www.amazon.com/dp/0525533583): <details><summary>
+Hanlon's Razor: never attribute to malice what can be explained by carelessness. Goodhart's Law: when a measure becomes a target, it ceases to be a good measure. Gambler's Fallacy: streaks are more likely to end with next sample. Base Rate Fallacy: We tend to assign greater value to the specific information and often ignore the base rate information altogether. Directly Responsible Individual (DRI) defeats Bystander Effect. Consensus-Contrarian Matrix. Secret. Product/Market Fit. Resonant Frequency. Customer Development. OODA Loop. Pivot. Bright Spots.
+
+</summary> 
+</details>  
 - [**Framers<!--2021-->**](https://www.amazon.com/dp/0593182596): <details><summary>
 Causality, counterfactuals, constraints. Metaphor. Visualization. Understanding intent and what others expect from us. People learn more effectively by explaining rather than describing. As parents, we need to share our reasoning, and invite our children to share their reasoning.</summary> 
 How to choose constraints: mutability, minimal change, consistency. How to reframe: repertoire, repurpose, reinvent. How to learn reframing: broadening the range of frames in our own repertoire, engaging in cognitive foraging, and practicing the clean-slate strategy. Dialectical education: every subject taught from at least two contrasting points of view. For framing to be successful, what is required is agility of mind. Camden police identity reframed from warrior to guardian. When reframing is necessary, participants must think alone before bringing ideas to the group. Three qualities Apple looks for in managers: area knowledge, command of details, willingness to debate. The only bad frame is one that denies other frames. Such frames are bad because they reduce frame plurality. That is why virtue signaling, identity politics, and cancel culture are bad. The Rise of the Creative Class: three elements of success: technology, talent, tolerance. Representative democracy diminishes frame pluralism.
