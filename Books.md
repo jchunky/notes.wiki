@@ -223,9 +223,9 @@ Seek a single reason for a potentially expensive action. Can you accomplish a 10
 - [Human Nature After Darwin<!--1999-->](http://www.amazon.com/dp/0415212448): An introduction to critical thinking.
 - [Algorithms to Live By<!--2016-->](https://www.amazon.com/dp/1250118360): How to apply computer algorithms to solve human problems.
 - [Super Thinking<!--2019-->](https://www.amazon.com/dp/0525533583): <details><summary>
-Hanlon's Razor: never attribute to malice what can be explained by carelessness. Goodhart's Law: when a measure becomes a target, it ceases to be a good measure. Gambler's Fallacy: streaks are more likely to end with next sample. Base Rate Fallacy: We tend to assign greater value to the specific information and often ignore the base rate information altogether. Directly Responsible Individual (DRI) defeats Bystander Effect. Consensus-Contrarian Matrix. Secret. Product/Market Fit. Resonant Frequency. Customer Development. OODA Loop. Pivot. Bright Spots.
-
+Consensus-Contrarian Matrix. Secret. Product/Market Fit. Resonant Frequency. Customer Development. OODA Loop. Pivot. Bright Spots.
 </summary> 
+Hanlon's Razor: never attribute to malice what can be explained by carelessness. Goodhart's Law: when a measure becomes a target, it ceases to be a good measure. Gambler's Fallacy: streaks are more likely to end with next sample. Base Rate Fallacy: We tend to assign greater value to the specific information and often ignore the base rate information altogether. Directly Responsible Individual (DRI) defeats Bystander Effect. 
 </details>  
 - [**Framers<!--2021-->**](https://www.amazon.com/dp/0593182596): <details><summary>
 Causality, counterfactuals, constraints. Metaphor. Visualization. Understanding intent and what others expect from us. People learn more effectively by explaining rather than describing. As parents, we need to share our reasoning, and invite our children to share their reasoning.</summary> 
