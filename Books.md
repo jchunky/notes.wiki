@@ -91,8 +91,8 @@ Four Horsemen: criticism, contempt, defensiveness, stonewalling. Psychological p
   </details> 
 
   - [Our Minds, Our Selves<!--2018-->](http://www.amazon.com/dp/069117508X): <details><summary>
-Emotions motivate behavior (approach, withdraw). Uniformity of grammar reveals deep structure for language in the brain. We use mental models to filter memories by emotional impact and cultural relevance. Google translation uses deep learning, not grammar. Deep learning is the emergence of ideas based on correlation. Human minds work the same way. Personality is dependent on pairings. Depression is a response of hopelessness to trauma or adversity.</summary> 
- Great art elicits a new perspective and strong emotion. Great art is ambiguous. The emotional resonance in response to art is personal and idiosyncratic. Mirror neurons allow us to have empathy by allowing us to feel what others feel.
+Emotions motivate behavior (approach, withdraw). Uniformity of grammar reveals deep structure for language in the brain. We use mental models to filter memories by emotional impact and cultural relevance.</summary> 
+Google translation uses deep learning, not grammar. Deep learning is the emergence of ideas based on correlation. Human minds work the same way. Personality is dependent on pairings. Depression is a response of hopelessness to trauma or adversity. Great art elicits a new perspective and strong emotion. Great art is ambiguous. The emotional resonance in response to art is personal and idiosyncratic. Mirror neurons allow us to have empathy by allowing us to feel what others feel.
   </details> 
 
   - [Your Move<!--2019-->](https://www.amazon.com/dp/1999439546): <details><summary>
