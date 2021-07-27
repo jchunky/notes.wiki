@@ -359,8 +359,8 @@ No broken windows on personal communication patterns (sarcasm, passive aggressiv
   </details> 
 
   - [It Doesn't Have to Be Crazy at Work<!--2018-->](https://www.amazon.com/dp/0062874780): <details><summary>
-No goals. Don't negotiate salary. No dreadlines: respect dates, cut scope. Disagree and commit. Narrow as you go. Do nothing by default. Escape collaborative pacing: 1-hour response time is enough. Do fewer things: processing checks vs credit cards. Team of three. Six-week projects, no interruptions. Be profitable: otherwise you're burning money and people. Reject per-seat pricing: so you can say no to problem customers.</summary> 
-Library rules. Ask "What will it take?"; decide if it's worth it. May-Sep: 4-day weeks. Launch and learn. No roadmaps. Two tokens: no big deal, end of the world. Don't chase growth, scale back.
+No goals. Don't negotiate salary. No dreadlines: respect dates, cut scope. Disagree and commit. Narrow as you go. Do nothing by default. Escape collaborative pacing: 1-hour response time is enough. Do fewer things: processing checks vs credit cards. Team of three. Six-week projects, no interruptions.</summary> 
+Be profitable: otherwise you're burning money and people. Reject per-seat pricing: so you can say no to problem customers. Library rules. Ask "What will it take?"; decide if it's worth it. May-Sep: 4-day weeks. Launch and learn. No roadmaps. Two tokens: no big deal, end of the world. Don't chase growth, scale back.
   </details>
 - Understand your industry
   - [**Retail Therapy<!--2019-->**](https://www.amazon.com/dp/1472965108): How e-commerce and Millennials are destroying the retail industry. Use stores to funnel customers to online. Use stores to create communities. Company must be virtuous. Retailers must create private labels. Brands must sell direct to consumers.
