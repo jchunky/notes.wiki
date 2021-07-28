@@ -207,8 +207,10 @@
   - [Reference](https://github.com/davidgf/design-patterns-in-ruby)
 - [Refactoring: Ruby Edition<!--2009-->](https://www.amazon.com/dp/0321984137)
   - [Code](https://github.com/chap/Refactoring-Ruby-Edition/blob/88a5e906e58477b89ec5fdd41c45e9300c73beed/chapter_1.rb)
-- [Ruby on Rails Tutorial<!--2020-->](https://www.amazon.com/dp/0136702651)
 - [Metaprogramming Ruby 2<!--2014-->](https://pragprog.com/titles/ppmetr2/metaprogramming-ruby-2/)
+- [Effective Testing with RSpec 3<!--2017->](https://www.amazon.com/dp/1680501984)
+  - [RSpec Cheat Sheet](https://kapeli.com/cheat_sheets/RSpec_Expectations.docset/Contents/Resources/Documents/index)
+- [Ruby on Rails Tutorial<!--2020-->](https://www.amazon.com/dp/0136702651)
 - [Refactoring in Ruby<!--2009-->](https://www.informit.com/store/refactoring-in-ruby-9780132651400)
   - [Code](https://github.com/jchunky/rrwb-code)
   - [Reference](https://docs.google.com/spreadsheets/d/1LaZZSj-O5Pq94RWJP_26BQaaHoVeaxLoAsGpQNcC9kU/edit?usp=sharing)
@@ -220,8 +222,6 @@
 - [**Rails AntiPatterns<!--2010->**](http://www.amazon.com/dp/0321604814)
 - [**Ruby on Rails Tutorial<!--2010->**](https://www.amazon.com/dp/0136702651)
 - [Eloquent Ruby<!--2011->](https://www.amazon.com/dp/0321584104)
-- [**Effective Testing with RSpec 3<!--2017->**](https://www.amazon.com/dp/1680501984)
-  - [RSpec Cheat Sheet](https://kapeli.com/cheat_sheets/RSpec_Expectations.docset/Contents/Resources/Documents/index)
 - [**Rails 5 Test Prescriptions<!--2017->**](https://www.amazon.com/dp/1680502506)
 -->
 
