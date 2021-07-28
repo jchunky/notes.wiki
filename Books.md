@@ -201,7 +201,11 @@ Internet and television create attention deficit disorder and low frustration re
   </details> 
 
   - [Happier at Home<!--2012-->](https://www.amazon.com/dp/0307886786): Identify your personal principles. Stay true to yourself. Experiment.
-  - [So Good They Can't Ignore You<!--2012-->](https://www.amazon.com/dp/1455509124): Deliberate practice. Build rare and valuable skills. Don't acquire responsibility too quickly. People will try to keep you on a traditional path. Do what people are willing to pay you for. Focus on just beyond the current cutting edge. Place little bets, working one-month prototypes. Projects are successful if they compel people to remark about them, and they are launched in a venue conducive to such remarking.
+  - [So Good They Can't Ignore You<!--2012-->](https://www.amazon.com/dp/1455509124):<details><summary>
+Deliberate practice. Build rare and valuable skills. Don't acquire responsibility too quickly. People will try to keep you on a traditional path. Do what people are willing to pay you for. Focus on just beyond the current cutting edge. Place little bets, working one-month prototypes.</summary> 
+Projects are successful if they compel people to remark about them, and they are launched in a venue conducive to such remarking.
+  </details> 
+
   - [The Miracle Morning<!--2012-->](https://www.amazon.com/dp/0979019710): Keep a metrics journal. Develop self-awareness. Change your relationship with yourself to intentionally become the person you want to be.
   - [Better Than Before<!--2015-->](https://www.amazon.com/dp/0385348614): Know thyself. Do only once or every day.
   - [Tools of Titans<!--2016-->](https://www.amazon.com/dp/1328683788): <details><summary>
@@ -279,7 +283,11 @@ Only eat meat 2 to 3 times a week. Take stairs. Use weights in later life.
   </details> 
 
   - [The Omnivore's Dilemma<!--2006-->](https://www.amazon.com/dp/1594200823): Prefer local. Prefer grass-fed beef. Prefer free-range chickens. Prefer organic. 
-  - [Waistland<!--2007-->](https://www.amazon.com/dp/0393062163): Children benefit more from less competitive physical activity. Anorexics benefit from exercise, since it helps them reframe weight gain. Exercise one hour every day. The cuckoo egg receives more attention because it is bigger. We crave suburbs and lawns because they mimic the savannahs, but the suburbs are unhealthy because no one walks.  
+  - [Waistland<!--2007-->](https://www.amazon.com/dp/0393062163):<details><summary>
+Children benefit more from less competitive physical activity. Anorexics benefit from exercise, since it helps them reframe weight gain. Exercise one hour every day. The cuckoo egg receives more attention because it is bigger.</summary> 
+We crave suburbs and lawns because they mimic the savannahs, but the suburbs are unhealthy because no one walks.
+  </details> 
+
   - [In Defense of Food<!--2008-->](https://www.amazon.com/dp/0143114964): Eat food. Not too much. Mostly plants.
   - [The End of Overeating<!--2009-->](https://www.amazon.com/dp/0771095538): Eat at mealtimes. Don't snack. Don't eat while doing something else, like watching TV.
   - [Why We Get Fat<!--2010-->](http://www.amazon.com/dp/0307474259): Body weight is not determined by calorie intake. It's determined by insulin levels. Insulin levels are determined by the amount of sugar and carbs consumed.
@@ -412,7 +420,11 @@ Reference stories, create memories. Stories give children practice in being brav
   </details>
 - Parent as servant leader
   - [The Continuum Concept<!--1975-->](https://www.amazon.com/dp/014019245X): An account of how the Yequana South American Indians raise their children. The Yequana hold their children continuously for the first year. They don't protect their children, and they don't coerce or make decisions for their children. The impact of these behaviors on the children is remarkable.
-  - [No-Drama Discipline<!--2014-->](https://www.amazon.com/dp/1922247561): First connect, then redirect. Three questions: why did my child act this way? what lesson do you want to teach? how can you best teach it? Three mindsight outcomes: insight (help kids understand their own feelings and their responses to difficult situations), empathy (give kids practice reflecting on how their actions impact others), repair (ask kids what they can do to make things right). 
+  - [No-Drama Discipline<!--2014-->](https://www.amazon.com/dp/1922247561):<details><summary>
+First connect, then redirect. Three questions: why did my child act this way? what lesson do you want to teach? how can you best teach it?</summary> 
+Three mindsight outcomes: insight (help kids understand their own feelings and their responses to difficult situations), empathy (give kids practice reflecting on how their actions impact others), repair (ask kids what they can do to make things right).
+  </details> 
+
   - [What Great Parents Do<!--2016-->](https://www.amazon.com/dp/0399176691): A ton of tips and mental models to reframe parenting from controller to servant leader.
 - Cultivate a growth mindset
   - [Mindset<!--2006-->](https://www.amazon.com/dp/0345472322): Growth mindset vs fixed mindset. The consequences of calling your child "smart".
