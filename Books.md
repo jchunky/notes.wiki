@@ -42,7 +42,7 @@ Etiology vs teleology. Freedom is being disliked by other people. Listen to the 
 -->
 
 ### Science
-- [**Arithmetic<!--2017-->**](https://www.amazon.com/dp/067423751X): The history of counting.
+- [Arithmetic<!--2017-->](https://www.amazon.com/dp/067423751X): The history of counting.
 <!--
 - [Better](http://www.amazon.com/dp/0312427654): Once birth became a professional service, natural child birth was replaced with cesarians, since they scale better.
 - [Cosmos](http://www.amazon.com/dp/0345331354): War correlates with 2 things: the suppression of sexual behavior among adolescents and the absence of physical affection for the young.
@@ -182,7 +182,7 @@ Once upon a time people never expected love in their marriage, and they sought i
 - Read well
   - [How to Read a Book<!--1940-->](https://www.amazon.com/dp/0671212095): How to read non-fiction efficiently.
   - [The Well-Educated Mind<!--2003-->](https://www.amazon.com/dp/039308096X): How to participate in the great human conversation. Keep a reading journal. Only write one sentence per chapter. Write a succinct and descriptive title for each book.
-  - [**Reading Smart<!--2016-->**](https://www.amazon.com/dp/1101882271): <details><summary>
+  - [Reading Smart<!--2016-->](https://www.amazon.com/dp/1101882271): <details><summary>
 Read first chapter.</summary> 
 Fact questions vs theme questions. Pre-read. Summarize each paragraph in the margins of the book. Keep a journal for new words. Mini-map: thesis, example of thesis, support thesis, attack thesis, different opinion of thesis. Plays: prologue, conflict, climax, epilogue. Natural sciences: highlight key words and ideas, translates technical terms into everyday language. Journalism: identify argument, facts, opinion. Poems: read aloud. Fiction: theme marking, images, characters. Humanities: translate technical terms into everyday language. Social sciences: trace theme, primary vs secondary facts.
   </details>
@@ -217,7 +217,7 @@ Seek a single reason for a potentially expensive action. Can you accomplish a 10
 - Create a wealth of attention
   - [Ten Arguments for Deleting Your Social Media Accounts Right Now<!--2018-->](http://www.amazon.com/dp/1250239087)
   - [Digital Minimalism<!--2019-->](https://www.amazon.com/dp/0525536515): We are losing the capacity for solace. High quality leisure. Renunciation creates more well being than the benefits of what is being renounced. This is only true if the person renouncing has a clear picture of what they value, and how the act of renunciation is optimizing for what they value.
-  - [How to Do Nothing<!--2019-->](https://www.amazon.com/dp/1612198554): Reframe: see that others may have a bad day or urgent needs. 3D Render. Digital news is context free: lacking connection to time and place. Self-discipline has no hope against the algorithms of social media; equally likely to use mindfulness to win against a chess AI. Manifest dismantling. Do-nothing farming.
+  - [**How to Do Nothing<!--2019-->**](https://www.amazon.com/dp/1612198554): Reframe: see that others may have a bad day or urgent needs. 3D Render. Digital news is context free: lacking connection to time and place. Self-discipline has no hope against the algorithms of social media; equally likely to use mindfulness to win against a chess AI. Manifest dismantling. Do-nothing farming.
 <!--
 - [Digital Barbarism<!--2009->](https://www.amazon.com/dp/0061733113)
 - [Margin](http://www.amazon.com/dp/1576836827): The amount of genuine leisure available in a society is generally in inverse proportion to the amount of labor-saving machinery it employs. -- E. F. Schumacher
@@ -371,7 +371,7 @@ No goals. Don't negotiate salary. No dreadlines: respect dates, cut scope. Disag
 Be profitable: otherwise you're burning money and people. Reject per-seat pricing: so you can say no to problem customers. Library rules. Ask "What will it take?"; decide if it's worth it. May-Sep: 4-day weeks. Launch and learn. No roadmaps. Two tokens: no big deal, end of the world. Don't chase growth, scale back.
   </details>
 - Understand your industry
-  - [**Retail Therapy<!--2019-->**](https://www.amazon.com/dp/1472965108): How e-commerce and Millennials are destroying the retail industry. Use stores to funnel customers to online. Use stores to create communities. Company must be virtuous. Retailers must create private labels. Brands must sell direct to consumers.
+  - [Retail Therapy<!--2019-->](https://www.amazon.com/dp/1472965108): How e-commerce and Millennials are destroying the retail industry. Use stores to funnel customers to online. Use stores to create communities. Company must be virtuous. Retailers must create private labels. Brands must sell direct to consumers.
 <!--
 - [Artful Making](http://www.amazon.com/dp/0130086959): "Mistake", "failure", and "experiment" are not useful words to artists.
 - [B4B<!--2013->](http://www.amazon.com/dp/0986046205): Create pricing mechanism that ties customer's economic model to the service company's economic model. Use data to initiate and assess all projects.
@@ -414,7 +414,7 @@ It is essential for creating an environment that does not avoid conflict to name
 - Read to your child every day
   - [The Read-Aloud Handbook<!--1982-->](https://www.amazon.com/dp/0143133799): Read to your child every day.
   - [Igniting a Passion for Reading<!--2009-->](https://www.amazon.com/dp/1571103856): How to have children fall in love with books, and how to have them develop in their ability to think and talk about books.
-  - [**The Read-Aloud Family<!--2018-->**](https://www.amazon.com/dp/0310350328): <details><summary>
+  - [The Read-Aloud Family<!--2018-->](https://www.amazon.com/dp/0310350328): <details><summary>
 Read for pleasure. Spend time with kids. Lighter books are fine. Let them fidget. No right answers. Focus on questions, not answers. Reading journals. Ten questions: desire, decisions, like, most, remind, fear, change, surprised, reminds of you, remember. Read slower. Repetition. Avoid beginning readers. </summary> 
 Reference stories, create memories. Stories give children practice in being brave. Read picture books even when the child is older. Age 8-12: read-aloud more, read different genres.
   </details>
@@ -454,7 +454,7 @@ Three mindsight outcomes: insight (help kids understand their own feelings and t
 - [Words of the Dragon<!--1997-->](https://www.amazon.com/dp/0804850003)
 - [Eat Me<!--2008-->](https://www.amazon.com/dp/0307264939)
 - [Hillbilly Elegy<!--2016-->](https://www.amazon.com/dp/0062300547)
-- [Arbitrary Stupid Goal<!--2017-->](https://www.amazon.com/dp/0374105863)
+- [**Arbitrary Stupid Goal<!--2017-->**](https://www.amazon.com/dp/0374105863)
 - [Educated<!--2018-->](https://www.amazon.com/dp/0399590501)
 - [Make Life Beautiful<!--2020-->](https://www.amazon.com/dp/0785233873)
 
