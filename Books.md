@@ -73,6 +73,8 @@ Etiology vs teleology. Freedom is being disliked by other people. Listen to the 
 -->
 
 ### Fiction
+- [Stories of Your Life and Others<!--2002-->](https://www.amazon.com/dp/1101972122)
+- [The Emperor's Soul<!--2012-->](https://www.amazon.com/dp/1616960922)
 - [**Exhalation<!--2019-->**](https://www.amazon.com/dp/1101947888): Entropy. AI emergence as children being nurtured. Multiple dimensions as source of addiction. Self-deception in personal narratives. Evidence of both God and that we are not the center. Proof that we have no free will.
 
 ### Psychology
