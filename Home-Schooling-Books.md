@@ -42,7 +42,7 @@ Criteria: speed, readability, memory, understanding, translating, using. Technol
 - [What's the Point of Math?](https://www.amazon.com/dp/1465481737) (age 9)
 -->
 
-### Young Reader's Edition
+### Young Readers Edition
 - [Your food is fooling you<!--2012-->](https://www.amazon.com/dp/1596438312): Eat at mealtimes. Don't snack. Don't eat while doing something else, like watching TV.
 - [The omnivore's dilemma<!--2015-->](https://www.amazon.com/dp/1101993839): Prefer local. Prefer grass-fed beef. Prefer free-range chickens. Prefer organic. 
 <!--
