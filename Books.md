@@ -41,9 +41,11 @@ Etiology vs teleology. Freedom is being disliked by other people. Listen to the 
 - [The Self Illusion](http://www.amazon.com/dp/0199988781)
 -->
 
-### Science
+### Math
 - [**Arithmetic<!--2017-->**](https://www.amazon.com/dp/067423751X): The history of counting.
+
 <!--
+### Science
 - [Better](http://www.amazon.com/dp/0312427654): Once birth became a professional service, natural child birth was replaced with cesarians, since they scale better.
 - [Cosmos](http://www.amazon.com/dp/0345331354): War correlates with 2 things: the suppression of sexual behavior among adolescents and the absence of physical affection for the young.
 - [Science Matters](http://www.amazon.com/dp/0307454584)
