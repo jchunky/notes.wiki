@@ -5,7 +5,7 @@
 The decline of life-cycle service and creation of a proletariat. The capitalists introduce Puritanism as a way to suppress the proletariat. The proletariat embrace the labor theory of value to combat Puritanism. Capitalists deal a killing stroke with the idea of consumerism.</summary> 
 Consumerism takes the labor theory of value and says that what is valuable about labor is the production. Moral envy permits capitalists to maintain their power through distraction. Spiritual violence of pointless work: aggression and deception. Bullshit jobs are on the rise. Modern day corporations are a form of feudalism that arose with financing and stock options. There is an inverse relation between social benefit and level of compensation. This relation is determined by class power and class loyalty. Supply has far outpaced demand in most industries, so now it is demand that is manufactured. My job is a combination of manufacturing demand and then exaggerating the usefulness of the products sold to fix it. We have come to believe that employers own the time of their employees. The modern rules of work: take orders, pretend to work, not paid to do things useful or important, paid to do things that are not useful or enjoyable, pretend to enjoy the work publicly. Bullshit jobs are on the rise: service economy, IT professionals, finance, insurance, real estate. Why do people accept bullshit jobs? What is causing the rise of bullshit jobs? Why is the rise of bullshit jobs not seen as a problem? However, previously, people thought what was valuable about labor was the social contribution that resulted. This opened the way for scientific management and viewing factory workers as extensions of machines. Most people's sense of dignity and self-worth is caught up in working for a living. Most people hate their jobs. Consumerism results in self-sacrifice of people in their work, and the pursuit of happiness outside of work. Capitalists control capital. The cultural elite have established even stronger holds over cultural enterprises than capitalists. Right-wing populists are able to attack the cultural elite to distract from the corruption of the capitalists. Instead of asking what kind of society produces the greatest wealth, ask what kind of society produces the best people. 'Value' is measurable; 'values' are unmeasurable. The mainstream Left largely controls the production of humans. The mainstream Right largely controls the production of things. The principal cause of bankruptcy in America is medical debt, and the principle force drawing young people into bullshit jobs is the need to pay student loans. Reduce working hours. Universal basic income. The distinction between power and domination (not open, cannot be reversed).
   </details> 
-- [Origin Story<!--2018-->](https://www.amazon.com/dp/0316392014): The drive toward systems of increasing complexity in history.
+- [**Origin Story<!--2018-->**](https://www.amazon.com/dp/0316392014): The drive toward systems of increasing complexity in history.
 - [The Coddling of the American Mind<!--2018-->](https://www.amazon.com/dp/0735224919): The 3 Great Untruths: what doesn't kill you makes you weaker, always trust your feelings, and life is a battle between good people and evil people. Minimize screen time, maximize unsupervised outdoor play.
 <!--
 - [On Tyranny](https://www.amazon.com/dp/0804190119): On the patterns and presence of tyranny in the modern world.
@@ -14,11 +14,11 @@ Consumerism takes the labor theory of value and says that what is valuable about
 -->
 
 ### Philosophy
-- [Meditations<!--180-->](http://www.amazon.com/dp/B011T85VDC): <details><summary>
+- [**Meditations<!--180-->**](http://www.amazon.com/dp/B011T85VDC): <details><summary>
 Assess the ethical value of all habits. Change your motivation to align with ethical value. Work continuously to close the gap between behavior and ethical value. True freedom is liberation from error and passion.</summary> 
 Think deeply, make pictures, name things, strip away until only the essential is left and identified.
   </details>
-- [The Four Agreements<!--1997-->](http://www.amazon.com/dp/1878424319): Be impeccable with your word. Don't take anything personally. Don't make assumptions. Always do your best.
+- [**The Four Agreements<!--1997-->**](http://www.amazon.com/dp/1878424319): Be impeccable with your word. Don't take anything personally. Don't make assumptions. Always do your best.
 - [A Guide to the Good Life<!--2008-->](https://www.amazon.com/dp/0195374614): An introduction to Stoic thinking.
 - [**The Courage to Be Disliked<!--2013-->**](https://www.amazon.com/dp/1501197274): <details><summary>
 All problems are interpersonal relationship problems. Separation of tasks: who will receive result of decision made. </summary> 
@@ -42,7 +42,7 @@ Etiology vs teleology. Freedom is being disliked by other people. Listen to the 
 -->
 
 ### Science
-- [Arithmetic<!--2017-->](https://www.amazon.com/dp/067423751X): The history of counting.
+- [**Arithmetic<!--2017-->**](https://www.amazon.com/dp/067423751X): The history of counting.
 <!--
 - [Better](http://www.amazon.com/dp/0312427654): Once birth became a professional service, natural child birth was replaced with cesarians, since they scale better.
 - [Cosmos](http://www.amazon.com/dp/0345331354): War correlates with 2 things: the suppression of sexual behavior among adolescents and the absence of physical affection for the young.
@@ -451,8 +451,8 @@ Three mindsight outcomes: insight (help kids understand their own feelings and t
 -->
 
 ### Biography
-- [The Autobiography of Benjamin Franklin<!--1791-->](https://www.amazon.com/dp/0393935612)
-- [The Story of a Soul<!--1898-->](https://www.amazon.com/dp/0385029039)
+- [**The Autobiography of Benjamin Franklin<!--1791-->**](https://www.amazon.com/dp/0393935612)
+- [**The Story of a Soul<!--1898-->**](https://www.amazon.com/dp/0385029039)
 - [Words of the Dragon<!--1997-->](https://www.amazon.com/dp/0804850003)
 - [Eat Me<!--2008-->](https://www.amazon.com/dp/0307264939)
 - [Hillbilly Elegy<!--2016-->](https://www.amazon.com/dp/0062300547)
