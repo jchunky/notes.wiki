@@ -66,7 +66,7 @@ Criteria: speed, readability, memory, understanding, translating, using. Technol
 - [Philosophy](https://www.amazon.com/dp/0744029120) (age 11)
 -->
 
-### Young Readers Editions
+### Young Reader Editions
 - [Your food is fooling you<!--2012-->](https://www.amazon.com/dp/1596438312): Eat at mealtimes. Don't snack. Don't eat while doing something else, like watching TV.
 - [The omnivore's dilemma<!--2015-->](https://www.amazon.com/dp/1101993839): Prefer local. Prefer grass-fed beef. Prefer free-range chickens. Prefer organic. 
 <!--
