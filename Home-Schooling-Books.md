@@ -7,7 +7,7 @@
 Criteria: speed, readability, memory, understanding, translating, using. Technology: hardware, software, algorithms. Step-wise refinement: the goal is that the program reads top-down. Do the right thing (equally concerned with completeness, consistency, correctness, ease-of-use, and simplicity of software design) vs worse is better (simplicity of design is primary). The philosophy of making simplicity primary argues that all other positive attributes become more likely to evolve from a simple design kept simple than from a first attempt at perfection. Avoid arguments, rarely criticize, offer sincere - and only sincere - compliments, and let other people do much of the talking. Four kinds of bugs: compile and logic errors, readability and style errors, functionality errors, interface errors. Do many exercises (specific technique) and at least one problem (broad goal, many techniques, very little spelled out). Problem solving: look for patterns, observations, relationships; work related, but easier problems; come to the problem with a history of trying to work challenging problems. Practice effectively: imitation and memorization; work out many challenging problems by yourself; reflect on the result and the experience; associate with smart people and get them to talk shop. What are the important problems of your field? What important problems are you working on?
 </details>
 
-### Activity Books
+### Activity Book
 - [Step-by-step Drawing Book](https://www.amazon.com/dp/140956519X) (age 5)
 
 <!--
@@ -52,7 +52,7 @@ Criteria: speed, readability, memory, understanding, translating, using. Technol
 - [What Your Child Needs to Know](https://www.amazon.com/s?k=what+your+needs+to+know+hirsch&i=stripbooks-intl-ship) (Preschool to Grade 6)
 -->
 
-### Encyclopedias
+### Encyclopedia
 - [Natural History](https://www.amazon.com/dp/0756667526) (age 5)
 - [Visual Encyclopedia](https://www.amazon.com/dp/1465499946) (age 9)
 <!--
@@ -66,7 +66,7 @@ Criteria: speed, readability, memory, understanding, translating, using. Technol
 - [Philosophy](https://www.amazon.com/dp/0744029120) (age 11)
 -->
 
-### Young Reader Editions
+### Young Reader Edition
 - [Your food is fooling you<!--2012-->](https://www.amazon.com/dp/1596438312): Eat at mealtimes. Don't snack. Don't eat while doing something else, like watching TV.
 - [The omnivore's dilemma<!--2015-->](https://www.amazon.com/dp/1101993839): Prefer local. Prefer grass-fed beef. Prefer free-range chickens. Prefer organic. 
 <!--
