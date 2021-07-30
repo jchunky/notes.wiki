@@ -42,6 +42,18 @@ Criteria: speed, readability, memory, understanding, translating, using. Technol
 - [What's the Point of Math?](https://www.amazon.com/dp/1465481737) (age 9)
 -->
 
+### Young Reader's Edition
+- [Your food is fooling you<!--2012->](https://www.amazon.com/dp/1596438312): Eat at mealtimes. Don't snack. Don't eat while doing something else, like watching TV.
+- [The omnivore's dilemma<!--2015->](https://www.amazon.com/dp/1101993839): Prefer local. Prefer grass-fed beef. Prefer free-range chickens. Prefer organic. 
+<!--
+- [Elon Musk<!--2017->](https://www.amazon.com/dp/0062463276)
+- [Startalk<!--2018->](https://www.amazon.com/dp/1426330871)
+- [Charles Darwin's On the origin of species<!--2018->](https://www.amazon.com/dp/1481462490)
+- [How we got to now<!--2018->](https://www.amazon.com/dp/0425287785)
+- [Shoe dog<!--2019->](https://www.amazon.com/dp/1534401199)
+- [The disappearing spoon<!--2019->](https://www.amazon.com/dp/0316388270)
+-->
+
 <!--
 ### Reference
 - [Just Enough](https://www.torontopubliclibrary.ca/search.jsp?view=grid&Erp=25&Ntt=just+enough&N=4289055262+37751+37918) (age 3)
