@@ -286,14 +286,12 @@ Eat only at the table, only sitting down. Never eat out of cartons. Use real pla
 Only eat meat 2 to 3 times a week. Take stairs. Use weights in later life.
   </details> 
 
-  - [The Omnivore's Dilemma<!--2006-->](https://www.amazon.com/dp/1594200823): Prefer local. Prefer grass-fed beef. Prefer free-range chickens. Prefer organic. 
   - [Waistland<!--2007-->](https://www.amazon.com/dp/0393062163):<details><summary>
 Children benefit more from less competitive physical activity. Anorexics benefit from exercise, since it helps them reframe weight gain. Exercise one hour every day. The cuckoo egg receives more attention because it is bigger.</summary> 
 We crave suburbs and lawns because they mimic the savannahs, but the suburbs are unhealthy because no one walks.
   </details> 
 
   - [In Defense of Food<!--2008-->](https://www.amazon.com/dp/0143114964): Eat food. Not too much. Mostly plants.
-  - [The End of Overeating<!--2009-->](https://www.amazon.com/dp/0771095538): Eat at mealtimes. Don't snack. Don't eat while doing something else, like watching TV.
   - [Why We Get Fat<!--2010-->](http://www.amazon.com/dp/0307474259): Body weight is not determined by calorie intake. It's determined by insulin levels. Insulin levels are determined by the amount of sugar and carbs consumed.
   - [Fast Carbs, Slow Carbs<!--2020-->](http://www.amazon.com/dp/0062996975): Avoid processed foods, processed meat, bread, breakfast cereals, pop, juice, smoothies. Eat mostly plants. Carbs cause high blood sugar levels, which cause diabetes. Saturated fats cause high cholesterol blood levels, which cause cardiovascular disease.
 - Sleep well
@@ -304,6 +302,8 @@ We crave suburbs and lawns because they mimic the savannahs, but the suburbs are
 - [Food: What the Heck Should I Eat](http://www.amazon.com/dp/0316338869)
 - [Food Rules](http://www.amazon.com/dp/1594203083)
 - [Ready to Run](http://www.amazon.com/dp/1628600098)
+- [The End of Overeating<!--2009->](https://www.amazon.com/dp/0771095538): Eat at mealtimes. Don't snack. Don't eat while doing something else, like watching TV.
+- [The Omnivore's Dilemma<!--2006->](https://www.amazon.com/dp/1594200823): Prefer local. Prefer grass-fed beef. Prefer free-range chickens. Prefer organic. 
 - [The Protein Power Lifeplan](http://www.amazon.com/dp/0446678678)
 - [Wheat Belly](http://www.amazon.com/dp/1609614798)
 - [You Are Your Own Gym](http://www.amazon.com/dp/0345528581)
@@ -552,18 +552,6 @@ Three mindsight outcomes: insight (help kids understand their own feelings and t
 - [The Adventures of Johnny Bunko<!--2008->](https://www.amazon.com/dp/1594482918)
 - [The Life-Changing Manga of Tidying Up<!--2017->](https://www.amazon.com/dp/0399580530)
 - [Sapiens<!--2020->](https://www.amazon.com/dp/0063055082)
--->
-
-<!--
-### Young Reader's Edition
-- [Your food is fooling you<!--2012->](https://www.amazon.com/dp/1596438312)
-- [The omnivore's dilemma<!--2015->](https://www.amazon.com/dp/1101993839)
-- [Elon Musk<!--2017->](https://www.amazon.com/dp/0062463276)
-- [Startalk<!--2018->](https://www.amazon.com/dp/1426330871)
-- [Charles Darwin's On the origin of species<!--2018->](https://www.amazon.com/dp/1481462490)
-- [How we got to now<!--2018->](https://www.amazon.com/dp/0425287785)
-- [Shoe dog<!--2019->](https://www.amazon.com/dp/1534401199)
-- [The disappearing spoon<!--2019->](https://www.amazon.com/dp/0316388270)
 -->
 
 <!--
