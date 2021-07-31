@@ -69,6 +69,7 @@ Criteria: speed, readability, memory, understanding, translating, using. Technol
 ### Young Readers Edition
 - [Your food is fooling you<!--2012-->](https://www.amazon.com/dp/1596438312): Eat at mealtimes. Don't snack. Don't eat while doing something else, like watching TV.
 - [The omnivore's dilemma<!--2015-->](https://www.amazon.com/dp/1101993839): Prefer local. Prefer grass-fed beef. Prefer free-range chickens. Prefer organic. 
+- [Principles for Success<!--2019-->](https://www.amazon.com/dp/1982147210): The things that we strive for are just the bait...the struggle to get them with people that we care about gives us the personal evolution and the meaningful relationships that are the real rewards. I no longer wanted to get to the other side of the jungle to reach the rewards. I instead wanted to stay in the jungle, struggling to be successful with people I cared about. With time, the success of the mission and the well-being of other people became more important than my own success. You will probably underestimate your needs and overestimate what you will end up with down the road. So calculate carefully and then double what you estimate.
 <!--
 - [Elon Musk<!--2017->](https://www.amazon.com/dp/0062463276)
 - [Startalk<!--2018->](https://www.amazon.com/dp/1426330871)
