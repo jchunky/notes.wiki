@@ -26,6 +26,7 @@ Etiology vs teleology. Freedom is being disliked by other people. Listen to the 
   </details>
 - [12 Rules for Life<!--2018-->](https://www.amazon.com/dp/0345816021): How to live well? Take on the maximum responsibility you can bear.
 - [The Stoic Challenge<!--2019-->](http://www.amazon.com/dp/0393652491): The stoic reframes all setbacks as tests from the stoic gods. The point of reframing is not to suffer setbacks while remaining calm. The point is to experience setbacks without suffering.
+- [The Tao Te Ching<!--2019-->](https://www.amazon.com/dp/1250209064)
 - [Beyond Order<!--2021-->](https://www.amazon.com/dp/0593084640): Play games so that others want to play with you. Nature is both provider and threat.
 <!--
 - [Ego Is the Enemy](http://www.amazon.com/dp/1591847818)
