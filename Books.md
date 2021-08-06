@@ -14,7 +14,7 @@ Consumerism takes the labor theory of value and says that what is valuable about
 -->
 
 ### Philosophy
-- [**Meditations<!--180-->**](http://www.amazon.com/dp/B011T85VDC): <details><summary>
+- [**Meditations<!--180-->**](http://www.amazon.com/dp/1541673859): <details><summary>
 Assess the ethical value of all habits. Change your motivation to align with ethical value. Work continuously to close the gap between behavior and ethical value. True freedom is liberation from error and passion.</summary> 
 Think deeply, make pictures, name things, strip away until only the essential is left and identified.
   </details>
