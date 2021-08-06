@@ -14,6 +14,7 @@ Consumerism takes the labor theory of value and says that what is valuable about
 -->
 
 ### Philosophy
+- [**Tao Te Ching<!---600-->**](https://www.amazon.com/dp/1250209064): Taoism seeks harmony by freeing the individual from the caustic effects of judgmental thinking, desire, and greed.
 - [**Meditations<!--180-->**](http://www.amazon.com/dp/1541673859): <details><summary>
 Assess the ethical value of all habits. Change your motivation to align with ethical value. Work continuously to close the gap between behavior and ethical value. True freedom is liberation from error and passion.</summary> 
 Think deeply, make pictures, name things, strip away until only the essential is left and identified.
@@ -25,7 +26,6 @@ All problems are interpersonal relationship problems. Separation of tasks: who w
 Etiology vs teleology. Freedom is being disliked by other people. Listen to the voice of the larger community. Do not rebuke or praise. Horizontal relationships. Intervention vs assistance. Encouragement. Praise vs gratitude. We choose our problems and emotions to justify not taking on the challenge of changing our lifestyles. Inferiority complex. Superiority complex. Bragging of one's hardships. Two objectives: be self-reliant, live in harmony with society.
   </details>
 - [12 Rules for Life<!--2018-->](https://www.amazon.com/dp/0345816021): How to live well? Take on the maximum responsibility you can bear.
-- [**Tao Te Ching<!--2019-->**](https://www.amazon.com/dp/1250209064): Taoism seeks harmony by freeing the individual from the caustic effects of judgmental thinking, desire, and greed.
 - [The Stoic Challenge<!--2019-->](http://www.amazon.com/dp/0393652491): The stoic reframes all setbacks as tests from the stoic gods. The point of reframing is not to suffer setbacks while remaining calm. The point is to experience setbacks without suffering.
 - [Beyond Order<!--2021-->](https://www.amazon.com/dp/0593084640): Play games so that others want to play with you. Nature is both provider and threat.
 <!--
