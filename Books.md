@@ -83,7 +83,7 @@ Etiology vs teleology. Freedom is being disliked by other people. Listen to the 
 ### Psychology
 - Understand healthy and unhealthy patterns in psychological development
   - [**Man's Search for Meaning<!--1946-->**](http://www.amazon.com/dp/0807014273): <details><summary>
-The best of us did not return. Yes, a man can get used to anything, but do not ask how. Sensitive people who were used to a rich intellectual life may have suffered much pain, but the damage to their inner selves was less. Imagining talking with his absent wife.</summary> 
+The best of us did not return. Yes, a man can get used to anything, but do not ask how. Sensitive people who were used to a rich intellectual life may have suffered much pain, but the damage to their inner selves was less. Imagining talking with his absent wife. Lack of hope of the future (loved one or task) leads to suicide.</summary> 
 There is only one thing I dread: not to be worthy of my sufferings. He who has a why to live for can bear with almost any how. That which does not kill me, makes me stronger. What you have experienced, no power on earth can take from you. Bitterness, disillusionment. The removal of fear.
   </details>
 
