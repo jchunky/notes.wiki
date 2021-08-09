@@ -82,6 +82,7 @@ Etiology vs teleology. Freedom is being disliked by other people. Listen to the 
 
 ### Psychology
 - Understand healthy and unhealthy patterns in psychological development
+  - [Man's Search for Meaning<!--1946-->](http://www.amazon.com/dp/0807014273): The best of us did not return. Yes, a man can get used to anything, but do not ask how. Sensitive people who were used to a rich intellectual life may have suffered much pain, but the damage to their inner selves was less. There is only one thing I dread: not to be worthy of my sufferings. He who has a why to live for can bear with almost any how.
   - [The Road Less Traveled<!--1978-->](http://www.amazon.com/dp/0743238257): On infatuation, love, and the development of ego boundaries.
   - [The Developing Mind<!--1999-->](https://www.amazon.com/dp/1462542751): The brain is principally a tool for social navigation. Consequently, the most influential stimulus in the development of a child is the quality of the emotional interaction the child has with adults.
   - [When the Body Says No<!--2003-->](https://www.amazon.com/dp/0470923350): If you don't say "no", your body will do so in the form of illness.
