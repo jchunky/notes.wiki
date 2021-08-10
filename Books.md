@@ -463,6 +463,7 @@ Three mindsight outcomes: insight (help kids understand their own feelings and t
 - [**The Story of a Soul<!--1898-->**](https://www.amazon.com/dp/0385029039)
 - [Words of the Dragon<!--1997-->](https://www.amazon.com/dp/0804850003)
 - [**Eat Me<!--2008-->**](https://www.amazon.com/dp/0307264939): Work 'with' people, not 'for' people. Only work with people you love. Create a system that forces confrontation and filters out relationships that lack mutual love.
+- [How to Fail at Almost Everything and Still Win Big<!--2013-->](https://www.amazon.com/dp/0241003709)
 - [Hillbilly Elegy<!--2016-->](https://www.amazon.com/dp/0062300547)
 - [**Arbitrary Stupid Goal<!--2017-->**](https://www.amazon.com/dp/0374105863)
 - [Educated<!--2018-->](https://www.amazon.com/dp/0399590501)
