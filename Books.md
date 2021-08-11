@@ -14,12 +14,12 @@ Consumerism takes the labor theory of value and says that what is valuable about
 -->
 
 ### Philosophy
-- [Tao Te Ching<!---600-->](https://www.amazon.com/dp/1250209064): Taoism seeks harmony by freeing the individual from the caustic effects of judgmental thinking, desire, and greed.
+- [**Tao Te Ching<!---600-->**](https://www.amazon.com/dp/1250209064): Taoism seeks harmony by freeing the individual from the caustic effects of judgmental thinking, desire, and greed.
 - [**Meditations<!--180-->**](http://www.amazon.com/dp/1541673859): <details><summary>
 Assess the ethical value of all habits. Change your motivation to align with ethical value. Work continuously to close the gap between behavior and ethical value. True freedom is liberation from error and passion.</summary> 
 Think deeply, make pictures, name things, strip away until only the essential is left and identified.
   </details>
-- [The Four Agreements<!--1997-->](http://www.amazon.com/dp/1878424319): Be impeccable with your word. Don't take anything personally. Don't make assumptions. Always do your best.
+- [**The Four Agreements<!--1997-->**](http://www.amazon.com/dp/1878424319): Be impeccable with your word. Don't take anything personally. Don't make assumptions. Always do your best.
 - [A Guide to the Good Life<!--2008-->](https://www.amazon.com/dp/0195374614): An introduction to Stoic thinking.
 - [**The Courage to Be Disliked<!--2013-->**](https://www.amazon.com/dp/1501197274): <details><summary>
 All problems are interpersonal relationship problems. Separation of tasks: who will receive result of decision made. </summary> 
@@ -459,8 +459,8 @@ Three mindsight outcomes: insight (help kids understand their own feelings and t
 -->
 
 ### Biography
-- [The Autobiography of Benjamin Franklin<!--1791-->](https://www.amazon.com/dp/0393935612)
-- [The Story of a Soul<!--1898-->](https://www.amazon.com/dp/0385029039)
+- [**The Autobiography of Benjamin Franklin<!--1791-->**](https://www.amazon.com/dp/0393935612)
+- [**The Story of a Soul<!--1898-->**](https://www.amazon.com/dp/0385029039)
 - [Words of the Dragon<!--1997-->](https://www.amazon.com/dp/0804850003)
 - [Eat Me<!--2008-->](https://www.amazon.com/dp/0307264939): Work 'with' people, not 'for' people. Only work with people you love. Create a system that forces confrontation and filters out relationships that lack mutual love.
 - [**How to Fail at Almost Everything and Still Win Big<!--2013-->**](https://www.amazon.com/dp/0241003709): <details><summary>
