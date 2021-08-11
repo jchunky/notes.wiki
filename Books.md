@@ -14,12 +14,12 @@ Consumerism takes the labor theory of value and says that what is valuable about
 -->
 
 ### Philosophy
-- [**Tao Te Ching<!---600-->**](https://www.amazon.com/dp/1250209064): Taoism seeks harmony by freeing the individual from the caustic effects of judgmental thinking, desire, and greed.
-- [**Meditations<!--180-->**](http://www.amazon.com/dp/1541673859): <details><summary>
+- [Tao Te Ching<!---600-->](https://www.amazon.com/dp/1250209064): Taoism seeks harmony by freeing the individual from the caustic effects of judgmental thinking, desire, and greed.
+- [Meditations<!--180-->](http://www.amazon.com/dp/1541673859): <details><summary>
 Assess the ethical value of all habits. Change your motivation to align with ethical value. Work continuously to close the gap between behavior and ethical value. True freedom is liberation from error and passion.</summary> 
 Think deeply, make pictures, name things, strip away until only the essential is left and identified.
   </details>
-- [**The Four Agreements<!--1997-->**](http://www.amazon.com/dp/1878424319): Be impeccable with your word. Don't take anything personally. Don't make assumptions. Always do your best.
+- [The Four Agreements<!--1997-->](http://www.amazon.com/dp/1878424319): Be impeccable with your word. Don't take anything personally. Don't make assumptions. Always do your best.
 - [A Guide to the Good Life<!--2008-->](https://www.amazon.com/dp/0195374614): An introduction to Stoic thinking.
 - [**The Courage to Be Disliked<!--2013-->**](https://www.amazon.com/dp/1501197274): <details><summary>
 All problems are interpersonal relationship problems. Separation of tasks: who will receive result of decision made. </summary> 
@@ -459,11 +459,11 @@ Three mindsight outcomes: insight (help kids understand their own feelings and t
 -->
 
 ### Biography
-- [**The Autobiography of Benjamin Franklin<!--1791-->**](https://www.amazon.com/dp/0393935612)
-- [**The Story of a Soul<!--1898-->**](https://www.amazon.com/dp/0385029039)
+- [The Autobiography of Benjamin Franklin<!--1791-->](https://www.amazon.com/dp/0393935612)
+- [The Story of a Soul<!--1898-->](https://www.amazon.com/dp/0385029039)
 - [Words of the Dragon<!--1997-->](https://www.amazon.com/dp/0804850003)
 - [**Eat Me<!--2008-->**](https://www.amazon.com/dp/0307264939): Work 'with' people, not 'for' people. Only work with people you love. Create a system that forces confrontation and filters out relationships that lack mutual love.
-- [How to Fail at Almost Everything and Still Win Big<!--2013-->](https://www.amazon.com/dp/0241003709): <details><summary>
+- [**How to Fail at Almost Everything and Still Win Big<!--2013-->**](https://www.amazon.com/dp/0241003709): <details><summary>
 Consistency is the best marker of truth. Power of simplicity. Use lack of embarrassment to conduct aggressive experiments. Failure is a resource that can be managed. Fail towards success. Passion is bullshit. Passionate people over-invest in unlikely goals.</summary>
 Execution is more valuable than ideas. Seek opportunities in which you have an advantage. Learn skills. Acquire knowledge. Timing is often the biggest component of success; try different things until you get the timing right by luck. Don't trust experts. Don't trust your personal investment intuition. Systems trump goals. Appearance matters. Produce something that was easy to reproduce in unlimited quantities. Affirmations. Deciding vs wanting. If you want success, figure out the price, then pay it. The most important form of selfishness involves spending time on your fitness, eating right, pursuing your career, and still spending quality time with your family and friends. Our obsession with generosity causes people to think in the short term. Take care of yourself first, so you can do a better job of being generous in the long run. Wealth produces altruism, since lack of concern over your own basic needs leads to focusing outwards. One main metric: your energy. Capitalism inspires people to work hard, to take reasonable risks, and to create value for customers. Simplifiers vs optimizers. If the situation involves communication with others, simplification is almost always the right answer. Pick practical illusions. Adopt ways of looking at the world that have a positive impact on you. Things that will someday work out well start out well. Things that will never work out start out bad and stay that way. 
   </details> 
