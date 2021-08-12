@@ -65,6 +65,8 @@
 - RSpec
   - [Better Specs](https://www.betterspecs.org/)
   - [RSpec Cheat Sheet](https://kapeli.com/cheat_sheets/RSpec_Expectations.docset/Contents/Resources/Documents/index)
+  - ['subject' and 'let' variables](https://0xacab.org/help/development/testing_guide/best_practices.md#subject-and-let-variables)
+  - [What's the difference between RSpec's subject and let?](https://stackoverflow.com/questions/38437162/whats-the-difference-between-rspecs-subject-and-let-when-should-they-be-used/38459039#38459039)
   - [Write Detailed RSpec Example Descriptions](https://www.tomdalling.com/blog/mentoring/write-detailed-rspec-example-descriptions/)
 - Ruby
   - [4 Simple Memoization Patterns in Ruby](http://www.justinweiss.com/articles/4-simple-memoization-patterns-in-ruby-and-one-gem/)
