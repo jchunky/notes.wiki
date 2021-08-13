@@ -561,6 +561,7 @@ Three mindsight outcomes: insight (help kids understand their own feelings and t
 ### Graphic Novels
 - [Understanding Comics<!--1993->](https://www.amazon.com/dp/006097625X)
 - [The Adventures of Johnny Bunko<!--2008->](https://www.amazon.com/dp/1594482918)
+- [Primates<!--2013->](https://www.amazon.com/dp/1596438657): When Flint or Fifi misbehave, or do something she doesn't want, she doesn't hit them. And if that doesn't work, she still doesn't hit them - she distracts them instead. And touching. Always grooming and petting and touching.
 - [The Life-Changing Manga of Tidying Up<!--2017->](https://www.amazon.com/dp/0399580530)
 -->
 
