@@ -6,7 +6,7 @@
 - [The Lessons of History](http://www.amazon.com/dp/143914995X)
 -->
 
-### Philosophy
+### Philosophy <!--7th century bc-->
 - [Tao Te Ching<!---600-->](https://www.amazon.com/dp/1250209064): Taoism seeks harmony by freeing the individual from the caustic effects of judgmental thinking, desire, and greed.
 - [Meditations<!--180-->](http://www.amazon.com/dp/1541673859): <details><summary>
 Assess the ethical value of all habits. Change your motivation to align with ethical value. Work continuously to close the gap between behavior and ethical value. True freedom is liberation from error and passion.</summary> 
@@ -31,24 +31,10 @@ Think deeply, make pictures, name things, strip away until only the essential is
 - [The Self Illusion](http://www.amazon.com/dp/0199988781)
 -->
 
-### Math
+### Math <!--6th century bc-->
 - [**Arithmetic<!--2017-->**](https://www.amazon.com/dp/067423751X): The history of counting.
 
-<!--
-### Science
-- [Better](http://www.amazon.com/dp/0312427654): Once birth became a professional service, natural child birth was replaced with cesarians, since they scale better.
-- [Cosmos](http://www.amazon.com/dp/0345331354): War correlates with 2 things: the suppression of sexual behavior among adolescents and the absence of physical affection for the young.
-- [Science Matters](http://www.amazon.com/dp/0307454584)
-- [The Pattern on the Stone](http://www.amazon.com/dp/046502596X): Systems that result from design can be understood by studying the parts. Systems that result from evolution cannot be understood by that method.
-- [Who Owns the Future?](http://www.amazon.com/dp/1451654979)
--->
-
-### Fiction
-- [Stories of Your Life and Others<!--2002-->](https://www.amazon.com/dp/1101972122)
-- [The Emperor's Soul<!--2012-->](https://www.amazon.com/dp/1616960922)
-- [**Exhalation<!--2019-->**](https://www.amazon.com/dp/1101947888): Entropy. AI emergence as children being nurtured. Multiple dimensions as source of addiction. Self-deception in personal narratives. Evidence of both God and that we are not the center. Proof that we have no free will.
-
-### Biography
+### Biography <!--5th century bc-->
 - [The Autobiography of Benjamin Franklin<!--1791-->](https://www.amazon.com/dp/0393935612)
 - [The Story of a Soul<!--1898-->](https://www.amazon.com/dp/0385029039)
 - [Words of the Dragon<!--1997-->](https://www.amazon.com/dp/0804850003)
@@ -57,6 +43,20 @@ Think deeply, make pictures, name things, strip away until only the essential is
 - [Arbitrary Stupid Goal<!--2017-->](https://www.amazon.com/dp/0374105863)
 - [Educated<!--2018-->](https://www.amazon.com/dp/0399590501)
 - [Make Life Beautiful<!--2020-->](https://www.amazon.com/dp/0785233873)
+
+### Fiction <!--1170-->
+- [Stories of Your Life and Others<!--2002-->](https://www.amazon.com/dp/1101972122)
+- [The Emperor's Soul<!--2012-->](https://www.amazon.com/dp/1616960922)
+- [**Exhalation<!--2019-->**](https://www.amazon.com/dp/1101947888): Entropy. AI emergence as children being nurtured. Multiple dimensions as source of addiction. Self-deception in personal narratives. Evidence of both God and that we are not the center. Proof that we have no free will.
+
+<!--
+### Science <!--1175->
+- [Better](http://www.amazon.com/dp/0312427654): Once birth became a professional service, natural child birth was replaced with cesarians, since they scale better.
+- [Cosmos](http://www.amazon.com/dp/0345331354): War correlates with 2 things: the suppression of sexual behavior among adolescents and the absence of physical affection for the young.
+- [Science Matters](http://www.amazon.com/dp/0307454584)
+- [The Pattern on the Stone](http://www.amazon.com/dp/046502596X): Systems that result from design can be understood by studying the parts. Systems that result from evolution cannot be understood by that method.
+- [Who Owns the Future?](http://www.amazon.com/dp/1451654979)
+-->
 
 ### Design
 - Architecture
