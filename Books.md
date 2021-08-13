@@ -29,10 +29,6 @@ Think deeply, make pictures, name things, strip away until only the essential is
   </details>
 - [The Four Agreements<!--1997-->](http://www.amazon.com/dp/1878424319): Be impeccable with your word. Don't take anything personally. Don't make assumptions. Always do your best.
 - [A Guide to the Good Life<!--2008-->](https://www.amazon.com/dp/0195374614): An introduction to Stoic thinking.
-- [**The Courage to Be Disliked<!--2013-->**](https://www.amazon.com/dp/1501197274): <details><summary>
-All problems are interpersonal relationship problems. Separation of tasks: who will receive result of decision made. </summary> 
-Etiology vs teleology. Freedom is being disliked by other people. Listen to the voice of the larger community. Do not rebuke or praise. Horizontal relationships. Intervention vs assistance. Encouragement. Praise vs gratitude. We choose our problems and emotions to justify not taking on the challenge of changing our lifestyles. Inferiority complex. Superiority complex. Bragging of one's hardships. Two objectives: be self-reliant, live in harmony with society.
-  </details>
 - [12 Rules for Life<!--2018-->](https://www.amazon.com/dp/0345816021): How to live well? Take on the maximum responsibility you can bear.
 - [The Stoic Challenge<!--2019-->](http://www.amazon.com/dp/0393652491): The stoic reframes all setbacks as tests from the stoic gods. The point of reframing is not to suffer setbacks while remaining calm. The point is to experience setbacks without suffering.
 - [Beyond Order<!--2021-->](https://www.amazon.com/dp/0593084640): Play games so that others want to play with you. Nature is both provider and threat.
@@ -104,6 +100,11 @@ Bare attention. Counter will: we naturally resist external and internal impositi
   </details>
 
   - [Far From the Tree<!--2012-->](https://www.amazon.com/dp/0743236718): This removed all fear I had of having children. This book shows that most people have a great capacity for meeting challenge. Challenge is something we work hard to avoid, but it can serve to give meaning to our lives.
+  - [**The Courage to Be Disliked<!--2013-->**](https://www.amazon.com/dp/1501197274): <details><summary>
+All problems are interpersonal relationship problems. Separation of tasks: who will receive result of decision made. </summary> 
+Etiology vs teleology. Freedom is being disliked by other people. Listen to the voice of the larger community. Do not rebuke or praise. Horizontal relationships. Intervention vs assistance. Encouragement. Praise vs gratitude. We choose our problems and emotions to justify not taking on the challenge of changing our lifestyles. Inferiority complex. Superiority complex. Bragging of one's hardships. Two objectives: be self-reliant, live in harmony with society.
+  </details>
+
   - [**Achieve Your Potential with Positive Psychology<!--2014-->**](https://www.amazon.com/dp/144419092X): <details><summary>Reset buttons. Hedonic adaptation. Values: wisdom, courage, love, justice, temperance, transcendence. Practical wisdom is a foundational virtue. Zest, hope, and curiosity are important values. Developing pathways. Defensive pessimism. Learned optimism (permanent, personal, pervasive). Active and constructive responding.</summary> 
 CBT five-part model: situation, emotions, thoughts, body, behavior. Serenity prayer. Use meditation to cultivate calmness and non-reactivity. Four Horsemen: criticism, contempt, defensiveness, stonewalling. Psychological problems arise from imbalance of three emotional systems: drive system (pleasure, achievement), protective system (protection against danger), soothing system (soothing and contentment). Sternberg's balance theory of wisdom: interest in self vs others; long-term vs short-term interest; whether to adapt, shape, or select environments. Focus on what you can control. Focus on intentions, not outcomes. Change judgements to change emotions. Do not think of yourself as the center. Pay continual attention to your judgements and actions. Recognize upsetting thoughts as impressions. Consider yourself as part of the human race.   
   </details> 
