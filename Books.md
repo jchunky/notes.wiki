@@ -247,13 +247,10 @@ Once upon a time people never expected love in their marriage, and they sought i
 -->
 
 ### Productivity
-- Read well
-  - [How to Read a Book<!--1940-->](https://www.amazon.com/dp/0671212095): How to read non-fiction efficiently.
-  - [The Well-Educated Mind<!--2003-->](https://www.amazon.com/dp/039308096X): How to participate in the great human conversation. Keep a reading journal. Only write one sentence per chapter. Write a succinct and descriptive title for each book.
-  - [**Reading Smart<!--2016-->**](https://www.amazon.com/dp/1101882271): <details><summary>
-Read first chapter.</summary> 
-Fact questions vs theme questions. Pre-read. Summarize each paragraph in the margins of the book. Keep a journal for new words. Mini-map: thesis, example of thesis, support thesis, attack thesis, different opinion of thesis. Plays: prologue, conflict, climax, epilogue. Natural sciences: highlight key words and ideas, translates technical terms into everyday language. Journalism: identify argument, facts, opinion. Poems: read aloud. Fiction: theme marking, images, characters. Humanities: translate technical terms into everyday language. Social sciences: trace theme, primary vs secondary facts.
-  </details>
+- Create a wealth of attention
+  - [Ten Arguments for Deleting Your Social Media Accounts Right Now<!--2018-->](http://www.amazon.com/dp/1250239087)
+  - [Digital Minimalism<!--2019-->](https://www.amazon.com/dp/0525536515): We are losing the capacity for solace. High quality leisure. Renunciation creates more well being than the benefits of what is being renounced. This is only true if the person renouncing has a clear picture of what they value, and how the act of renunciation is optimizing for what they value.
+  - [**How to Do Nothing<!--2019-->**](https://www.amazon.com/dp/1612198554): Reframe: see that others may have a bad day or urgent needs. 3D Render. Digital news is context free: lacking connection to time and place. Self-discipline has no hope against the algorithms of social media; equally likely to use mindfulness to win against a chess AI. Manifest dismantling. Do-nothing farming.
 - Eliminate clutter
   - [Getting Things Done<!--2001-->](http://www.amazon.com/dp/0143126563): The brain is a poor tool for holding to do lists.
   - [The Life-Changing Magic of Tidying Up<!--2011-->](https://www.amazon.com/dp/1607747308): Minimalism plus optimizing for joy.
@@ -262,10 +259,13 @@ Fact questions vs theme questions. Pre-read. Summarize each paragraph in the mar
 Minimize number of words. One line per item. Habit tracking. Prefer concrete over abstract.</summary> 
 Success and improvement is empty and addictive if not connected to meaning and purpose. Pleasure used to be rare; now, it's a commodity. Contentedness is a byproduct of personal industry. Meaning is found in passion. Passion is found in curiosity. Safely indulge curiosity, try things on for size, without wasting time. Prefer small changes. Use the structure and urgency of time boxing to create flow. Focus on process, not goals/outcomes/achievements. Express gratitude: dig deep each day to find something new to be thankful for. Challenge yourself: what to learn, why, how, baby steps. Understand the value of mundane chores. Face challenge: 5 whys, brainstorm options, pick option based on enthusiasm, breakdown option into baby steps. Wabi-sabi: celebrate imperfection.
   </details>
-- Create a wealth of attention
-  - [Ten Arguments for Deleting Your Social Media Accounts Right Now<!--2018-->](http://www.amazon.com/dp/1250239087)
-  - [Digital Minimalism<!--2019-->](https://www.amazon.com/dp/0525536515): We are losing the capacity for solace. High quality leisure. Renunciation creates more well being than the benefits of what is being renounced. This is only true if the person renouncing has a clear picture of what they value, and how the act of renunciation is optimizing for what they value.
-  - [**How to Do Nothing<!--2019-->**](https://www.amazon.com/dp/1612198554): Reframe: see that others may have a bad day or urgent needs. 3D Render. Digital news is context free: lacking connection to time and place. Self-discipline has no hope against the algorithms of social media; equally likely to use mindfulness to win against a chess AI. Manifest dismantling. Do-nothing farming.
+- Read well
+  - [How to Read a Book<!--1940-->](https://www.amazon.com/dp/0671212095): How to read non-fiction efficiently.
+  - [The Well-Educated Mind<!--2003-->](https://www.amazon.com/dp/039308096X): How to participate in the great human conversation. Keep a reading journal. Only write one sentence per chapter. Write a succinct and descriptive title for each book.
+  - [**Reading Smart<!--2016-->**](https://www.amazon.com/dp/1101882271): <details><summary>
+Read first chapter.</summary> 
+Fact questions vs theme questions. Pre-read. Summarize each paragraph in the margins of the book. Keep a journal for new words. Mini-map: thesis, example of thesis, support thesis, attack thesis, different opinion of thesis. Plays: prologue, conflict, climax, epilogue. Natural sciences: highlight key words and ideas, translates technical terms into everyday language. Journalism: identify argument, facts, opinion. Poems: read aloud. Fiction: theme marking, images, characters. Humanities: translate technical terms into everyday language. Social sciences: trace theme, primary vs secondary facts.
+  </details>
 - Be intentional about your habits
   - [**Supernormal Stimuli<!--2010-->**](https://www.amazon.com/dp/039306848X): <details><summary>
 Make the ordinary seem strange. Agriculture, population density, territoriality, capitalism, consumerism. Television is addictive because we are hardwired to seek adventure, athletics and social interaction, and to avoid expending unnecessary physical energy.</summary> 
