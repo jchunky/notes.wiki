@@ -6,20 +6,15 @@
 - [The Lessons of History](http://www.amazon.com/dp/143914995X)
 -->
 
-### Culture
-- [Bullshit Jobs<!--2018-->](https://www.amazon.com/dp/150114331X): <details><summary>
-The decline of life-cycle service and creation of a proletariat. The capitalists introduce Puritanism as a way to suppress the proletariat. The proletariat embrace the labor theory of value to combat Puritanism. Capitalists deal a killing stroke with the idea of consumerism.</summary> 
-Consumerism takes the labor theory of value and says that what is valuable about labor is the production. Moral envy permits capitalists to maintain their power through distraction. Spiritual violence of pointless work: aggression and deception. Bullshit jobs are on the rise. Modern day corporations are a form of feudalism that arose with financing and stock options. There is an inverse relation between social benefit and level of compensation. This relation is determined by class power and class loyalty. Supply has far outpaced demand in most industries, so now it is demand that is manufactured. My job is a combination of manufacturing demand and then exaggerating the usefulness of the products sold to fix it. We have come to believe that employers own the time of their employees. The modern rules of work: take orders, pretend to work, not paid to do things useful or important, paid to do things that are not useful or enjoyable, pretend to enjoy the work publicly. Bullshit jobs are on the rise: service economy, IT professionals, finance, insurance, real estate. Why do people accept bullshit jobs? What is causing the rise of bullshit jobs? Why is the rise of bullshit jobs not seen as a problem? However, previously, people thought what was valuable about labor was the social contribution that resulted. This opened the way for scientific management and viewing factory workers as extensions of machines. Most people's sense of dignity and self-worth is caught up in working for a living. Most people hate their jobs. Consumerism results in self-sacrifice of people in their work, and the pursuit of happiness outside of work. Capitalists control capital. The cultural elite have established even stronger holds over cultural enterprises than capitalists. Right-wing populists are able to attack the cultural elite to distract from the corruption of the capitalists. Instead of asking what kind of society produces the greatest wealth, ask what kind of society produces the best people. 'Value' is measurable; 'values' are unmeasurable. The mainstream Left largely controls the production of humans. The mainstream Right largely controls the production of things. The principal cause of bankruptcy in America is medical debt, and the principle force drawing young people into bullshit jobs is the need to pay student loans. Reduce working hours. Universal basic income. The distinction between power and domination (not open, cannot be reversed).
-  </details> 
-- [The Coddling of the American Mind<!--2018-->](https://www.amazon.com/dp/0735224919): The 3 Great Untruths: what doesn't kill you makes you weaker, always trust your feelings, and life is a battle between good people and evil people. Minimize screen time, maximize unsupervised outdoor play.
-- [Your Move<!--2019-->](https://www.amazon.com/dp/1999439546): <details><summary>
-We're hard-wired to reject bad deals to avoid a reputation of being an easy mark. Rules: no cheating, try to win, don't be an ass. Unstable vs. stable equilibrium. Elitism is a negative force. Political correctness is a toxic reaction to online anonymity. Social justice does not inspire curiosity about other cultures.</summary> 
-In real life, people are selfless in the face of tragedy. Unstable equilibrium (Monopoly, retail, advertising, WW2, climate change); stable equilibrium (whale hunting, WW1). Social justice does not inspire curiosity about other cultures; stories of challenges faced, and overcome, do. Scattegories is politics. Scrabble is pedantry. Success is trying hard and forgiving yourself when you come up short. All games exist in an imaginary world; different genres ask different "what if" questions.
-  </details> 
-<!--
-- [On Tyranny](https://www.amazon.com/dp/0804190119): On the patterns and presence of tyranny in the modern world.
-- [Homo Deus<!--2017->](https://www.amazon.com/dp/0062464310): The future of humanity. What holds humanities attention once war, disease, and poverty are overcome.
--->
+### Biography
+- [The Autobiography of Benjamin Franklin<!--1791-->](https://www.amazon.com/dp/0393935612)
+- [The Story of a Soul<!--1898-->](https://www.amazon.com/dp/0385029039)
+- [Words of the Dragon<!--1997-->](https://www.amazon.com/dp/0804850003)
+- [Eat Me<!--2008-->](https://www.amazon.com/dp/0307264939): Work 'with' people, not 'for' people. Only work with people you love. Create a system that forces confrontation and filters out relationships that lack mutual love.
+- [Hillbilly Elegy<!--2016-->](https://www.amazon.com/dp/0062300547)
+- [Arbitrary Stupid Goal<!--2017-->](https://www.amazon.com/dp/0374105863)
+- [Educated<!--2018-->](https://www.amazon.com/dp/0399590501)
+- [Make Life Beautiful<!--2020-->](https://www.amazon.com/dp/0785233873)
 
 ### Philosophy
 - [Tao Te Ching<!---600-->](https://www.amazon.com/dp/1250209064): Taoism seeks harmony by freeing the individual from the caustic effects of judgmental thinking, desire, and greed.
@@ -83,6 +78,65 @@ Think deeply, make pictures, name things, strip away until only the essential is
 - [Stories of Your Life and Others<!--2002-->](https://www.amazon.com/dp/1101972122)
 - [The Emperor's Soul<!--2012-->](https://www.amazon.com/dp/1616960922)
 - [**Exhalation<!--2019-->**](https://www.amazon.com/dp/1101947888): Entropy. AI emergence as children being nurtured. Multiple dimensions as source of addiction. Self-deception in personal narratives. Evidence of both God and that we are not the center. Proof that we have no free will.
+
+### Culture
+- [Bullshit Jobs<!--2018-->](https://www.amazon.com/dp/150114331X): <details><summary>
+The decline of life-cycle service and creation of a proletariat. The capitalists introduce Puritanism as a way to suppress the proletariat. The proletariat embrace the labor theory of value to combat Puritanism. Capitalists deal a killing stroke with the idea of consumerism.</summary> 
+Consumerism takes the labor theory of value and says that what is valuable about labor is the production. Moral envy permits capitalists to maintain their power through distraction. Spiritual violence of pointless work: aggression and deception. Bullshit jobs are on the rise. Modern day corporations are a form of feudalism that arose with financing and stock options. There is an inverse relation between social benefit and level of compensation. This relation is determined by class power and class loyalty. Supply has far outpaced demand in most industries, so now it is demand that is manufactured. My job is a combination of manufacturing demand and then exaggerating the usefulness of the products sold to fix it. We have come to believe that employers own the time of their employees. The modern rules of work: take orders, pretend to work, not paid to do things useful or important, paid to do things that are not useful or enjoyable, pretend to enjoy the work publicly. Bullshit jobs are on the rise: service economy, IT professionals, finance, insurance, real estate. Why do people accept bullshit jobs? What is causing the rise of bullshit jobs? Why is the rise of bullshit jobs not seen as a problem? However, previously, people thought what was valuable about labor was the social contribution that resulted. This opened the way for scientific management and viewing factory workers as extensions of machines. Most people's sense of dignity and self-worth is caught up in working for a living. Most people hate their jobs. Consumerism results in self-sacrifice of people in their work, and the pursuit of happiness outside of work. Capitalists control capital. The cultural elite have established even stronger holds over cultural enterprises than capitalists. Right-wing populists are able to attack the cultural elite to distract from the corruption of the capitalists. Instead of asking what kind of society produces the greatest wealth, ask what kind of society produces the best people. 'Value' is measurable; 'values' are unmeasurable. The mainstream Left largely controls the production of humans. The mainstream Right largely controls the production of things. The principal cause of bankruptcy in America is medical debt, and the principle force drawing young people into bullshit jobs is the need to pay student loans. Reduce working hours. Universal basic income. The distinction between power and domination (not open, cannot be reversed).
+  </details> 
+- [The Coddling of the American Mind<!--2018-->](https://www.amazon.com/dp/0735224919): The 3 Great Untruths: what doesn't kill you makes you weaker, always trust your feelings, and life is a battle between good people and evil people. Minimize screen time, maximize unsupervised outdoor play.
+- [Your Move<!--2019-->](https://www.amazon.com/dp/1999439546): <details><summary>
+We're hard-wired to reject bad deals to avoid a reputation of being an easy mark. Rules: no cheating, try to win, don't be an ass. Unstable vs. stable equilibrium. Elitism is a negative force. Political correctness is a toxic reaction to online anonymity. Social justice does not inspire curiosity about other cultures.</summary> 
+In real life, people are selfless in the face of tragedy. Unstable equilibrium (Monopoly, retail, advertising, WW2, climate change); stable equilibrium (whale hunting, WW1). Social justice does not inspire curiosity about other cultures; stories of challenges faced, and overcome, do. Scattegories is politics. Scrabble is pedantry. Success is trying hard and forgiving yourself when you come up short. All games exist in an imaginary world; different genres ask different "what if" questions.
+  </details> 
+<!--
+- [On Tyranny](https://www.amazon.com/dp/0804190119): On the patterns and presence of tyranny in the modern world.
+- [Homo Deus<!--2017->](https://www.amazon.com/dp/0062464310): The future of humanity. What holds humanities attention once war, disease, and poverty are overcome.
+-->
+
+### Health
+- Exercise
+  - [Body by Science<!--2009-->](https://www.amazon.com/dp/0071597174): <details><summary>
+One set to failure. Exercise in accord with muscle and joint function. Train once per week. No more than 90 seconds under load. Big-Five workout: seated row, chest press, pulldown, overhead press, leg press. Move slowly (5 seconds up, 5 seconds down per rep). Don't hold your breath.</summary> 
+A split routine should be invoked as soon as the the trainee witnesses a slowdown in recordable progress. Avoid injury by using slow movements and plateau every 3 months to allow tendons to catch up to muscle growth. Low intensity exercise does not increase health, strength or performance. Running decreases health because of wear-and-tear injuries. The principle source of improvement in human life expectancy at the turn of the twentieth century was not medical advances; it was technological advances to mitigate the dangers of contagion (sewers and subways). Obesity is due to food abundance. Drinking cold water burns calories. Digesting natural foods burns calories. Muscles burn calories. Too much exercise while dieting prevents muscle gain and fat loss. Stretching is not useful. Cross-training is not useful. 
+  </details>
+
+  - [The Barbell Prescription<!--2016-->](https://www.amazon.com/dp/0982522770): Squat, deadlift, press, bench press. 
+  - [The Time-Saver's Workout<!--2019-->](https://www.amazon.com/dp/1510733302): <details><summary>
+Three sets of ten reps (increase weight between sets). 30 seconds to 1 minute rest between sets. Machine workout: leg press, seated row, chest press. Free weight workout: military press, bench press, bent-over row, curls, squats; optional: deadlift, toe raises, bent-leg sit-ups.</summary> 
+Exercising when stressed will decrease your health. Some people (due to their genes) cannot benefit from exercise. Excessive exercise is an unhealthy addiction. If you're going to run, doing 5 to 10 minutes of high-intensity interval runs beats jogging for 3 hours. Yoga is not useful. Stretching is not useful. Competitive sports are not healthy due to injury. Food supplements are not useful. Most people do not have a genetic predisposition to build large muscles. Genetics is a large determiner of the best athletes. Conservation of Energy Phenomenon.
+  </details> 
+- Maintain proper posture
+  - [Becoming a Supple Leopard<!--2013-->](https://www.amazon.com/dp/1628600837): Pain is a symptom of misuse.
+  - [Deskbound<!--2015-->](http://www.amazon.com/dp/1628600586): Expensive chairs are a scam. The important thing is to not remain in one position for  long periods of time.
+- Eat well
+  - [French Women Don't Get Fat<!--2004-->](https://www.amazon.com/dp/1400042127): <details><summary>
+Eat only at the table, only sitting down. Never eat out of cartons. Use real plates and decent napkin. Eat slowly, chew properly. Do not watch television or read the paper. Eat three meals. Don't eat between meals. Drink water frequently. Eat fresh fruits. Prepare your own meals. Shun prepared and processed foods. Don't stock offenders at home.</summary> 
+Only eat meat 2 to 3 times a week. Take stairs. Use weights in later life.
+  </details> 
+
+  - [Waistland<!--2007-->](https://www.amazon.com/dp/0393062163):<details><summary>
+Children benefit more from less competitive physical activity. Anorexics benefit from exercise, since it helps them reframe weight gain. Exercise one hour every day. The cuckoo egg receives more attention because it is bigger.</summary> 
+We crave suburbs and lawns because they mimic the savannahs, but the suburbs are unhealthy because no one walks.
+  </details> 
+
+  - [In Defense of Food<!--2008-->](https://www.amazon.com/dp/0143114964): Eat food. Not too much. Mostly plants.
+  - [Why We Get Fat<!--2010-->](http://www.amazon.com/dp/0307474259): Body weight is not determined by calorie intake. It's determined by insulin levels. Insulin levels are determined by the amount of sugar and carbs consumed.
+  - [Fast Carbs, Slow Carbs<!--2020-->](http://www.amazon.com/dp/0062996975): Avoid processed foods, processed meat, bread, breakfast cereals, pop, juice, smoothies. Eat mostly plants. Carbs cause high blood sugar levels, which cause diabetes. Saturated fats cause high cholesterol blood levels, which cause cardiovascular disease.
+- Sleep well
+  - [**Why We Sleep<!--2017-->**](https://www.amazon.com/dp/1501144324): Sleep 7 hours. Turn down the lights. No computer in the bedroom. Set a 10pm alarm to turn off lights. Each night of bad sleep is permanent harm. Nature has no defense against sleep deprivation.
+    - Has some [bad science](https://guzey.com/books/why-we-sleep/), but still a good read.
+<!--
+- [Anticancer](http://www.amazon.com/dp/1554682223)
+- [Food: What the Heck Should I Eat](http://www.amazon.com/dp/0316338869)
+- [Food Rules](http://www.amazon.com/dp/1594203083)
+- [Ready to Run](http://www.amazon.com/dp/1628600098)
+- [The End of Overeating<!--2009->](https://www.amazon.com/dp/0771095538): Eat at mealtimes. Don't snack. Don't eat while doing something else, like watching TV.
+- [The Omnivore's Dilemma<!--2006->](https://www.amazon.com/dp/1594200823): Prefer local. Prefer grass-fed beef. Prefer free-range chickens. Prefer organic. 
+- [The Protein Power Lifeplan](http://www.amazon.com/dp/0446678678)
+- [Wheat Belly](http://www.amazon.com/dp/1609614798)
+- [You Are Your Own Gym](http://www.amazon.com/dp/0345528581)
+-->
 
 ### Psychology
 - Understand healthy and unhealthy patterns in psychological development
@@ -280,50 +334,6 @@ How to choose constraints: mutability, minimal change, consistency. How to refra
 - [How to Draw Fantasy Art and RPG Maps](https://www.amazon.com/dp/1440340242)
 -->
 
-### Health
-- Exercise
-  - [Body by Science<!--2009-->](https://www.amazon.com/dp/0071597174): <details><summary>
-One set to failure. Exercise in accord with muscle and joint function. Train once per week. No more than 90 seconds under load. Big-Five workout: seated row, chest press, pulldown, overhead press, leg press. Move slowly (5 seconds up, 5 seconds down per rep). Don't hold your breath.</summary> 
-A split routine should be invoked as soon as the the trainee witnesses a slowdown in recordable progress. Avoid injury by using slow movements and plateau every 3 months to allow tendons to catch up to muscle growth. Low intensity exercise does not increase health, strength or performance. Running decreases health because of wear-and-tear injuries. The principle source of improvement in human life expectancy at the turn of the twentieth century was not medical advances; it was technological advances to mitigate the dangers of contagion (sewers and subways). Obesity is due to food abundance. Drinking cold water burns calories. Digesting natural foods burns calories. Muscles burn calories. Too much exercise while dieting prevents muscle gain and fat loss. Stretching is not useful. Cross-training is not useful. 
-  </details>
-
-  - [The Barbell Prescription<!--2016-->](https://www.amazon.com/dp/0982522770): Squat, deadlift, press, bench press. 
-  - [The Time-Saver's Workout<!--2019-->](https://www.amazon.com/dp/1510733302): <details><summary>
-Three sets of ten reps (increase weight between sets). 30 seconds to 1 minute rest between sets. Machine workout: leg press, seated row, chest press. Free weight workout: military press, bench press, bent-over row, curls, squats; optional: deadlift, toe raises, bent-leg sit-ups.</summary> 
-Exercising when stressed will decrease your health. Some people (due to their genes) cannot benefit from exercise. Excessive exercise is an unhealthy addiction. If you're going to run, doing 5 to 10 minutes of high-intensity interval runs beats jogging for 3 hours. Yoga is not useful. Stretching is not useful. Competitive sports are not healthy due to injury. Food supplements are not useful. Most people do not have a genetic predisposition to build large muscles. Genetics is a large determiner of the best athletes. Conservation of Energy Phenomenon.
-  </details> 
-- Maintain proper posture
-  - [Becoming a Supple Leopard<!--2013-->](https://www.amazon.com/dp/1628600837): Pain is a symptom of misuse.
-  - [Deskbound<!--2015-->](http://www.amazon.com/dp/1628600586): Expensive chairs are a scam. The important thing is to not remain in one position for  long periods of time.
-- Eat well
-  - [French Women Don't Get Fat<!--2004-->](https://www.amazon.com/dp/1400042127): <details><summary>
-Eat only at the table, only sitting down. Never eat out of cartons. Use real plates and decent napkin. Eat slowly, chew properly. Do not watch television or read the paper. Eat three meals. Don't eat between meals. Drink water frequently. Eat fresh fruits. Prepare your own meals. Shun prepared and processed foods. Don't stock offenders at home.</summary> 
-Only eat meat 2 to 3 times a week. Take stairs. Use weights in later life.
-  </details> 
-
-  - [Waistland<!--2007-->](https://www.amazon.com/dp/0393062163):<details><summary>
-Children benefit more from less competitive physical activity. Anorexics benefit from exercise, since it helps them reframe weight gain. Exercise one hour every day. The cuckoo egg receives more attention because it is bigger.</summary> 
-We crave suburbs and lawns because they mimic the savannahs, but the suburbs are unhealthy because no one walks.
-  </details> 
-
-  - [In Defense of Food<!--2008-->](https://www.amazon.com/dp/0143114964): Eat food. Not too much. Mostly plants.
-  - [Why We Get Fat<!--2010-->](http://www.amazon.com/dp/0307474259): Body weight is not determined by calorie intake. It's determined by insulin levels. Insulin levels are determined by the amount of sugar and carbs consumed.
-  - [Fast Carbs, Slow Carbs<!--2020-->](http://www.amazon.com/dp/0062996975): Avoid processed foods, processed meat, bread, breakfast cereals, pop, juice, smoothies. Eat mostly plants. Carbs cause high blood sugar levels, which cause diabetes. Saturated fats cause high cholesterol blood levels, which cause cardiovascular disease.
-- Sleep well
-  - [**Why We Sleep<!--2017-->**](https://www.amazon.com/dp/1501144324): Sleep 7 hours. Turn down the lights. No computer in the bedroom. Set a 10pm alarm to turn off lights. Each night of bad sleep is permanent harm. Nature has no defense against sleep deprivation.
-    - Has some [bad science](https://guzey.com/books/why-we-sleep/), but still a good read.
-<!--
-- [Anticancer](http://www.amazon.com/dp/1554682223)
-- [Food: What the Heck Should I Eat](http://www.amazon.com/dp/0316338869)
-- [Food Rules](http://www.amazon.com/dp/1594203083)
-- [Ready to Run](http://www.amazon.com/dp/1628600098)
-- [The End of Overeating<!--2009->](https://www.amazon.com/dp/0771095538): Eat at mealtimes. Don't snack. Don't eat while doing something else, like watching TV.
-- [The Omnivore's Dilemma<!--2006->](https://www.amazon.com/dp/1594200823): Prefer local. Prefer grass-fed beef. Prefer free-range chickens. Prefer organic. 
-- [The Protein Power Lifeplan](http://www.amazon.com/dp/0446678678)
-- [Wheat Belly](http://www.amazon.com/dp/1609614798)
-- [You Are Your Own Gym](http://www.amazon.com/dp/0345528581)
--->
-
 ### Communication
 - Understand the nature of language
   - [Words in Context<!--1973-->](https://www.amazon.com/dp/477002780X): Boundaries in the semantic landscape are, for the most part, arbitrary.
@@ -466,16 +476,6 @@ Three mindsight outcomes: insight (help kids understand their own feelings and t
 - [The New Basics](https://www.amazon.com/dp/0060535482)
 - [When Your Doctor is Wrong: Hepatitis B Vaccine and Autism](http://www.amazon.com/dp/1401029736)
 -->
-
-### Biography
-- [The Autobiography of Benjamin Franklin<!--1791-->](https://www.amazon.com/dp/0393935612)
-- [The Story of a Soul<!--1898-->](https://www.amazon.com/dp/0385029039)
-- [Words of the Dragon<!--1997-->](https://www.amazon.com/dp/0804850003)
-- [Eat Me<!--2008-->](https://www.amazon.com/dp/0307264939): Work 'with' people, not 'for' people. Only work with people you love. Create a system that forces confrontation and filters out relationships that lack mutual love.
-- [Hillbilly Elegy<!--2016-->](https://www.amazon.com/dp/0062300547)
-- [Arbitrary Stupid Goal<!--2017-->](https://www.amazon.com/dp/0374105863)
-- [Educated<!--2018-->](https://www.amazon.com/dp/0399590501)
-- [Make Life Beautiful<!--2020-->](https://www.amazon.com/dp/0785233873)
 
 <!--
 ### Games
