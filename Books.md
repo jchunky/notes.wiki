@@ -377,7 +377,7 @@ Tragedy of the commons. Allow everyone to improve system. Create seamless interf
   - [The Responsibility Virus<!--1990-->](https://www.amazon.com/dp/0465044107): On the costs of avoiding uncomfortable conversations, and how to hold such conversations well.
 - Use data and short feedback cycles to drive innovation
   - [Lean Startup<!--2011-->](http://www.amazon.com/dp/0307887898): Developing software is the most costly way to validate a business model. Be explicit about business model validation. Create short learning cycles for customer discovery. Use customer interviews, prototypes, concierge method, innovation accounting, MVP.
-- Be principled
+- Embrace simplicity
   - [Rework<!--2010-->](https://www.amazon.com/dp/0307463745): Principles for business success from the founders of Basecamp. Say no by default. Let your customers outgrow you. Be at-home good. Marketing is not a department. Hire managers of one. Hire great writers. Test-drive employees. Don't scar on the first cut.
   - [Remote<!--2013-->](https://www.amazon.com/dp/0804137501): <details><summary>
 Hire candidates for trial runs to determine skill. Equal pay for equal work. Everyone has access by default to everything they need. You can't control people's motivations with punishment or rewards. Instead, encourage people to work on stuff they like and care about, with people they like and care about.</summary> 
