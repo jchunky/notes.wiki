@@ -95,20 +95,9 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
 -->
 
 ### Health
-- Exercise
-  - [Body by Science<!--2009-->](https://www.amazon.com/dp/0071597174): <details><summary>
-One set to failure. Exercise in accord with muscle and joint function. Train once per week. No more than 90 seconds under load. Big-Five workout: seated row, chest press, pulldown, overhead press, leg press. Move slowly (5 seconds up, 5 seconds down per rep). Don't hold your breath.</summary> 
-A split routine should be invoked as soon as the the trainee witnesses a slowdown in recordable progress. Avoid injury by using slow movements and plateau every 3 months to allow tendons to catch up to muscle growth. Low intensity exercise does not increase health, strength or performance. Running decreases health because of wear-and-tear injuries. The principle source of improvement in human life expectancy at the turn of the twentieth century was not medical advances; it was technological advances to mitigate the dangers of contagion (sewers and subways). Obesity is due to food abundance. Drinking cold water burns calories. Digesting natural foods burns calories. Muscles burn calories. Too much exercise while dieting prevents muscle gain and fat loss. Stretching is not useful. Cross-training is not useful. 
-  </details>
-
-  - [The Barbell Prescription<!--2016-->](https://www.amazon.com/dp/0982522770): Squat, deadlift, press, bench press. 
-  - [The Time-Saver's Workout<!--2019-->](https://www.amazon.com/dp/1510733302): <details><summary>
-Three sets of ten reps (increase weight between sets). 30 seconds to 1 minute rest between sets. Machine workout: leg press, seated row, chest press. Free weight workout: military press, bench press, bent-over row, curls, squats; optional: deadlift, toe raises, bent-leg sit-ups.</summary> 
-Exercising when stressed will decrease your health. Some people (due to their genes) cannot benefit from exercise. Excessive exercise is an unhealthy addiction. If you're going to run, doing 5 to 10 minutes of high-intensity interval runs beats jogging for 3 hours. Yoga is not useful. Stretching is not useful. Competitive sports are not healthy due to injury. Food supplements are not useful. Most people do not have a genetic predisposition to build large muscles. Genetics is a large determiner of the best athletes. Conservation of Energy Phenomenon.
-  </details> 
-- Maintain proper posture
-  - [Becoming a Supple Leopard<!--2013-->](https://www.amazon.com/dp/1628600837): Pain is a symptom of misuse.
-  - [Deskbound<!--2015-->](http://www.amazon.com/dp/1628600586): Expensive chairs are a scam. The important thing is to not remain in one position for  long periods of time.
+- Sleep well
+  - [**Why We Sleep<!--2017-->**](https://www.amazon.com/dp/1501144324): Sleep 7 hours. Turn down the lights. No computer in the bedroom. Set a 10pm alarm to turn off lights. Each night of bad sleep is permanent harm. Nature has no defense against sleep deprivation.
+    - Has some [bad science](https://guzey.com/books/why-we-sleep/), but still a good read.
 - Eat well
   - [French Women Don't Get Fat<!--2004-->](https://www.amazon.com/dp/1400042127): <details><summary>
 Eat only at the table, only sitting down. Never eat out of cartons. Use real plates and decent napkin. Eat slowly, chew properly. Do not watch television or read the paper. Eat three meals. Don't eat between meals. Drink water frequently. Eat fresh fruits. Prepare your own meals. Shun prepared and processed foods. Don't stock offenders at home.</summary> 
@@ -123,9 +112,20 @@ We crave suburbs and lawns because they mimic the savannahs, but the suburbs are
   - [In Defense of Food<!--2008-->](https://www.amazon.com/dp/0143114964): Eat food. Not too much. Mostly plants.
   - [Why We Get Fat<!--2010-->](http://www.amazon.com/dp/0307474259): Body weight is not determined by calorie intake. It's determined by insulin levels. Insulin levels are determined by the amount of sugar and carbs consumed.
   - [Fast Carbs, Slow Carbs<!--2020-->](http://www.amazon.com/dp/0062996975): Avoid processed foods, processed meat, bread, breakfast cereals, pop, juice, smoothies. Eat mostly plants. Carbs cause high blood sugar levels, which cause diabetes. Saturated fats cause high cholesterol blood levels, which cause cardiovascular disease.
-- Sleep well
-  - [**Why We Sleep<!--2017-->**](https://www.amazon.com/dp/1501144324): Sleep 7 hours. Turn down the lights. No computer in the bedroom. Set a 10pm alarm to turn off lights. Each night of bad sleep is permanent harm. Nature has no defense against sleep deprivation.
-    - Has some [bad science](https://guzey.com/books/why-we-sleep/), but still a good read.
+- Exercise
+  - [Body by Science<!--2009-->](https://www.amazon.com/dp/0071597174): <details><summary>
+One set to failure. Exercise in accord with muscle and joint function. Train once per week. No more than 90 seconds under load. Big-Five workout: seated row, chest press, pulldown, overhead press, leg press. Move slowly (5 seconds up, 5 seconds down per rep). Don't hold your breath.</summary> 
+A split routine should be invoked as soon as the the trainee witnesses a slowdown in recordable progress. Avoid injury by using slow movements and plateau every 3 months to allow tendons to catch up to muscle growth. Low intensity exercise does not increase health, strength or performance. Running decreases health because of wear-and-tear injuries. The principle source of improvement in human life expectancy at the turn of the twentieth century was not medical advances; it was technological advances to mitigate the dangers of contagion (sewers and subways). Obesity is due to food abundance. Drinking cold water burns calories. Digesting natural foods burns calories. Muscles burn calories. Too much exercise while dieting prevents muscle gain and fat loss. Stretching is not useful. Cross-training is not useful. 
+  </details>
+
+  - [The Barbell Prescription<!--2016-->](https://www.amazon.com/dp/0982522770): Squat, deadlift, press, bench press. 
+  - [The Time-Saver's Workout<!--2019-->](https://www.amazon.com/dp/1510733302): <details><summary>
+Three sets of ten reps (increase weight between sets). 30 seconds to 1 minute rest between sets. Machine workout: leg press, seated row, chest press. Free weight workout: military press, bench press, bent-over row, curls, squats; optional: deadlift, toe raises, bent-leg sit-ups.</summary> 
+Exercising when stressed will decrease your health. Some people (due to their genes) cannot benefit from exercise. Excessive exercise is an unhealthy addiction. If you're going to run, doing 5 to 10 minutes of high-intensity interval runs beats jogging for 3 hours. Yoga is not useful. Stretching is not useful. Competitive sports are not healthy due to injury. Food supplements are not useful. Most people do not have a genetic predisposition to build large muscles. Genetics is a large determiner of the best athletes. Conservation of Energy Phenomenon.
+  </details> 
+- Maintain proper posture
+  - [Becoming a Supple Leopard<!--2013-->](https://www.amazon.com/dp/1628600837): Pain is a symptom of misuse.
+  - [Deskbound<!--2015-->](http://www.amazon.com/dp/1628600586): Expensive chairs are a scam. The important thing is to not remain in one position for  long periods of time.
 <!--
 - [Anticancer](http://www.amazon.com/dp/1554682223)
 - [Food: What the Heck Should I Eat](http://www.amazon.com/dp/0316338869)
