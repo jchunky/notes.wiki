@@ -229,6 +229,11 @@ Once upon a time people never expected love in their marriage, and they sought i
 
 ### Productivity
 - Create a wealth of attention
+  - [**Supernormal Stimuli<!--2010-->**](https://www.amazon.com/dp/039306848X): <details><summary>
+Make the ordinary seem strange. Agriculture, population density, territoriality, capitalism, consumerism. Television is addictive because we are hardwired to seek adventure, athletics and social interaction, and to avoid expending unnecessary physical energy.</summary> 
+Internet and television create attention deficit disorder and low frustration response. Hunter-gatherer woman's body and mind both mature at 18. Because of diet, a modern-day woman's body matures at 12, and her brain matures at 20. Threat perception, double minority, overrated threats. Technology creates distance, which reduces the ability to see surrender signaling and the impact of an attack. Pseudospecies are illusory. Prolonged childhood facilitates strong identity formation based on subgroup. Politicians use propaganda to create national identity and hostility towards outsiders, and moral envy to create conflict between subgroups.
+  </details> 
+
   - [Ten Arguments for Deleting Your Social Media Accounts Right Now<!--2018-->](http://www.amazon.com/dp/1250239087)
   - [Digital Minimalism<!--2019-->](https://www.amazon.com/dp/0525536515): We are losing the capacity for solace. High quality leisure. Renunciation creates more well being than the benefits of what is being renounced. This is only true if the person renouncing has a clear picture of what they value, and how the act of renunciation is optimizing for what they value.
   - [**How to Do Nothing<!--2019-->**](https://www.amazon.com/dp/1612198554): Reframe: see that others may have a bad day or urgent needs. 3D Render. Digital news is context free: lacking connection to time and place. Self-discipline has no hope against the algorithms of social media; equally likely to use mindfulness to win against a chess AI. Manifest dismantling. Do-nothing farming.
@@ -248,11 +253,6 @@ Read first chapter.</summary>
 Fact questions vs theme questions. Pre-read. Summarize each paragraph in the margins of the book. Keep a journal for new words. Mini-map: thesis, example of thesis, support thesis, attack thesis, different opinion of thesis. Plays: prologue, conflict, climax, epilogue. Natural sciences: highlight key words and ideas, translates technical terms into everyday language. Journalism: identify argument, facts, opinion. Poems: read aloud. Fiction: theme marking, images, characters. Humanities: translate technical terms into everyday language. Social sciences: trace theme, primary vs secondary facts.
   </details>
 - Be intentional about your habits
-  - [**Supernormal Stimuli<!--2010-->**](https://www.amazon.com/dp/039306848X): <details><summary>
-Make the ordinary seem strange. Agriculture, population density, territoriality, capitalism, consumerism. Television is addictive because we are hardwired to seek adventure, athletics and social interaction, and to avoid expending unnecessary physical energy.</summary> 
-Internet and television create attention deficit disorder and low frustration response. Hunter-gatherer woman's body and mind both mature at 18. Because of diet, a modern-day woman's body matures at 12, and her brain matures at 20. Threat perception, double minority, overrated threats. Technology creates distance, which reduces the ability to see surrender signaling and the impact of an attack. Pseudospecies are illusory. Prolonged childhood facilitates strong identity formation based on subgroup. Politicians use propaganda to create national identity and hostility towards outsiders, and moral envy to create conflict between subgroups.
-  </details> 
-
   - [Happier at Home<!--2012-->](https://www.amazon.com/dp/0307886786): Identify your personal principles. Stay true to yourself. Experiment.
   - [The Miracle Morning<!--2012-->](https://www.amazon.com/dp/0979019710): Keep a metrics journal. Develop self-awareness. Change your relationship with yourself to intentionally become the person you want to be.
   - [Better Than Before<!--2015-->](https://www.amazon.com/dp/0385348614): Know thyself. Do only once or every day.
