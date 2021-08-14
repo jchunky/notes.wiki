@@ -253,7 +253,6 @@ Read first chapter.</summary>
 Fact questions vs theme questions. Pre-read. Summarize each paragraph in the margins of the book. Keep a journal for new words. Mini-map: thesis, example of thesis, support thesis, attack thesis, different opinion of thesis. Plays: prologue, conflict, climax, epilogue. Natural sciences: highlight key words and ideas, translates technical terms into everyday language. Journalism: identify argument, facts, opinion. Poems: read aloud. Fiction: theme marking, images, characters. Humanities: translate technical terms into everyday language. Social sciences: trace theme, primary vs secondary facts.
   </details>
 - Be intentional about your habits
-  - [Happier at Home<!--2012-->](https://www.amazon.com/dp/0307886786): Identify your personal principles. Stay true to yourself. Experiment.
   - [The Miracle Morning<!--2012-->](https://www.amazon.com/dp/0979019710): Keep a metrics journal. Develop self-awareness. Change your relationship with yourself to intentionally become the person you want to be.
   - [Better Than Before<!--2015-->](https://www.amazon.com/dp/0385348614): Know thyself. Do only once or every day.
   - [**Atomic Habits<!--2018-->**](https://www.amazon.com/dp/0735211299): Identity and habits form a feedback loop. Point and call: make all habits conscious. Inventory and evaluate all habits. Habit stacking. One space, one use. Social norms. Fall in love with boredom.
@@ -269,6 +268,7 @@ Fact questions vs theme questions. Pre-read. Summarize each paragraph in the mar
 
 ### Self-Help
 - [The Four Agreements<!--1997-->](http://www.amazon.com/dp/1878424319): Be impeccable with your word. Don't take anything personally. Don't make assumptions. Always do your best.
+- [Happier at Home<!--2012-->](https://www.amazon.com/dp/0307886786): Identify your personal principles. Stay true to yourself. Experiment.
 - [So Good They Can't Ignore You<!--2012-->](https://www.amazon.com/dp/1455509124):<details><summary>
 Deliberate practice. Build rare and valuable skills. Don't acquire responsibility too quickly. People will try to keep you on a traditional path. Do what people are willing to pay you for. Focus on just beyond the current cutting edge. Place little bets, working one-month prototypes.</summary> 
 Projects are successful if they compel people to remark about them, and they are launched in a venue conducive to such remarking.
