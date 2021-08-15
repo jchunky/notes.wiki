@@ -72,7 +72,6 @@ Criteria: speed, readability, memory, understanding, translating, using. Technol
 - [Principles for Success<!--2019-->](https://www.amazon.com/dp/1982147210): <details><summary>
 The things that we strive for are just the bait...the struggle to get them with people that we care about gives us the personal evolution and the meaningful relationships that are the real rewards. </summary>
 I no longer wanted to get to the other side of the jungle to reach the rewards. I instead wanted to stay in the jungle, struggling to be successful with people I cared about. With time, the success of the mission and the well-being of other people became more important than my own success. You will probably underestimate your needs and overestimate what you will end up with down the road. So calculate carefully and then double what you estimate.</details>
-- [Sapiens<!--2020-->](https://www.amazon.com/dp/0063055082)
 <!--
 - [Elon Musk<!--2017->](https://www.amazon.com/dp/0062463276)
 - [Startalk<!--2018->](https://www.amazon.com/dp/1426330871)
