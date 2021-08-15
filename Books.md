@@ -477,6 +477,13 @@ Three mindsight outcomes: insight (help kids understand their own feelings and t
 - [When Your Doctor is Wrong: Hepatitis B Vaccine and Autism](http://www.amazon.com/dp/1401029736)
 -->
 
+### Graphic Novels
+- [Understanding Comics<!--1993->](https://www.amazon.com/dp/006097625X)
+- [The Adventures of Johnny Bunko<!--2008->](https://www.amazon.com/dp/1594482918)
+- [Primates<!--2013->](https://www.amazon.com/dp/1596438657): When Flint or Fifi misbehave, or do something she doesn't want, she doesn't hit them. She gently stops them. And if that doesn't work, she still doesn't hit them - she distracts them instead. And touching. Always grooming and petting and touching.
+- [The Life-Changing Manga of Tidying Up<!--2017->](https://www.amazon.com/dp/0399580530)
+- [Sapiens<!--2020-->](https://www.amazon.com/dp/0063055082)
+
 <!--
 ### Games
 - [Blood, Sweat, and Pixels](https://www.amazon.com/dp/0062651234)
@@ -559,14 +566,6 @@ Three mindsight outcomes: insight (help kids understand their own feelings and t
 - [Wool<!--2012->](https://www.amazon.com/dp/0358447836)
 - [Red Rising<!--2014->]()
 - [One Word Kill<!--2019->]()
--->
-
-<!--
-### Graphic Novels
-- [Understanding Comics<!--1993->](https://www.amazon.com/dp/006097625X)
-- [The Adventures of Johnny Bunko<!--2008->](https://www.amazon.com/dp/1594482918)
-- [Primates<!--2013->](https://www.amazon.com/dp/1596438657): When Flint or Fifi misbehave, or do something she doesn't want, she doesn't hit them. She gently stops them. And if that doesn't work, she still doesn't hit them - she distracts them instead. And touching. Always grooming and petting and touching.
-- [The Life-Changing Manga of Tidying Up<!--2017->](https://www.amazon.com/dp/0399580530)
 -->
 
 <!--
