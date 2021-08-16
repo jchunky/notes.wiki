@@ -1,3 +1,4 @@
+- [Feynman's Messenger Lectures](https://www.feynmanlectures.caltech.edu/messenger.html)
 - [HyperNormalisation](https://www.youtube.com/watch?v=thLgkQBFTPw&t=12s)
 - [Why We Won't Raise Our Kids in Suburbia](https://www.youtube.com/watch?v=ul_xzyCDT98)
 <!--
