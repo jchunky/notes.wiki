@@ -82,6 +82,7 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 -->
 
 ### Graphic Novel
+- [Feynman<!--2011-->](https://www.amazon.com/dp/1596432594)
 - [Primates<!--2013-->](https://www.amazon.com/dp/1596438657): When Flint or Fifi misbehave, or do something she doesn't want, she doesn't hit them. She gently stops them. And if that doesn't work, she still doesn't hit them - she distracts them instead. And touching. Always grooming and petting and touching.
 - [Sapiens<!--2020-->](https://www.amazon.com/dp/0063055082)
 <!--
