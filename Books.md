@@ -295,11 +295,8 @@ Big Five dimensions of personality: extraversion, agreeableness, conscientiousne
 - [Beyond Order<!--2021-->](https://www.amazon.com/dp/0593084640): Play games so that others want to play with you. Nature is both provider and threat.
 - [Your Turn<!--2021-->](https://www.amazon.com/dp/1250137772): How to be an adult. The difference between a child and an adult is that an adult holds himself accountable. How to mature = have to + learn + want; the problem is that helicopter parents eliminate the "have to". Flashlight: hand (intention), beam (attention), spotlight (awareness).
 <!--
-- [Braving the Wilderness](https://www.amazon.com/dp/0812995848): Acknowledge your pain, gain empathy.
-  - High lonesome: Civility and tolerance. Lack of tolerance for vulnerable, tough conversations is driving our self-sorting and disconnection.
-  - People are hard to hate close up, move in: Tell me more. Listen. Move conversations up a level. Talk about why someone feels their point is important. Dig into the real root of disagreement. Emotion behind answers hurts problem solving.
-  - Hold hands, with strangers: Collective moments of joy and pain. Joy: concerts, plays, sports. Pain: funerals. Common enemy intimacy, gossip, hate. Face-to-face contact.
-  - Strong back, soft front, wild heart: Foreboding joy vs gratitude.
+- [The Way of the Superior Man<!--1997->](http://www.amazon.com/dp/1622038320)
+- [Braving the Wilderness<!--2017->](https://www.amazon.com/dp/0812995848): Acknowledge your pain, gain empathy. High lonesome: Civility and tolerance. Lack of tolerance for vulnerable, tough conversations is driving our self-sorting and disconnection. People are hard to hate close up, move in: Tell me more. Listen. Move conversations up a level. Talk about why someone feels their point is important. Dig into the real root of disagreement. Emotion behind answers hurts problem solving. Hold hands, with strangers: Collective moments of joy and pain. Joy: concerts, plays, sports. Pain: funerals. Common enemy intimacy, gossip, hate. Face-to-face contact. Strong back, soft front, wild heart: Foreboding joy vs gratitude.
 -->
 
 ### Critical Thinking
