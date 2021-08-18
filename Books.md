@@ -36,6 +36,7 @@ Think deeply, make pictures, name things, strip away until only the essential is
 - [The Story of a Soul<!--1898-->](https://www.amazon.com/dp/0385029039)
 - [Surely You're Joking, Mr. Feynman<!--1985-->](https://www.amazon.com/dp/0393019217)
 - [Words of the Dragon<!--1997-->](https://www.amazon.com/dp/0804850003)
+- [Moneyball<!--2003-->](https://www.amazon.com/dp/0393324818)
 - [Eat Me<!--2008-->](https://www.amazon.com/dp/0307264939): Work 'with' people, not 'for' people. Only work with people you love. Create a system that forces confrontation and filters out relationships that lack mutual love.
 - [Hillbilly Elegy<!--2016-->](https://www.amazon.com/dp/0062300547)
 - [Arbitrary Stupid Goal<!--2017-->](https://www.amazon.com/dp/0374105863)
