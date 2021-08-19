@@ -301,7 +301,7 @@ Big Five dimensions of personality: extraversion, agreeableness, conscientiousne
 
 ### Critical Thinking
 - [Human Nature After Darwin<!--1999-->](http://www.amazon.com/dp/0415212448): An introduction to critical thinking.
-- [Good Strategy Bad Strategy<!--2011-->](http://www.amazon.com/dp/0307886239): <details><summary>
+- [**Good Strategy Bad Strategy<!--2011-->**](http://www.amazon.com/dp/0307886239): <details><summary>
 Strategy: a diagnosis, a guiding policy, and coherent action. Walmart redefined store to be a network. Walmart had a design of complementary policies that competitors could not benefit from if they did not understand and adopt the whole design.</summary> 
 US cold war strategy: use your relative advantages to impose out-of-proportion costs on the opposition and complicate his problems of competing with you. Bad strategy: fluff, failure to face the challenge, mistaking goals for strategy, bad strategic objectives.
   </details>  
