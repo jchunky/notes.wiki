@@ -301,7 +301,7 @@ Big Five dimensions of personality: extraversion, agreeableness, conscientiousne
 
 ### Critical Thinking
 - [Human Nature After Darwin<!--1999-->](http://www.amazon.com/dp/0415212448): An introduction to critical thinking.
-- [Good Strategy Bad Strategy<!--2011-->](http://www.amazon.com/dp/0307886239): Strategy: a diagnosis, a guiding policy, and coherent action. Walmart redefined store to be a network. Walmart had a design of complementary policies that competitors could not benefit from if they did not understand and adopt the whole design. US cold war strategy: use your relative advantages to impose out-of-proportion costs on the opposition and complicate his problems of competing with you.
+- [Good Strategy Bad Strategy<!--2011-->](http://www.amazon.com/dp/0307886239): Strategy: a diagnosis, a guiding policy, and coherent action. Walmart redefined store to be a network. Walmart had a design of complementary policies that competitors could not benefit from if they did not understand and adopt the whole design. US cold war strategy: use your relative advantages to impose out-of-proportion costs on the opposition and complicate his problems of competing with you. Bad strategy: fluff, failure to face the challenge, bad strategic objectives.
 - [Algorithms to Live By<!--2016-->](https://www.amazon.com/dp/1627790365): How to apply computer algorithms to solve human problems.
 - [Super Thinking<!--2019-->](https://www.amazon.com/dp/0525533583): <details><summary>
 Consensus-Contrarian Matrix. Secret. Why now? Product/Market Fit. Resonant Frequency. Customer Development. OODA Loop. Pivot. Jobs To Be Done. Bright Spots. Idea Maze. Heat Seeking Missiles. Moat. Cargo Cult. Circle of Competence.</summary> 
