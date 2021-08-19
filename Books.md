@@ -1,7 +1,7 @@
 ### History
 - [**Sapiens<!--2011-->**](https://www.amazon.com/dp/0062316095): The history of humanity. The arrow of history. Impacted how I think about colonialism, religion, and money.
 - [**Zealot<!--2013-->**](https://www.amazon.com/dp/140006922X): The history of Jesus Christ and the creation of Christianity.
-- [**Origin Story<!--2018-->**](https://www.amazon.com/dp/0316392014): The drive toward systems of increasing complexity in history.
+- [**Origin Story<!--2018-->**](https://www.amazon.com/dp/0316392006): The drive toward systems of increasing complexity in history.
 <!--
 - [The Lessons of History](http://www.amazon.com/dp/143914995X)
 -->
@@ -29,14 +29,14 @@ Think deeply, make pictures, name things, strip away until only the essential is
 -->
 
 ### Math <!--6th century bc-->
-- [**Arithmetic<!--2017-->**](https://www.amazon.com/dp/067423751X): The history of counting.
+- [**Arithmetic<!--2017-->**](https://www.amazon.com/dp/0674972236): The history of counting.
 
 ### Biography <!--5th century bc-->
 - [The Autobiography of Benjamin Franklin<!--1791-->](https://www.amazon.com/dp/0393935612)
 - [The Story of a Soul<!--1898-->](https://www.amazon.com/dp/0385029039)
 - [Surely You're Joking, Mr. Feynman<!--1985-->](https://www.amazon.com/dp/0393019217)
 - [Words of the Dragon<!--1997-->](https://www.amazon.com/dp/0804850003)
-- [Moneyball<!--2003-->](https://www.amazon.com/dp/0393324818)
+- [Moneyball<!--2003-->](https://www.amazon.com/dp/0393057658)
 - [Eat Me<!--2008-->](https://www.amazon.com/dp/0307264939): Work 'with' people, not 'for' people. Only work with people you love. Create a system that forces confrontation and filters out relationships that lack mutual love.
 - [Hillbilly Elegy<!--2016-->](https://www.amazon.com/dp/0062300547)
 - [Arbitrary Stupid Goal<!--2017-->](https://www.amazon.com/dp/0374105863)
@@ -44,7 +44,7 @@ Think deeply, make pictures, name things, strip away until only the essential is
 - [Make Life Beautiful<!--2020-->](https://www.amazon.com/dp/0785233873)
 
 ### Fiction <!--1170-->
-- [Stories of Your Life and Others<!--2002-->](https://www.amazon.com/dp/1101972122)
+- [Stories of Your Life and Others<!--2002-->](https://www.amazon.com/dp/076530418X)
 - [The Emperor's Soul<!--2012-->](https://www.amazon.com/dp/1616960922)
 - [**Exhalation<!--2019-->**](https://www.amazon.com/dp/1101947888): Entropy. AI emergence as children being nurtured. Multiple dimensions as source of addiction. Self-deception in personal narratives. Evidence of both God and that we are not the center. Proof that we have no free will.
 
@@ -109,7 +109,7 @@ We crave suburbs and lawns because they mimic the savannahs, but the suburbs are
   </details> 
 
   - [In Defense of Food<!--2008-->](https://www.amazon.com/dp/1594201455): Eat food. Not too much. Mostly plants.
-  - [Why We Get Fat<!--2010-->](http://www.amazon.com/dp/0307474259): Body weight is not determined by calorie intake. It's determined by insulin levels. Insulin levels are determined by the amount of sugar and carbs consumed.
+  - [Why We Get Fat<!--2010-->](http://www.amazon.com/dp/0307272702): Body weight is not determined by calorie intake. It's determined by insulin levels. Insulin levels are determined by the amount of sugar and carbs consumed.
   - [Fast Carbs, Slow Carbs<!--2020-->](http://www.amazon.com/dp/0062996975): Avoid processed foods, processed meat, bread, breakfast cereals, pop, juice, smoothies. Eat mostly plants. Carbs cause high blood sugar levels, which cause diabetes. Saturated fats cause high cholesterol blood levels, which cause cardiovascular disease.
 - Exercise
   - [Body by Science<!--2009-->](https://www.amazon.com/dp/0071597174): <details><summary>
@@ -146,8 +146,8 @@ Live as if you were living already for the second time and as if you had acted t
 
   - [The Road Less Traveled<!--1978-->](http://www.amazon.com/dp/0743243153): On infatuation, love, and the development of ego boundaries.
   - [The Developing Mind<!--1999-->](https://www.amazon.com/dp/1462542751): The brain is principally a tool for social navigation. Consequently, the most influential stimulus in the development of a child is the quality of the emotional interaction the child has with adults.
-  - [When the Body Says No<!--2003-->](https://www.amazon.com/dp/0470923350): If you don't say "no", your body will do so in the form of illness.
-  - [In the Realm of Hungry Ghosts<!--2007-->](https://www.amazon.com/dp/155643880X): <details><summary>
+  - [When the Body Says No<!--2003-->](https://www.amazon.com/dp/1630262560): If you don't say "no", your body will do so in the form of illness.
+  - [In the Realm of Hungry Ghosts<!--2007-->](https://www.amazon.com/dp/B01MQZYGUV): <details><summary>
 Lack of attunement in the first 3 years of life makes people vulnerable to addiction. Attunement happens when a child feels understood, accepted, mirrored. </summary> 
 Bare attention. Counter will: we naturally resist external and internal imposition. Shame destroys motivation. Functional differentiation is the ability to function depending on certain conditions in the environments. Basic differentiation is the ability to function independent of the environmental context.
   </details>
@@ -254,7 +254,7 @@ Read first chapter.</summary>
 Fact questions vs theme questions. Pre-read. Summarize each paragraph in the margins of the book. Keep a journal for new words. Mini-map: thesis, example of thesis, support thesis, attack thesis, different opinion of thesis. Plays: prologue, conflict, climax, epilogue. Natural sciences: highlight key words and ideas, translates technical terms into everyday language. Journalism: identify argument, facts, opinion. Poems: read aloud. Fiction: theme marking, images, characters. Humanities: translate technical terms into everyday language. Social sciences: trace theme, primary vs secondary facts.
   </details>
 - Be intentional about your habits
-  - [The Miracle Morning<!--2012-->](https://www.amazon.com/dp/0979019710): Keep a metrics journal. Develop self-awareness. Change your relationship with yourself to intentionally become the person you want to be.
+  - [The Miracle Morning<!--2012-->](https://www.amazon.com/dp/097901977X): Keep a metrics journal. Develop self-awareness. Change your relationship with yourself to intentionally become the person you want to be.
   - [Better Than Before<!--2015-->](https://www.amazon.com/dp/0385348614): Know thyself. Do only once or every day.
   - [**Atomic Habits<!--2018-->**](https://www.amazon.com/dp/0735211299): Identity and habits form a feedback loop. Point and call: make all habits conscious. Inventory and evaluate all habits. Habit stacking. One space, one use. Social norms. Fall in love with boredom.
 <!--
@@ -273,7 +273,7 @@ Fact questions vs theme questions. Pre-read. Summarize each paragraph in the mar
 Deliberate practice. Build rare and valuable skills. Don't acquire responsibility too quickly. People will try to keep you on a traditional path. Do what people are willing to pay you for. Focus on just beyond the current cutting edge. Place little bets, working one-month prototypes.</summary> 
 Projects are successful if they compel people to remark about them, and they are launched in a venue conducive to such remarking.
   </details> 
-- [**How to Fail at Almost Everything and Still Win Big<!--2013-->**](https://www.amazon.com/dp/0241003709): <details><summary>
+- [**How to Fail at Almost Everything and Still Win Big<!--2013-->**](https://www.amazon.com/dp/1591846919): <details><summary>
 Consistency is the best marker of truth. Use lack of embarrassment to conduct aggressive experiments. Passion is bullshit. Passionate people over-invest in unlikely goals.</summary>
 Timing is often the biggest component of success; try different things until you get the timing right by luck. Systems trump goals. Produce something that was easy to reproduce in unlimited quantities. Deciding vs wanting. If you want success, figure out the price, then pay it. Our obsession with generosity causes people to think in the short term. Take care of yourself first, so you can do a better job of being generous in the long run. Wealth produces altruism, since lack of concern over your own basic needs leads to focusing outwards. One main metric: your energy. Capitalism inspires people to work hard, to take reasonable risks, and to create value for customers. Simplifiers vs optimizers. If the situation involves communication with others, simplification is almost always the right answer. Pick practical illusions. Adopt ways of looking at the world that have a positive impact on you. Things that will someday work out well start out well. Things that will never work out start out bad and stay that way. Good + Good > Excellent. Read primarily for pleasure to ensure that you develop the habit of reading, which will naturally snowball into expanding knowledge. No criticism. Praise. The vast majority of decision are completely irrational. Story: setup, twist, punch line or thought. To overcome shyness, act. Pessimism is often a failure of imagination. The big five: flexible schedule, imagination, sleep, diet, exercise. You can reprogram your food preferences. <!-- Power of simplicity. Failure is a resource that can be managed. Fail towards success. Execution is more valuable than ideas. Seek opportunities in which you have an advantage. Learn skills. Acquire knowledge. Don't trust experts. Don't trust your personal investment intuition. Appearance matters. Affirmations. The most important form of selfishness involves spending time on your fitness, eating right, pursuing your career, and still spending quality time with your family and friends. Each Unnecessary Word = $100. Volunteers only. The tendency to make irrational comparisons. Business writing: remove unnecessary words; use direct, rather than passive, voice. Persuasion: because, would you mind, i'm not interested, i don't do that, i have a rule, i just wanted to clarify, is there anything you can do for me, thank you, decisiveness, energy, insanity. -->
   </details> 
