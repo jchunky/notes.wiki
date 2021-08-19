@@ -36,7 +36,7 @@ Think deeply, make pictures, name things, strip away until only the essential is
 - [The Story of a Soul<!--1898-->](https://www.amazon.com/dp/0385029039)
 - [Surely You're Joking, Mr. Feynman<!--1985-->](https://www.amazon.com/dp/0393019217)
 - [Words of the Dragon<!--1997-->](https://www.amazon.com/dp/0804850003)
-- [Moneyball<!--2003-->](https://www.amazon.com/dp/0393057658)
+- [Moneyball<!--2003-->](https://www.amazon.com/dp/0393324818)
 - [Eat Me<!--2008-->](https://www.amazon.com/dp/0307264939): Work 'with' people, not 'for' people. Only work with people you love. Create a system that forces confrontation and filters out relationships that lack mutual love.
 - [Hillbilly Elegy<!--2016-->](https://www.amazon.com/dp/0062300547)
 - [Arbitrary Stupid Goal<!--2017-->](https://www.amazon.com/dp/0374105863)
@@ -44,7 +44,7 @@ Think deeply, make pictures, name things, strip away until only the essential is
 - [Make Life Beautiful<!--2020-->](https://www.amazon.com/dp/0785233873)
 
 ### Fiction <!--1170-->
-- [Stories of Your Life and Others<!--2002-->](https://www.amazon.com/dp/076530418X)
+- [Stories of Your Life and Others<!--2002-->](https://www.amazon.com/dp/1101972122)
 - [The Emperor's Soul<!--2012-->](https://www.amazon.com/dp/1616960922)
 - [**Exhalation<!--2019-->**](https://www.amazon.com/dp/1101947888): Entropy. AI emergence as children being nurtured. Multiple dimensions as source of addiction. Self-deception in personal narratives. Evidence of both God and that we are not the center. Proof that we have no free will.
 
@@ -255,7 +255,7 @@ Fact questions vs theme questions. Pre-read. Summarize each paragraph in the mar
   </details>
 - Be intentional about your habits
   - [The Miracle Morning<!--2012-->](https://www.amazon.com/dp/097901977X): Keep a metrics journal. Develop self-awareness. Change your relationship with yourself to intentionally become the person you want to be.
-  - [Better Than Before<!--2015-->](https://www.amazon.com/dp/0385348614): Know thyself. Do only once or every day.
+  - [Better Than Before<!--2015-->](https://www.amazon.com/dp/1444769014): Know thyself. Do only once or every day.
   - [**Atomic Habits<!--2018-->**](https://www.amazon.com/dp/0735211299): Identity and habits form a feedback loop. Point and call: make all habits conscious. Inventory and evaluate all habits. Habit stacking. One space, one use. Social norms. Fall in love with boredom.
 <!--
 - [Digital Barbarism<!--2009->](https://www.amazon.com/dp/0061733113)
