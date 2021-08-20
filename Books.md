@@ -342,7 +342,7 @@ How to choose constraints: mutability, minimal change, consistency. How to refra
 - Write well
   - [The Elements of Style<!--1918-->](https://www.amazon.com/dp/0205313426): Writing style guide.
   - [On Writing Well<!--1976-->](https://www.amazon.com/dp/0060891548): Write for yourself.
-  - [10 Steps to Successful Business Writing<!--2008-->](https://www.amazon.com/dp/1947308300)
+  - [**10 Steps to Successful Business Writing<!--2008-->**](https://www.amazon.com/dp/1947308300)
   - [Writing to Persuade<!--2019-->](https://www.amazon.com/dp/1631493051): Summarize other people's work as deliberate practice. Be concise. Use conversational tone. Speak to the moral values of your audience. Be concrete. Be personal. Share your personal narrative. Be curious; ask questions. Avoid jargon. Edit. Set the frame.
 - Speak well
   - [Words That Work In Business<!--2010-->](https://www.amazon.com/dp/1934336157): A simple recipe for how to apply Non-Violent Communication.
