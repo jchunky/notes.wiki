@@ -35,7 +35,7 @@ Think deeply, make pictures, name things, strip away until only the essential is
 ### Biography <!--5th century bc-->
 - [The Autobiography of Benjamin Franklin<!--1791-->](https://www.amazon.com/dp/0393935612)
 - [The Story of a Soul<!--1898-->](https://www.amazon.com/dp/0385029039)
-- [Surely You're Joking, Mr. Feynman<!--1985-->](https://www.amazon.com/dp/0393019217)
+- [**Surely You're Joking, Mr. Feynman<!--1985-->**](https://www.amazon.com/dp/0393019217)
 - [Words of the Dragon<!--1997-->](https://www.amazon.com/dp/0804850003)
 - [Moneyball<!--2003-->](https://www.amazon.com/dp/0393324818)
 - [Eat Me<!--2008-->](https://www.amazon.com/dp/0307264939): Work 'with' people, not 'for' people. Only work with people you love. Create a system that forces confrontation and filters out relationships that lack mutual love.
