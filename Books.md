@@ -104,7 +104,7 @@ Eat only at the table, only sitting down. Never eat out of cartons. Use real pla
 Only eat meat 2 to 3 times a week. Take stairs. Use weights in later life.
   </details> 
 
-  - [**Waistland<!--2007-->**](https://www.amazon.com/dp/0393062163):<details><summary>
+  - [Waistland<!--2007-->](https://www.amazon.com/dp/0393062163):<details><summary>
 Children benefit more from less competitive physical activity. Anorexics benefit from exercise, since it helps them reframe weight gain. Exercise one hour every day. The cuckoo egg receives more attention because it is bigger.</summary> 
 We crave suburbs and lawns because they mimic the savannahs, but the suburbs are unhealthy because no one walks.
   </details> 
