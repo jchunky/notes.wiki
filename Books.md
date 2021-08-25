@@ -578,3 +578,30 @@ Three mindsight outcomes: insight (help kids understand their own feelings and t
 - [The Contemporary Superhero Film<!--2020->](https://www.amazon.com/dp/023119241X): All genres move through 3 stages: exploration and discovery, self-referential, parody. Superhero movies are simplistic, escapist, wish fullfilment. These movies do not address or challenge the main problems of society. Protagonists are white, male, heterosexual, and US-centric. Before 'Wonder Woman' (2017), there is only 'Catwoman' (2004), 'Elektra' (2005), and 'My Super Ex-Girlfriend' (2006). Before 'Black Panther' (2018), there is only 'Blade' (1998) and 'Hancock' (2008). Genre: modern western; individual tragedy: revenge; villains: evil; problems can be solved by violence; powers: we can somehow have exceptionally talented individuals solve our problems; vigilantes: it's okay for the exceptional to break the law; the most difficult problems are easy to solve; the most difficult problems are related to individuals; we can perceive what is real and significant; we can trust our feelings and motivations; identity: work alone; mission.
 - [Panthers, Hulks and Ironhearts<!--2021->](https://www.amazon.com/dp/1978809212): Supernormal stimuli: CGI, what if, multiplicity, crossover events. New heroes: Miles Morales (2011), Kamala Khan (2013), Jane Foster (2014), Falcon (2014), X-23 (2015), Amadeus Cho (2015), Ironheart (2016). Marvel got the old heroes to acknowledge and admire the new heroes. In 2015, Iceman comes out as gay. Spider-Verse (2018): Miles Morales makes race significant by making race a non-issue.
 -->
+
+<!--
+### Young Readers Edition
+- [Your Food Is Fooling You<!--2012->](https://www.amazon.com/dp/1596438312): Eat at mealtimes. Don't snack. Don't eat while doing something else, like watching TV.
+- [The Omnivore's Dilemma<!--2015->](https://www.amazon.com/dp/1101993839): Prefer local. Prefer grass-fed beef. Prefer free-range chickens. Prefer organic. 
+- [Principles for Success<!--2019->](https://www.amazon.com/dp/1982147210): <details><summary>
+The things that we strive for are just the bait...the struggle to get them with people that we care about gives us the personal evolution and the meaningful relationships that are the real rewards. </summary>
+I no longer wanted to get to the other side of the jungle to reach the rewards. I instead wanted to stay in the jungle, struggling to be successful with people I cared about. With time, the success of the mission and the well-being of other people became more important than my own success. You will probably underestimate your needs and overestimate what you will end up with down the road. So calculate carefully and then double what you estimate.</details>
+- [Elon Musk<!--2017->](https://www.amazon.com/dp/0062463276)
+- [Startalk<!--2018->](https://www.amazon.com/dp/1426330871)
+- [Charles Darwin's On the origin of species<!--2018->](https://www.amazon.com/dp/1481462490)
+- [How we got to now<!--2018->](https://www.amazon.com/dp/0425287785)
+- [Shoe dog<!--2019->](https://www.amazon.com/dp/1534401199)
+- [The disappearing spoon<!--2019->](https://www.amazon.com/dp/0316388270)
+-->
+
+<!--
+### Graphic Novel
+- [Feynman<!--2011->](https://www.amazon.com/dp/1596432594)
+- [Primates<!--2013->](https://www.amazon.com/dp/1596438657): When Flint or Fifi misbehave, or do something she doesn't want, she doesn't hit them. She gently stops them. And if that doesn't work, she still doesn't hit them - she distracts them instead. And touching. Always grooming and petting and touching.
+- [The Imitation Game<!--2016->](https://www.amazon.com/dp/1419718932)
+- [Hawking<!--2019->](https://www.amazon.com/dp/1626720258)
+- [Sapiens<!--2020->](https://www.amazon.com/dp/0063055082)
+- [Understanding Comics<!--1993->](https://www.amazon.com/dp/006097625X)
+- [The Adventures of Johnny Bunko<!--2008->](https://www.amazon.com/dp/1594482918)
+- [The Life-Changing Manga of Tidying Up<!--2017->](https://www.amazon.com/dp/0399580530)
+-->
