@@ -47,7 +47,7 @@ Think deeply, make pictures, name things, strip away until only the essential is
 ### Fiction <!--1170-->
 - [Stories of Your Life and Others<!--2002-->](https://www.amazon.com/dp/1101972122)
 - [The Emperor's Soul<!--2012-->](https://www.amazon.com/dp/1616960922)
-- [**Exhalation<!--2019-->**](https://www.amazon.com/dp/1101947888): Entropy. AI emergence as children being nurtured. Multiple dimensions as source of addiction. Self-deception in personal narratives. Evidence of both God and that we are not the center. Proof that we have no free will.
+- [**Exhalation<!--2019-->**](https://www.amazon.com/dp/1101947888)<!--: Entropy. AI emergence as children being nurtured. Multiple dimensions as source of addiction. Self-deception in personal narratives. Evidence of both God and that we are not the center. Proof that we have no free will.-->
 
 <!--
 ### Science <!--1175->
