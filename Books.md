@@ -238,7 +238,7 @@ Internet and television create attention deficit disorder and low frustration re
 
   - [Ten Arguments for Deleting Your Social Media Accounts Right Now<!--2018-->](http://www.amazon.com/dp/125019668X)
   - [Digital Minimalism<!--2019-->](https://www.amazon.com/dp/0525536515): We are losing the capacity for solace. High quality leisure. Renunciation creates more well being than the benefits of what is being renounced. This is only true if the person renouncing has a clear picture of what they value, and how the act of renunciation is optimizing for what they value.
-  - [How to Do Nothing<!--2019-->](https://www.amazon.com/dp/1612197493): Reframe: see that others may have a bad day or urgent needs. 3D Render. Digital news is context free: lacking connection to time and place. Self-discipline has no hope against the algorithms of social media; equally likely to use mindfulness to win against a chess AI. Manifest dismantling. Do-nothing farming.
+  - [**How to Do Nothing<!--2019-->**](https://www.amazon.com/dp/1612197493): Reframe: see that others may have a bad day or urgent needs. 3D Render. Digital news is context free: lacking connection to time and place. Self-discipline has no hope against the algorithms of social media; equally likely to use mindfulness to win against a chess AI. Manifest dismantling. Do-nothing farming.
 - Eliminate clutter
   - [Getting Things Done<!--2001-->](http://www.amazon.com/dp/0143126563): The brain is a poor tool for holding to do lists.
   - [The Life-Changing Magic of Tidying Up<!--2011-->](https://www.amazon.com/dp/1607747308): Minimalism plus optimizing for joy.
@@ -256,7 +256,7 @@ Fact questions vs theme questions. Pre-read. Summarize each paragraph in the mar
   </details>
 - Be intentional about your habits
   - [The Miracle Morning<!--2012-->](https://www.amazon.com/dp/097901977X): Keep a metrics journal. Develop self-awareness. Change your relationship with yourself to intentionally become the person you want to be.
-  - [Better Than Before<!--2015-->](https://www.amazon.com/dp/1444769014): Know thyself. Do only once or every day.
+  - [**Better Than Before<!--2015-->**](https://www.amazon.com/dp/1444769014): Know thyself. Do only once or every day.
   - [**Atomic Habits<!--2018-->**](https://www.amazon.com/dp/0735211299): Identity and habits form a feedback loop. Point and call: make all habits conscious. Inventory and evaluate all habits. Habit stacking. One space, one use. Social norms. Fall in love with boredom.
 <!--
 - [Digital Barbarism<!--2009->](https://www.amazon.com/dp/0061733113)
