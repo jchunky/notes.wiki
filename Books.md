@@ -583,9 +583,6 @@ Three mindsight outcomes: insight (help kids understand their own feelings and t
 ### Young Readers Edition
 - [Your Food Is Fooling You<!--2012-->](https://www.amazon.com/dp/1596438312): Eat at mealtimes. Don't snack. Don't eat while doing something else, like watching TV.
 - [The Omnivore's Dilemma<!--2015-->](https://www.amazon.com/dp/1101993839): Prefer local. Prefer grass-fed beef. Prefer free-range chickens. Prefer organic. 
-- [Principles for Success<!--2019-->](https://www.amazon.com/dp/1982147210): <details><summary>
-The things that we strive for are just the bait...the struggle to get them with people that we care about gives us the personal evolution and the meaningful relationships that are the real rewards. </summary>
-I no longer wanted to get to the other side of the jungle to reach the rewards. I instead wanted to stay in the jungle, struggling to be successful with people I cared about. With time, the success of the mission and the well-being of other people became more important than my own success. You will probably underestimate your needs and overestimate what you will end up with down the road. So calculate carefully and then double what you estimate.</details>
 <!--
 - [Elon Musk<!--2017->](https://www.amazon.com/dp/0062463276)
 - [Startalk<!--2018->](https://www.amazon.com/dp/1426330871)
@@ -593,17 +590,22 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 - [How we got to now<!--2018->](https://www.amazon.com/dp/0425287785)
 - [Shoe dog<!--2019->](https://www.amazon.com/dp/1534401199)
 - [The disappearing spoon<!--2019->](https://www.amazon.com/dp/0316388270)
+- [Principles for Success<!--2019->](https://www.amazon.com/dp/1982147210): <details><summary>
+The things that we strive for are just the bait...the struggle to get them with people that we care about gives us the personal evolution and the meaningful relationships that are the real rewards. </summary>
+I no longer wanted to get to the other side of the jungle to reach the rewards. I instead wanted to stay in the jungle, struggling to be successful with people I cared about. With time, the success of the mission and the well-being of other people became more important than my own success. You will probably underestimate your needs and overestimate what you will end up with down the road. So calculate carefully and then double what you estimate.</details>
 -->
 
 ### Graphic Novel
 - [Understanding Comics<!--1993-->](https://www.amazon.com/dp/006097625X)
-- [The Adventures of Johnny Bunko<!--2008-->](https://www.amazon.com/dp/1594482918)
 - [Feynman<!--2011-->](https://www.amazon.com/dp/1596432594)
 - [Primates<!--2013-->](https://www.amazon.com/dp/1596438657): When Flint or Fifi misbehave, or do something she doesn't want, she doesn't hit them. She gently stops them. And if that doesn't work, she still doesn't hit them - she distracts them instead. And touching. Always grooming and petting and touching.
 - [The Imitation Game<!--2016-->](https://www.amazon.com/dp/1419718932)
-- [The Life-Changing Manga of Tidying Up<!--2017-->](https://www.amazon.com/dp/0399580530)
 - [Hawking<!--2019-->](https://www.amazon.com/dp/1626720258)
 - [Naturalist<!--2020-->](https://www.amazon.com/dp/1610919580): <details><summary>Sociobiology. Genetic determinism. Humans inherit a propensity to acquire behavior and social structure, a propensity shared by enough people that we call it "human nature". The channels of our psychological development are nevertheless cut more deeply by the genes in certain directions. So, while cultures vary greatly, they converge toward these traits. </summary> 
 Genes could determine aggression, altruism, and other behaviors. Heredity interacts with environment to create a gravitational pull toward a fixed mean. Assumptions called into question: biology can play no contributory role in the social sciences; different cultures must be accorded moral equivalency, and deserve respect; the cultures of oppressed peoples are to be specially valued, because the histories of cultural conflict are written by the victors. Tribalism and gender differences might then be judged unavoidable, and class differences and war in some manner might seem "natural". Because people unquestionably vary in hereditary physical traits, they might also differ irreversibly in personal and emotional attributes. Biodiversity. Greatest problem of modern life: mass extinction due to loss of biodiversity. Biophilia: the "ideal" habitat most people pick if given a free choice: near a lake, ocean; on a hill, bluff, prominence; in a park-like environment; close to ground, with small or finely divided leaves; it happens that this archetype fits a tropical savanna of the kind prevailing in Africa, where humanity evolved for several millions of years.
   </details> 
 - [Sapiens<!--2020-->](https://www.amazon.com/dp/0063055082)
+<!--
+- [The Adventures of Johnny Bunko<!--2008->](https://www.amazon.com/dp/1594482918)
+- [The Life-Changing Manga of Tidying Up<!--2017->](https://www.amazon.com/dp/0399580530)
+-->
