@@ -580,13 +580,13 @@ Three mindsight outcomes: insight (help kids understand their own feelings and t
 - [Panthers, Hulks and Ironhearts<!--2021->](https://www.amazon.com/dp/1978809212): Supernormal stimuli: CGI, what if, multiplicity, crossover events. New heroes: Miles Morales (2011), Kamala Khan (2013), Jane Foster (2014), Falcon (2014), X-23 (2015), Amadeus Cho (2015), Ironheart (2016). Marvel got the old heroes to acknowledge and admire the new heroes. In 2015, Iceman comes out as gay. Spider-Verse (2018): Miles Morales makes race significant by making race a non-issue.
 -->
 
-<!--
 ### Young Readers Edition
-- [Your Food Is Fooling You<!--2012->](https://www.amazon.com/dp/1596438312): Eat at mealtimes. Don't snack. Don't eat while doing something else, like watching TV.
-- [The Omnivore's Dilemma<!--2015->](https://www.amazon.com/dp/1101993839): Prefer local. Prefer grass-fed beef. Prefer free-range chickens. Prefer organic. 
-- [Principles for Success<!--2019->](https://www.amazon.com/dp/1982147210): <details><summary>
+- [Your Food Is Fooling You<!--2012-->](https://www.amazon.com/dp/1596438312): Eat at mealtimes. Don't snack. Don't eat while doing something else, like watching TV.
+- [The Omnivore's Dilemma<!--2015-->](https://www.amazon.com/dp/1101993839): Prefer local. Prefer grass-fed beef. Prefer free-range chickens. Prefer organic. 
+- [Principles for Success<!--2019-->](https://www.amazon.com/dp/1982147210): <details><summary>
 The things that we strive for are just the bait...the struggle to get them with people that we care about gives us the personal evolution and the meaningful relationships that are the real rewards. </summary>
 I no longer wanted to get to the other side of the jungle to reach the rewards. I instead wanted to stay in the jungle, struggling to be successful with people I cared about. With time, the success of the mission and the well-being of other people became more important than my own success. You will probably underestimate your needs and overestimate what you will end up with down the road. So calculate carefully and then double what you estimate.</details>
+<!--
 - [Elon Musk<!--2017->](https://www.amazon.com/dp/0062463276)
 - [Startalk<!--2018->](https://www.amazon.com/dp/1426330871)
 - [Charles Darwin's On the origin of species<!--2018->](https://www.amazon.com/dp/1481462490)
