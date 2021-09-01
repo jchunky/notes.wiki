@@ -34,7 +34,6 @@
   - [Enable mnemonics](https://stackoverflow.com/questions/44542792/how-to-access-mnemonics-in-intellij-2017-on-mac/44543906#44543906): For enabling keyboard shortcuts in dialog prompts during refactoring.
   - [entr](#developer-setup): Use to run tests.
   - [File Watcher](https://www.jetbrains.com/help/ruby/using-file-watchers.html): Create [a File Watcher to format Ruby on save](https://drive.google.com/file/d/1wymnwG_ZO5nj32Rhkh_vMN3JdQWSltW2/view?usp=sharing) using [a script which calls RuboCop](https://github.com/jchunky/dotfiles/blob/main/.bin/format_ruby). A script is necessary to ensure that 'bundle exec' is used to call RuboCop. You can make the File Watcher global across projects.
-  - [fzf](https://github.com/junegunn/fzf#key-bindings-for-command-line): Use <Control+T> to select file; use <Control+R> to select from history; use 'kill -9 <Tab>' to select process id.
   - [Prettier RubyMine plugin](https://www.jetbrains.com/help/ruby/prettier.html): Format JavaScript on save.
 - [Sublime Text](http://www.sublimetext.com/): My preferred text editor.
 
@@ -101,6 +100,7 @@
 - [entr](https://github.com/eradman/entr): A utility for running arbitrary commands when files change.
   - [Run JavaScript tests](https://github.com/jchunky/dotfiles/blob/main/.bin/.seed_js/run)
   - [Run Ruby tests](https://github.com/jchunky/dotfiles/blob/main/.bin/.seed_ruby/run)
+- [fzf](https://github.com/junegunn/fzf#key-bindings-for-command-line): Use <Control+T> to select file; use <Control+R> to select from history; use 'kill -9 <Tab>' to select process id.
 - [Homebrew](https://brew.sh/): Package Manager for macOS.
   - [brew bundle](https://github.com/Homebrew/homebrew-bundle): Bundler for Homebrew.
   - [brew rmtree](https://github.com/beeftornado/homebrew-rmtree): Remove a formula and its unused dependencies.
