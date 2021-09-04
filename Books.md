@@ -298,6 +298,7 @@ Big Five dimensions of personality: extraversion, agreeableness, conscientiousne
 - [The Way of the Superior Man<!--1997->](http://www.amazon.com/dp/1622038320)
 - [Braving the Wilderness<!--2017->](https://www.amazon.com/dp/0812995848): Acknowledge your pain, gain empathy. High lonesome: Civility and tolerance. Lack of tolerance for vulnerable, tough conversations is driving our self-sorting and disconnection. People are hard to hate close up, move in: Tell me more. Listen. Move conversations up a level. Talk about why someone feels their point is important. Dig into the real root of disagreement. Emotion behind answers hurts problem solving. Hold hands, with strangers: Collective moments of joy and pain. Joy: concerts, plays, sports. Pain: funerals. Common enemy intimacy, gossip, hate. Face-to-face contact. Strong back, soft front, wild heart: Foreboding joy vs gratitude.
 - [Everything Is F*cked<!--2019->](https://www.amazon.com/dp/0062888439): We are hardcoded for 7 happiness. You will never be happier than right now. Now is the happiest point of your life.
+- [Congratulations, by the way]
 -->
 
 ### Critical Thinking
@@ -593,6 +594,7 @@ Three mindsight outcomes: insight (help kids understand their own feelings and t
 - [Principles for Success<!--2019->](https://www.amazon.com/dp/1982147210): <details><summary>
 The things that we strive for are just the bait...the struggle to get them with people that we care about gives us the personal evolution and the meaningful relationships that are the real rewards. </summary>
 I no longer wanted to get to the other side of the jungle to reach the rewards. I instead wanted to stay in the jungle, struggling to be successful with people I cared about. With time, the success of the mission and the well-being of other people became more important than my own success. You will probably underestimate your needs and overestimate what you will end up with down the road. So calculate carefully and then double what you estimate.</details>
+- [The young adult's guide to investing]
 -->
 
 ### Graphic Novel
@@ -608,4 +610,11 @@ Genes could determine aggression, altruism, and other behaviors. Heredity intera
 <!--
 - [The Adventures of Johnny Bunko<!--2008->](https://www.amazon.com/dp/1594482918)
 - [The Life-Changing Manga of Tidying Up<!--2017->](https://www.amazon.com/dp/0399580530)
+- [Cub]
+- [Guts]
+- [Happiness will follow]
+- [How I survived: four nights on the ice]
+- [Invisible differences]
+- [Please don't step on my JNCO jeans]
+- [Sylvie]
 -->
