@@ -32,22 +32,26 @@ Think deeply, make pictures, name things, strip away until only the essential is
 ### Math <!--6th century bc-->
 - [**Arithmetic<!--2017-->**](https://www.amazon.com/dp/0674972236): The history of counting.
 
-### Biography <!--5th century bc-->
-- [The Autobiography of Benjamin Franklin<!--1791-->](https://www.amazon.com/dp/0393935612)
-- [The Story of a Soul<!--1898-->](https://www.amazon.com/dp/0385029039)
-- [**Surely You're Joking, Mr. Feynman<!--1985-->**](https://www.amazon.com/dp/0393019217)
-- [Words of the Dragon<!--1997-->](https://www.amazon.com/dp/0804850003)
-- [Moneyball<!--2003-->](https://www.amazon.com/dp/0393324818)
-- [Eat Me<!--2008-->](https://www.amazon.com/dp/0307264939): Work 'with' people, not 'for' people. Only work with people you love. Create a system that forces confrontation and filters out relationships that lack mutual love.
-- [Hillbilly Elegy<!--2016-->](https://www.amazon.com/dp/0062300547)
-- [Arbitrary Stupid Goal<!--2017-->](https://www.amazon.com/dp/0374105863)
-- [Educated<!--2018-->](https://www.amazon.com/dp/0399590501)
-- [Make Life Beautiful<!--2020-->](https://www.amazon.com/dp/0785233873)
+<!--
+### Biography <!--5th century bc->
+- [The Autobiography of Benjamin Franklin<!--1791->](https://www.amazon.com/dp/0393935612)
+- [The Story of a Soul<!--1898->](https://www.amazon.com/dp/0385029039)
+- [**Surely You're Joking, Mr. Feynman<!--1985->**](https://www.amazon.com/dp/0393019217)
+- [Words of the Dragon<!--1997->](https://www.amazon.com/dp/0804850003)
+- [Moneyball<!--2003->](https://www.amazon.com/dp/0393324818)
+- [Eat Me<!--2008->](https://www.amazon.com/dp/0307264939): Work 'with' people, not 'for' people. Only work with people you love. Create a system that forces confrontation and filters out relationships that lack mutual love.
+- [Hillbilly Elegy<!--2016->](https://www.amazon.com/dp/0062300547)
+- [Arbitrary Stupid Goal<!--2017->](https://www.amazon.com/dp/0374105863)
+- [Educated<!--2018->](https://www.amazon.com/dp/0399590501)
+- [Make Life Beautiful<!--2020->](https://www.amazon.com/dp/0785233873)
+-->
 
-### Fiction <!--1170-->
-- [Stories of Your Life and Others<!--2002-->](https://www.amazon.com/dp/1101972122)
-- [The Emperor's Soul<!--2012-->](https://www.amazon.com/dp/1616960922)
-- [**Exhalation<!--2019-->**](https://www.amazon.com/dp/1101947888)<!--: Entropy. AI emergence as children being nurtured. Multiple dimensions as source of addiction. Self-deception in personal narratives. Evidence of both God and that we are not the center. Proof that we have no free will.-->
+<!--
+### Fiction <!--1170->
+- [Stories of Your Life and Others<!--2002->](https://www.amazon.com/dp/1101972122)
+- [The Emperor's Soul<!--2012->](https://www.amazon.com/dp/1616960922)
+- [**Exhalation<!--2019->**](https://www.amazon.com/dp/1101947888)<!--: Entropy. AI emergence as children being nurtured. Multiple dimensions as source of addiction. Self-deception in personal narratives. Evidence of both God and that we are not the center. Proof that we have no free will.->
+-->
 
 <!--
 ### Science <!--1175->
@@ -581,10 +585,10 @@ Three mindsight outcomes: insight (help kids understand their own feelings and t
 - [Panthers, Hulks and Ironhearts<!--2021->](https://www.amazon.com/dp/1978809212): Supernormal stimuli: CGI, what if, multiplicity, crossover events. New heroes: Miles Morales (2011), Kamala Khan (2013), Jane Foster (2014), Falcon (2014), X-23 (2015), Amadeus Cho (2015), Ironheart (2016). Marvel got the old heroes to acknowledge and admire the new heroes. In 2015, Iceman comes out as gay. Spider-Verse (2018): Miles Morales makes race significant by making race a non-issue.
 -->
 
-### Young Readers Edition
-- [Your Food Is Fooling You<!--2012-->](https://www.amazon.com/dp/1596438312): Eat at mealtimes. Don't snack. Don't eat while doing something else, like watching TV.
-- [The Omnivore's Dilemma<!--2015-->](https://www.amazon.com/dp/1101993839): Prefer local. Prefer grass-fed beef. Prefer free-range chickens. Prefer organic. 
 <!--
+### Young Readers Edition
+- [Your Food Is Fooling You<!--2012->](https://www.amazon.com/dp/1596438312): Eat at mealtimes. Don't snack. Don't eat while doing something else, like watching TV.
+- [The Omnivore's Dilemma<!--2015->](https://www.amazon.com/dp/1101993839): Prefer local. Prefer grass-fed beef. Prefer free-range chickens. Prefer organic. 
 - [Elon Musk<!--2017->](https://www.amazon.com/dp/0062463276)
 - [Startalk<!--2018->](https://www.amazon.com/dp/1426330871)
 - [Charles Darwin's On the origin of species<!--2018->](https://www.amazon.com/dp/1481462490)
@@ -597,17 +601,19 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 - [The young adult's guide to investing]
 -->
 
+<!--
 ### Graphic Novel
-- [Understanding Comics<!--1993-->](https://www.amazon.com/dp/006097625X)
-- [Feynman<!--2011-->](https://www.amazon.com/dp/1596432594)
-- [Primates<!--2013-->](https://www.amazon.com/dp/1596438657): When Flint or Fifi misbehave, or do something she doesn't want, she doesn't hit them. She gently stops them. And if that doesn't work, she still doesn't hit them - she distracts them instead. And touching. Always grooming and petting and touching.
-- [The Imitation Game<!--2016-->](https://www.amazon.com/dp/1419718932)
-- [Hawking<!--2019-->](https://www.amazon.com/dp/1626720258)
-- [Astronauts<!--2020-->](https://www.amazon.com/dp/1626728771)
-- [Naturalist<!--2020-->](https://www.amazon.com/dp/1610919580): <details><summary>Sociobiology. Genetic determinism. Humans inherit a propensity to acquire behavior and social structure, a propensity shared by enough people that we call it "human nature". The channels of our psychological development are nevertheless cut more deeply by the genes in certain directions. So, while cultures vary greatly, they converge toward these traits. </summary> 
+- [Understanding Comics<!--1993->](https://www.amazon.com/dp/006097625X)
+- [Feynman<!--2011->](https://www.amazon.com/dp/1596432594)
+- [Primates<!--2013->](https://www.amazon.com/dp/1596438657): When Flint or Fifi misbehave, or do something she doesn't want, she doesn't hit them. She gently stops them. And if that doesn't work, she still doesn't hit them - she distracts them instead. And touching. Always grooming and petting and touching.
+- [The Imitation Game<!--2016->](https://www.amazon.com/dp/1419718932)
+- [Hawking<!--2019->](https://www.amazon.com/dp/1626720258)
+- [Astronauts<!--2020->](https://www.amazon.com/dp/1626728771)
+- [Naturalist<!--2020->](https://www.amazon.com/dp/1610919580): <details><summary>Sociobiology. Genetic determinism. Humans inherit a propensity to acquire behavior and social structure, a propensity shared by enough people that we call it "human nature". The channels of our psychological development are nevertheless cut more deeply by the genes in certain directions. So, while cultures vary greatly, they converge toward these traits. </summary> 
 Genes could determine aggression, altruism, and other behaviors. Heredity interacts with environment to create a gravitational pull toward a fixed mean. Assumptions called into question: biology can play no contributory role in the social sciences; different cultures must be accorded moral equivalency, and deserve respect; the cultures of oppressed peoples are to be specially valued, because the histories of cultural conflict are written by the victors. Tribalism and gender differences might then be judged unavoidable, and class differences and war in some manner might seem "natural". Because people unquestionably vary in hereditary physical traits, they might also differ irreversibly in personal and emotional attributes. Biodiversity. Greatest problem of modern life: mass extinction due to loss of biodiversity. Biophilia: the "ideal" habitat most people pick if given a free choice: near a lake, ocean; on a hill, bluff, prominence; in a park-like environment; close to ground, with small or finely divided leaves; it happens that this archetype fits a tropical savanna of the kind prevailing in Africa, where humanity evolved for several millions of years.
   </details> 
-- [Sapiens<!--2020-->](https://www.amazon.com/dp/0063055082)
+- [Sapiens<!--2020->](https://www.amazon.com/dp/0063055082)
+-->
 
 <!--
 ### Graphic Novel - Biography
