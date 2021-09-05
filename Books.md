@@ -610,16 +610,16 @@ Genes could determine aggression, altruism, and other behaviors. Heredity intera
 <!--
 - [The Adventures of Johnny Bunko<!--2008->](https://www.amazon.com/dp/1594482918)
 - [The Life-Changing Manga of Tidying Up<!--2017->](https://www.amazon.com/dp/0399580530)
-- [Cub]
-- [Dear Scarlet]
-- [Guts]
-- [Happiness will follow]
-- [How I survived: four nights on the ice]
-- [Invisible differences]
+- [Cub]: Girl in elementary school becomes an intern for a journalist and learns how to write.
+- [Dear Scarlet]: Postpartum depression.
+- [Guts]: Girl has a phobia of vomiting.
+- [Happiness Will Follow]: Puerto Rican grows up in the US in poverty and physical abuse.
+- [How I survived: four nights on the ice]: Snowmobile breaks down and man must use skills to survive until rescued.
+- [Invisible differences]: Women living in Paris discovers she has Asperger's syndrome.
 - [Please don't step on my JNCO jeans]
-- [Save It for Later]
-- [Solutions and Other Problems]
-- [Sylvie]
-- [The Loneliness of the Long-Distance Cartoonist]
-- [When Stars Are Scattered]
+- [Save It for Later]: The rise of fascism in the US, and the need for protest and activism.
+- [Solutions and Other Problems]: Women recognizes the meaninglessness of dance, music, movies.
+- [Sylvie]: Girl in France discovers her love of teaching and art.
+- [The Loneliness of the Long-Distance Cartoonist]: Being a narcissistic overly-sensitive cartoonist.
+- [When Stars Are Scattered]: Two Somali boys live and escape a refugee camp.
 -->
