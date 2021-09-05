@@ -607,19 +607,30 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 Genes could determine aggression, altruism, and other behaviors. Heredity interacts with environment to create a gravitational pull toward a fixed mean. Assumptions called into question: biology can play no contributory role in the social sciences; different cultures must be accorded moral equivalency, and deserve respect; the cultures of oppressed peoples are to be specially valued, because the histories of cultural conflict are written by the victors. Tribalism and gender differences might then be judged unavoidable, and class differences and war in some manner might seem "natural". Because people unquestionably vary in hereditary physical traits, they might also differ irreversibly in personal and emotional attributes. Biodiversity. Greatest problem of modern life: mass extinction due to loss of biodiversity. Biophilia: the "ideal" habitat most people pick if given a free choice: near a lake, ocean; on a hill, bluff, prominence; in a park-like environment; close to ground, with small or finely divided leaves; it happens that this archetype fits a tropical savanna of the kind prevailing in Africa, where humanity evolved for several millions of years.
   </details> 
 - [Sapiens<!--2020-->](https://www.amazon.com/dp/0063055082)
+
 <!--
-- [The Adventures of Johnny Bunko<!--2008->](https://www.amazon.com/dp/1594482918)
-- [The Life-Changing Manga of Tidying Up<!--2017->](https://www.amazon.com/dp/0399580530)
+### Graphic Novel - Biography
 - [Cub]: Girl in elementary school becomes an intern for a journalist and learns how to write.
 - [Dear Scarlet]: Postpartum depression.
 - [Guts]: Girl has a phobia of vomiting.
 - [Happiness Will Follow]: Puerto Rican grows up in the US in poverty and physical abuse.
-- [How I survived: four nights on the ice]: Snowmobile breaks down and man must use skills to survive until rescued.
-- [Invisible differences]: Women living in Paris discovers she has Asperger's syndrome.
-- [Please don't step on my JNCO jeans]
+- [How I Survived: Four Nights on the Ice]: Snowmobile breaks down and man must use skills to survive until rescued.
+- [Invisible Differences]: Women living in Paris discovers she has Asperger's syndrome.
+- [Sylvie]: Girl in France discovers her love of teaching and art.
+- [The Best We Could Do]: Family emigrates from Vietnam to the US.
+- [When Stars Are Scattered]: Two Somali boys live and escape a refugee camp.
+-->
+
+<!--
+### Graphic Novel - Miscellaneous
+- [Beowulf]
+- [No Longer Human]
+- [Please Don't Step On My JNCO Jeans]
 - [Save It for Later]: The rise of fascism in the US, and the need for protest and activism.
 - [Solutions and Other Problems]: Women recognizes the meaninglessness of dance, music, movies.
-- [Sylvie]: Girl in France discovers her love of teaching and art.
+- [The Adventures of Johnny Bunko<!--2008->](https://www.amazon.com/dp/1594482918)
+- [The Life-Changing Manga of Tidying Up<!--2017->](https://www.amazon.com/dp/0399580530)
 - [The Loneliness of the Long-Distance Cartoonist]: Being a narcissistic overly-sensitive cartoonist.
-- [When Stars Are Scattered]: Two Somali boys live and escape a refugee camp.
+- [The Man Without Talent]
+- [Yvain, the Knight of the Lion]
 -->
