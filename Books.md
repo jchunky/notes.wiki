@@ -33,27 +33,6 @@ Think deeply, make pictures, name things, strip away until only the essential is
 - [**Arithmetic<!--2017-->**](https://www.amazon.com/dp/0674972236): The history of counting.
 
 <!--
-### Biography <!--5th century bc->
-- [The Autobiography of Benjamin Franklin<!--1791->](https://www.amazon.com/dp/0393935612)
-- [The Story of a Soul<!--1898->](https://www.amazon.com/dp/0385029039)
-- [**Surely You're Joking, Mr. Feynman<!--1985->**](https://www.amazon.com/dp/0393019217)
-- [Words of the Dragon<!--1997->](https://www.amazon.com/dp/0804850003)
-- [Moneyball<!--2003->](https://www.amazon.com/dp/0393324818)
-- [Eat Me<!--2008->](https://www.amazon.com/dp/0307264939): Work 'with' people, not 'for' people. Only work with people you love. Create a system that forces confrontation and filters out relationships that lack mutual love.
-- [Hillbilly Elegy<!--2016->](https://www.amazon.com/dp/0062300547)
-- [Arbitrary Stupid Goal<!--2017->](https://www.amazon.com/dp/0374105863)
-- [Educated<!--2018->](https://www.amazon.com/dp/0399590501)
-- [Make Life Beautiful<!--2020->](https://www.amazon.com/dp/0785233873)
--->
-
-<!--
-### Fiction <!--1170->
-- [Stories of Your Life and Others<!--2002->](https://www.amazon.com/dp/1101972122)
-- [The Emperor's Soul<!--2012->](https://www.amazon.com/dp/1616960922)
-- [**Exhalation<!--2019->**](https://www.amazon.com/dp/1101947888)<!--: Entropy. AI emergence as children being nurtured. Multiple dimensions as source of addiction. Self-deception in personal narratives. Evidence of both God and that we are not the center. Proof that we have no free will.->
--->
-
-<!--
 ### Science <!--1175->
 - [Better](http://www.amazon.com/dp/0312427654): Once birth became a professional service, natural child birth was replaced with cesarians, since they scale better.
 - [Cosmos](http://www.amazon.com/dp/0345331354): War correlates with 2 things: the suppression of sexual behavior among adolescents and the absence of physical affection for the young.
@@ -589,19 +568,24 @@ Three mindsight outcomes: insight (help kids understand their own feelings and t
 -->
 
 <!--
-### Young Readers Edition
-- [Your Food Is Fooling You<!--2012->](https://www.amazon.com/dp/1596438312): Eat at mealtimes. Don't snack. Don't eat while doing something else, like watching TV.
-- [The Omnivore's Dilemma<!--2015->](https://www.amazon.com/dp/1101993839): Prefer local. Prefer grass-fed beef. Prefer free-range chickens. Prefer organic. 
-- [Elon Musk<!--2017->](https://www.amazon.com/dp/0062463276)
-- [Startalk<!--2018->](https://www.amazon.com/dp/1426330871)
-- [Charles Darwin's On the origin of species<!--2018->](https://www.amazon.com/dp/1481462490)
-- [How we got to now<!--2018->](https://www.amazon.com/dp/0425287785)
-- [Shoe dog<!--2019->](https://www.amazon.com/dp/1534401199)
-- [The disappearing spoon<!--2019->](https://www.amazon.com/dp/0316388270)
-- [Principles for Success<!--2019->](https://www.amazon.com/dp/1982147210): <details><summary>
-The things that we strive for are just the bait...the struggle to get them with people that we care about gives us the personal evolution and the meaningful relationships that are the real rewards. </summary>
-I no longer wanted to get to the other side of the jungle to reach the rewards. I instead wanted to stay in the jungle, struggling to be successful with people I cared about. With time, the success of the mission and the well-being of other people became more important than my own success. You will probably underestimate your needs and overestimate what you will end up with down the road. So calculate carefully and then double what you estimate.</details>
-- [The young adult's guide to investing]
+### Biography <!--5th century bc->
+- [The Autobiography of Benjamin Franklin<!--1791->](https://www.amazon.com/dp/0393935612)
+- [The Story of a Soul<!--1898->](https://www.amazon.com/dp/0385029039)
+- [**Surely You're Joking, Mr. Feynman<!--1985->**](https://www.amazon.com/dp/0393019217)
+- [Words of the Dragon<!--1997->](https://www.amazon.com/dp/0804850003)
+- [Moneyball<!--2003->](https://www.amazon.com/dp/0393324818)
+- [Eat Me<!--2008->](https://www.amazon.com/dp/0307264939): Work 'with' people, not 'for' people. Only work with people you love. Create a system that forces confrontation and filters out relationships that lack mutual love.
+- [Hillbilly Elegy<!--2016->](https://www.amazon.com/dp/0062300547)
+- [Arbitrary Stupid Goal<!--2017->](https://www.amazon.com/dp/0374105863)
+- [Educated<!--2018->](https://www.amazon.com/dp/0399590501)
+- [Make Life Beautiful<!--2020->](https://www.amazon.com/dp/0785233873)
+-->
+
+<!--
+### Fiction <!--1170->
+- [Stories of Your Life and Others<!--2002->](https://www.amazon.com/dp/1101972122)
+- [The Emperor's Soul<!--2012->](https://www.amazon.com/dp/1616960922)
+- [**Exhalation<!--2019->**](https://www.amazon.com/dp/1101947888)<!--: Entropy. AI emergence as children being nurtured. Multiple dimensions as source of addiction. Self-deception in personal narratives. Evidence of both God and that we are not the center. Proof that we have no free will.->
 -->
 
 <!--
@@ -644,4 +628,20 @@ Genes could determine aggression, altruism, and other behaviors. Heredity intera
 - [The Loneliness of the Long-Distance Cartoonist]: Being a narcissistic overly-sensitive cartoonist.
 - [The Man Without Talent]
 - [Yvain, the Knight of the Lion]
+-->
+
+<!--
+### Young Readers Edition
+- [Your Food Is Fooling You<!--2012->](https://www.amazon.com/dp/1596438312): Eat at mealtimes. Don't snack. Don't eat while doing something else, like watching TV.
+- [The Omnivore's Dilemma<!--2015->](https://www.amazon.com/dp/1101993839): Prefer local. Prefer grass-fed beef. Prefer free-range chickens. Prefer organic. 
+- [Elon Musk<!--2017->](https://www.amazon.com/dp/0062463276)
+- [Startalk<!--2018->](https://www.amazon.com/dp/1426330871)
+- [Charles Darwin's On the origin of species<!--2018->](https://www.amazon.com/dp/1481462490)
+- [How we got to now<!--2018->](https://www.amazon.com/dp/0425287785)
+- [Shoe dog<!--2019->](https://www.amazon.com/dp/1534401199)
+- [The disappearing spoon<!--2019->](https://www.amazon.com/dp/0316388270)
+- [Principles for Success<!--2019->](https://www.amazon.com/dp/1982147210): <details><summary>
+The things that we strive for are just the bait...the struggle to get them with people that we care about gives us the personal evolution and the meaningful relationships that are the real rewards. </summary>
+I no longer wanted to get to the other side of the jungle to reach the rewards. I instead wanted to stay in the jungle, struggling to be successful with people I cared about. With time, the success of the mission and the well-being of other people became more important than my own success. You will probably underestimate your needs and overestimate what you will end up with down the road. So calculate carefully and then double what you estimate.</details>
+- [The young adult's guide to investing]
 -->
