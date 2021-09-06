@@ -545,7 +545,7 @@ Three mindsight outcomes: insight (help kids understand their own feelings and t
 - [Neuromancer<!--1984->]()
 - [Ender's Game<!--1985->]()
 - [Diamond Age<!--1995->]()
-- [Stories of Your Life and Others<!--2002->]()
+- [Stories of Your Life<!--2002->]()
 - [Anathem<!--2008->](http://www.amazon.com/dp/0061694940)
 - [Ready Player One<!--2011->]()
 - [Wool<!--2012->](https://www.amazon.com/dp/0358447836)
@@ -583,7 +583,7 @@ Three mindsight outcomes: insight (help kids understand their own feelings and t
 
 <!--
 ### Fiction <!--1170->
-- [Stories of Your Life and Others<!--2002->](https://www.amazon.com/dp/1101972122)
+- [Stories of Your Life<!--2002->](https://www.amazon.com/dp/1101972122)
 - [The Emperor's Soul<!--2012->](https://www.amazon.com/dp/1616960922)
 - [**Exhalation<!--2019->**](https://www.amazon.com/dp/1101947888)<!--: Entropy. AI emergence as children being nurtured. Multiple dimensions as source of addiction. Self-deception in personal narratives. Evidence of both God and that we are not the center. Proof that we have no free will.->
 -->
