@@ -55,7 +55,7 @@ Think deeply, make pictures, name things, strip away until only the essential is
   - [The Non-Designer's Design Book<!--2011-->](https://www.amazon.com/dp/0133966151)
 - Urban Design
   - [Building the Cycling City<!--2018-->](https://www.amazon.com/dp/1610918797): First, maximize pedestrian safety; next, cyclist safety; last, driver safety.
-  - [The 99% Invisible City<!--2020-->](https://www.amazon.com/dp/0358126606)
+  - [**The 99% Invisible City<!--2020-->**](https://www.amazon.com/dp/0358126606)
 <!--
 - [Grid Systems in Graphic Design](http://www.amazon.com/dp/3721201450)
 - [The Laws of Simplicity](http://www.amazon.com/dp/0262134721)
