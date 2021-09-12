@@ -612,6 +612,7 @@ Genes could determine aggression, altruism, and other behaviors. Heredity intera
 - [Happiness Will Follow]: Puerto Rican grows up in the US in poverty and physical abuse.
 - [How I Survived: Four Nights on the Ice]: Snowmobile breaks down and man must use skills to survive until rescued.
 - [Invisible Differences]: Woman living in Paris discovers she has Asperger's syndrome.
+- [My Begging Chart]: Woman with depression and MS captures mundane and funny moments of life.
 - [Sylvie]: Girl in France discovers her love of teaching and art.
 - [The Best We Could Do]: Family emigrates from Vietnam to the US.
 - [When Stars Are Scattered]: Two Somali boys live in, and escape from, a refugee camp.
