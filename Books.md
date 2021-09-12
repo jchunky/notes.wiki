@@ -621,9 +621,11 @@ Genes could determine aggression, altruism, and other behaviors. Heredity intera
 <!--
 ### Graphic Novel - Miscellaneous
 - [Beowulf]
+- [Killing and Dying]
 - [No Longer Human]
 - [Please Don't Step On My JNCO Jeans]
 - [Save It for Later]: The rise of fascism in the US, and the need for protest and activism.
+- [Shortcomings]
 - [Solutions and Other Problems]: Women recognizes the meaninglessness of dance, music, movies.
 - [The Adventures of Johnny Bunko<!--2008->](https://www.amazon.com/dp/1594482918)
 - [The Life-Changing Manga of Tidying Up<!--2017->](https://www.amazon.com/dp/0399580530)
