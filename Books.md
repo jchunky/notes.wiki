@@ -500,6 +500,7 @@ Three mindsight outcomes: insight (help kids understand their own feelings and t
 ### Fiction
 - [Pride and Prejudice<!--1813->]()
 - [Middlemarch<!--1871->]()
+- [Lady Chatterley's Lover<!--1923->]()
 - [The Little Prince<!--1943->]()
 - [A Clockwork Orange<!--1962->]()
 - [One Hundred Years of Solitude<!--1967->]()
