@@ -499,6 +499,14 @@ Three mindsight outcomes: insight (help kids understand their own feelings and t
 <!--
 ### Fiction
 - [Pride and Prejudice<!--1813->]()
+- [The Alchemist<!--1988->]()
+- [The Giver<!--1993->]()
+- [Memoirs of a Geisha<!--1997->]()
+- [The Life of Pi<!--2001->]()
+- [The Curious Incident of the Dog in the Night-Time<!--2003->]()
+- [The Kite Runner<!--2003->]()
+- [The Time Traveler's Wife<!--2003->]()
+----
 - [Middlemarch<!--1871->]()
 - [Lady Chatterley's Lover<!--1923->]()
 - [The Little Prince<!--1943->]()
@@ -506,52 +514,49 @@ Three mindsight outcomes: insight (help kids understand their own feelings and t
 - [One Hundred Years of Solitude<!--1967->]()
 - [Jonathan Livingston Seagull<!--1970->]()
 - [Midnight's Children<!--1981->]()
+- [Alias Grace<!--1996->]()
+- [The Shadow of the Wind<!--2001->]()
+- [The Night Circus<!--2011->]()
+----
 - [In the Skin of a Lion<!--1985->]()
-- [The Alchemist<!--1988->]()
 - [Possession<!--1990->]()
 - [A Suitable Boy<!--1993->]()
-- [The Giver<!--1993->]()
-- [Alias Grace<!--1996->]()
-- [Memoirs of a Geisha<!--1997->]()
-- [The Life of Pi<!--2001->]()
-- [The Shadow of the Wind<!--2001->]()
-- [The Curious Incident of the Dog in the Night-Time<!--2003->]()
-- [The Kite Runner<!--2003->]()
-- [The Time Traveler's Wife<!--2003->]()
-- [The Night Circus<!--2011->]()
 - [Instant Karma<!--2020->]()
 -->
 
 <!--
 ### Fantasy
-- [The Gormenghast Novels<!--1959->](http://www.amazon.com/dp/0879516283)
 - [Mistborn<!--2002->]()
 - [The Lies of Locke Lamora<!--2006->]()
 - [The Name of the Wind<!--2007->]()
 - [The Way of Kings<!--2010->](https://www.amazon.com/dp/0765326353)
-- [The Emperor's Soul<!--2012->]()
 - [Vicious<!--2013->]()
-- [The Emperor's Blades<!--2014->]()
 - [A Darker Shade of Magic<!--2015->]()
 - [Six of Crows<!--2015->]()
 - [Uprooted<!--2015->]()
+----
+- [The Gormenghast Novels<!--1959->](http://www.amazon.com/dp/0879516283)
+- [The Emperor's Soul<!--2012->]()
+- [The Emperor's Blades<!--2014->]()
 - [Spinning Silver<!--2018->]()
 -->
 
 <!--
 ### Science Fiction
-- [More Than Human<!--1953->](http://www.amazon.com/dp/0375703713)
+- [Ender's Game<!--1985->]()
+----
 - [Stranger in a Strange Land<!--1961->]()
 - [Dune<!--1965->]()
 - [The Dispossessed<!--1974->]()
 - [Neuromancer<!--1984->]()
-- [Ender's Game<!--1985->]()
-- [Diamond Age<!--1995->]()
-- [Stories of Your Life<!--2002->]()
-- [Anathem<!--2008->](http://www.amazon.com/dp/0061694940)
 - [Ready Player One<!--2011->]()
 - [Wool<!--2012->](https://www.amazon.com/dp/0358447836)
 - [Red Rising<!--2014->]()
+----
+- [More Than Human<!--1953->](http://www.amazon.com/dp/0375703713)
+- [Diamond Age<!--1995->]()
+- [Stories of Your Life<!--2002->]()
+- [Anathem<!--2008->](http://www.amazon.com/dp/0061694940)
 - [One Word Kill<!--2019->]()
 -->
 
@@ -571,15 +576,17 @@ Three mindsight outcomes: insight (help kids understand their own feelings and t
 
 <!--
 ### Biography <!--5th century bc->
+- [Educated<!--2018->](https://www.amazon.com/dp/0399590501)
+----
+- [**Surely You're Joking, Mr. Feynman<!--1985->**](https://www.amazon.com/dp/0393019217)
+- [Moneyball<!--2003->](https://www.amazon.com/dp/0393324818)
+- [Hillbilly Elegy<!--2016->](https://www.amazon.com/dp/0062300547)
+----
 - [The Autobiography of Benjamin Franklin<!--1791->](https://www.amazon.com/dp/0393935612)
 - [The Story of a Soul<!--1898->](https://www.amazon.com/dp/0385029039)
-- [**Surely You're Joking, Mr. Feynman<!--1985->**](https://www.amazon.com/dp/0393019217)
 - [Words of the Dragon<!--1997->](https://www.amazon.com/dp/0804850003)
-- [Moneyball<!--2003->](https://www.amazon.com/dp/0393324818)
 - [Eat Me<!--2008->](https://www.amazon.com/dp/0307264939): Work 'with' people, not 'for' people. Only work with people you love. Create a system that forces confrontation and filters out relationships that lack mutual love.
-- [Hillbilly Elegy<!--2016->](https://www.amazon.com/dp/0062300547)
 - [Arbitrary Stupid Goal<!--2017->](https://www.amazon.com/dp/0374105863)
-- [Educated<!--2018->](https://www.amazon.com/dp/0399590501)
 - [Make Life Beautiful<!--2020->](https://www.amazon.com/dp/0785233873)
 -->
 
@@ -593,6 +600,7 @@ Three mindsight outcomes: insight (help kids understand their own feelings and t
 <!--
 ### Graphic Novel
 - [Understanding Comics<!--1993->](https://www.amazon.com/dp/006097625X)
+----
 - [Feynman<!--2011->](https://www.amazon.com/dp/1596432594)
 - [Primates<!--2013->](https://www.amazon.com/dp/1596438657): When Flint or Fifi misbehave, or do something she doesn't want, she doesn't hit them. She gently stops them. And if that doesn't work, she still doesn't hit them - she distracts them instead. And touching. Always grooming and petting and touching.
 - [The Imitation Game<!--2016->](https://www.amazon.com/dp/1419718932)
@@ -607,17 +615,18 @@ Genes could determine aggression, altruism, and other behaviors. Heredity intera
 
 <!--
 ### Graphic Novel - Biography
+- [Guts]: Girl has a phobia of vomiting.
+- [The Best We Could Do]: A family emigrates from Vietnam to the US.
+- [When Stars Are Scattered]: Two Somali boys live in, and escape from, a refugee camp.
+----
 - [Belonging]: A German woman realizes her family was ignoble during World War II.
 - [Cub]: Girl in elementary school becomes an intern for a journalist and learns how to write.
 - [Dear Scarlet]: Postpartum depression.
-- [Guts]: Girl has a phobia of vomiting.
 - [Happiness Will Follow]: Puerto Rican grows up in the US in poverty and physical abuse.
 - [How I Survived: Four Nights on the Ice]: Snowmobile breaks down and man must use skills to survive until rescued.
 - [Invisible Differences]: Woman living in Paris discovers she has Asperger's syndrome.
 - [My Begging Chart]: Woman with depression and MS captures mundane and funny moments of life.
 - [Sylvie]: Girl in France discovers her love of teaching and art.
-- [The Best We Could Do]: Family emigrates from Vietnam to the US.
-- [When Stars Are Scattered]: Two Somali boys live in, and escape from, a refugee camp.
 -->
 
 <!--
@@ -638,13 +647,15 @@ Genes could determine aggression, altruism, and other behaviors. Heredity intera
 
 <!--
 ### Young Readers Edition
-- [Your Food Is Fooling You<!--2012->](https://www.amazon.com/dp/1596438312): Eat at mealtimes. Don't snack. Don't eat while doing something else, like watching TV.
+----
 - [The Omnivore's Dilemma<!--2015->](https://www.amazon.com/dp/1101993839): Prefer local. Prefer grass-fed beef. Prefer free-range chickens. Prefer organic. 
 - [Elon Musk<!--2017->](https://www.amazon.com/dp/0062463276)
-- [Startalk<!--2018->](https://www.amazon.com/dp/1426330871)
 - [Charles Darwin's On the origin of species<!--2018->](https://www.amazon.com/dp/1481462490)
-- [How we got to now<!--2018->](https://www.amazon.com/dp/0425287785)
 - [Shoe dog<!--2019->](https://www.amazon.com/dp/1534401199)
+----
+- [Your Food Is Fooling You<!--2012->](https://www.amazon.com/dp/1596438312): Eat at mealtimes. Don't snack. Don't eat while doing something else, like watching TV.
+- [Startalk<!--2018->](https://www.amazon.com/dp/1426330871)
+- [How we got to now<!--2018->](https://www.amazon.com/dp/0425287785)
 - [The disappearing spoon<!--2019->](https://www.amazon.com/dp/0316388270)
 - [Principles for Success<!--2019->](https://www.amazon.com/dp/1982147210): <details><summary>
 The things that we strive for are just the bait...the struggle to get them with people that we care about gives us the personal evolution and the meaningful relationships that are the real rewards. </summary>
