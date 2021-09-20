@@ -478,6 +478,8 @@ Three mindsight outcomes: insight (help kids understand their own feelings and t
 - [Reclaiming Conversation](http://www.amazon.com/dp/1594205558)
 - [Self-Reg](http://www.amazon.com/dp/1594206090)
 - [Selfish Reasons to Have More Kids]: Twin studies show genetics matter much more than nurture, so parents spend too much time worrying about things they can’t control. Parenting effects can make a short term impact, but fade entirely later in life. Parents should consider their own happiness when making decisions about how they spend time with their children. Kids are safer now than they have ever been. If you focus on the pain of raising children in the first few years, you’ll have fewer than you’ll want later in life.
+
+Caplan's main point, as others have mentioned, is “don't sweat it”. To a large extent, you don't have that much say in how your kids turn out: in the unsolvable nature/nurture debate, he presents evidence that nature accounts for more than we like to think. So if you're holding off at one child because you want to devote all your resources to him/her, Caplan's message is: quit being a superparent. It's your genes that will make the kid.
 - [Sign With Your Baby](http://www.amazon.com/dp/0966836774): Babies can learn sign language before their vocal cords are ready for speech.
 - [Simplicity Parenting](http://www.amazon.com/dp/B002LLRDS8): Children need lots of unstructured time. When it comes to toys, books, and structured activities, less is more. Children benefit from ritual.
 - [Sleeping with Your Baby](http://www.amazon.com/dp/1930775342)
