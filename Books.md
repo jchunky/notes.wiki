@@ -462,8 +462,9 @@ Three mindsight outcomes: insight (help kids understand their own feelings and t
 - [Peaceful Parent, Happy Kids<!--2012->](https://www.amazon.com/dp/0399160280): No punishment, no yelling, rough housing, do over, explain reasoning.
 - [Reclaiming Conversation](http://www.amazon.com/dp/1594205558)
 - [Self-Reg](http://www.amazon.com/dp/1594206090)
+- [Selfish Reasons to Have More Kids]: Twin studies show genetics matter much more than nurture, so parents spend too much time worrying about things they can’t control. Parenting effects can make a short term impact, but fade entirely later in life. Parents should consider their own happiness when making decisions about how they spend time with their children. Kids are safer now than they have ever been. If you focus on the pain of raising children in the first few years, you’ll have fewer than you’ll want later in life.
 - [Sign With Your Baby](http://www.amazon.com/dp/0966836774): Babies can learn sign language before their vocal cords are ready for speech.
-- [Simplicity Parenting](http://www.amazon.com/dp/B002LLRDS8): Children need lots of unstructured time. When it comes to toys, books, and structured activites, less is more. Children benefit from ritual.
+- [Simplicity Parenting](http://www.amazon.com/dp/B002LLRDS8): Children need lots of unstructured time. When it comes to toys, books, and structured activities, less is more. Children benefit from ritual.
 - [Sleeping with Your Baby](http://www.amazon.com/dp/1930775342)
 - [The Business of Being Born (Movie)](http://www.imdb.com/title/tt0995061): Shows the escalation of intervention in the modern medical system in the United States.
 - [The New Basics](https://www.amazon.com/dp/0060535482)
