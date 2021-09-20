@@ -76,6 +76,21 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
 <!--
 - [On Tyranny](https://www.amazon.com/dp/0804190119): On the patterns and presence of tyranny in the modern world.
 - [Homo Deus<!--2017->](https://www.amazon.com/dp/0062464310): The future of humanity. What holds humanities attention once war, disease, and poverty are overcome.
+- [Nordic model](https://en.wikipedia.org/wiki/Nordic_model#Misconceptions): Americans imagine that "welfare state" means the U.S. welfare system on steroids. Actually, the Nordics scrapped their American-style welfare system at least 60 years ago, and substituted universal services, which means everyone—rich and poor—gets free higher education, free medical services, free eldercare, etc.
+- [Why Buddhism is True]: Wright’s essential message is that the evolutionary process that shaped the human brain did not adequately program us for life in the modern world; and that mindfulness meditation can help to correct this bad programming.
+
+The first of these claims is fairly uncontroversial. To give an obvious example, our love of salt, beneficial when sodium was hard to come by in natural products, has become maladaptive in the modern world where salt is cheap and plentiful. Our emotions, too, can misfire nowadays. Caring deeply that people have a high opinion of you makes sense when you are, say, living in a small village full of people you know and interact with daily; but it makes little sense when you are surrounded by strangers on a bus.
+
+This mismatch between our emotional setup and the newly complex social world is one reason for rampant stress and anxiety. Something like a job interview—trying to impress a perfect stranger to earn a livelihood—simply didn’t exist for our ancestors. This can also explain tribalism, which Wright sees as the most pressing danger of the modern world. It makes evolutionary sense to care deeply for oneself and one’s kin, with some close friends thrown in; and those who fall outside of this circle should, following evolutionary logic, be treated with suspicion—which explains why humans are so prone to dividing themselves into mutually antagonistic groups.
+
+But how can mindfulness meditation help? Most obviously, it is a practice designed to give us some distance from our emotions. This is done by separating the feeling from its narrative. In daily life, for example, anger is never experienced “purely”; we always get angry about something; and the thought of this event is a huge component of its experience. But the meditator does her best to focus on the feeling itself, to examine its manifestation in her body and brain, while letting go of the corresponding narrative. Stripped of the provoking incident, the feeling itself ceases to be provocative; and the anger may even disappear completely.
+
+Explained in this way, mindfulness meditation is the mirror image of Cognitive-Behavioral Therapy (CBT). In CBT the anger is attacked from the opposite side: by focusing on the narrative and subjecting it to logical criticism. In my experience, at least, the things one tells oneself while angry rarely stand up to cool analysis. And when one ceases to believe in the thought, the feeling disappears. The efficacy of both mindfulness meditation and CBT, then, is based on the interdependence of feeling and thought. If separated—either by focusing on the feeling during meditation, or the thought through analysis—the emotion disappears.
+- [Big Data]: 1. Sampling was important when collecting data was expensive and difficult, but we now we have access by one means or another to all data.
+
+2. Since we have so much data, the quality of individual data points is not important and we can allow inexactness in measurement processes as long as there isn't a systematic bias.
+
+3. Causality and understanding why things happen is no longer as important as correlation and discovering the correct strategies or course of action based upon large bodies of data.
 -->
 
 ### Health
