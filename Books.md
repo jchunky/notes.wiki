@@ -489,6 +489,13 @@ Caplan's main point, as others have mentioned, is “don't sweat it”. To a lar
 -->
 
 <!--
+### Superheroes
+- [The Comic Book Film Adaptation<!--2016->](https://www.amazon.com/dp/149680970X): In 2000, CGI enabled the first modern superhero movie: X-Men. 
+- [The Contemporary Superhero Film<!--2020->](https://www.amazon.com/dp/023119241X): All genres move through 3 stages: exploration and discovery, self-referential, parody. Superhero movies are simplistic, escapist, wish fullfilment. These movies do not address or challenge the main problems of society. Protagonists are white, male, heterosexual, and US-centric. Before 'Wonder Woman' (2017), there is only 'Catwoman' (2004), 'Elektra' (2005), and 'My Super Ex-Girlfriend' (2006). Before 'Black Panther' (2018), there is only 'Blade' (1998) and 'Hancock' (2008). Genre: modern western; individual tragedy: revenge; villains: evil; problems can be solved by violence; powers: we can somehow have exceptionally talented individuals solve our problems; vigilantes: it's okay for the exceptional to break the law; the most difficult problems are easy to solve; the most difficult problems are related to individuals; we can perceive what is real and significant; we can trust our feelings and motivations; identity: work alone; mission.
+- [Panthers, Hulks and Ironhearts<!--2021->](https://www.amazon.com/dp/1978809212): Supernormal stimuli: CGI, what if, multiplicity, crossover events. New heroes: Miles Morales (2011), Kamala Khan (2013), Jane Foster (2014), Falcon (2014), X-23 (2015), Amadeus Cho (2015), Ironheart (2016). Marvel got the old heroes to acknowledge and admire the new heroes. In 2015, Iceman comes out as gay. Spider-Verse (2018): Miles Morales makes race significant by making race a non-issue.
+-->
+
+<!--
 ### Games
 - [Blood, Sweat, and Pixels](https://www.amazon.com/dp/0062651234)
 - [Designing Games](https://www.amazon.com/dp/1449337937)
@@ -579,6 +586,15 @@ Caplan's main point, as others have mentioned, is “don't sweat it”. To a lar
 -->
 
 <!--
+### Short Story
+- [Stories of Your Life<!--2002->](https://www.amazon.com/dp/1101972122)
+- [The Emperor's Soul<!--2012->](https://www.amazon.com/dp/1616960922)
+- [**Exhalation<!--2019->**](https://www.amazon.com/dp/1101947888)<!--: Entropy. AI emergence as children being nurtured. Multiple dimensions as source of addiction. Self-deception in personal narratives. Evidence of both God and that we are not the center. Proof that we have no free will.->
+- [Sleep No More]
+- [The Mistletoe Murder]
+-->
+
+<!--
 ### Children's Books for Adults
 - [At the Back of the North Wind<!--1864->](https://www.amazon.com/dp/0375413359)
 - [The Wonder Clock<!--1887->](https://www.amazon.com/dp/048621446X)
@@ -586,14 +602,7 @@ Caplan's main point, as others have mentioned, is “don't sweat it”. To a lar
 -->
 
 <!--
-### Superheroes
-- [The Comic Book Film Adaptation<!--2016->](https://www.amazon.com/dp/149680970X): In 2000, CGI enabled the first modern superhero movie: X-Men. 
-- [The Contemporary Superhero Film<!--2020->](https://www.amazon.com/dp/023119241X): All genres move through 3 stages: exploration and discovery, self-referential, parody. Superhero movies are simplistic, escapist, wish fullfilment. These movies do not address or challenge the main problems of society. Protagonists are white, male, heterosexual, and US-centric. Before 'Wonder Woman' (2017), there is only 'Catwoman' (2004), 'Elektra' (2005), and 'My Super Ex-Girlfriend' (2006). Before 'Black Panther' (2018), there is only 'Blade' (1998) and 'Hancock' (2008). Genre: modern western; individual tragedy: revenge; villains: evil; problems can be solved by violence; powers: we can somehow have exceptionally talented individuals solve our problems; vigilantes: it's okay for the exceptional to break the law; the most difficult problems are easy to solve; the most difficult problems are related to individuals; we can perceive what is real and significant; we can trust our feelings and motivations; identity: work alone; mission.
-- [Panthers, Hulks and Ironhearts<!--2021->](https://www.amazon.com/dp/1978809212): Supernormal stimuli: CGI, what if, multiplicity, crossover events. New heroes: Miles Morales (2011), Kamala Khan (2013), Jane Foster (2014), Falcon (2014), X-23 (2015), Amadeus Cho (2015), Ironheart (2016). Marvel got the old heroes to acknowledge and admire the new heroes. In 2015, Iceman comes out as gay. Spider-Verse (2018): Miles Morales makes race significant by making race a non-issue.
--->
-
-<!--
-### Biography <!--5th century bc->
+### Biography 
 - [Educated<!--2018->](https://www.amazon.com/dp/0399590501)
 ----
 - [**Surely You're Joking, Mr. Feynman<!--1985->**](https://www.amazon.com/dp/0393019217)
@@ -606,13 +615,6 @@ Caplan's main point, as others have mentioned, is “don't sweat it”. To a lar
 - [Eat Me<!--2008->](https://www.amazon.com/dp/0307264939): Work 'with' people, not 'for' people. Only work with people you love. Create a system that forces confrontation and filters out relationships that lack mutual love.
 - [Arbitrary Stupid Goal<!--2017->](https://www.amazon.com/dp/0374105863)
 - [Make Life Beautiful<!--2020->](https://www.amazon.com/dp/0785233873)
--->
-
-<!--
-### Fiction <!--1170->
-- [Stories of Your Life<!--2002->](https://www.amazon.com/dp/1101972122)
-- [The Emperor's Soul<!--2012->](https://www.amazon.com/dp/1616960922)
-- [**Exhalation<!--2019->**](https://www.amazon.com/dp/1101947888)<!--: Entropy. AI emergence as children being nurtured. Multiple dimensions as source of addiction. Self-deception in personal narratives. Evidence of both God and that we are not the center. Proof that we have no free will.->
 -->
 
 <!--
@@ -667,7 +669,6 @@ Genes could determine aggression, altruism, and other behaviors. Heredity intera
 
 <!--
 ### Young Readers Edition
-----
 - [The Omnivore's Dilemma<!--2015->](https://www.amazon.com/dp/1101993839): Prefer local. Prefer grass-fed beef. Prefer free-range chickens. Prefer organic. 
 - [Elon Musk<!--2017->](https://www.amazon.com/dp/0062463276)
 - [Charles Darwin's On the origin of species<!--2018->](https://www.amazon.com/dp/1481462490)
