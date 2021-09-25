@@ -607,7 +607,7 @@ Caplan's main point, as others have mentioned, is “don't sweat it”. To a lar
 ----
 - [**Surely You're Joking, Mr. Feynman<!--1985->**](https://www.amazon.com/dp/0393019217)
 - [Moneyball<!--2003->](https://www.amazon.com/dp/0393324818)
-- [What I Talk About When I Talk About Running<!--2008->](https://www.amazon.com/dp/0307269191)
+- [What I Talk About When I Talk About Running<!--2008->](https://www.amazon.com/dp/0307269191): Pain is inevitable, suffering is optional. Run every day to compensate for the toxicity of writing.
 - [Hillbilly Elegy<!--2016->](https://www.amazon.com/dp/0062300547)
 ----
 - [The Autobiography of Benjamin Franklin<!--1791->](https://www.amazon.com/dp/0393935612)
@@ -666,6 +666,7 @@ Genes could determine aggression, altruism, and other behaviors. Heredity intera
 - [The Loneliness of the Long-Distance Cartoonist]: Being a narcissistic overly-sensitive cartoonist.
 - [The Man Without Talent]
 - [The Swamp]
+- [Tono Monogatari]: Woman rewarded with magic rice cup for refraining from stealing.
 - [Yvain, the Knight of the Lion]
 -->
 
