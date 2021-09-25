@@ -343,8 +343,8 @@ How to choose constraints: mutability, minimal change, consistency. How to refra
 - Write well
   - [The Elements of Style<!--1918-->](https://www.amazon.com/dp/0205313426): Writing style guide.
   - [On Writing Well<!--1976-->](https://www.amazon.com/dp/0060891548): Write for yourself.
-  - [Manager's Guide To Business Writing<!--1998-->](https://www.amazon.com/dp/007177226X): <details><summary>Clear, economical, straightforward. Subject-verb-object order. Accentuate the positive. Active voice. Avoid noun and adjective stacks. Informal. Twelve-year old vocabulary. Concrete over abstract. Specific over general. That vs which. Who vs whom. You and I. Opening: context, purpose, organization. Closing: summarize, major points, importance, recommendations.</summary> 
-Don't teach (claim you know what's right). Don't preach (claim you have moral authority). Don't reach (make claims without evidence). 
+  - [Manager's Guide To Business Writing<!--1998-->](https://www.amazon.com/dp/007177226X): <details><summary>Clear, economical, straightforward. Subject-verb-object order. Accentuate the positive. Active voice. Avoid noun and adjective stacks. Informal. Twelve-year old vocabulary. Concrete over abstract. Specific over general. That vs which. Who vs whom. You and I.</summary> 
+Opening: context, purpose, organization. Closing: summarize, major points, importance, recommendations. Don't teach (claim you know what's right). Don't preach (claim you have moral authority). Don't reach (make claims without evidence). 
   </details>
 
   - [**10 Steps to Successful Business Writing<!--2008-->**](https://www.amazon.com/dp/1947308300): Keep your writing concise, clear, and consistent.
