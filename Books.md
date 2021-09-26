@@ -524,6 +524,7 @@ Caplan's main point, as others have mentioned, is “don't sweat it”. To a lar
 
 <!--
 ### Fiction
+-------
 - [Pride and Prejudice<!--1813->]()
 - [The Alchemist<!--1988->]()
 - [The Giver<!--1993->]()
@@ -532,7 +533,7 @@ Caplan's main point, as others have mentioned, is “don't sweat it”. To a lar
 - [The Curious Incident of the Dog in the Night-Time<!--2003->]()
 - [The Kite Runner<!--2003->]()
 - [The Time Traveler's Wife<!--2003->]()
-----
+------
 - [Middlemarch<!--1871->]()
 - [Lady Chatterley's Lover<!--1923->]()
 - [The Little Prince<!--1943->]()
@@ -543,7 +544,7 @@ Caplan's main point, as others have mentioned, is “don't sweat it”. To a lar
 - [Alias Grace<!--1996->]()
 - [The Shadow of the Wind<!--2001->]()
 - [The Night Circus<!--2011->]()
-----
+-----
 - [In the Skin of a Lion<!--1985->]()
 - [Possession<!--1990->]()
 - [A Suitable Boy<!--1993->]()
@@ -552,6 +553,7 @@ Caplan's main point, as others have mentioned, is “don't sweat it”. To a lar
 
 <!--
 ### Fantasy
+------
 - [Mistborn<!--2002->]()
 - [The Lies of Locke Lamora<!--2006->]()
 - [The Name of the Wind<!--2007->]()
@@ -560,7 +562,7 @@ Caplan's main point, as others have mentioned, is “don't sweat it”. To a lar
 - [A Darker Shade of Magic<!--2015->]()
 - [Six of Crows<!--2015->]()
 - [Uprooted<!--2015->]()
-----
+-----
 - [The Gormenghast Novels<!--1959->](http://www.amazon.com/dp/0879516283)
 - [The Emperor's Soul<!--2012->]()
 - [The Emperor's Blades<!--2014->]()
@@ -569,8 +571,9 @@ Caplan's main point, as others have mentioned, is “don't sweat it”. To a lar
 
 <!--
 ### Science Fiction
+-------
 - [Ender's Game<!--1985->]()
-----
+------
 - [I Robot<!--1950->]()
 - [Foundation<!--1951->]()
 - [Foundation and Empire<!--1952->]()
@@ -582,7 +585,7 @@ Caplan's main point, as others have mentioned, is “don't sweat it”. To a lar
 - [Ready Player One<!--2011->]()
 - [Wool<!--2012->](https://www.amazon.com/dp/0358447836)
 - [Red Rising<!--2014->]()
-----
+-----
 - [More Than Human<!--1953->](http://www.amazon.com/dp/0375703713)
 - [Diamond Age<!--1995->]()
 - [Stories of Your Life<!--2002->]()
@@ -608,13 +611,14 @@ Caplan's main point, as others have mentioned, is “don't sweat it”. To a lar
 
 <!--
 ### Biography 
+-------
 - [Educated<!--2018->](https://www.amazon.com/dp/0399590501)
-----
+------
 - [**Surely You're Joking, Mr. Feynman<!--1985->**](https://www.amazon.com/dp/0393019217)
 - [Moneyball<!--2003->](https://www.amazon.com/dp/0393324818)
 - [What I Talk About When I Talk About Running<!--2008->](https://www.amazon.com/dp/0307269191): Pain is inevitable, suffering is optional. Do not mix friends, and work, and sex. Run every day to compensate for the toxicity of writing.
 - [Hillbilly Elegy<!--2016->](https://www.amazon.com/dp/0062300547)
-----
+-----
 - [The Autobiography of Benjamin Franklin<!--1791->](https://www.amazon.com/dp/0393935612)
 - [The Story of a Soul<!--1898->](https://www.amazon.com/dp/0385029039)
 - [Words of the Dragon<!--1997->](https://www.amazon.com/dp/0804850003)
@@ -625,8 +629,9 @@ Caplan's main point, as others have mentioned, is “don't sweat it”. To a lar
 
 <!--
 ### Graphic Novel
+------
 - [Understanding Comics<!--1993->](https://www.amazon.com/dp/006097625X)
-----
+-----
 - [Feynman<!--2011->](https://www.amazon.com/dp/1596432594)
 - [Primates<!--2013->](https://www.amazon.com/dp/1596438657): When Flint or Fifi misbehave, or do something she doesn't want, she doesn't hit them. She gently stops them. And if that doesn't work, she still doesn't hit them - she distracts them instead. And touching. Always grooming and petting and touching.
 - [The Imitation Game<!--2016->](https://www.amazon.com/dp/1419718932)
@@ -643,6 +648,7 @@ Genes could determine aggression, altruism, and other behaviors. Heredity intera
 
 <!--
 ### Graphic Novel - Biography
+-----
 - [Guts]: Girl has a phobia of vomiting.
 - [The Best We Could Do]: A family emigrates from Vietnam to the US.
 - [When Stars Are Scattered]: Two Somali boys live in, and escape from, a refugee camp.
@@ -678,11 +684,12 @@ Genes could determine aggression, altruism, and other behaviors. Heredity intera
 
 <!--
 ### Young Readers Edition
+------
 - [The Omnivore's Dilemma<!--2015->](https://www.amazon.com/dp/1101993839): Prefer local. Prefer grass-fed beef. Prefer free-range chickens. Prefer organic. 
 - [Elon Musk<!--2017->](https://www.amazon.com/dp/0062463276)
 - [Charles Darwin's On the origin of species<!--2018->](https://www.amazon.com/dp/1481462490)
 - [Shoe dog<!--2019->](https://www.amazon.com/dp/1534401199)
-----
+-----
 - [Your Food Is Fooling You<!--2012->](https://www.amazon.com/dp/1596438312): Eat at mealtimes. Don't snack. Don't eat while doing something else, like watching TV.
 - [Startalk<!--2018->](https://www.amazon.com/dp/1426330871)
 - [How we got to now<!--2018->](https://www.amazon.com/dp/0425287785)
