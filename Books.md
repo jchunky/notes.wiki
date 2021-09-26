@@ -514,15 +514,6 @@ Caplan's main point, as others have mentioned, is “don't sweat it”. To a lar
 - [Educated<!--2018-->](https://www.amazon.com/dp/0399590501)
 - [Make Life Beautiful<!--2020-->](https://www.amazon.com/dp/0785233873)
 
-### Short Story
-- [Stories of Your Life<!--2002-->](https://www.amazon.com/dp/1101972122)
-- [The Emperor's Soul<!--2012-->](https://www.amazon.com/dp/1616960922)
-- [**Exhalation<!--2019-->**](https://www.amazon.com/dp/1101947888)<!--: Entropy. AI emergence as children being nurtured. Multiple dimensions as source of addiction. Self-deception in personal narratives. Evidence of both God and that we are not the center. Proof that we have no free will.-->
-<!--
-- [Sleep No More]
-- [The Mistletoe Murder]
--->
-
 ### Games
 - [Eurogames<!--2012-->](https://www.amazon.com/dp/0786467975)
 - [Of Dice and Men<!--2013-->](https://www.amazon.com/dp/1451640501)
@@ -536,6 +527,81 @@ We're hard-wired to reject bad deals to avoid a reputation of being an easy mark
 In real life, people are selfless in the face of tragedy. Unstable equilibrium (Monopoly, retail, advertising, WW2, climate change); stable equilibrium (whale hunting, WW1). Social justice does not inspire curiosity about other cultures; stories of challenges faced, and overcome, do. Scattegories is politics. Scrabble is pedantry. Success is trying hard and forgiving yourself when you come up short. All games exist in an imaginary world; different genres ask different "what if" questions.
   </details> 
 
+### Fiction
+- Literature
+  - [Pride and Prejudice<!--1813-->](https://www.amazon.com/dp/190962165X)
+  - [Middlemarch<!--1871-->](https://www.amazon.com/dp/0143123815)
+  - [Lady Chatterley's Lover<!--1923-->](https://www.amazon.com/dp/1515420116)
+  - [The Little Prince<!--1943-->](https://www.amazon.com/dp/0156012197)
+  - [Jonathan Livingston Seagull<!--1970-->](https://www.amazon.com/dp/0684846845)
+<!--
+----7
+- [The Alchemist<!--1988->]()
+- [The Giver<!--1993->]()
+- [Memoirs of a Geisha<!--1997->]()
+- [The Life of Pi<!--2001->]()
+- [The Curious Incident of the Dog in the Night-Time<!--2003->]()
+- [The Kite Runner<!--2003->]()
+- [The Time Traveler's Wife<!--2003->]()
+----6
+- [A Clockwork Orange<!--1962->]()
+- [One Hundred Years of Solitude<!--1967->]()
+- [Midnight's Children<!--1981->]()
+- [Alias Grace<!--1996->]()
+- [The Shadow of the Wind<!--2001->]()
+- [The Night Circus<!--2011->]()
+----5
+- [In the Skin of a Lion<!--1985->]()
+- [Possession<!--1990->]()
+- [A Suitable Boy<!--1993->]()
+- [Instant Karma<!--2020->]()
+-->
+- Fantasy
+  - [Mistborn<!--2002-->](https://www.amazon.com/dp/076531178X)
+  - [The Name of the Wind<!--2007-->](https://www.amazon.com/dp/1473223075)
+  - [The Way of Kings<!--2010-->](https://www.amazon.com/dp/0765326353)
+  - [Uprooted<!--2015-->](https://www.amazon.com/dp/0804179034)
+<!--
+----6
+- [The Lies of Locke Lamora<!--2006->]()
+- [Vicious<!--2013->]()
+- [A Darker Shade of Magic<!--2015->]()
+- [Six of Crows<!--2015->]()
+----5
+- [The Gormenghast Novels<!--1959->](http://www.amazon.com/dp/0879516283)
+- [The Emperor's Soul<!--2012->]()
+- [The Emperor's Blades<!--2014->]()
+- [Spinning Silver<!--2018->]()
+-->
+- Science Fiction
+  - [Ender's Game<!--1985-->](https://www.amazon.com/dp/0765394863)
+  - [I, Robot<!--1950-->](https://www.amazon.com/dp/0008279551)
+  - [Foundation<!--1951-->](https://www.amazon.com/dp/0593497481)
+  - [Dune<!--1965-->](https://www.amazon.com/dp/044100590X)
+  - [Ready Player One<!--2011-->](https://www.amazon.com/dp/030788743X)
+  - [Wool<!--2012-->](https://www.amazon.com/dp/0358447836)
+<!--
+----6
+- [Stranger in a Strange Land<!--1961->]()
+- [The Dispossessed<!--1974->]()
+- [Neuromancer<!--1984->]()
+- [Red Rising<!--2014->]()
+----5
+- [More Than Human<!--1953->](http://www.amazon.com/dp/0375703713)
+- [Diamond Age<!--1995->]()
+- [Stories of Your Life<!--2002->]()
+- [Anathem<!--2008->](http://www.amazon.com/dp/0061694940)
+- [One Word Kill<!--2019->]()
+-->
+- Short Story
+  - [Stories of Your Life<!--2002-->](https://www.amazon.com/dp/1101972122)
+  - [The Emperor's Soul<!--2012-->](https://www.amazon.com/dp/1616960922)
+  - [**Exhalation<!--2019-->**](https://www.amazon.com/dp/1101947888)<!--: Entropy. AI emergence as children being nurtured. Multiple dimensions as source of addiction. Self-deception in personal narratives. Evidence of both God and that we are not the center. Proof that we have no free will.-->
+<!--
+- [Sleep No More]
+- [The Mistletoe Murder]
+-->
+
 <!--
 ### Superheroes
 - [The Comic Book Film Adaptation<!--2016->](https://www.amazon.com/dp/149680970X): In 2000, CGI enabled the first modern superhero movie: X-Men. 
@@ -548,77 +614,6 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
 - [Milk and Honey<!--2014->]()
 - [The Sun and Her Flowers<!--2017->]()
 - [Home Body<!--2020->]()
--->
-
-<!--
-### Fiction
-----7
-- [Pride and Prejudice<!--1813->]()
-- [The Alchemist<!--1988->]()
-- [The Giver<!--1993->]()
-- [Memoirs of a Geisha<!--1997->]()
-- [The Life of Pi<!--2001->]()
-- [The Curious Incident of the Dog in the Night-Time<!--2003->]()
-- [The Kite Runner<!--2003->]()
-- [The Time Traveler's Wife<!--2003->]()
-----6
-- [Middlemarch<!--1871->]()
-- [Lady Chatterley's Lover<!--1923->]()
-- [The Little Prince<!--1943->]()
-- [A Clockwork Orange<!--1962->]()
-- [One Hundred Years of Solitude<!--1967->]()
-- [Jonathan Livingston Seagull<!--1970->]()
-- [Midnight's Children<!--1981->]()
-- [Alias Grace<!--1996->]()
-- [The Shadow of the Wind<!--2001->]()
-- [The Night Circus<!--2011->]()
-----5
-- [In the Skin of a Lion<!--1985->]()
-- [Possession<!--1990->]()
-- [A Suitable Boy<!--1993->]()
-- [Instant Karma<!--2020->]()
--->
-
-<!--
-### Fantasy
-----6
-- [Mistborn<!--2002->]()
-- [The Lies of Locke Lamora<!--2006->]()
-- [The Name of the Wind<!--2007->]()
-- [The Way of Kings<!--2010->](https://www.amazon.com/dp/0765326353)
-- [Vicious<!--2013->]()
-- [A Darker Shade of Magic<!--2015->]()
-- [Six of Crows<!--2015->]()
-- [Uprooted<!--2015->]()
-----5
-- [The Gormenghast Novels<!--1959->](http://www.amazon.com/dp/0879516283)
-- [The Emperor's Soul<!--2012->]()
-- [The Emperor's Blades<!--2014->]()
-- [Spinning Silver<!--2018->]()
--->
-
-<!--
-### Science Fiction
-----7
-- [Ender's Game<!--1985->]()
-----6
-- [I Robot<!--1950->]()
-- [Foundation<!--1951->]()
-- [Foundation and Empire<!--1952->]()
-- [Second Foundation<!--1953->]()
-- [Stranger in a Strange Land<!--1961->]()
-- [Dune<!--1965->]()
-- [The Dispossessed<!--1974->]()
-- [Neuromancer<!--1984->]()
-- [Ready Player One<!--2011->]()
-- [Wool<!--2012->](https://www.amazon.com/dp/0358447836)
-- [Red Rising<!--2014->]()
-----5
-- [More Than Human<!--1953->](http://www.amazon.com/dp/0375703713)
-- [Diamond Age<!--1995->]()
-- [Stories of Your Life<!--2002->]()
-- [Anathem<!--2008->](http://www.amazon.com/dp/0061694940)
-- [One Word Kill<!--2019->]()
 -->
 
 <!--
