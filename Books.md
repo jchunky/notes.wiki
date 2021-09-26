@@ -35,7 +35,7 @@ Think deeply, make pictures, name things, strip away until only the essential is
 ### Science 
 - [How We Got To Now<!--2018-->](https://www.amazon.com/dp/0425287785)
 - [On the Origin of Species<!--2018-->](https://www.amazon.com/dp/1481462490)
-- [Startalk<!--2018-->](https://www.amazon.com/dp/1426330871)
+- [StarTalk<!--2018-->](https://www.amazon.com/dp/1426330871)
 <!--
 - [Better](http://www.amazon.com/dp/0312427654): Once birth became a professional service, natural child birth was replaced with cesarians, since they scale better.
 - [Cosmos](http://www.amazon.com/dp/0345331354): War correlates with 2 things: the suppression of sexual behavior among adolescents and the absence of physical affection for the young.
