@@ -57,13 +57,25 @@ Think deeply, make pictures, name things, strip away until only the essential is
   - [The Non-Designer's Design Book<!--2011-->](https://www.amazon.com/dp/0133966151)
 - Urban Design
   - [Building the Cycling City<!--2018-->](https://www.amazon.com/dp/1610918797): First, maximize pedestrian safety; next, cyclist safety; last, driver safety.
-  - [**The 99% Invisible City<!--2020-->**](https://www.amazon.com/dp/0358126606)
+  - [The 99% Invisible City<!--2020-->](https://www.amazon.com/dp/0358126606)
 <!--
 - [Grid Systems in Graphic Design](http://www.amazon.com/dp/3721201450)
 - [The Laws of Simplicity](http://www.amazon.com/dp/0262134721)
 - [The Timeless Way of Building](http://www.amazon.com/dp/0195024028)
 - [Understanding Comics](https://www.amazon.com/dp/006097625X)
 -->
+- Games
+  - [Theory of Fun for Game Design<!--2013-->](https://www.amazon.com/dp/1449363210)
+  - [The Art of Game Design<!--2019-->](https://www.amazon.com/dp/1138632058)
+<!--
+- [Dungeon Master's Guide 2 (4th Ed)](https://www.amazon.com/dp/078695244X)
+- [Designing Games](https://www.amazon.com/dp/1449337937)
+- [Hoyle's Rules of Games](https://www.amazon.com/dp/B01FODE2DI)
+- [Rules of Play](https://www.amazon.com/dp/0262240459)
+- [The Civilized Guide to Tabletop Gaming](https://www.amazon.com/dp/1440597960)
+- [Ultimate Book of Card Games](https://www.amazon.com/dp/0811866424)
+-->
+
 
 ### Culture
 - [Bullshit Jobs<!--2018-->](https://www.amazon.com/dp/150114331X): <details><summary>
@@ -512,7 +524,7 @@ Caplan's main point, as others have mentioned, is “don't sweat it”. To a lar
 - [The Mistletoe Murder]
 -->
 
-### Games - History
+### Games
 - [Eurogames<!--2012-->](https://www.amazon.com/dp/0786467975)
 - [Of Dice and Men<!--2013-->](https://www.amazon.com/dp/1451640501)
 - [Dungeon Hacks<!--2015-->](https://www.amazon.com/dp/069250186X)
@@ -524,18 +536,6 @@ Caplan's main point, as others have mentioned, is “don't sweat it”. To a lar
 We're hard-wired to reject bad deals to avoid a reputation of being an easy mark. Rules: no cheating, try to win, don't be an ass. Unstable vs. stable equilibrium. Elitism is a negative force. Political correctness is a toxic reaction to online anonymity. Social justice does not inspire curiosity about other cultures.</summary> 
 In real life, people are selfless in the face of tragedy. Unstable equilibrium (Monopoly, retail, advertising, WW2, climate change); stable equilibrium (whale hunting, WW1). Social justice does not inspire curiosity about other cultures; stories of challenges faced, and overcome, do. Scattegories is politics. Scrabble is pedantry. Success is trying hard and forgiving yourself when you come up short. All games exist in an imaginary world; different genres ask different "what if" questions.
   </details> 
-
-### Games - Design
-- [Theory of Fun for Game Design<!--2013-->](https://www.amazon.com/dp/1449363210)
-- [The Art of Game Design<!--2019-->](https://www.amazon.com/dp/1138632058)
-<!--
-- [Dungeon Master's Guide 2 (4th Ed)](https://www.amazon.com/dp/078695244X)
-- [Designing Games](https://www.amazon.com/dp/1449337937)
-- [Hoyle's Rules of Games](https://www.amazon.com/dp/B01FODE2DI)
-- [Rules of Play](https://www.amazon.com/dp/0262240459)
-- [The Civilized Guide to Tabletop Gaming](https://www.amazon.com/dp/1440597960)
-- [Ultimate Book of Card Games](https://www.amazon.com/dp/0811866424)
--->
 
 <!--
 ### Superheroes
