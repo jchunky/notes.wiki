@@ -571,6 +571,10 @@ Caplan's main point, as others have mentioned, is “don't sweat it”. To a lar
 ### Science Fiction
 - [Ender's Game<!--1985->]()
 ----
+- [I Robot<!--1950->]()
+- [Foundation<!--1951->]()
+- [Foundation and Empire<!--1952->]()
+- [Second Foundation<!--1953->]()
 - [Stranger in a Strange Land<!--1961->]()
 - [Dune<!--1965->]()
 - [The Dispossessed<!--1974->]()
