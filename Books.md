@@ -526,7 +526,7 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
   </details> 
 
 ### Games - Design
-- [Theory of Fun for Game Design<!--2013--](https://www.amazon.com/dp/1449363210)
+- [Theory of Fun for Game Design<!--2013-->](https://www.amazon.com/dp/1449363210)
 - [The Art of Game Design<!--2019-->](https://www.amazon.com/dp/1138632058)
 <!--
 - [Dungeon Master's Guide 2 (4th Ed)](https://www.amazon.com/dp/078695244X)
