@@ -29,11 +29,13 @@ Think deeply, make pictures, name things, strip away until only the essential is
 - [The Self Illusion](http://www.amazon.com/dp/0199988781)
 -->
 
-### Math <!--6th century bc-->
+### Math 
 - [**Arithmetic<!--2017-->**](https://www.amazon.com/dp/0674972236): The history of counting.
 
+### Science 
+- [How We Got To Now<!--2018-->](https://www.amazon.com/dp/0425287785)
+- [On the Origin of Species<!--2018-->](https://www.amazon.com/dp/1481462490)
 <!--
-### Science <!--1175->
 - [Better](http://www.amazon.com/dp/0312427654): Once birth became a professional service, natural child birth was replaced with cesarians, since they scale better.
 - [Cosmos](http://www.amazon.com/dp/0345331354): War correlates with 2 things: the suppression of sexual behavior among adolescents and the absence of physical affection for the young.
 - [Science Matters](http://www.amazon.com/dp/0307454584)
@@ -69,10 +71,6 @@ The decline of life-cycle service and creation of a proletariat. The capitalists
 Consumerism takes the labor theory of value and says that what is valuable about labor is the production. Moral envy permits capitalists to maintain their power through distraction. Spiritual violence of pointless work: aggression and deception. Bullshit jobs are on the rise. Modern day corporations are a form of feudalism that arose with financing and stock options. There is an inverse relation between social benefit and level of compensation. This relation is determined by class power and class loyalty. Supply has far outpaced demand in most industries, so now it is demand that is manufactured. My job is a combination of manufacturing demand and then exaggerating the usefulness of the products sold to fix it. We have come to believe that employers own the time of their employees. The modern rules of work: take orders, pretend to work, not paid to do things useful or important, paid to do things that are not useful or enjoyable, pretend to enjoy the work publicly. Bullshit jobs are on the rise: service economy, IT professionals, finance, insurance, real estate. Why do people accept bullshit jobs? What is causing the rise of bullshit jobs? Why is the rise of bullshit jobs not seen as a problem? However, previously, people thought what was valuable about labor was the social contribution that resulted. This opened the way for scientific management and viewing factory workers as extensions of machines. Most people's sense of dignity and self-worth is caught up in working for a living. Most people hate their jobs. Consumerism results in self-sacrifice of people in their work, and the pursuit of happiness outside of work. Capitalists control capital. The cultural elite have established even stronger holds over cultural enterprises than capitalists. Right-wing populists are able to attack the cultural elite to distract from the corruption of the capitalists. Instead of asking what kind of society produces the greatest wealth, ask what kind of society produces the best people. 'Value' is measurable; 'values' are unmeasurable. The mainstream Left largely controls the production of humans. The mainstream Right largely controls the production of things. The principal cause of bankruptcy in America is medical debt, and the principle force drawing young people into bullshit jobs is the need to pay student loans. Reduce working hours. Universal basic income. The distinction between power and domination (not open, cannot be reversed).
   </details> 
 - [The Coddling of the American Mind<!--2018-->](https://www.amazon.com/dp/0735224897): The 3 Great Untruths: what doesn't kill you makes you weaker, always trust your feelings, and life is a battle between good people and evil people. Minimize screen time, maximize unsupervised outdoor play.
-- [Your Move<!--2019-->](https://www.amazon.com/dp/1999439546): <details><summary>
-We're hard-wired to reject bad deals to avoid a reputation of being an easy mark. Rules: no cheating, try to win, don't be an ass. Unstable vs. stable equilibrium. Elitism is a negative force. Political correctness is a toxic reaction to online anonymity. Social justice does not inspire curiosity about other cultures.</summary> 
-In real life, people are selfless in the face of tragedy. Unstable equilibrium (Monopoly, retail, advertising, WW2, climate change); stable equilibrium (whale hunting, WW1). Social justice does not inspire curiosity about other cultures; stories of challenges faced, and overcome, do. Scattegories is politics. Scrabble is pedantry. Success is trying hard and forgiving yourself when you come up short. All games exist in an imaginary world; different genres ask different "what if" questions.
-  </details> 
 <!--
 - [On Tyranny](https://www.amazon.com/dp/0804190119): On the patterns and presence of tyranny in the modern world.
 - [Homo Deus<!--2017->](https://www.amazon.com/dp/0062464310): The future of humanity. What holds humanities attention once war, disease, and poverty are overcome.
@@ -110,6 +108,8 @@ We crave suburbs and lawns because they mimic the savannahs, but the suburbs are
 
   - [In Defense of Food<!--2008-->](https://www.amazon.com/dp/1594201455): Eat food. Not too much. Mostly plants.
   - [Why We Get Fat<!--2010-->](http://www.amazon.com/dp/0307272702): Body weight is not determined by calorie intake. It's determined by insulin levels. Insulin levels are determined by the amount of sugar and carbs consumed.
+  - [Your Food Is Fooling You<!--2012-->](https://www.amazon.com/dp/1596438312): Eat at mealtimes. Don't snack. Don't eat while doing something else, like watching TV.
+  - [The Omnivore's Dilemma<!--2015-->](https://www.amazon.com/dp/1101993839): Prefer local. Prefer grass-fed beef. Prefer free-range chickens. Prefer organic. 
   - [Fast Carbs, Slow Carbs<!--2020-->](http://www.amazon.com/dp/0062996975): Avoid processed foods, processed meat, bread, breakfast cereals, pop, juice, smoothies. Eat mostly plants. Carbs cause high blood sugar levels, which cause diabetes. Saturated fats cause high cholesterol blood levels, which cause cardiovascular disease.
 - Exercise
   - [Body by Science<!--2009-->](https://www.amazon.com/dp/0071597174): <details><summary>
@@ -489,33 +489,59 @@ Caplan's main point, as others have mentioned, is “don't sweat it”. To a lar
 - [When Your Doctor is Wrong: Hepatitis B Vaccine and Autism](http://www.amazon.com/dp/1401029736)
 -->
 
+### Biography 
+- [The Autobiography of Benjamin Franklin<!--1791-->](https://www.amazon.com/dp/0393935612)
+- [The Story of a Soul<!--1898-->](https://www.amazon.com/dp/0385029039)
+- [Surely You're Joking, Mr. Feynman<!--1985-->](https://www.amazon.com/dp/0393019217)
+- [Words of the Dragon<!--1997-->](https://www.amazon.com/dp/0804850003)
+- [Moneyball<!--2003-->](https://www.amazon.com/dp/0393324818)
+- [Eat Me<!--2008-->](https://www.amazon.com/dp/0307264939): Work 'with' people, not 'for' people. Only work with people you love. Create a system that forces confrontation and filters out relationships that lack mutual love.
+- [What I Talk About When I Talk About Running<!--2008-->](https://www.amazon.com/dp/0307269191): Pain is inevitable, suffering is optional. <!-- Do not mix friends, and work, and sex. --> Run every day to compensate for the toxicity of writing.
+- [Hillbilly Elegy<!--2016-->](https://www.amazon.com/dp/0062300547)
+- [Arbitrary Stupid Goal<!--2017-->](https://www.amazon.com/dp/0374105863)
+- [Elon Musk<!--2017-->](https://www.amazon.com/dp/0062463276)
+- [Educated<!--2018-->](https://www.amazon.com/dp/0399590501)
+- [Make Life Beautiful<!--2020-->](https://www.amazon.com/dp/0785233873)
+
+### Short Story
+- [Stories of Your Life<!--2002-->](https://www.amazon.com/dp/1101972122)
+- [The Emperor's Soul<!--2012-->](https://www.amazon.com/dp/1616960922)
+- [**Exhalation<!--2019-->**](https://www.amazon.com/dp/1101947888)<!--: Entropy. AI emergence as children being nurtured. Multiple dimensions as source of addiction. Self-deception in personal narratives. Evidence of both God and that we are not the center. Proof that we have no free will.-->
+<!--
+- [Sleep No More]
+- [The Mistletoe Murder]
+-->
+
+### Games - History
+- [Blood, Sweat, and Pixels](https://www.amazon.com/dp/0062651234)
+- [Dungeons & Dragons Art & Arcana](https://www.amazon.com/dp/0399580948)
+- [Of Dice and Men](https://www.amazon.com/dp/1451640501)
+- [Rise of the Dungeon Master](https://www.amazon.com/dp/1568585594)
+- [Dungeon Hacks](https://www.amazon.com/dp/069250186X)
+- [Eurogames](https://www.amazon.com/dp/0786467975)
+- [Stay Awhile and Listen](https://www.amazon.com/dp/0988409917)
+- [Your Move<!--2019-->](https://www.amazon.com/dp/1999439546): <details><summary>
+We're hard-wired to reject bad deals to avoid a reputation of being an easy mark. Rules: no cheating, try to win, don't be an ass. Unstable vs. stable equilibrium. Elitism is a negative force. Political correctness is a toxic reaction to online anonymity. Social justice does not inspire curiosity about other cultures.</summary> 
+In real life, people are selfless in the face of tragedy. Unstable equilibrium (Monopoly, retail, advertising, WW2, climate change); stable equilibrium (whale hunting, WW1). Social justice does not inspire curiosity about other cultures; stories of challenges faced, and overcome, do. Scattegories is politics. Scrabble is pedantry. Success is trying hard and forgiving yourself when you come up short. All games exist in an imaginary world; different genres ask different "what if" questions.
+  </details> 
+
+### Games - Design
+- [The Art of Game Design](https://www.amazon.com/dp/1138632058)
+- [Theory of Fun for Game Design](https://www.amazon.com/dp/1449363210)
+<!--
+- [Dungeon Master's Guide 2 (4th Ed)](https://www.amazon.com/dp/078695244X)
+- [Designing Games](https://www.amazon.com/dp/1449337937)
+- [Hoyle's Rules of Games](https://www.amazon.com/dp/B01FODE2DI)
+- [Rules of Play](https://www.amazon.com/dp/0262240459)
+- [The Civilized Guide to Tabletop Gaming](https://www.amazon.com/dp/1440597960)
+- [Ultimate Book of Card Games](https://www.amazon.com/dp/0811866424)
+-->
+
 <!--
 ### Superheroes
 - [The Comic Book Film Adaptation<!--2016->](https://www.amazon.com/dp/149680970X): In 2000, CGI enabled the first modern superhero movie: X-Men. 
 - [The Contemporary Superhero Film<!--2020->](https://www.amazon.com/dp/023119241X): All genres move through 3 stages: exploration and discovery, self-referential, parody. Superhero movies are simplistic, escapist, wish fullfilment. These movies do not address or challenge the main problems of society. Protagonists are white, male, heterosexual, and US-centric. Before 'Wonder Woman' (2017), there is only 'Catwoman' (2004), 'Elektra' (2005), and 'My Super Ex-Girlfriend' (2006). Before 'Black Panther' (2018), there is only 'Blade' (1998) and 'Hancock' (2008). Genre: modern western; individual tragedy: revenge; villains: evil; problems can be solved by violence; powers: we can somehow have exceptionally talented individuals solve our problems; vigilantes: it's okay for the exceptional to break the law; the most difficult problems are easy to solve; the most difficult problems are related to individuals; we can perceive what is real and significant; we can trust our feelings and motivations; identity: work alone; mission.
 - [Panthers, Hulks and Ironhearts<!--2021->](https://www.amazon.com/dp/1978809212): Supernormal stimuli: CGI, what if, multiplicity, crossover events. New heroes: Miles Morales (2011), Kamala Khan (2013), Jane Foster (2014), Falcon (2014), X-23 (2015), Amadeus Cho (2015), Ironheart (2016). Marvel got the old heroes to acknowledge and admire the new heroes. In 2015, Iceman comes out as gay. Spider-Verse (2018): Miles Morales makes race significant by making race a non-issue.
--->
-
-<!--
-### Games
-----5
-- [Blood, Sweat, and Pixels](https://www.amazon.com/dp/0062651234)
-----4
-- [Dungeons & Dragons Art & Arcana](https://www.amazon.com/dp/0399580948)
-- [Dungeon Master's Guide 2 (4th Ed)](https://www.amazon.com/dp/078695244X)
-- [Of Dice and Men](https://www.amazon.com/dp/1451640501)
-- [Rise of the Dungeon Master](https://www.amazon.com/dp/1568585594)
-- [The Art of Game Design](https://www.amazon.com/dp/1138632058)
-- [Theory of Fun for Game Design](https://www.amazon.com/dp/1449363210)
-----3
-- [Designing Games](https://www.amazon.com/dp/1449337937)
-- [Dungeon Hacks](https://www.amazon.com/dp/069250186X)
-- [Eurogames](https://www.amazon.com/dp/0786467975)
-- [Hoyle's Rules of Games](https://www.amazon.com/dp/B01FODE2DI)
-- [Rules of Play](https://www.amazon.com/dp/0262240459)
-- [Stay Awhile and Listen](https://www.amazon.com/dp/0988409917)
-- [The Civilized Guide to Tabletop Gaming](https://www.amazon.com/dp/1440597960)
-- [Ultimate Book of Card Games](https://www.amazon.com/dp/0811866424)
 -->
 
 <!--
@@ -597,37 +623,10 @@ Caplan's main point, as others have mentioned, is “don't sweat it”. To a lar
 -->
 
 <!--
-### Short Story
-- [Stories of Your Life<!--2002->](https://www.amazon.com/dp/1101972122)
-- [The Emperor's Soul<!--2012->](https://www.amazon.com/dp/1616960922)
-- [**Exhalation<!--2019->**](https://www.amazon.com/dp/1101947888)<!--: Entropy. AI emergence as children being nurtured. Multiple dimensions as source of addiction. Self-deception in personal narratives. Evidence of both God and that we are not the center. Proof that we have no free will.->
-- [Sleep No More]
-- [The Mistletoe Murder]
--->
-
-<!--
 ### Children's Books for Adults
 - [At the Back of the North Wind<!--1864->](https://www.amazon.com/dp/0375413359)
 - [The Wonder Clock<!--1887->](https://www.amazon.com/dp/048621446X)
 - [The Veil of Snows<!--1997->](https://www.amazon.com/dp/0670874914)
--->
-
-<!--
-### Biography 
-----7
-- [Educated<!--2018->](https://www.amazon.com/dp/0399590501)
-----6
-- [**Surely You're Joking, Mr. Feynman<!--1985->**](https://www.amazon.com/dp/0393019217)
-- [Moneyball<!--2003->](https://www.amazon.com/dp/0393324818)
-- [What I Talk About When I Talk About Running<!--2008->](https://www.amazon.com/dp/0307269191): Pain is inevitable, suffering is optional. Do not mix friends, and work, and sex. Run every day to compensate for the toxicity of writing.
-- [Hillbilly Elegy<!--2016->](https://www.amazon.com/dp/0062300547)
-----5
-- [The Autobiography of Benjamin Franklin<!--1791->](https://www.amazon.com/dp/0393935612)
-- [The Story of a Soul<!--1898->](https://www.amazon.com/dp/0385029039)
-- [Words of the Dragon<!--1997->](https://www.amazon.com/dp/0804850003)
-- [Eat Me<!--2008->](https://www.amazon.com/dp/0307264939): Work 'with' people, not 'for' people. Only work with people you love. Create a system that forces confrontation and filters out relationships that lack mutual love.
-- [Arbitrary Stupid Goal<!--2017->](https://www.amazon.com/dp/0374105863)
-- [Make Life Beautiful<!--2020->](https://www.amazon.com/dp/0785233873)
 -->
 
 <!--
@@ -688,14 +687,9 @@ Genes could determine aggression, altruism, and other behaviors. Heredity intera
 <!--
 ### Young Readers Edition
 ----6
-- [The Omnivore's Dilemma<!--2015->](https://www.amazon.com/dp/1101993839): Prefer local. Prefer grass-fed beef. Prefer free-range chickens. Prefer organic. 
-- [Elon Musk<!--2017->](https://www.amazon.com/dp/0062463276)
-- [Charles Darwin's On the origin of species<!--2018->](https://www.amazon.com/dp/1481462490)
 - [Shoe dog<!--2019->](https://www.amazon.com/dp/1534401199)
 ----5
-- [Your Food Is Fooling You<!--2012->](https://www.amazon.com/dp/1596438312): Eat at mealtimes. Don't snack. Don't eat while doing something else, like watching TV.
 - [Startalk<!--2018->](https://www.amazon.com/dp/1426330871)
-- [How we got to now<!--2018->](https://www.amazon.com/dp/0425287785)
 - [The disappearing spoon<!--2019->](https://www.amazon.com/dp/0316388270)
 - [Principles for Success<!--2019->](https://www.amazon.com/dp/1982147210): <details><summary>
 The things that we strive for are just the bait...the struggle to get them with people that we care about gives us the personal evolution and the meaningful relationships that are the real rewards. </summary>
