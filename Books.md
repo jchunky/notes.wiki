@@ -76,7 +76,6 @@ Think deeply, make pictures, name things, strip away until only the essential is
 - [Ultimate Book of Card Games](https://www.amazon.com/dp/0811866424)
 -->
 
-
 ### Culture
 - [Bullshit Jobs<!--2018-->](https://www.amazon.com/dp/150114331X): <details><summary>
 The decline of life-cycle service and creation of a proletariat. The capitalists introduce Puritanism as a way to suppress the proletariat. The proletariat embrace the labor theory of value to combat Puritanism. Capitalists deal a killing stroke with the idea of consumerism.</summary> 
