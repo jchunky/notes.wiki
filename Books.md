@@ -650,6 +650,7 @@ Genes could determine aggression, altruism, and other behaviors. Heredity intera
 - [How I Survived: Four Nights on the Ice]: Snowmobile breaks down and man must use skills to survive until rescued.
 - [Invisible Differences]: Woman living in Paris discovers she has Asperger's syndrome.
 - [My Begging Chart]: Woman with depression and MS captures mundane and funny moments of life.
+- [Parenthesis]: Young woman with epileptic seizures recounts her period of illness and recovery.
 - [Sylvie]: Girl in France discovers her love of teaching and art.
 -->
 
