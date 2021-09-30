@@ -1,7 +1,7 @@
 ### History
 - [**Sapiens<!--2011-->**](https://www.amazon.com/dp/0062316095): The history of humanity. The arrow of history. Impacted how I think about colonialism, religion, and money.
-- [**Zealot<!--2013-->**](https://www.amazon.com/dp/140006922X): The history of Jesus Christ and the creation of Christianity.
-- [**Origin Story<!--2018-->**](https://www.amazon.com/dp/0316392006): The drive toward systems of increasing complexity in history.
+- [Zealot<!--2013-->](https://www.amazon.com/dp/140006922X): The history of Jesus Christ and the creation of Christianity.
+- [Origin Story<!--2018-->](https://www.amazon.com/dp/0316392006): The drive toward systems of increasing complexity in history.
 <!--
 - [The Lessons of History](http://www.amazon.com/dp/143914995X)
 -->
@@ -30,7 +30,7 @@ Think deeply, make pictures, name things, strip away until only the essential is
 -->
 
 ### Math 
-- [**Arithmetic<!--2017-->**](https://www.amazon.com/dp/0674972236): The history of counting.
+- [Arithmetic<!--2017-->](https://www.amazon.com/dp/0674972236): The history of counting.
 
 ### Science 
 - [How We Got To Now<!--2018-->](https://www.amazon.com/dp/0425287785)
@@ -131,7 +131,7 @@ A split routine should be invoked as soon as the the trainee witnesses a slowdow
   </details>
 
   - [The Barbell Prescription<!--2016-->](https://www.amazon.com/dp/0982522770): Squat, deadlift, press, bench press. 
-  - [**The Time-Saver's Workout<!--2019-->**](https://www.amazon.com/dp/1510733302): <details><summary>
+  - [The Time-Saver's Workout<!--2019-->](https://www.amazon.com/dp/1510733302): <details><summary>
 Three sets of ten reps (increase weight between sets). 30 seconds to 1 minute rest between sets. Machine workout: leg press, seated row, chest press. Free weight workout: military press, bench press, bent-over row, curls, squats; optional: deadlift, toe raises, bent-leg sit-ups.</summary> 
 Exercising when stressed will decrease your health. Some people (due to their genes) cannot benefit from exercise. Excessive exercise is an unhealthy addiction. If you're going to run, doing 5 to 10 minutes of high-intensity interval runs beats jogging for 3 hours. Yoga is not useful. Stretching is not useful. Competitive sports are not healthy due to injury. Food supplements are not useful. Most people do not have a genetic predisposition to build large muscles. Genetics is a large determiner of the best athletes. Conservation of Energy Phenomenon.
   </details> 
@@ -268,7 +268,7 @@ Fact questions vs theme questions. Pre-read. Summarize each paragraph in the mar
   </details>
 - Be intentional about your habits
   - [The Miracle Morning<!--2012-->](https://www.amazon.com/dp/097901977X): Keep a metrics journal. Develop self-awareness. Change your relationship with yourself to intentionally become the person you want to be.
-  - [**Better Than Before<!--2015-->**](https://www.amazon.com/dp/1444769014): Know thyself. Do only once or every day.
+  - [Better Than Before<!--2015-->](https://www.amazon.com/dp/1444769014): Know thyself. Do only once or every day.
   - [**Atomic Habits<!--2018-->**](https://www.amazon.com/dp/0735211299): Identity and habits form a feedback loop. Point and call: make all habits conscious. Inventory and evaluate all habits. Habit stacking. One space, one use. Social norms. Fall in love with boredom.
 <!--
 - [Digital Barbarism<!--2009->](https://www.amazon.com/dp/0061733113)
@@ -286,7 +286,7 @@ Fact questions vs theme questions. Pre-read. Summarize each paragraph in the mar
 Deliberate practice. Build rare and valuable skills. Don't acquire responsibility too quickly. People will try to keep you on a traditional path. Do what people are willing to pay you for. Focus on just beyond the current cutting edge. Place little bets, working one-month prototypes.</summary> 
 Projects are successful if they compel people to remark about them, and they are launched in a venue conducive to such remarking.
   </details> 
-- [**How to Fail at Almost Everything and Still Win Big<!--2013-->**](https://www.amazon.com/dp/1591846919): <details><summary>
+- [How to Fail at Almost Everything and Still Win Big<!--2013-->](https://www.amazon.com/dp/1591846919): <details><summary>
 Consistency is the best marker of truth. Use lack of embarrassment to conduct aggressive experiments. Passion is bullshit. Passionate people over-invest in unlikely goals.</summary>
 Timing is often the biggest component of success; try different things until you get the timing right by luck. Systems trump goals. Produce something that was easy to reproduce in unlimited quantities. Deciding vs wanting. If you want success, figure out the price, then pay it. Our obsession with generosity causes people to think in the short term. Take care of yourself first, so you can do a better job of being generous in the long run. Wealth produces altruism, since lack of concern over your own basic needs leads to focusing outwards. One main metric: your energy. Capitalism inspires people to work hard, to take reasonable risks, and to create value for customers. Simplifiers vs optimizers. If the situation involves communication with others, simplification is almost always the right answer. Pick practical illusions. Adopt ways of looking at the world that have a positive impact on you. Things that will someday work out well start out well. Things that will never work out start out bad and stay that way. Good + Good > Excellent. Read primarily for pleasure to ensure that you develop the habit of reading, which will naturally snowball into expanding knowledge. No criticism. Praise. The vast majority of decision are completely irrational. Story: setup, twist, punch line or thought. To overcome shyness, act. Pessimism is often a failure of imagination. The big five: flexible schedule, imagination, sleep, diet, exercise. You can reprogram your food preferences. <!-- Power of simplicity. Failure is a resource that can be managed. Fail towards success. Execution is more valuable than ideas. Seek opportunities in which you have an advantage. Learn skills. Acquire knowledge. Don't trust experts. Don't trust your personal investment intuition. Appearance matters. Affirmations. The most important form of selfishness involves spending time on your fitness, eating right, pursuing your career, and still spending quality time with your family and friends. Each Unnecessary Word = $100. Volunteers only. The tendency to make irrational comparisons. Business writing: remove unnecessary words; use direct, rather than passive, voice. Persuasion: because, would you mind, i'm not interested, i don't do that, i have a rule, i just wanted to clarify, is there anything you can do for me, thank you, decisiveness, energy, insanity. -->
   </details> 
