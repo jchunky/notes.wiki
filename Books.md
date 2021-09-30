@@ -519,7 +519,7 @@ Caplan's main point, as others have mentioned, is “don't sweat it”. To a lar
 
 ### Games
 - [Eurogames<!--2012-->](https://www.amazon.com/dp/0786467975)
-- [Of Dice and Men<!--2013->](https://www.amazon.com/dp/1451640501)
+- [Of Dice and Men<!--2013-->](https://www.amazon.com/dp/1451640501)
 - [Dungeon Hacks<!--2015-->](https://www.amazon.com/dp/069250186X)
 - [Blood, Sweat, and Pixels<!--2017-->](https://www.amazon.com/dp/0062651234)
 - [Rise of the Dungeon Master<!--2017-->](https://www.amazon.com/dp/1568585594)
