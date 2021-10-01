@@ -63,7 +63,6 @@ Think deeply, make pictures, name things, strip away until only the essential is
 - [Grid Systems in Graphic Design](http://www.amazon.com/dp/3721201450)
 - [The Laws of Simplicity](http://www.amazon.com/dp/0262134721)
 - [The Timeless Way of Building](http://www.amazon.com/dp/0195024028)
-- [Understanding Comics](https://www.amazon.com/dp/006097625X)
 -->
 - Games
   - [Theory of Fun for Game Design<!--2013-->](https://www.amazon.com/dp/1449363210)
@@ -76,6 +75,12 @@ Think deeply, make pictures, name things, strip away until only the essential is
 - [The Civilized Guide to Tabletop Gaming](https://www.amazon.com/dp/1440597960)
 - [Ultimate Book of Card Games](https://www.amazon.com/dp/0811866424)
 -->
+
+### Art
+- [Picture This<!--1991-->](https://www.amazon.com/dp/1452135150)
+- [Understanding Comics<!--1993-->](https://www.amazon.com/dp/006097625X)
+- [How to Draw Fantasy Art and RPG Maps<!--2015-->](https://www.amazon.com/dp/1440340242)
+- [Drawing on the Dominant Eye<!--2020-->](https://www.amazon.com/dp/0593329643): Drawing is about perception. Perception has five fundamental skills. These skills are essential for human development and problem solving. Identify and speak to the dominant eye of others. For hostile individuals, speak to the subdominant eye.
 
 ### Culture
 - [Bullshit Jobs<!--2018-->](https://www.amazon.com/dp/150114331X): <details><summary>
@@ -342,13 +347,6 @@ How to choose constraints: mutability, minimal change, consistency. How to refra
 - [The Undoing Project](https://www.amazon.com/dp/0393354776)
 - [The Organized Mind](https://www.amazon.com/dp/060636823X)
 - [Thinking, Fast and Slow](https://www.amazon.com/dp/0374275637)
--->
-
-### Art
-- [Picture This<!--1991-->](https://www.amazon.com/dp/1452135150)
-- [Drawing on the Dominant Eye<!--2020-->](https://www.amazon.com/dp/0593329643): Drawing is about perception. Perception has five fundamental skills. These skills are essential for human development and problem solving. Identify and speak to the dominant eye of others. For hostile individuals, speak to the subdominant eye.
-<!--
-- [How to Draw Fantasy Art and RPG Maps](https://www.amazon.com/dp/1440340242)
 -->
 
 ### Communication
@@ -631,8 +629,6 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
 
 <!--
 ### Graphic Novel
-----6
-- [Understanding Comics<!--1993->](https://www.amazon.com/dp/006097625X)
 ----5
 - [Feynman<!--2011->](https://www.amazon.com/dp/1596432594)
 - [Primates<!--2013->](https://www.amazon.com/dp/1596438657): When Flint or Fifi misbehave, or do something she doesn't want, she doesn't hit them. She gently stops them. And if that doesn't work, she still doesn't hit them - she distracts them instead. And touching. Always grooming and petting and touching.
