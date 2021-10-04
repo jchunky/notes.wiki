@@ -493,21 +493,6 @@ Caplan's main point, as others have mentioned, is “don't sweat it”. To a lar
 - [When Your Doctor is Wrong: Hepatitis B Vaccine and Autism](http://www.amazon.com/dp/1401029736)
 -->
 
-### Biography 
-- [The Autobiography of Benjamin Franklin<!--1791-->](https://www.amazon.com/dp/0393935612)
-- [The Story of a Soul<!--1898-->](https://www.amazon.com/dp/0385029039)
-- [Surely You're Joking, Mr. Feynman<!--1985-->](https://www.amazon.com/dp/0393019217)
-- [Words of the Dragon<!--1997-->](https://www.amazon.com/dp/0804850003)
-- [Moneyball<!--2003-->](https://www.amazon.com/dp/0393324818)
-- [The Year of Magical Thinking<!--2005-->](https://www.amazon.com/dp/140004314X)
-- [Eat Me<!--2008-->](https://www.amazon.com/dp/0307264939): Work 'with' people, not 'for' people. Only work with people you love. Create a system that forces confrontation and filters out relationships that lack mutual love.
-- [What I Talk About When I Talk About Running<!--2008-->](https://www.amazon.com/dp/0307269191): Pain is inevitable, suffering is optional. <!-- Do not mix friends, and work, and sex. --> Run every day to compensate for the toxicity of writing.
-- [Hillbilly Elegy<!--2016-->](https://www.amazon.com/dp/0062300547)
-- [Arbitrary Stupid Goal<!--2017-->](https://www.amazon.com/dp/0374105863)
-- [Elon Musk<!--2017-->](https://www.amazon.com/dp/0062463276)
-- [Educated<!--2018-->](https://www.amazon.com/dp/0399590501)
-- [Make Life Beautiful<!--2020-->](https://www.amazon.com/dp/0785233873)
-
 ### Games
 - Design
   - [Theory of Fun for Game Design<!--2013-->](https://www.amazon.com/dp/1449363210)
@@ -532,6 +517,21 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
 - [The Civilized Guide to Tabletop Gaming](https://www.amazon.com/dp/1440597960)
 - [Ultimate Book of Card Games](https://www.amazon.com/dp/0811866424)
 -->
+
+### Biography 
+- [The Autobiography of Benjamin Franklin<!--1791-->](https://www.amazon.com/dp/0393935612)
+- [The Story of a Soul<!--1898-->](https://www.amazon.com/dp/0385029039)
+- [Surely You're Joking, Mr. Feynman<!--1985-->](https://www.amazon.com/dp/0393019217)
+- [Words of the Dragon<!--1997-->](https://www.amazon.com/dp/0804850003)
+- [Moneyball<!--2003-->](https://www.amazon.com/dp/0393324818)
+- [The Year of Magical Thinking<!--2005-->](https://www.amazon.com/dp/140004314X)
+- [Eat Me<!--2008-->](https://www.amazon.com/dp/0307264939): Work 'with' people, not 'for' people. Only work with people you love. Create a system that forces confrontation and filters out relationships that lack mutual love.
+- [What I Talk About When I Talk About Running<!--2008-->](https://www.amazon.com/dp/0307269191): Pain is inevitable, suffering is optional. <!-- Do not mix friends, and work, and sex. --> Run every day to compensate for the toxicity of writing.
+- [Hillbilly Elegy<!--2016-->](https://www.amazon.com/dp/0062300547)
+- [Arbitrary Stupid Goal<!--2017-->](https://www.amazon.com/dp/0374105863)
+- [Elon Musk<!--2017-->](https://www.amazon.com/dp/0062463276)
+- [Educated<!--2018-->](https://www.amazon.com/dp/0399590501)
+- [Make Life Beautiful<!--2020-->](https://www.amazon.com/dp/0785233873)
 
 ### Fiction
 - Literature
