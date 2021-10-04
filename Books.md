@@ -508,9 +508,6 @@ Caplan's main point, as others have mentioned, is “don't sweat it”. To a lar
 -->
 
 ### Games
-- Design
-  - [Theory of Fun for Game Design<!--2013-->](https://www.amazon.com/dp/1449363210)
-  - [The Art of Game Design<!--2019-->](https://www.amazon.com/dp/1138632058)
 - Board Games
   - [Eurogames<!--2012-->](https://www.amazon.com/dp/0786467975)
   - [Your Move<!--2019-->](https://www.amazon.com/dp/1999439546): <details><summary>
@@ -525,6 +522,9 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
   - [Dungeon Hacks<!--2015-->](https://www.amazon.com/dp/069250186X)
   - [Blood, Sweat, and Pixels<!--2017-->](https://www.amazon.com/dp/0062651234)
   - [Stay Awhile and Listen<!--2017-->](https://www.amazon.com/dp/0988409917)
+- Design
+  - [Theory of Fun for Game Design<!--2013-->](https://www.amazon.com/dp/1449363210)
+  - [The Art of Game Design<!--2019-->](https://www.amazon.com/dp/1138632058)
 <!--
 - [Dungeon Master's Guide 2 (4th Ed)](https://www.amazon.com/dp/078695244X)
 - [Designing Games](https://www.amazon.com/dp/1449337937)
