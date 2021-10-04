@@ -551,34 +551,6 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
 - [Make Life Beautiful<!--2020-->](https://www.amazon.com/dp/0785233873)
 
 ### Fiction
-- Literature
-  - [Pride and Prejudice<!--1813-->](https://www.amazon.com/dp/190962165X)
-  - [Middlemarch<!--1871-->](https://www.amazon.com/dp/0143123815)
-  - [Lady Chatterley's Lover<!--1923-->](https://www.amazon.com/dp/1515420116)
-  - [The Little Prince<!--1943-->](https://www.amazon.com/dp/0156012197)
-  - [Jonathan Livingston Seagull<!--1970-->](https://www.amazon.com/dp/0684846845)
-<!--
-----7
-- [The Alchemist<!--1988->]()
-- [The Giver<!--1993->]()
-- [Memoirs of a Geisha<!--1997->]()
-- [The Life of Pi<!--2001->]()
-- [The Curious Incident of the Dog in the Night-Time<!--2003->]()
-- [The Kite Runner<!--2003->]()
-- [The Time Traveler's Wife<!--2003->]()
-----6
-- [A Clockwork Orange<!--1962->]()
-- [One Hundred Years of Solitude<!--1967->]()
-- [Midnight's Children<!--1981->]()
-- [Alias Grace<!--1996->]()
-- [The Shadow of the Wind<!--2001->]()
-- [The Night Circus<!--2011->]()
-----5
-- [In the Skin of a Lion<!--1985->]()
-- [Possession<!--1990->]()
-- [A Suitable Boy<!--1993->]()
-- [Instant Karma<!--2020->]()
--->
 - Fantasy
   - [Mistborn<!--2002-->](https://www.amazon.com/dp/076531178X)
   - [The Name of the Wind<!--2007-->](https://www.amazon.com/dp/1473223075)
@@ -617,6 +589,36 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
 - [Stories of Your Life<!--2002->]()
 - [Anathem<!--2008->](http://www.amazon.com/dp/0061694940)
 - [One Word Kill<!--2019->]()
+-->
+- Literature
+  - [Pride and Prejudice<!--1813-->](https://www.amazon.com/dp/190962165X)
+  - [Middlemarch<!--1871-->](https://www.amazon.com/dp/0143123815)
+  - [Lady Chatterley's Lover<!--1923-->](https://www.amazon.com/dp/1515420116)
+  - [The Little Prince<!--1943-->](https://www.amazon.com/dp/0156012197)
+  - [Jonathan Livingston Seagull<!--1970-->](https://www.amazon.com/dp/0684846845)
+<!--
+----7
+- [The Alchemist<!--1988->]()
+- [The Giver<!--1993->]()
+- [Memoirs of a Geisha<!--1997->]()
+- [The Life of Pi<!--2001->]()
+- [The Curious Incident of the Dog in the Night-Time<!--2003->]()
+- [The Kite Runner<!--2003->]()
+- [The Time Traveler's Wife<!--2003->]()
+----6
+- [A Clockwork Orange<!--1962->]()
+- [One Hundred Years of Solitude<!--1967->]()
+- [Midnight's Children<!--1981->]()
+- [Alias Grace<!--1996->]()
+- [The Shadow of the Wind<!--2001->]()
+- [The Night Circus<!--2011->]()
+----5
+- [In the Skin of a Lion<!--1985->]()
+- [Possession<!--1990->]()
+- [A Suitable Boy<!--1993->]()
+- [Instant Karma<!--2020->]()
+-->
+<!--
 - Short Story
 - [Sleep No More]
 - [The Mistletoe Murder]
