@@ -81,6 +81,6 @@ Criteria: speed, readability, memory, understanding, translating, using. Technol
 - [The Random House Book of Poetry for Children](https://www.amazon.com/dp/0394850106) (age 7)
 
 ### Puzzles
-- [I Spy](https://www.amazon.com/Walter-Wick/e/B000APB3T2)
-- [Pierre the Maze Detective](https://www.amazon.com/Hiro-Kamigaki/e/B01BI9NEJA)
-- [Where's Waldo?](https://www.amazon.com/Martin-Handford/e/B000APEKR4)
+- [I Spy](https://www.amazon.com/Walter-Wick/e/B000APB3T2) (age 4)
+- [Where's Waldo?](https://www.amazon.com/Martin-Handford/e/B000APEKR4) (age 5)
+- [Pierre the Maze Detective](https://www.amazon.com/Hiro-Kamigaki/e/B01BI9NEJA) (age 7)
