@@ -78,7 +78,7 @@ Criteria: speed, readability, memory, understanding, translating, using. Technol
 ### Poetry
 - [Alligator Pie and Other Poems](https://www.amazon.com/dp/1443411698) (age 7)
 - [Edward Lear's Book of Nonsense](https://www.amazon.com/dp/1888297018) (age 7)
-- [The Random House Book of Poetry for Children](https://www.amazon.com/dp/1888297018) (age 7)
+- [The Random House Book of Poetry for Children](https://www.amazon.com/dp/0394850106) (age 7)
 
 ### Puzzles
 - [I Spy](https://www.amazon.com/Walter-Wick/e/B000APB3T2)
