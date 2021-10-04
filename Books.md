@@ -84,7 +84,7 @@ Consumerism takes the labor theory of value and says that what is valuable about
   - [The Case Against Education](https://www.amazon.com/dp/0691174652): Education is driven by credential escalation, which is driven by escalating signaling of conscientiousness and conformity. The internet provides the best education for free, but very few people take advantage of it, and it will never be the dominant business model. Certification must be costly to facilitate rationing of positions in the status hierarchy.
 - The Fragile Millennials
   - [The Coddling of the American Mind<!--2018-->](https://www.amazon.com/dp/0735224897): The 3 Great Untruths: what doesn't kill you makes you weaker, always trust your feelings, and life is a battle between good people and evil people. Minimize screen time, maximize unsupervised outdoor play.
-- Superheroes
+- The Rise of Superheroes
   - [The Comic Book Film Adaptation<!--2016-->](https://www.amazon.com/dp/149680970X): In 2000, CGI enabled the first modern superhero movie: X-Men. 
   - [The Contemporary Superhero Film<!--2020-->](https://www.amazon.com/dp/023119241X): <details><summary>
 All genres move through 3 stages: exploration and discovery, self-referential, parody. Superhero movies are simplistic, escapist, wish fullfilment. These movies do not address or challenge the main problems of society. Protagonists are white, male, heterosexual, and US-centric.</summary> 
