@@ -1,21 +1,26 @@
-### Pedagogy
-- [Dumbing Us Down<!--1991-->](https://www.amazon.com/dp/0865718547): Homeschooled kids in New York state are 5 to 10 years ahead of kids who go to public school.
-- [Twenty Years before the Blackboard<!--1998-->](https://www.amazon.com/dp/0883855259)
-- [The Well-Trained Mind<!--1999-->](https://www.amazon.com/dp/0393253627): Use classical education to home school your kids.
-- [A Mathematician's Lament<!--2009-->](https://www.amazon.com/dp/1934137170): Mathematics is the art of explanation. Conjecture. Counterexample.
-- [Good Habits for Great Coding<!--2018-->](https://www.amazon.com/dp/1484234588)<details><summary></summary>
-Criteria: speed, readability, memory, understanding, translating, using. Technology: hardware, software, algorithms. Step-wise refinement: the goal is that the program reads top-down. Do the right thing (equally concerned with completeness, consistency, correctness, ease-of-use, and simplicity of software design) vs worse is better (simplicity of design is primary). The philosophy of making simplicity primary argues that all other positive attributes become more likely to evolve from a simple design kept simple than from a first attempt at perfection. Avoid arguments, rarely criticize, offer sincere - and only sincere - compliments, and let other people do much of the talking. Four kinds of bugs: compile and logic errors, readability and style errors, functionality errors, interface errors. Do many exercises (specific technique) and at least one problem (broad goal, many techniques, very little spelled out). Problem solving: look for patterns, observations, relationships; work related, but easier problems; come to the problem with a history of trying to work challenging problems. Practice effectively: imitation and memorization; work out many challenging problems by yourself; reflect on the result and the experience; associate with smart people and get them to talk shop. What are the important problems of your field? What important problems are you working on?
-</details>
-
 ### Drawing
 - [Step-by-step Drawing Book](https://www.amazon.com/dp/140956519X) (age 5)
 
+### Encyclopedia
+- [Natural History](https://www.amazon.com/dp/0756667526) (age 5)
+- [Visual Encyclopedia](https://www.amazon.com/dp/1465499946) (age 9)
 <!--
+- [My Encyclopedia of Very Important Things](https://www.amazon.com/dp/146544968X) (age 5)
+- [One Million Things](https://www.amazon.com/dp/146548051X) (age 5)
+- [The Arts](https://www.amazon.com/dp/1465461787) (age 8)
+- [History Year by Year](https://www.amazon.com/dp/1465414185) (age 9)
+- [Science Year by Year](https://www.amazon.com/dp/1465457585) (age 9)
+- [Timelines of Everyone](https://www.amazon.com/dp/1465499962) (age 9)
+- [Timelines of Everything](https://www.amazon.com/dp/1465474935) (age 9)
+- [Philosophy](https://www.amazon.com/dp/0744029120) (age 11)
+-->
+
 ### History
 - [A Little History of the World](https://www.amazon.com/dp/0300197187)
 - [Let's Get Gardening](https://www.amazon.com/dp/146548549X) (age 5)
 - [Story of the World](https://www.amazon.com/gp/bookseries/B00CKDHK94) (grades 1-6)
 - [History of the World](https://www.amazon.com/s?k=history+of+the+world+bauer&i=digital-text&i=stripbooks-intl-ship) (grades 9-12)
+<!--
 -->
 
 ### Language 
@@ -42,30 +47,6 @@ Criteria: speed, readability, memory, understanding, translating, using. Technol
 - [What's the Point of Math?](https://www.amazon.com/dp/1465481737) (age 9)
 -->
 
-<!--
-### Reference
-- [Just Enough](https://www.torontopubliclibrary.ca/search.jsp?view=grid&Erp=25&Ntt=just+enough&N=4289055262+37751+37918) (age 3)
-- [The World Around Us](https://www.torontopubliclibrary.ca/search.jsp?view=grid&Erp=25&Ntt=world+around+us&N=4289055262+37751+37918) (age 6)
-- [A Street Through Time](https://www.amazon.com/dp/1465490639) (age 7)
-- [My Mixed Emotions](https://www.amazon.com/dp/1465473327) (age 7)
-- [Are You What You Eat?](https://www.amazon.com/dp/1465429441) (age 8)
-- [What Your Child Needs to Know](https://www.amazon.com/s?k=what+your+needs+to+know+hirsch&i=stripbooks-intl-ship) (Preschool to Grade 6)
--->
-
-### Encyclopedia
-- [Natural History](https://www.amazon.com/dp/0756667526) (age 5)
-- [Visual Encyclopedia](https://www.amazon.com/dp/1465499946) (age 9)
-<!--
-- [My Encyclopedia of Very Important Things](https://www.amazon.com/dp/146544968X) (age 5)
-- [One Million Things](https://www.amazon.com/dp/146548051X) (age 5)
-- [The Arts](https://www.amazon.com/dp/1465461787) (age 8)
-- [History Year by Year](https://www.amazon.com/dp/1465414185) (age 9)
-- [Science Year by Year](https://www.amazon.com/dp/1465457585) (age 9)
-- [Timelines of Everyone](https://www.amazon.com/dp/1465499962) (age 9)
-- [Timelines of Everything](https://www.amazon.com/dp/1465474935) (age 9)
-- [Philosophy](https://www.amazon.com/dp/0744029120) (age 11)
--->
-
 ### Non-Fiction
 - [Richard Scarry's Busy World](https://www.amazon.com/kindle-dbs/entity/author/B000AQ3290?_encoding=UTF8&node=2656020011&offset=0&pageSize=12&searchAlias=stripbooks&sort=author-sidecar-rank&page=1&langFilter=default#formatSelectorHeader) (age 3)
 - [How It Works](https://www.amazon.com/s?k=%22how+it+works%22+by+David+Macaulay) (age 6)
@@ -74,6 +55,15 @@ Criteria: speed, readability, memory, understanding, translating, using. Technol
 <!--
 - [Art for Young People](https://www.torontopubliclibrary.ca/search.jsp?Erp=25&N=&Ns=p_date_acquired_sort&Nso=1&Ntk=p_series_added_title&Ntt=%22Art+for+young+people.%22&Ntx=mode+matchall&view=grid)
 -->
+
+### Pedagogy
+- [Dumbing Us Down<!--1991-->](https://www.amazon.com/dp/0865718547): Homeschooled kids in New York state are 5 to 10 years ahead of kids who go to public school.
+- [Twenty Years before the Blackboard<!--1998-->](https://www.amazon.com/dp/0883855259)
+- [The Well-Trained Mind<!--1999-->](https://www.amazon.com/dp/0393253627): Use classical education to home school your kids.
+- [A Mathematician's Lament<!--2009-->](https://www.amazon.com/dp/1934137170): Mathematics is the art of explanation. Conjecture. Counterexample.
+- [Good Habits for Great Coding<!--2018-->](https://www.amazon.com/dp/1484234588)<details><summary></summary>
+Criteria: speed, readability, memory, understanding, translating, using. Technology: hardware, software, algorithms. Step-wise refinement: the goal is that the program reads top-down. Do the right thing (equally concerned with completeness, consistency, correctness, ease-of-use, and simplicity of software design) vs worse is better (simplicity of design is primary). The philosophy of making simplicity primary argues that all other positive attributes become more likely to evolve from a simple design kept simple than from a first attempt at perfection. Avoid arguments, rarely criticize, offer sincere - and only sincere - compliments, and let other people do much of the talking. Four kinds of bugs: compile and logic errors, readability and style errors, functionality errors, interface errors. Do many exercises (specific technique) and at least one problem (broad goal, many techniques, very little spelled out). Problem solving: look for patterns, observations, relationships; work related, but easier problems; come to the problem with a history of trying to work challenging problems. Practice effectively: imitation and memorization; work out many challenging problems by yourself; reflect on the result and the experience; associate with smart people and get them to talk shop. What are the important problems of your field? What important problems are you working on?
+</details>
 
 ### Poetry
 - [Alligator Pie and Other Poems](https://www.amazon.com/dp/1443411698) (age 7)
@@ -84,3 +74,13 @@ Criteria: speed, readability, memory, understanding, translating, using. Technol
 - [I Spy](https://www.amazon.com/Walter-Wick/e/B000APB3T2) (age 4)
 - [Where's Waldo?](https://www.amazon.com/Martin-Handford/e/B000APEKR4) (age 5)
 - [Pierre the Maze Detective](https://www.amazon.com/Hiro-Kamigaki/e/B01BI9NEJA) (age 7)
+
+<!--
+### Reference
+- [Just Enough](https://www.torontopubliclibrary.ca/search.jsp?view=grid&Erp=25&Ntt=just+enough&N=4289055262+37751+37918) (age 3)
+- [The World Around Us](https://www.torontopubliclibrary.ca/search.jsp?view=grid&Erp=25&Ntt=world+around+us&N=4289055262+37751+37918) (age 6)
+- [A Street Through Time](https://www.amazon.com/dp/1465490639) (age 7)
+- [My Mixed Emotions](https://www.amazon.com/dp/1465473327) (age 7)
+- [Are You What You Eat?](https://www.amazon.com/dp/1465429441) (age 8)
+- [What Your Child Needs to Know](https://www.amazon.com/s?k=what+your+needs+to+know+hirsch&i=stripbooks-intl-ship) (Preschool to Grade 6)
+-->
