@@ -575,7 +575,6 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
 - [Six of Crows<!--2015->]()
 ----5
 - [The Gormenghast Novels<!--1959->](http://www.amazon.com/dp/0879516283)
-- [The Emperor's Soul<!--2012->]()
 - [The Emperor's Blades<!--2014->]()
 - [Spinning Silver<!--2018->]()
 -->
@@ -600,11 +599,59 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
 - [Stories of Your Life<!--2002->]()
 - [Anathem<!--2008->](http://www.amazon.com/dp/0061694940)
 - [One Word Kill<!--2019->]()
--->
-<!--
 - Short Story
 - [Sleep No More]
 - [The Mistletoe Murder]
+-->
+
+### Graphic Novel
+- Biographies by Jim Ottaviani
+  - [Feynman<!--2011-->](https://www.amazon.com/dp/1596432594)
+  - [Primates<!--2013-->](https://www.amazon.com/dp/1596438657): When Flint or Fifi misbehave, or do something she doesn't want, she doesn't hit them. She gently stops them. And if that doesn't work, she still doesn't hit them - she distracts them instead. And touching. Always grooming and petting and touching.
+  - [The Imitation Game<!--2016-->](https://www.amazon.com/dp/1419718932)
+  - [Hawking<!--2019-->](https://www.amazon.com/dp/1626720258)
+  - [Astronauts<!--2020-->](https://www.amazon.com/dp/1626728771)
+  - [Naturalist<!--2020-->](https://www.amazon.com/dp/1610919580): <details><summary>Sociobiology. Genetic determinism. Humans inherit a propensity to acquire behavior and social structure, a propensity shared by enough people that we call it "human nature". The channels of our psychological development are nevertheless cut more deeply by the genes in certain directions. So, while cultures vary greatly, they converge toward these traits. </summary> 
+Genes could determine aggression, altruism, and other behaviors. Heredity interacts with environment to create a gravitational pull toward a fixed mean. Assumptions called into question: biology can play no contributory role in the social sciences; different cultures must be accorded moral equivalency, and deserve respect; the cultures of oppressed peoples are to be specially valued, because the histories of cultural conflict are written by the victors. Tribalism and gender differences might then be judged unavoidable, and class differences and war in some manner might seem "natural". Because people unquestionably vary in hereditary physical traits, they might also differ irreversibly in personal and emotional attributes. Biodiversity. Greatest problem of modern life: mass extinction due to loss of biodiversity. Biophilia: the "ideal" habitat most people pick if given a free choice: near a lake, ocean; on a hill, bluff, prominence; in a park-like environment; close to ground, with small or finely divided leaves; it happens that this archetype fits a tropical savanna of the kind prevailing in Africa, where humanity evolved for several millions of years.
+  </details> 
+- John Lewis
+  - [March<!--2016-->](https://www.amazon.com/dp/B07JJKYJ3T): John Lewis using non-violent sit-ins to protest racism.
+  - [Run<!--2021-->](https://www.amazon.com/dp/141973069X): John Lewis after his time as an activist.
+- Non-Fiction
+  - [Capitalism<!--2019-->](https://www.amazon.com/dp/1785785141)
+  - [Open Borders<!--2019-->](https://www.amazon.com/dp/1250316979): The science and ethics of immigration.
+  - [Sapiens<!--2020-->](https://www.amazon.com/dp/0063055082)
+- Biography
+  - [Belonging<!--2018-->](https://www.amazon.com/dp/1476796629): A German woman realizes her family was ignoble during World War II.
+  - [The Best We Could Do<!--2018-->](https://www.amazon.com/dp/1419718789): A family emigrates from Vietnam to the US.
+  - [Dear Scarlet<!--2019-->](https://www.amazon.com/dp/1551527650): Postpartum depression.
+  - [Guts<!--2019-->](https://www.amazon.com/dp/0545852501): Girl has a phobia of vomiting.
+  - [Cub<!--2020-->](https://www.amazon.com/dp/1616209933): Girl in elementary school becomes an intern for a journalist and learns how to write.
+  - [Happiness Will Follow<!--2020-->](https://www.amazon.com/dp/1684155452): Puerto Rican grows up in the US in poverty and physical abuse.
+  - [How I Survived Four Nights on the Ice<!--2020-->](https://www.amazon.com/dp/1772272728): Snowmobile breaks down and man must use skills to survive until rescued.
+  - [How to Be Ace<!--2020-->](https://www.amazon.com/dp/1787752151): An asexual woman's journey to self-acceptance.
+  - [Invisible Differences<!--2020-->](https://www.amazon.com/dp/162010766X): Woman living in Paris discovers she has Asperger's syndrome.
+  - [When Stars Are Scattered<!--2020-->](https://www.amazon.com/dp/0525553908): Two Somali boys live in, and escape from, a refugee camp.
+  - [My Begging Chart<!--2021-->](https://www.amazon.com/dp/1770464581): Woman with depression and MS captures mundane and funny moments of life.
+  - [Parenthesis<!--2021-->](https://www.amazon.com/dp/1603094814): Young woman with epileptic seizures recounts her period of illness and recovery.
+  - [Sylvie<!--2021-->](https://www.amazon.com/dp/1536207632): Girl in France discovers her love of teaching and art.
+
+<!--
+### Graphic Novel - Miscellaneous
+- [Beowulf]
+- [Killing and Dying]
+- [No Longer Human]
+- [Please Don't Step On My JNCO Jeans]
+- [Save It for Later]: The rise of fascism in the US, and the need for protest and activism.
+- [Shortcomings]
+- [Solutions and Other Problems]: Women recognizes the meaninglessness of dance, music, movies.
+- [The Adventures of Johnny Bunko<!--2008->](https://www.amazon.com/dp/1594482918)
+- [The Life-Changing Manga of Tidying Up<!--2017->](https://www.amazon.com/dp/0399580530)
+- [The Loneliness of the Long-Distance Cartoonist]: Being a narcissistic overly-sensitive cartoonist.
+- [The Man Without Talent]
+- [The Swamp]
+- [Tono Monogatari]: Woman rewarded with magic rice cup for refraining from stealing.
+- [Yvain, the Knight of the Lion]
 -->
 
 <!--
@@ -626,60 +673,6 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
 - [At the Back of the North Wind<!--1864->](https://www.amazon.com/dp/0375413359)
 - [The Wonder Clock<!--1887->](https://www.amazon.com/dp/048621446X)
 - [The Veil of Snows<!--1997->](https://www.amazon.com/dp/0670874914)
--->
-
-<!--
-### Graphic Novel
-----5
-- [Feynman<!--2011->](https://www.amazon.com/dp/1596432594)
-- [Primates<!--2013->](https://www.amazon.com/dp/1596438657): When Flint or Fifi misbehave, or do something she doesn't want, she doesn't hit them. She gently stops them. And if that doesn't work, she still doesn't hit them - she distracts them instead. And touching. Always grooming and petting and touching.
-- [The Imitation Game<!--2016->](https://www.amazon.com/dp/1419718932)
-- [Hawking<!--2019->](https://www.amazon.com/dp/1626720258)
-- [Astronauts<!--2020->](https://www.amazon.com/dp/1626728771)
-- [Naturalist<!--2020->](https://www.amazon.com/dp/1610919580): <details><summary>Sociobiology. Genetic determinism. Humans inherit a propensity to acquire behavior and social structure, a propensity shared by enough people that we call it "human nature". The channels of our psychological development are nevertheless cut more deeply by the genes in certain directions. So, while cultures vary greatly, they converge toward these traits. </summary> 
-Genes could determine aggression, altruism, and other behaviors. Heredity interacts with environment to create a gravitational pull toward a fixed mean. Assumptions called into question: biology can play no contributory role in the social sciences; different cultures must be accorded moral equivalency, and deserve respect; the cultures of oppressed peoples are to be specially valued, because the histories of cultural conflict are written by the victors. Tribalism and gender differences might then be judged unavoidable, and class differences and war in some manner might seem "natural". Because people unquestionably vary in hereditary physical traits, they might also differ irreversibly in personal and emotional attributes. Biodiversity. Greatest problem of modern life: mass extinction due to loss of biodiversity. Biophilia: the "ideal" habitat most people pick if given a free choice: near a lake, ocean; on a hill, bluff, prominence; in a park-like environment; close to ground, with small or finely divided leaves; it happens that this archetype fits a tropical savanna of the kind prevailing in Africa, where humanity evolved for several millions of years.
-  </details> 
-- [Sapiens<!--2020->](https://www.amazon.com/dp/0063055082)
-- [Open Borders]: The science and ethics of immigration.
-- [March]: John Lewis using non-violent sit-ins to protest racism.
-- [Run]: John Lewis after his time as an activist.
--->
-
-<!--
-### Graphic Novel - Biography
-----5
-- [Guts]: Girl has a phobia of vomiting.
-- [The Best We Could Do]: A family emigrates from Vietnam to the US.
-- [When Stars Are Scattered]: Two Somali boys live in, and escape from, a refugee camp.
-----4
-- [Belonging]: A German woman realizes her family was ignoble during World War II.
-- [Cub]: Girl in elementary school becomes an intern for a journalist and learns how to write.
-- [Dear Scarlet]: Postpartum depression.
-- [Happiness Will Follow]: Puerto Rican grows up in the US in poverty and physical abuse.
-- [How I Survived: Four Nights on the Ice]: Snowmobile breaks down and man must use skills to survive until rescued.
-- [How to Be Ace]: An asexual woman's journey to self-acceptance.
-- [Invisible Differences]: Woman living in Paris discovers she has Asperger's syndrome.
-- [My Begging Chart]: Woman with depression and MS captures mundane and funny moments of life.
-- [Parenthesis]: Young woman with epileptic seizures recounts her period of illness and recovery.
-- [Sylvie]: Girl in France discovers her love of teaching and art.
--->
-
-<!--
-### Graphic Novel - Miscellaneous
-- [Beowulf]
-- [Killing and Dying]
-- [No Longer Human]
-- [Please Don't Step On My JNCO Jeans]
-- [Save It for Later]: The rise of fascism in the US, and the need for protest and activism.
-- [Shortcomings]
-- [Solutions and Other Problems]: Women recognizes the meaninglessness of dance, music, movies.
-- [The Adventures of Johnny Bunko<!--2008->](https://www.amazon.com/dp/1594482918)
-- [The Life-Changing Manga of Tidying Up<!--2017->](https://www.amazon.com/dp/0399580530)
-- [The Loneliness of the Long-Distance Cartoonist]: Being a narcissistic overly-sensitive cartoonist.
-- [The Man Without Talent]
-- [The Swamp]
-- [Tono Monogatari]: Woman rewarded with magic rice cup for refraining from stealing.
-- [Yvain, the Knight of the Lion]
 -->
 
 <!--
