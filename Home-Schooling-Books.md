@@ -16,10 +16,12 @@
 -->
 
 ### History
-- [A Little History of the World](https://www.amazon.com/dp/0300197187)
-- [Let's Get Gardening](https://www.amazon.com/dp/146548549X) (age 5)
 - [Story of the World](https://www.amazon.com/gp/bookseries/B00CKDHK94) (grades 1-6)
 - [History of the World](https://www.amazon.com/s?k=history+of+the+world+bauer&i=digital-text&i=stripbooks-intl-ship) (grades 9-12)
+- [A Little History of the World](https://www.amazon.com/dp/0300197187) (age 13)
+<!--
+- [Let's Get Gardening](https://www.amazon.com/dp/146548549X) (age 5)
+-->
 
 ### Language 
 - [Teach Your Child to Read in 100 Easy Lessons](https://www.amazon.com/dp/0671631985) (age 5)
