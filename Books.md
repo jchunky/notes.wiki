@@ -45,53 +45,6 @@ Think deeply, make pictures, name things, strip away until only the essential is
 - [Educated<!--2018-->](https://www.amazon.com/dp/0399590501)
 - [Make Life Beautiful<!--2020-->](https://www.amazon.com/dp/0785233873)
 
-### Math 
-- [Arithmetic<!--2017-->](https://www.amazon.com/dp/0674972236): The history of counting.
-
-### Science 
-- [How We Got To Now<!--2018-->](https://www.amazon.com/dp/0425287785)
-- [On the Origin of Species<!--2018-->](https://www.amazon.com/dp/1481462490)
-<!--
-- [Better](http://www.amazon.com/dp/0312427654): Once birth became a professional service, natural child birth was replaced with cesarians, since they scale better.
-- [Cosmos](http://www.amazon.com/dp/0345331354): War correlates with 2 things: the suppression of sexual behavior among adolescents and the absence of physical affection for the young.
-- [Science Matters](http://www.amazon.com/dp/0307454584)
-- [StarTalk<!--2018->](https://www.amazon.com/dp/1426330871)
-- [The Pattern on the Stone](http://www.amazon.com/dp/046502596X): Systems that result from design can be understood by studying the parts. Systems that result from evolution cannot be understood by that method.
-- [Who Owns the Future?](http://www.amazon.com/dp/1451654979)
--->
-
-### Design
-- Architecture
-  - [A Pattern Language<!--1977-->](https://www.amazon.com/dp/0195019199): How to resolve design forces to create habitable spaces.
-- Visual Design
-  - [The Visual Display of Quantitative Information<!--1983-->](https://www.amazon.com/dp/0961392142)
-  - [Envisioning Information<!--1990-->](http://www.amazon.com/dp/0961392118)
-  - [Visual Explanations<!--1997-->](http://www.amazon.com/dp/0961392126)
-  - [Beautiful Evidence<!--2006-->](https://www.amazon.com/dp/0961392177): Avoid PowerPoint.
-- Urban Design
-  - [Building the Cycling City<!--2018-->](https://www.amazon.com/dp/1610918797): First, maximize pedestrian safety; next, cyclist safety; last, driver safety.
-  - [The 99% Invisible City<!--2020-->](https://www.amazon.com/dp/0358126606)
-- Application Design
-  - [The Design of Everyday Things<!--1988-->](https://www.amazon.com/dp/0465050654): Design to maximize ease of user acquiring the same mental model as the designer.
-  - [Don't Make Me Think<!--2000-->](https://www.amazon.com/dp/0321965515)
-  - [The Non-Designer's Design Book<!--2011-->](https://www.amazon.com/dp/0133966151)
-- Games
-  - [Theory of Fun for Game Design<!--2013-->](https://www.amazon.com/dp/1449363210)
-  - [The Art of Game Design<!--2019-->](https://www.amazon.com/dp/1138632058)
-<!--
-- [Grid Systems in Graphic Design](http://www.amazon.com/dp/3721201450)
-- [The Laws of Simplicity](http://www.amazon.com/dp/0262134721)
-- [The Timeless Way of Building](http://www.amazon.com/dp/0195024028)
--->
-
-### Drawing
-- [Picture This<!--1991-->](https://www.amazon.com/dp/1452135150)
-- [Understanding Comics<!--1993-->](https://www.amazon.com/dp/006097625X)
-- [John Howe Fantasy Art Workshop<!--2007-->](https://www.amazon.com/dp/1600610102)
-- [How to Draw Fantasy Art and RPG Maps<!--2015-->](https://www.amazon.com/dp/1440340242)
-- [A Middle-earth Traveler<!--2018-->](https://www.amazon.com/dp/1328557510)
-- [Drawing on the Dominant Eye<!--2020-->](https://www.amazon.com/dp/0593329643): Drawing is about perception. Perception has five fundamental skills. These skills are essential for human development and problem solving. Identify and speak to the dominant eye of others. For hostile individuals, speak to the subdominant eye.
-
 ### Culture
 - The Failures of Capitalism
   - [**Pound Foolish<!--2012-->**](https://www.amazon.com/dp/1591844894): The idea of "personal finance" is a myth propagated by the personal finance industry.
@@ -144,6 +97,53 @@ Explained in this way, mindfulness meditation is the mirror image of Cognitive-B
 2. Since we have so much data, the quality of individual data points is not important and we can allow inexactness in measurement processes as long as there isn't a systematic bias.
 
 3. Causality and understanding why things happen is no longer as important as correlation and discovering the correct strategies or course of action based upon large bodies of data.
+-->
+
+### Math 
+- [Arithmetic<!--2017-->](https://www.amazon.com/dp/0674972236): The history of counting.
+
+### Science 
+- [How We Got To Now<!--2018-->](https://www.amazon.com/dp/0425287785)
+- [On the Origin of Species<!--2018-->](https://www.amazon.com/dp/1481462490)
+<!--
+- [Better](http://www.amazon.com/dp/0312427654): Once birth became a professional service, natural child birth was replaced with cesarians, since they scale better.
+- [Cosmos](http://www.amazon.com/dp/0345331354): War correlates with 2 things: the suppression of sexual behavior among adolescents and the absence of physical affection for the young.
+- [Science Matters](http://www.amazon.com/dp/0307454584)
+- [StarTalk<!--2018->](https://www.amazon.com/dp/1426330871)
+- [The Pattern on the Stone](http://www.amazon.com/dp/046502596X): Systems that result from design can be understood by studying the parts. Systems that result from evolution cannot be understood by that method.
+- [Who Owns the Future?](http://www.amazon.com/dp/1451654979)
+-->
+
+### Drawing
+- [Picture This<!--1991-->](https://www.amazon.com/dp/1452135150)
+- [Understanding Comics<!--1993-->](https://www.amazon.com/dp/006097625X)
+- [John Howe Fantasy Art Workshop<!--2007-->](https://www.amazon.com/dp/1600610102)
+- [How to Draw Fantasy Art and RPG Maps<!--2015-->](https://www.amazon.com/dp/1440340242)
+- [A Middle-earth Traveler<!--2018-->](https://www.amazon.com/dp/1328557510)
+- [Drawing on the Dominant Eye<!--2020-->](https://www.amazon.com/dp/0593329643): Drawing is about perception. Perception has five fundamental skills. These skills are essential for human development and problem solving. Identify and speak to the dominant eye of others. For hostile individuals, speak to the subdominant eye.
+
+### Design
+- Architecture
+  - [A Pattern Language<!--1977-->](https://www.amazon.com/dp/0195019199): How to resolve design forces to create habitable spaces.
+- Visual Design
+  - [The Visual Display of Quantitative Information<!--1983-->](https://www.amazon.com/dp/0961392142)
+  - [Envisioning Information<!--1990-->](http://www.amazon.com/dp/0961392118)
+  - [Visual Explanations<!--1997-->](http://www.amazon.com/dp/0961392126)
+  - [Beautiful Evidence<!--2006-->](https://www.amazon.com/dp/0961392177): Avoid PowerPoint.
+- Urban Design
+  - [Building the Cycling City<!--2018-->](https://www.amazon.com/dp/1610918797): First, maximize pedestrian safety; next, cyclist safety; last, driver safety.
+  - [The 99% Invisible City<!--2020-->](https://www.amazon.com/dp/0358126606)
+- Application Design
+  - [The Design of Everyday Things<!--1988-->](https://www.amazon.com/dp/0465050654): Design to maximize ease of user acquiring the same mental model as the designer.
+  - [Don't Make Me Think<!--2000-->](https://www.amazon.com/dp/0321965515)
+  - [The Non-Designer's Design Book<!--2011-->](https://www.amazon.com/dp/0133966151)
+- Games
+  - [Theory of Fun for Game Design<!--2013-->](https://www.amazon.com/dp/1449363210)
+  - [The Art of Game Design<!--2019-->](https://www.amazon.com/dp/1138632058)
+<!--
+- [Grid Systems in Graphic Design](http://www.amazon.com/dp/3721201450)
+- [The Laws of Simplicity](http://www.amazon.com/dp/0262134721)
+- [The Timeless Way of Building](http://www.amazon.com/dp/0195024028)
 -->
 
 ### Health
