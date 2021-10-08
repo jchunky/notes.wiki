@@ -76,8 +76,9 @@ Think deeply, make pictures, name things, strip away until only the essential is
 
 ### Culture
 - The Failures of Capitalism
+  - [**Pound Foolish<!--2012-->**](https://www.amazon.com/dp/1591844894): The idea of "personal finance" is a myth propagated by the personal finance industry.
   - John Lewis
-    - [March<!--2016-->](https://www.amazon.com/dp/B07JJKYJ3T): John Lewis using non-violent sit-ins to protest racism.
+    - [March<!--2013-->](https://www.amazon.com/dp/B07JJKYJ3T): John Lewis using non-violent sit-ins to protest racism.
     - [Run<!--2021-->](https://www.amazon.com/dp/141973069X): John Lewis after his time as an activist.
   - [Drug Dealer, MD<!--2016-->](https://www.amazon.com/dp/1421421402):<details><summary>
 Recent phenomena: pain is dangerous, difference is psychopathology. Less able to tolerate pain.</summary> 
@@ -396,7 +397,6 @@ Opening: context, purpose, organization. Closing: summarize, major points, impor
 -->
 
 ### Money
-- [**Pound Foolish<!--2012-->**](https://www.amazon.com/dp/1591844894): The idea of "personal finance" is a myth propagated by the personal finance industry.
 - [The Index Card<!--2016-->](https://www.amazon.com/dp/1591847680): The basics of personal finance.
 <!--
 - [The Wealthy Barber](http://www.amazon.com/dp/0761513116)
