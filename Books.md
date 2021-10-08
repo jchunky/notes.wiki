@@ -60,6 +60,9 @@ Think deeply, make pictures, name things, strip away until only the essential is
   - [The Design of Everyday Things<!--1988-->](https://www.amazon.com/dp/0465050654): Design to maximize ease of user acquiring the same mental model as the designer.
   - [Don't Make Me Think<!--2000-->](https://www.amazon.com/dp/0321965515)
   - [The Non-Designer's Design Book<!--2011-->](https://www.amazon.com/dp/0133966151)
+- Games
+  - [Theory of Fun for Game Design<!--2013-->](https://www.amazon.com/dp/1449363210)
+  - [The Art of Game Design<!--2019-->](https://www.amazon.com/dp/1138632058)
 <!--
 - [Grid Systems in Graphic Design](http://www.amazon.com/dp/3721201450)
 - [The Laws of Simplicity](http://www.amazon.com/dp/0262134721)
@@ -535,9 +538,6 @@ We're hard-wired to reject bad deals to avoid a reputation of being an easy mark
 In real life, people are selfless in the face of tragedy. Unstable equilibrium (Monopoly, retail, advertising, WW2, climate change); stable equilibrium (whale hunting, WW1). Social justice does not inspire curiosity about other cultures; stories of challenges faced, and overcome, do. Scattegories is politics. Scrabble is pedantry. Success is trying hard and forgiving yourself when you come up short. All games exist in an imaginary world; different genres ask different "what if" questions.
   </details> 
 
-- Design
-  - [Theory of Fun for Game Design<!--2013-->](https://www.amazon.com/dp/1449363210)
-  - [The Art of Game Design<!--2019-->](https://www.amazon.com/dp/1138632058)
 <!--
 - [Dungeon Master's Guide 2 (4th Ed)](https://www.amazon.com/dp/078695244X)
 - [Designing Games](https://www.amazon.com/dp/1449337937)
