@@ -415,6 +415,7 @@ Opening: context, purpose, organization. Closing: summarize, major points, impor
 
 ### Money
 - [The Index Card<!--2016-->](https://www.amazon.com/dp/1591847680): The basics of personal finance.
+- [The Young Adult's Guide to Investing<!--2021-->](https://www.amazon.com/dp/1631585371)
 <!--
 - [The Wealthy Barber](http://www.amazon.com/dp/0761513116)
 - [Your Money or Your Life](http://www.amazon.com/dp/0143115766)
@@ -703,5 +704,4 @@ Genes could determine aggression, altruism, and other behaviors. Heredity intera
 - [Principles for Success<!--2019->](https://www.amazon.com/dp/1982147210): <details><summary>
 The things that we strive for are just the bait...the struggle to get them with people that we care about gives us the personal evolution and the meaningful relationships that are the real rewards. </summary>
 I no longer wanted to get to the other side of the jungle to reach the rewards. I instead wanted to stay in the jungle, struggling to be successful with people I cared about. With time, the success of the mission and the well-being of other people became more important than my own success. You will probably underestimate your needs and overestimate what you will end up with down the road. So calculate carefully and then double what you estimate.</details>
-- [The young adult's guide to investing]
 -->
