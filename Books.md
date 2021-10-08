@@ -77,9 +77,8 @@ Think deeply, make pictures, name things, strip away until only the essential is
 ### Culture
 - The Failures of Capitalism
   - [**Pound Foolish<!--2012-->**](https://www.amazon.com/dp/1591844894): The idea of "personal finance" is a myth propagated by the personal finance industry.
-  - John Lewis
-    - [March<!--2013-->](https://www.amazon.com/dp/B07JJKYJ3T): John Lewis using non-violent sit-ins to protest racism.
-    - [Run<!--2021-->](https://www.amazon.com/dp/141973069X): John Lewis after his time as an activist.
+  - [March<!--2013-->](https://www.amazon.com/dp/B07JJKYJ3T): John Lewis using non-violent sit-ins to protest racism.
+  - [Run<!--2021-->](https://www.amazon.com/dp/141973069X): John Lewis after his time as an activist.
   - [Drug Dealer, MD<!--2016-->](https://www.amazon.com/dp/1421421402):<details><summary>
 Recent phenomena: pain is dangerous, difference is psychopathology. Less able to tolerate pain.</summary> 
 Response to drug validates identity of addict. Mental illness is a means for institutions to exert control. Psychiatry becomes reductionist and moves from talk therapy to drug dispensation. Financial incentives. Millennials are the first generation to embrace better living through chemistry. Nothing was as rewarding as working. Maintaining income means perpetuating illness status. Professional patients. Social roles. Previously, patient role was to get better, and doctor role was to improve health of patient. Now, patient role is to earn income through illness, and doctor role is to maximize income of patient via diagnosis. Two changes: value of social security went up, and shift to emphasizing reported pain and distress. Victim narrative. Culture creates people who didn't exist before. Maiming for profit. Drug dealer pretending to be a doctor. Billing targets. Patient satisfaction surveys. Privacy laws.
