@@ -8,13 +8,13 @@
 -->
 
 ### Philosophy <!--7th century bc-->
-- [Tao Te Ching<!---600-->](https://www.amazon.com/dp/1250209064): Taoism seeks harmony by freeing the individual from the caustic effects of judgmental thinking, desire, and greed.
-- [Meditations<!--180-->](http://www.amazon.com/dp/1541673859): <details><summary>
+- [**Tao Te Ching<!---600-->**](https://www.amazon.com/dp/1250209064): Taoism seeks harmony by freeing the individual from the caustic effects of judgmental thinking, desire, and greed.
+- [**Meditations<!--180-->**](http://www.amazon.com/dp/1541673859): <details><summary>
 Assess the ethical value of all habits. Change your motivation to align with ethical value. Work continuously to close the gap between behavior and ethical value. True freedom is liberation from error and passion.</summary> 
 Think deeply, make pictures, name things, strip away until only the essential is left and identified. The Stoics held that virtue was knowledge. Wisdom is knowledge of good and bad; courage is knowledge of what to fear and what not to fear; moderation is knowledge of what to pursue and what to avoid; justice is knowledge of what to give or what not to give others.
   </details>
 - [A Guide to the Good Life<!--2008-->](https://www.amazon.com/dp/0195374614): An introduction to Stoic thinking.
-- [**How to Think Like a Roman Emperor<!--2019-->**](https://www.amazon.com/dp/1250196620): So what. What next. Decatastrophizing language.  Always be polite. Honesty is valuable only if it benefits the listener. Imagine your role models always present with you. Write down the principles of your role models. 
+- [How to Think Like a Roman Emperor<!--2019-->](https://www.amazon.com/dp/1250196620): So what. What next. Decatastrophizing language.  Always be polite. Honesty is valuable only if it benefits the listener. Imagine your role models always present with you. Write down the principles of your role models. 
 - [The Stoic Challenge<!--2019-->](http://www.amazon.com/dp/0393652491): The stoic reframes all setbacks as tests from the stoic gods. The point of reframing is not to suffer setbacks while remaining calm. The point is to experience setbacks without suffering.
 <!--
 - [Ego Is the Enemy](http://www.amazon.com/dp/1591847818)
@@ -82,7 +82,7 @@ Think deeply, make pictures, name things, strip away until only the essential is
   - [**Pound Foolish<!--2012-->**](https://www.amazon.com/dp/1591844894): The idea of "personal finance" is a myth propagated by the personal finance industry.
   - [March<!--2013-->](https://www.amazon.com/dp/B07JJKYJ3T): John Lewis using non-violent sit-ins to protest racism.
   - [Run<!--2021-->](https://www.amazon.com/dp/141973069X): John Lewis after his time as an activist.
-  - [Drug Dealer, MD<!--2016-->](https://www.amazon.com/dp/1421421402):<details><summary>
+  - [**Drug Dealer, MD<!--2016-->**](https://www.amazon.com/dp/1421421402):<details><summary>
 Recent phenomena: pain is dangerous, difference is psychopathology. Less able to tolerate pain.</summary> 
 Response to drug validates identity of addict. Mental illness is a means for institutions to exert control. Psychiatry becomes reductionist and moves from talk therapy to drug dispensation. Financial incentives. Millennials are the first generation to embrace better living through chemistry. Nothing was as rewarding as working. Maintaining income means perpetuating illness status. Professional patients. Social roles. Previously, patient role was to get better, and doctor role was to improve health of patient. Now, patient role is to earn income through illness, and doctor role is to maximize income of patient via diagnosis. Two changes: value of social security went up, and shift to emphasizing reported pain and distress. Victim narrative. Culture creates people who didn't exist before. Maiming for profit. Drug dealer pretending to be a doctor. Billing targets. Patient satisfaction surveys. Privacy laws.
   </details> 
@@ -93,13 +93,13 @@ Consumerism takes the labor theory of value and says that what is valuable about
   </details> 
 
   - [The Case Against Education<!--2018-->](https://www.amazon.com/dp/0691174652): Education is driven by credential escalation, which is driven by escalating signaling of conscientiousness and conformity. The internet provides the best education for free, but very few people take advantage of it, and it will never be the dominant business model. Certification must be costly to facilitate rationing of positions in the status hierarchy.
-  - [Capitalism<!--2019-->](https://www.amazon.com/dp/1785785141): <details><summary>Knights Templar became the first bankers. Trade. Merchants. Colonialism.  Stocks. Hobbes: primacy of the individual, and the Social Contract. Locke: private property. Smith: the invisible hand. Specialization of skills. Free trade. The slave trade. Industrialization. The Opium Wars.</summary> 
+  - [**Capitalism<!--2019-->**](https://www.amazon.com/dp/1785785141): <details><summary>Knights Templar became the first bankers. Trade. Merchants. Colonialism.  Stocks. Hobbes: primacy of the individual, and the Social Contract. Locke: private property. Smith: the invisible hand. Specialization of skills. Free trade. The slave trade. Industrialization. The Opium Wars.</summary> 
 Increases in productivity happen because labor got cheaper. Mill use taxation to fund education, health to satisfy Utilitarianism. Slums. The Great Famine. Voting rights. Marx: history of class struggle. Liberal democratic politics always favors the individual with the most money. Marx predicts 1) dominance of capitalism, 2) technological advance due to capitalism, 3) demise of capitalism, since increasing profits is unsustainable. Three ways to increase profits: expand market, increase level of exploitation, improve technology. Britain and France were the imperial nations. USA, Germany, and Japan became non-imperialist capitalist nations. Production line. The Crash and the Great Depression. The New Deal. Keynes: money has to keep circulating. State capitalism: China, Singapore, South Korea, Germany. Friedman: Monetarism. Post-industrial society: dominated by consumers in hedonistic chase after instant gratification. Service economy. Information and knowledge society. Rise of intangible assets(e.g. software, databases, patents, movies, music, market research, brands): scalability, sunkenness, spillovers, synergies. Low paid jobs don't have a lot of routine. Middle income jobs are full of rote tasks. The Gig Economy. The Protestant ethics was a project of rationalizing social existence. Employees and customers became a means to profits. Constant push to make workers more productive, and extract more sales from customers. Goods have become completely disposable in an everlasting race in adoration on the new. Education is the only means to realize the totalitarian elements embedded in consumer culture. A side-effect of mass culture is the gradual disappearance of any "serious" art, art which can criticize and transform social reality. As things become increasingly commodified, the spectacle comes to permeate the whole culture. Debates of party politics and theories of so-called alternative lifestyles are in fact doing nothing but offering the same basic system--they are nothing but a commodity in a new spectacular wrapper. In modernity, people are not related to any location, history or value system. Whatever value life may have had has been completely taken over by mass culture that pervades all areas of life. The core values of capitalism: desire, egotism, greed. Capitalism fails to recognize the value of women's unpaid labor, rain forests, and the costs of pollution, depletion of fish stocks. Rawls: Veil of Ignorance. Difference Principle: greatest benefit to the least-advantaged. Inherited wealth is increasingly important.
   </details> 
 
   - [Open Borders<!--2019-->](https://www.amazon.com/dp/1250316979): The science and ethics of immigration.
 - The Fragile Millennials
-  - [The Coddling of the American Mind<!--2018-->](https://www.amazon.com/dp/0735224897): The 3 Great Untruths: what doesn't kill you makes you weaker, always trust your feelings, and life is a battle between good people and evil people. Minimize screen time, maximize unsupervised outdoor play.
+  - [**The Coddling of the American Mind<!--2018-->**](https://www.amazon.com/dp/0735224897): The 3 Great Untruths: what doesn't kill you makes you weaker, always trust your feelings, and life is a battle between good people and evil people. Minimize screen time, maximize unsupervised outdoor play.
 - The Rise of Superheroes
   - [The Comic Book Film Adaptation<!--2016-->](https://www.amazon.com/dp/149680970X): In 2000, CGI enabled the first modern superhero movie: X-Men. 
   - [The Contemporary Superhero Film<!--2020-->](https://www.amazon.com/dp/023119241X): <details><summary>
@@ -548,16 +548,16 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
 -->
 
 ### Biography 
-- [The Autobiography of Benjamin Franklin<!--1791-->](https://www.amazon.com/dp/0393935612)
-- [The Story of a Soul<!--1898-->](https://www.amazon.com/dp/0385029039)
+- [**The Autobiography of Benjamin Franklin<!--1791-->**](https://www.amazon.com/dp/0393935612)
+- [**The Story of a Soul<!--1898-->**](https://www.amazon.com/dp/0385029039)
 - [Surely You're Joking, Mr. Feynman<!--1985-->](https://www.amazon.com/dp/0393019217)
 - [Words of the Dragon<!--1997-->](https://www.amazon.com/dp/0804850003)
 - [Moneyball<!--2003-->](https://www.amazon.com/dp/0393324818)
 - [The Year of Magical Thinking<!--2005-->](https://www.amazon.com/dp/140004314X)
-- [Eat Me<!--2008-->](https://www.amazon.com/dp/0307264939): Work 'with' people, not 'for' people. Only work with people you love. Create a system that forces confrontation and filters out relationships that lack mutual love.
-- [What I Talk About When I Talk About Running<!--2008-->](https://www.amazon.com/dp/0307269191): Pain is inevitable, suffering is optional. <!-- Do not mix friends, and work, and sex. --> Run every day to compensate for the toxicity of writing.
+- [**Eat Me<!--2008-->**](https://www.amazon.com/dp/0307264939): Work 'with' people, not 'for' people. Only work with people you love. Create a system that forces confrontation and filters out relationships that lack mutual love.
+- [**What I Talk About When I Talk About Running<!--2008-->**](https://www.amazon.com/dp/0307269191): Pain is inevitable, suffering is optional. <!-- Do not mix friends, and work, and sex. --> Run every day to compensate for the toxicity of writing.
 - [Hillbilly Elegy<!--2016-->](https://www.amazon.com/dp/0062300547)
-- [Arbitrary Stupid Goal<!--2017-->](https://www.amazon.com/dp/0374105863)
+- [**Arbitrary Stupid Goal<!--2017-->**](https://www.amazon.com/dp/0374105863)
 - [Elon Musk<!--2017-->](https://www.amazon.com/dp/0062463276)
 - [Educated<!--2018-->](https://www.amazon.com/dp/0399590501)
 - [Make Life Beautiful<!--2020-->](https://www.amazon.com/dp/0785233873)
