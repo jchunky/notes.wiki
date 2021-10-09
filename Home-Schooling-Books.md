@@ -4,6 +4,7 @@
 ### Encyclopedia
 - [Natural History](https://www.amazon.com/dp/0756667526) (age 5)
 - [Visual Encyclopedia](https://www.amazon.com/dp/1465499946) (age 9)
+- [The Way Things Work Now](https://www.amazon.com/dp/0544824385) (age 10)
 <!--
 - [My Encyclopedia of Very Important Things](https://www.amazon.com/dp/146544968X) (age 5)
 - [One Million Things](https://www.amazon.com/dp/146548051X) (age 5)
