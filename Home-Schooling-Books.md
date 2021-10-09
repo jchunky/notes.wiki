@@ -67,6 +67,7 @@ Criteria: speed, readability, memory, understanding, translating, using. Technol
 </details>
 
 ### Poetry
+- [The New Kid on the Block](https://www.amazon.com/dp/0688022715) (age 6)
 - [Alligator Pie and Other Poems](https://www.amazon.com/dp/1443411698) (age 7)
 - [Edward Lear's Book of Nonsense](https://www.amazon.com/dp/1409566889) (age 7)
 - [The Random House Book of Poetry for Children](https://www.amazon.com/dp/0394850106) (age 7)
