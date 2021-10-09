@@ -51,8 +51,8 @@
 ### Non-Fiction
 - [Richard Scarry's Busy World](https://www.amazon.com/kindle-dbs/entity/author/B000AQ3290?_encoding=UTF8&node=2656020011&offset=0&pageSize=12&searchAlias=stripbooks&sort=author-sidecar-rank&page=1&langFilter=default#formatSelectorHeader) (age 3)
 - [How It Works](https://www.amazon.com/s?k=%22how+it+works%22+by+David+Macaulay) (age 6)
+- [The Highlights Book of Things to Do](https://www.amazon.com/dp/1684376424) (age 6)
 - [A Street Through Time](https://www.amazon.com/dp/1465490639) (age 7)
-- [The Highlights Book of Things to Do](https://www.amazon.com/dp/1684376424) (age 7)
 <!--
 - [Art for Young People](https://www.torontopubliclibrary.ca/search.jsp?Erp=25&N=&Ns=p_date_acquired_sort&Nso=1&Ntk=p_series_added_title&Ntt=%22Art+for+young+people.%22&Ntx=mode+matchall&view=grid)
 -->
