@@ -39,6 +39,7 @@ Think deeply, make pictures, name things, strip away until only the essential is
 - [The Year of Magical Thinking<!--2005-->](https://www.amazon.com/dp/140004314X)
 - [Eat Me<!--2008-->](https://www.amazon.com/dp/0307264939): Work 'with' people, not 'for' people. Only work with people you love. Create a system that forces confrontation and filters out relationships that lack mutual love.
 - [**What I Talk About When I Talk About Running<!--2008-->**](https://www.amazon.com/dp/0307269191): Pain is inevitable, suffering is optional. <!-- Do not mix friends, and work, and sex. --> Run every day to compensate for the toxicity of writing.
+- [Pimp<!--2011-->](https://www.amazon.com/dp/1451617135)
 - [Hillbilly Elegy<!--2016-->](https://www.amazon.com/dp/0062300547)
 - [**Arbitrary Stupid Goal<!--2017-->**](https://www.amazon.com/dp/0374105863)
 - [Elon Musk<!--2017-->](https://www.amazon.com/dp/0062463276)
