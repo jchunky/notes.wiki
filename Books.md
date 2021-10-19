@@ -110,7 +110,7 @@ Explained in this way, mindfulness meditation is the mirror image of Cognitive-B
 - [How We Got To Now<!--2018-->](https://www.amazon.com/dp/0425287785)
 - [On the Origin of Species<!--2018-->](https://www.amazon.com/dp/1481462490)
 - [The Hidden Life of Trees<!--2018-->](https://www.amazon.com/dp/177164348X): <details><summary>
-Acacias, giraffes, toxins in leaves, scents warn other trees. Trees can use uses scents to communicate warnings to other trees, and use scents to invite predators to feed on pests that are attacking the tree. Trees share resources with other trees through the roots. Trees enable inland rainfall. Trees encourage algae growth near the coast line.</summary> 
+Acacias use scents to warn nearby trees of leaf-eating giraffes. Trees can use uses scents to communicate warnings to other trees, and use scents to invite predators to feed on pests that are attacking the tree. Trees share resources with other trees through the roots. Trees enable inland rainfall. Trees encourage algae growth near the coast line.</summary> 
 Trees depend on fungal network for water and nutrients. Trees sleep: they die if exposed to continuous light. Trees hibernate: store sugars for winter, remove chloroplasts from leaves, expel toxins into leaves before shedding. Deciduous trees shed leaves so they don't offer any purchase for snow and ice, so they are less vulnerable to breaking in winds. Trees depend on other trees and older trees for nutrients, protection, care when ill or attacked by pests. 
   </details> 
 <!--
