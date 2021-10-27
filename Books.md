@@ -38,10 +38,10 @@ Think deeply, make pictures, name things, strip away until only the essential is
 - [Moneyball<!--2003-->](https://www.amazon.com/dp/0393324818)
 - [The Year of Magical Thinking<!--2005-->](https://www.amazon.com/dp/140004314X)
 - [Eat Me<!--2008-->](https://www.amazon.com/dp/0307264939): Work 'with' people, not 'for' people. Only work with people you love. Create a system that forces confrontation and filters out relationships that lack mutual love.
-- [**What I Talk About When I Talk About Running<!--2008-->**](https://www.amazon.com/dp/0307269191): Pain is inevitable, suffering is optional. <!-- Do not mix friends, and work, and sex. --> Run every day to compensate for the toxicity of writing.
+- [What I Talk About When I Talk About Running<!--2008-->](https://www.amazon.com/dp/0307269191): Pain is inevitable, suffering is optional. <!-- Do not mix friends, and work, and sex. --> Run every day to compensate for the toxicity of writing.
 - [Pimp<!--2011-->](https://www.amazon.com/dp/1451617135)
 - [Hillbilly Elegy<!--2016-->](https://www.amazon.com/dp/0062300547)
-- [**Arbitrary Stupid Goal<!--2017-->**](https://www.amazon.com/dp/0374105863)
+- [Arbitrary Stupid Goal<!--2017-->](https://www.amazon.com/dp/0374105863)
 - [Elon Musk<!--2017-->](https://www.amazon.com/dp/0062463276)
 - [Educated<!--2018-->](https://www.amazon.com/dp/0399590501)
 - [Make Life Beautiful<!--2020-->](https://www.amazon.com/dp/0785233873)
@@ -132,9 +132,9 @@ Trees depend on fungal network for water and nutrients. Trees sleep: they die if
 
 ### Design
 - Architecture
-  - [A Pattern Language<!--1977-->](https://www.amazon.com/dp/0195019199): How to resolve design forces to create habitable spaces.
+  - [**A Pattern Language<!--1977-->**](https://www.amazon.com/dp/0195019199): How to resolve design forces to create habitable spaces.
 - Visual Design
-  - [The Visual Display of Quantitative Information<!--1983-->](https://www.amazon.com/dp/0961392142)
+  - [**The Visual Display of Quantitative Information<!--1983-->**](https://www.amazon.com/dp/0961392142)
   - [Envisioning Information<!--1990-->](http://www.amazon.com/dp/0961392118)
   - [Visual Explanations<!--1997-->](http://www.amazon.com/dp/0961392126)
   - [Beautiful Evidence<!--2006-->](https://www.amazon.com/dp/0961392177): Avoid PowerPoint.
@@ -164,7 +164,7 @@ Eat only at the table, only sitting down. Never eat out of cartons. Use real pla
 Only eat meat 2 to 3 times a week. Take stairs. Use weights in later life.
   </details> 
 
-  - [**Waistland<!--2007-->**](https://www.amazon.com/dp/0393062163):<details><summary>
+  - [Waistland<!--2007-->](https://www.amazon.com/dp/0393062163):<details><summary>
 Children benefit more from less competitive physical activity. Anorexics benefit from exercise, since it helps them reframe weight gain. Exercise one hour every day. The cuckoo egg receives more attention because it is bigger.</summary> 
 We crave suburbs and lawns because they mimic the savannahs, but the suburbs are unhealthy because no one walks.
   </details> 
@@ -181,7 +181,7 @@ A split routine should be invoked as soon as the the trainee witnesses a slowdow
   </details>
 
   - [The Barbell Prescription<!--2016-->](https://www.amazon.com/dp/0982522770): Squat, deadlift, press, bench press. 
-  - [**The Time-Saver's Workout<!--2019-->**](https://www.amazon.com/dp/1510733302): <details><summary>
+  - [The Time-Saver's Workout<!--2019-->](https://www.amazon.com/dp/1510733302): <details><summary>
 Three sets of ten reps (increase weight between sets). 30 seconds to 1 minute rest between sets. Machine workout: leg press, seated row, chest press. Free weight workout: military press, bench press, bent-over row, curls, squats; optional: deadlift, toe raises, bent-leg sit-ups.</summary> 
 Exercising when stressed will decrease your health. Some people (due to their genes) cannot benefit from exercise. Excessive exercise is an unhealthy addiction. If you're going to run, doing 5 to 10 minutes of high-intensity interval runs beats jogging for 3 hours. Yoga is not useful. Stretching is not useful. Competitive sports are not healthy due to injury. Food supplements are not useful. Most people do not have a genetic predisposition to build large muscles. Genetics is a large determiner of the best athletes. Conservation of Energy Phenomenon.
   </details> 
@@ -226,8 +226,8 @@ Google translation uses deep learning, not grammar. Deep learning is the emergen
   </details> 
 
 - Avoid deception
-  - [Games Criminals Play<!--1981-->](https://www.amazon.com/dp/0960522603): In any interaction, the person with the strongest agenda and preparation will determine the outcome. Any time you feel like you can't talk to someone (because of embarrassment or fear), you should immediately talk to someone to gain perspective and insight.
-  - [Influence<!--1984-->](https://www.amazon.com/dp/0062937650): Defense from reciprocation: distinguish between favor and compliance trick. Defense from consistency: follow your gut; tell person the trick they are employing; ask yourself if you would do the same thing if you could go back in time.
+  - [**Games Criminals Play<!--1981-->**](https://www.amazon.com/dp/0960522603): In any interaction, the person with the strongest agenda and preparation will determine the outcome. Any time you feel like you can't talk to someone (because of embarrassment or fear), you should immediately talk to someone to gain perspective and insight.
+  - [**Influence<!--1984-->**](https://www.amazon.com/dp/0062937650): Defense from reciprocation: distinguish between favor and compliance trick. Defense from consistency: follow your gut; tell person the trick they are employing; ask yourself if you would do the same thing if you could go back in time.
 - Avoid self-deception
   - [Sperm Wars<!--1964-->](http://www.amazon.com/dp/1541675428): We are built for opportunistic infidelity, and opportunistic rape. Homosexuality receives hostility, since it confers reproductive advantage.
   - [The Red Queen<!--1993-->](http://www.amazon.com/dp/0060556579): How to account for sex? Answer: parasites. The cost of the brain is tremendous. The only advantage is the red queen race of sexual selection: humor and foreplay. Brains are like peacock's feathers: arbitrary, perverse, and conferring no relative advantage.
@@ -239,7 +239,7 @@ Google translation uses deep learning, not grammar. Deep learning is the emergen
   - [The Happiness Hypothesis<!--2006-->](https://www.amazon.com/dp/0465028020): Cross-level coherence. Shame. Adversity is essential during teen years, detrimental any other time. Sense making.
 - Cultivate strong relationships
   - [Mating in Captivity<!--2006-->](https://www.amazon.com/dp/0060753641): Affection/intimacy kill desire; flirt; maintain privacy/mystery; live apart. Lust is physiologically expensive; it dies once there are children. Parents invest their sensual energy into their children. Have dinner out, without kids, dress up, pay for babysitters. Engage in fantasy, assertiveness. Threat of infidelity feeds desire.
-  - [Give and Take<!--2013-->](https://www.amazon.com/dp/0670026557): <details><summary>
+  - [**Give and Take<!--2013-->**](https://www.amazon.com/dp/0670026557): <details><summary>
 The happiest and unhappiest people are both Givers. The unhappy ones give to everyone. The happy ones do not give to Takers. The Golden Rule: give to everyone, but cutoff Takers once you identify them.</summary> 
 Givers see the best in people, and their expectations usually cause others to meet those expectations. Givers outperform others because they create networks of learning. Givers outperform others because they have stronger motivation (purpose beyond themselves). Cultivate activities outside of work, but related to the larger mission of work, to avoid burnout. One Taker will neutralize the presence of ten Givers. Givers are successful because the vast majority of people are Matchers. Matchers go out of their way to reward Givers and punish Takers. Matchers handicap themselves because they don't ask for help if they don't think they can reciprocate. Givers ask for help easily.
   </details> 
