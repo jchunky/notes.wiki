@@ -16,7 +16,6 @@ Think deeply, make pictures, name things, strip away until only the essential is
 - [A Guide to the Good Life<!--2008-->](https://www.amazon.com/dp/0195374614): An introduction to Stoic thinking.
 - [How to Think Like a Roman Emperor<!--2019-->](https://www.amazon.com/dp/1250196620): So what. What next. Decatastrophizing language.  Always be polite. Honesty is valuable only if it benefits the listener. Imagine your role models always present with you. Write down the principles of your role models. 
 - [The Stoic Challenge<!--2019-->](http://www.amazon.com/dp/0393652491): The stoic reframes all setbacks as tests from the stoic gods. The point of reframing is not to suffer setbacks while remaining calm. The point is to experience setbacks without suffering.
-- [Philosophy<!--2020-->](http://www.amazon.com/dp/074402000X)
 <!--
 - [Ego Is the Enemy](http://www.amazon.com/dp/1591847818)
 - [Godel, Escher, Bach](http://www.amazon.com/dp/0465026567)
@@ -25,6 +24,7 @@ Think deeply, make pictures, name things, strip away until only the essential is
 - [Morality and the Meaning of Life](http://www.amazon.com/dp/0155013084): The question 'What is the meaning of life?' is meaningless in any objective sense.
 - [Morals by Agreement](http://www.amazon.com/dp/0198249926): We have very good reasons to confer moral regard on those for which there is potential for mutual cooperative gain. This single factor (potential for mutual cooperative gain) is the strongest general predictor for whether one person actually confers moral regard on another.
 - [On the Suffering of the World](http://www.amazon.com/dp/0141018941): We are born on a prison planet. The best we can hope for is compassion towards those who are not aware of this fact.
+- [Philosophy<!--2020->](http://www.amazon.com/dp/074402000X)
 - [The Consolations of Philosophy](http://www.amazon.com/dp/0679779175)
 - [The Myth of Sisyphus](http://www.amazon.com/dp/0141023996): Life is meaningful to the extent it is lived with intention.
 - [The Obstacle Is The Way](http://www.amazon.com/dp/1591846358)
