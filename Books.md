@@ -1,6 +1,5 @@
 ### History
 - [**Sapiens<!--2011-->**](https://www.amazon.com/dp/0062316095): The history of humanity. The arrow of history. Impacted how I think about colonialism, religion, and money.
-- [Sapiens: A Graphic History<!--2020-->](https://www.amazon.com/dp/0063055082)
 - [Zealot<!--2013-->](https://www.amazon.com/dp/140006922X): The history of Jesus Christ and the creation of Christianity.
 - [Origin Story<!--2018-->](https://www.amazon.com/dp/0316392006): The drive toward systems of increasing complexity in history.
 <!--
@@ -66,11 +65,6 @@ Consumerism takes the labor theory of value and says that what is valuable about
 The internet provides the best education for free, but very few people take advantage of it, and it will never be the dominant business model. Certification must be costly to facilitate rationing of positions in the status hierarchy.
   </details> 
 
-  - [Capitalism<!--2019-->](https://www.amazon.com/dp/1785785141): <details><summary>Knights Templar became the first bankers. Trade. Merchants. Colonialism.  Stocks. Hobbes: primacy of the individual, and the Social Contract. Locke: private property. Smith: the invisible hand. Specialization of skills. Free trade. The slave trade. Industrialization. The Opium Wars.</summary> 
-Increases in productivity happen because labor got cheaper. Mill use taxation to fund education, health to satisfy Utilitarianism. Slums. The Great Famine. Voting rights. Marx: history of class struggle. Liberal democratic politics always favors the individual with the most money. Marx predicts 1) dominance of capitalism, 2) technological advance due to capitalism, 3) demise of capitalism, since increasing profits is unsustainable. Three ways to increase profits: expand market, increase level of exploitation, improve technology. Britain and France were the imperial nations. USA, Germany, and Japan became non-imperialist capitalist nations. Production line. The Crash and the Great Depression. The New Deal. Keynes: money has to keep circulating. State capitalism: China, Singapore, South Korea, Germany. Friedman: Monetarism. Post-industrial society: dominated by consumers in hedonistic chase after instant gratification. Service economy. Information and knowledge society. Rise of intangible assets(e.g. software, databases, patents, movies, music, market research, brands): scalability, sunkenness, spillovers, synergies. Low paid jobs don't have a lot of routine. Middle income jobs are full of rote tasks. The Gig Economy. The Protestant ethics was a project of rationalizing social existence. Employees and customers became a means to profits. Constant push to make workers more productive, and extract more sales from customers. Goods have become completely disposable in an everlasting race in adoration on the new. Education is the only means to realize the totalitarian elements embedded in consumer culture. A side-effect of mass culture is the gradual disappearance of any "serious" art, art which can criticize and transform social reality. As things become increasingly commodified, the spectacle comes to permeate the whole culture. Debates of party politics and theories of so-called alternative lifestyles are in fact doing nothing but offering the same basic system--they are nothing but a commodity in a new spectacular wrapper. In modernity, people are not related to any location, history or value system. Whatever value life may have had has been completely taken over by mass culture that pervades all areas of life. The core values of capitalism: desire, egotism, greed. Capitalism fails to recognize the value of women's unpaid labor, rain forests, and the costs of pollution, depletion of fish stocks. Rawls: Veil of Ignorance. Difference Principle: greatest benefit to the least-advantaged. Inherited wealth is increasingly important.
-  </details> 
-
-  - [Open Borders<!--2019-->](https://www.amazon.com/dp/1250316979): The science and ethics of immigration.
 - The Fragile Millennials
   - [**The Coddling of the American Mind<!--2018-->**](https://www.amazon.com/dp/0735224897): The 3 Great Untruths: what doesn't kill you makes you weaker, always trust your feelings, and life is a battle between good people and evil people. Minimize screen time, maximize unsupervised outdoor play.
 - The Rise of Superheroes
@@ -366,10 +360,6 @@ Big Five dimensions of personality: extraversion, agreeableness, conscientiousne
 
 ### Critical Thinking
 - [Human Nature After Darwin<!--1999-->](http://www.amazon.com/dp/0415212448): An introduction to critical thinking.
-- [Introducing Logic<!--2001-->](http://www.amazon.com/dp/1848310129): <details><summary>
-Scientific method is not powerful because of deduction or induction; it's powerful because of disconfirmation. Fuzzy logic enables electronic keyboards and text search. Some paradoxes are created by mixing types (language vs metalanguage).</summary>
-Neural nets and the human brain are good for pattern recognition, but poor at math and symbolic manipulation. Language has innate grammar. The human brain is a logic engine for rational decision making.
-  </details>  
 - [**Good Strategy Bad Strategy<!--2011-->**](http://www.amazon.com/dp/0307886239): <details><summary>
 Strategy: a diagnosis, a guiding policy, and coherent action. Walmart redefined store to be a network. Walmart had a design of complementary policies that competitors could not benefit from if they did not understand and adopt the whole design.</summary> 
 US cold war strategy: use your relative advantages to impose out-of-proportion costs on the opposition and complicate their problems of competing with you. Bad strategy: fluff, failure to face the challenge, mistaking goals for strategy, bad strategic objectives. If you fail to identify and analyze the obstacles, you don't have a strategy. Instead, you have either a stretch goal, a budget, or a list of things you wish would happen. When a leader characterizes the challenge as underperformance, it sets the stage for bad strategy. Underperformance is a result. The true challenges are the reasons for the underperformance.
@@ -551,22 +541,23 @@ Caplan's main point, as others have mentioned, is “don't sweat it”. To a lar
 - [When Your Doctor is Wrong: Hepatitis B Vaccine and Autism](http://www.amazon.com/dp/1401029736)
 -->
 
+<!--
 ### Games
 - Role-Playing Games
-  - [Of Dice and Men<!--2013-->](https://www.amazon.com/dp/1451640501)
-  - [Rise of the Dungeon Master<!--2017-->](https://www.amazon.com/dp/1568585594)
-  - [Dungeons & Dragons Art & Arcana<!--2018-->](https://www.amazon.com/dp/0399580948)
+  - [Of Dice and Men<!--2013->](https://www.amazon.com/dp/1451640501)
+  - [Rise of the Dungeon Master<!--2017->](https://www.amazon.com/dp/1568585594)
+  - [Dungeons & Dragons Art & Arcana<!--2018->](https://www.amazon.com/dp/0399580948)
 - Video Games
-  - [Dungeon Hacks<!--2015-->](https://www.amazon.com/dp/069250186X)
-  - [Blood, Sweat, and Pixels<!--2017-->](https://www.amazon.com/dp/0062651234)
-  - [Stay Awhile and Listen<!--2017-->](https://www.amazon.com/dp/0988409917)
+  - [Dungeon Hacks<!--2015->](https://www.amazon.com/dp/069250186X)
+  - [Blood, Sweat, and Pixels<!--2017->](https://www.amazon.com/dp/0062651234)
+  - [Stay Awhile and Listen<!--2017->](https://www.amazon.com/dp/0988409917)
 - Board Games
-  - [Eurogames<!--2012-->](https://www.amazon.com/dp/0786467975)
-  - [Your Move<!--2019-->](https://www.amazon.com/dp/1999439546): <details><summary>
+  - [Eurogames<!--2012->](https://www.amazon.com/dp/0786467975)
+  - [Your Move<!--2019->](https://www.amazon.com/dp/1999439546): <details><summary>
 We're hard-wired to reject bad deals to avoid a reputation of being an easy mark. Rules: no cheating, try to win, don't be an ass. Unstable vs. stable equilibrium. Elitism is a negative force. Political correctness is a toxic reaction to online anonymity. Social justice does not inspire curiosity about other cultures.</summary> 
 In real life, people are selfless in the face of tragedy. Unstable equilibrium (Monopoly, retail, advertising, WW2, climate change); stable equilibrium (whale hunting, WW1). Social justice does not inspire curiosity about other cultures; stories of challenges faced, and overcome, do. Scattegories is politics. Scrabble is pedantry. Success is trying hard and forgiving yourself when you come up short. All games exist in an imaginary world; different genres ask different "what if" questions.
   </details> 
-
+-->
 <!--
 - [Dungeon Master's Guide 2 (4th Ed)](https://www.amazon.com/dp/078695244X)
 - [Designing Games](https://www.amazon.com/dp/1449337937)
@@ -576,13 +567,15 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
 - [Ultimate Book of Card Games](https://www.amazon.com/dp/0811866424)
 -->
 
+<!--
 ### Fiction
 - Fantasy
-  - [Mistborn<!--2002-->](https://www.amazon.com/dp/076531178X)
-  - [The Name of the Wind<!--2007-->](https://www.amazon.com/dp/1473223075)
-  - [The Way of Kings<!--2010-->](https://www.amazon.com/dp/0765326353)
-  - [The Emperor's Soul<!--2012-->](https://www.amazon.com/dp/1616960922)
-  - [Uprooted<!--2015-->](https://www.amazon.com/dp/0804179034)
+  - [Mistborn<!--2002->](https://www.amazon.com/dp/076531178X)
+  - [The Name of the Wind<!--2007->](https://www.amazon.com/dp/1473223075)
+  - [The Way of Kings<!--2010->](https://www.amazon.com/dp/0765326353)
+  - [The Emperor's Soul<!--2012->](https://www.amazon.com/dp/1616960922)
+  - [Uprooted<!--2015->](https://www.amazon.com/dp/0804179034)
+-->
 <!--
 ----6
 - [The Lies of Locke Lamora<!--2006->]()
@@ -594,15 +587,17 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
 - [The Emperor's Blades<!--2014->]()
 - [Spinning Silver<!--2018->]()
 -->
+<!--
 - Science Fiction
-  - [I, Robot<!--1950-->](https://www.amazon.com/dp/0008279551)
-  - [Foundation<!--1951-->](https://www.amazon.com/dp/0593497481)
-  - [Dune<!--1965-->](https://www.amazon.com/dp/044100590X)
-  - [Ender's Game<!--1985-->](https://www.amazon.com/dp/0765394863)
-  - [Stories of Your Life<!--2002-->](https://www.amazon.com/dp/1101972122)
-  - [Ready Player One<!--2011-->](https://www.amazon.com/dp/030788743X)
-  - [Wool<!--2012-->](https://www.amazon.com/dp/0358447836)
-  - [Exhalation<!--2019-->](https://www.amazon.com/dp/1101947888)<!--: Entropy. AI emergence as children being nurtured. Multiple dimensions as source of addiction. Self-deception in personal narratives. Evidence of both God and that we are not the center. Proof that we have no free will.-->
+  - [I, Robot<!--1950->](https://www.amazon.com/dp/0008279551)
+  - [Foundation<!--1951->](https://www.amazon.com/dp/0593497481)
+  - [Dune<!--1965->](https://www.amazon.com/dp/044100590X)
+  - [Ender's Game<!--1985->](https://www.amazon.com/dp/0765394863)
+  - [Stories of Your Life<!--2002->](https://www.amazon.com/dp/1101972122)
+  - [Ready Player One<!--2011->](https://www.amazon.com/dp/030788743X)
+  - [Wool<!--2012->](https://www.amazon.com/dp/0358447836)
+  - [Exhalation<!--2019->](https://www.amazon.com/dp/1101947888)<!--: Entropy. AI emergence as children being nurtured. Multiple dimensions as source of addiction. Self-deception in personal narratives. Evidence of both God and that we are not the center. Proof that we have no free will.->
+-->
 <!--
 ----6
 - [Stranger in a Strange Land<!--1961->]()
@@ -616,12 +611,14 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
 - [Anathem<!--2008->](http://www.amazon.com/dp/0061694940)
 - [One Word Kill<!--2019->]()
 -->
+<!--
 - Literature
-  - [Pride and Prejudice<!--1813-->](https://www.amazon.com/dp/190962165X)
-  - [Middlemarch<!--1871-->](https://www.amazon.com/dp/0143123815)
-  - [Lady Chatterley's Lover<!--1923-->](https://www.amazon.com/dp/1515420116)
-  - [The Little Prince<!--1943-->](https://www.amazon.com/dp/0156012197)
-  - [Jonathan Livingston Seagull<!--1970-->](https://www.amazon.com/dp/0684846845)
+  - [Pride and Prejudice<!--1813->](https://www.amazon.com/dp/190962165X)
+  - [Middlemarch<!--1871->](https://www.amazon.com/dp/0143123815)
+  - [Lady Chatterley's Lover<!--1923->](https://www.amazon.com/dp/1515420116)
+  - [The Little Prince<!--1943->](https://www.amazon.com/dp/0156012197)
+  - [Jonathan Livingston Seagull<!--1970->](https://www.amazon.com/dp/0684846845)
+-->
 <!--
 ----7
 - [The Alchemist<!--1988->]()
@@ -650,31 +647,33 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
 - [The Mistletoe Murder]
 -->
 
+<!--
 ### Graphic Novel
 - Biographies by Jim Ottaviani
-  - [Feynman<!--2011-->](https://www.amazon.com/dp/1596432594)
-  - [Primates<!--2013-->](https://www.amazon.com/dp/1596438657): When Flint or Fifi misbehave, or do something she doesn't want, she doesn't hit them. She gently stops them. And if that doesn't work, she still doesn't hit them - she distracts them instead. And touching. Always grooming and petting and touching.
-  - [The Imitation Game<!--2016-->](https://www.amazon.com/dp/1419718932)
-  - [Hawking<!--2019-->](https://www.amazon.com/dp/1626720258)
-  - [Astronauts<!--2020-->](https://www.amazon.com/dp/1626728771)
-  - [Naturalist<!--2020-->](https://www.amazon.com/dp/1610919580): <details><summary>Sociobiology. Genetic determinism. Humans inherit a propensity to acquire behavior and social structure, a propensity shared by enough people that we call it "human nature". The channels of our psychological development are nevertheless cut more deeply by the genes in certain directions. So, while cultures vary greatly, they converge toward these traits. </summary> 
+  - [Feynman<!--2011->](https://www.amazon.com/dp/1596432594)
+  - [Primates<!--2013->](https://www.amazon.com/dp/1596438657): When Flint or Fifi misbehave, or do something she doesn't want, she doesn't hit them. She gently stops them. And if that doesn't work, she still doesn't hit them - she distracts them instead. And touching. Always grooming and petting and touching.
+  - [The Imitation Game<!--2016->](https://www.amazon.com/dp/1419718932)
+  - [Hawking<!--2019->](https://www.amazon.com/dp/1626720258)
+  - [Astronauts<!--2020->](https://www.amazon.com/dp/1626728771)
+  - [Naturalist<!--2020->](https://www.amazon.com/dp/1610919580): <details><summary>Sociobiology. Genetic determinism. Humans inherit a propensity to acquire behavior and social structure, a propensity shared by enough people that we call it "human nature". The channels of our psychological development are nevertheless cut more deeply by the genes in certain directions. So, while cultures vary greatly, they converge toward these traits. </summary> 
 Genes could determine aggression, altruism, and other behaviors. Heredity interacts with environment to create a gravitational pull toward a fixed mean. Assumptions called into question: biology can play no contributory role in the social sciences; different cultures must be accorded moral equivalency, and deserve respect; the cultures of oppressed peoples are to be specially valued, because the histories of cultural conflict are written by the victors. Tribalism and gender differences might then be judged unavoidable, and class differences and war in some manner might seem "natural". Because people unquestionably vary in hereditary physical traits, they might also differ irreversibly in personal and emotional attributes. Biodiversity. Greatest problem of modern life: mass extinction due to loss of biodiversity. Biophilia: the "ideal" habitat most people pick if given a free choice: near a lake, ocean; on a hill, bluff, prominence; in a park-like environment; close to ground, with small or finely divided leaves; it happens that this archetype fits a tropical savanna of the kind prevailing in Africa, where humanity evolved for several millions of years.
   </details> 
 
 - Biography
-  - [Belonging<!--2018-->](https://www.amazon.com/dp/1476796629): A German woman realizes her family was ignoble during World War II.
-  - [The Best We Could Do<!--2018-->](https://www.amazon.com/dp/1419718789): A family emigrates from Vietnam to the US.
-  - [Dear Scarlet<!--2019-->](https://www.amazon.com/dp/1551527650): Postpartum depression.
-  - [Guts<!--2019-->](https://www.amazon.com/dp/0545852501): Girl has a phobia of vomiting.
-  - [Cub<!--2020-->](https://www.amazon.com/dp/1616209933): Girl in elementary school becomes an intern for a journalist and learns how to write.
-  - [Happiness Will Follow<!--2020-->](https://www.amazon.com/dp/1684155452): Puerto Rican grows up in the US in poverty and physical abuse.
-  - [How I Survived Four Nights on the Ice<!--2020-->](https://www.amazon.com/dp/1772272728): Snowmobile breaks down and man must use skills to survive until rescued.
-  - [How to Be Ace<!--2020-->](https://www.amazon.com/dp/1787752151): An asexual woman's journey to self-acceptance.
-  - [Invisible Differences<!--2020-->](https://www.amazon.com/dp/162010766X): Woman living in Paris discovers she has Asperger's syndrome.
-  - [When Stars Are Scattered<!--2020-->](https://www.amazon.com/dp/0525553908): Two Somali boys live in, and escape from, a refugee camp.
-  - [My Begging Chart<!--2021-->](https://www.amazon.com/dp/1770464581): Woman with depression and MS captures mundane and funny moments of life.
-  - [Parenthesis<!--2021-->](https://www.amazon.com/dp/1603094814): Young woman with epileptic seizures recounts her period of illness and recovery.
-  - [Sylvie<!--2021-->](https://www.amazon.com/dp/1536207632): Girl in France discovers her love of teaching and art.
+  - [Belonging<!--2018->](https://www.amazon.com/dp/1476796629): A German woman realizes her family was ignoble during World War II.
+  - [The Best We Could Do<!--2018->](https://www.amazon.com/dp/1419718789): A family emigrates from Vietnam to the US.
+  - [Dear Scarlet<!--2019->](https://www.amazon.com/dp/1551527650): Postpartum depression.
+  - [Guts<!--2019->](https://www.amazon.com/dp/0545852501): Girl has a phobia of vomiting.
+  - [Cub<!--2020->](https://www.amazon.com/dp/1616209933): Girl in elementary school becomes an intern for a journalist and learns how to write.
+  - [Happiness Will Follow<!--2020->](https://www.amazon.com/dp/1684155452): Puerto Rican grows up in the US in poverty and physical abuse.
+  - [How I Survived Four Nights on the Ice<!--2020->](https://www.amazon.com/dp/1772272728): Snowmobile breaks down and man must use skills to survive until rescued.
+  - [How to Be Ace<!--2020->](https://www.amazon.com/dp/1787752151): An asexual woman's journey to self-acceptance.
+  - [Invisible Differences<!--2020->](https://www.amazon.com/dp/162010766X): Woman living in Paris discovers she has Asperger's syndrome.
+  - [When Stars Are Scattered<!--2020->](https://www.amazon.com/dp/0525553908): Two Somali boys live in, and escape from, a refugee camp.
+  - [My Begging Chart<!--2021->](https://www.amazon.com/dp/1770464581): Woman with depression and MS captures mundane and funny moments of life.
+  - [Parenthesis<!--2021->](https://www.amazon.com/dp/1603094814): Young woman with epileptic seizures recounts her period of illness and recovery.
+  - [Sylvie<!--2021->](https://www.amazon.com/dp/1536207632): Girl in France discovers her love of teaching and art.
+-->
 
 <!--
 ### Graphic Novel - Miscellaneous
@@ -692,6 +691,15 @@ Genes could determine aggression, altruism, and other behaviors. Heredity intera
 - [The Swamp]
 - [Tono Monogatari]: Woman rewarded with magic rice cup for refraining from stealing.
 - [Yvain, the Knight of the Lion]
+- [Open Borders<!--2019->](https://www.amazon.com/dp/1250316979): The science and ethics of immigration.
+- [Sapiens: A Graphic History<!--2020->](https://www.amazon.com/dp/0063055082)
+- [Introducing Logic<!--2001->](http://www.amazon.com/dp/1848310129): <details><summary>
+Scientific method is not powerful because of deduction or induction; it's powerful because of disconfirmation. Fuzzy logic enables electronic keyboards and text search. Some paradoxes are created by mixing types (language vs metalanguage).</summary>
+Neural nets and the human brain are good for pattern recognition, but poor at math and symbolic manipulation. Language has innate grammar. The human brain is a logic engine for rational decision making.
+  </details>  
+- [Capitalism<!--2019->](https://www.amazon.com/dp/1785785141): <details><summary>Knights Templar became the first bankers. Trade. Merchants. Colonialism.  Stocks. Hobbes: primacy of the individual, and the Social Contract. Locke: private property. Smith: the invisible hand. Specialization of skills. Free trade. The slave trade. Industrialization. The Opium Wars.</summary> 
+Increases in productivity happen because labor got cheaper. Mill use taxation to fund education, health to satisfy Utilitarianism. Slums. The Great Famine. Voting rights. Marx: history of class struggle. Liberal democratic politics always favors the individual with the most money. Marx predicts 1) dominance of capitalism, 2) technological advance due to capitalism, 3) demise of capitalism, since increasing profits is unsustainable. Three ways to increase profits: expand market, increase level of exploitation, improve technology. Britain and France were the imperial nations. USA, Germany, and Japan became non-imperialist capitalist nations. Production line. The Crash and the Great Depression. The New Deal. Keynes: money has to keep circulating. State capitalism: China, Singapore, South Korea, Germany. Friedman: Monetarism. Post-industrial society: dominated by consumers in hedonistic chase after instant gratification. Service economy. Information and knowledge society. Rise of intangible assets(e.g. software, databases, patents, movies, music, market research, brands): scalability, sunkenness, spillovers, synergies. Low paid jobs don't have a lot of routine. Middle income jobs are full of rote tasks. The Gig Economy. The Protestant ethics was a project of rationalizing social existence. Employees and customers became a means to profits. Constant push to make workers more productive, and extract more sales from customers. Goods have become completely disposable in an everlasting race in adoration on the new. Education is the only means to realize the totalitarian elements embedded in consumer culture. A side-effect of mass culture is the gradual disappearance of any "serious" art, art which can criticize and transform social reality. As things become increasingly commodified, the spectacle comes to permeate the whole culture. Debates of party politics and theories of so-called alternative lifestyles are in fact doing nothing but offering the same basic system--they are nothing but a commodity in a new spectacular wrapper. In modernity, people are not related to any location, history or value system. Whatever value life may have had has been completely taken over by mass culture that pervades all areas of life. The core values of capitalism: desire, egotism, greed. Capitalism fails to recognize the value of women's unpaid labor, rain forests, and the costs of pollution, depletion of fish stocks. Rawls: Veil of Ignorance. Difference Principle: greatest benefit to the least-advantaged. Inherited wealth is increasingly important.
+  </details> 
 -->
 
 <!--
