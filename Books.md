@@ -67,17 +67,19 @@ The internet provides the best education for free, but very few people take adva
 
 - The Fragile Millennials
   - [**The Coddling of the American Mind<!--2018-->**](https://www.amazon.com/dp/0735224897): The 3 Great Untruths: what doesn't kill you makes you weaker, always trust your feelings, and life is a battle between good people and evil people. Minimize screen time, maximize unsupervised outdoor play.
+<!--
 - The Rise of Superheroes
-  - [The Comic Book Film Adaptation<!--2016-->](https://www.amazon.com/dp/149680970X): In 2000, CGI enabled the first modern superhero movie: X-Men. 
-  - [The Contemporary Superhero Film<!--2020-->](https://www.amazon.com/dp/023119241X): <details><summary>
+  - [The Comic Book Film Adaptation<!--2016->](https://www.amazon.com/dp/149680970X): In 2000, CGI enabled the first modern superhero movie: X-Men. 
+  - [The Contemporary Superhero Film<!--2020->](https://www.amazon.com/dp/023119241X): <details><summary>
 All genres move through 3 stages: exploration and discovery, self-referential, parody. Superhero movies are simplistic, escapist, wish fullfilment. These movies do not address or challenge the main problems of society. Protagonists are white, male, heterosexual, and US-centric.</summary> 
 Before 'Wonder Woman' (2017), there is only 'Catwoman' (2004), 'Elektra' (2005), and 'My Super Ex-Girlfriend' (2006). Before 'Black Panther' (2018), there is only 'Blade' (1998) and 'Hancock' (2008). Genre: modern western; individual tragedy: revenge; villains: evil; problems can be solved by violence; powers: we can somehow have exceptionally talented individuals solve our problems; vigilantes: it's okay for the exceptional to break the law; the most difficult problems are easy to solve; the most difficult problems are related to individuals; we can perceive what is real and significant; we can trust our feelings and motivations; identity: work alone; mission.
   </details> 
 
-  - [Panthers, Hulks and Ironhearts<!--2021-->](https://www.amazon.com/dp/1978809212): <details><summary>
+  - [Panthers, Hulks and Ironhearts<!--2021->](https://www.amazon.com/dp/1978809212): <details><summary>
 Supernormal stimuli: CGI, what if, multiplicity, crossover events.</summary> 
 New heroes: Miles Morales (2011), Kamala Khan (2013), Jane Foster (2014), Falcon (2014), X-23 (2015), Amadeus Cho (2015), Ironheart (2016). Marvel got the old heroes to acknowledge and admire the new heroes. In 2015, Iceman comes out as gay. Spider-Verse (2018): Miles Morales makes race significant by making race a non-issue.
   </details> 
+-->
 <!--
 - [On Tyranny](https://www.amazon.com/dp/0804190119): On the patterns and presence of tyranny in the modern world.
 - [Homo Deus<!--2017->](https://www.amazon.com/dp/0062464310): The future of humanity. What holds humanities attention once war, disease, and poverty are overcome.
