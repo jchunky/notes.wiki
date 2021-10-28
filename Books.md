@@ -117,13 +117,15 @@ Trees depend on fungal network for water and nutrients. Trees sleep: they die if
 - [Who Owns the Future?](http://www.amazon.com/dp/1451654979)
 -->
 
+<!--
 ### Drawing
-- [Picture This<!--1991-->](https://www.amazon.com/dp/1452135150)
-- [Understanding Comics<!--1993-->](https://www.amazon.com/dp/006097625X)
-- [John Howe Fantasy Art Workshop<!--2007-->](https://www.amazon.com/dp/1600610102)
-- [How to Draw Fantasy Art and RPG Maps<!--2015-->](https://www.amazon.com/dp/1440340242)
-- [A Middle-earth Traveler<!--2018-->](https://www.amazon.com/dp/1328557510)
-- [Drawing on the Dominant Eye<!--2020-->](https://www.amazon.com/dp/0593329643): Drawing is about perception. Perception has five fundamental skills. These skills are essential for human development and problem solving. Identify and speak to the dominant eye of others. For hostile individuals, speak to the subdominant eye.
+- [Picture This<!--1991->](https://www.amazon.com/dp/1452135150)
+- [Understanding Comics<!--1993->](https://www.amazon.com/dp/006097625X)
+- [John Howe Fantasy Art Workshop<!--2007->](https://www.amazon.com/dp/1600610102)
+- [How to Draw Fantasy Art and RPG Maps<!--2015->](https://www.amazon.com/dp/1440340242)
+- [A Middle-earth Traveler<!--2018->](https://www.amazon.com/dp/1328557510)
+- [Drawing on the Dominant Eye<!--2020->](https://www.amazon.com/dp/0593329643): Drawing is about perception. Perception has five fundamental skills. These skills are essential for human development and problem solving. Identify and speak to the dominant eye of others. For hostile individuals, speak to the subdominant eye.
+-->
 
 ### Design
 - Architecture
@@ -140,10 +142,9 @@ Trees depend on fungal network for water and nutrients. Trees sleep: they die if
   - [The Design of Everyday Things<!--1988-->](https://www.amazon.com/dp/0465050654): Design to maximize ease of user acquiring the same mental model as the designer.
   - [Don't Make Me Think<!--2000-->](https://www.amazon.com/dp/0321965515)
   - [The Non-Designer's Design Book<!--2011-->](https://www.amazon.com/dp/0133966151)
-- Games
-  - [Theory of Fun for Game Design<!--2013-->](https://www.amazon.com/dp/1449363210)
-  - [The Art of Game Design<!--2019-->](https://www.amazon.com/dp/1138632058)
 <!--
+- [Theory of Fun for Game Design<!--2013->](https://www.amazon.com/dp/1449363210)
+- [The Art of Game Design<!--2019->](https://www.amazon.com/dp/1138632058)
 - [Grid Systems in Graphic Design](http://www.amazon.com/dp/3721201450)
 - [The Laws of Simplicity](http://www.amazon.com/dp/0262134721)
 - [The Timeless Way of Building](http://www.amazon.com/dp/0195024028)
@@ -416,9 +417,11 @@ Opening: context, purpose, organization. Closing: summarize, major points, impor
 - [Writing Down the Bones](http://www.amazon.com/dp/0877733759)
 -->
 
+<!--
 ### Money
-- [The Index Card<!--2016-->](https://www.amazon.com/dp/1591847680): The basics of personal finance.
-- [The Young Adult's Guide to Investing<!--2021-->](https://www.amazon.com/dp/1631585371)
+- [The Index Card<!--2016->](https://www.amazon.com/dp/1591847680): The basics of personal finance.
+- [The Young Adult's Guide to Investing<!--2021->](https://www.amazon.com/dp/1631585371)
+-->
 <!--
 - [The Wealthy Barber](http://www.amazon.com/dp/0761513116)
 - [Your Money or Your Life](http://www.amazon.com/dp/0143115766)
