@@ -673,6 +673,7 @@ Genes could determine aggression, altruism, and other behaviors. Heredity intera
   - [How to Be Ace<!--2020->](https://www.amazon.com/dp/1787752151): An asexual woman's journey to self-acceptance.
   - [Invisible Differences<!--2020->](https://www.amazon.com/dp/162010766X): Woman living in Paris discovers she has Asperger's syndrome.
   - [When Stars Are Scattered<!--2020->](https://www.amazon.com/dp/0525553908): Two Somali boys live in, and escape from, a refugee camp.
+  - [Factory Summers<!--2021->](https://www.amazon.com/dp/177046459X): Artist describes his summers working at a paper mill.
   - [My Begging Chart<!--2021->](https://www.amazon.com/dp/1770464581): Woman with depression and MS captures mundane and funny moments of life.
   - [Parenthesis<!--2021->](https://www.amazon.com/dp/1603094814): Young woman with epileptic seizures recounts her period of illness and recovery.
   - [Sylvie<!--2021->](https://www.amazon.com/dp/1536207632): Girl in France discovers her love of teaching and art.
