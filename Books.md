@@ -112,7 +112,6 @@ Trees depend on fungal network for water and nutrients. Trees sleep: they die if
 - [Better](http://www.amazon.com/dp/0312427654): Once birth became a professional service, natural child birth was replaced with cesarians, since they scale better.
 - [Cosmos](http://www.amazon.com/dp/0345331354): War correlates with 2 things: the suppression of sexual behavior among adolescents and the absence of physical affection for the young.
 - [Science Matters](http://www.amazon.com/dp/0307454584)
-- [StarTalk<!--2018->](https://www.amazon.com/dp/1426330871)
 - [The Pattern on the Stone](http://www.amazon.com/dp/046502596X): Systems that result from design can be understood by studying the parts. Systems that result from evolution cannot be understood by that method.
 - [Who Owns the Future?](http://www.amazon.com/dp/1451654979)
 -->
@@ -731,4 +730,17 @@ Increases in productivity happen because labor got cheaper. Mill: use taxation t
 - [Principles for Success<!--2019->](https://www.amazon.com/dp/1982147210): <details><summary>
 The things that we strive for are just the bait...the struggle to get them with people that we care about gives us the personal evolution and the meaningful relationships that are the real rewards. </summary>
 I no longer wanted to get to the other side of the jungle to reach the rewards. I instead wanted to stay in the jungle, struggling to be successful with people I cared about. With time, the success of the mission and the well-being of other people became more important than my own success. You will probably underestimate your needs and overestimate what you will end up with down the road. So calculate carefully and then double what you estimate.</details>
+-->
+
+<!--
+### Encyclopedia
+- [Claude Monet<!--1996->](https://www.amazon.com/dp/0806961589)
+- [Pierre Auguste Renoir<!--1996->](https://www.amazon.com/dp/0806961627)
+- [Vincent Van Gogh<!--1996->](https://www.amazon.com/dp/0806961562)
+- [Timeline of Science<!--2013->](https://www.amazon.com/dp/1465414347)
+- [Stress<!--2017->](https://www.amazon.com/dp/1465464301): 
+- [The Arts<!--2017->](https://www.amazon.com/dp/1465462902)
+- [How Psychology Works<!--2018->](https://www.amazon.com/dp/1465468617)
+- [StarTalk<!--2018->](https://www.amazon.com/dp/1426330871)
+- [Philosophy<!--2020->](https://www.amazon.com/dp/074402000X)
 -->
