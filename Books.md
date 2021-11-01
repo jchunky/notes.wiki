@@ -48,6 +48,7 @@ Think deeply, make pictures, name things, strip away until only the essential is
 
 ### Culture
 - The Failures of Capitalism
+  - [We Are the Weather Makers<!--2007-->](https://www.amazon.com/dp/0763636568)
   - [**Pound Foolish<!--2012-->**](https://www.amazon.com/dp/1591844894): The idea of "personal finance" is a myth propagated by the personal finance industry.
   - [**Drug Dealer, MD<!--2016-->**](https://www.amazon.com/dp/1421421402):<details><summary>
 Recent phenomena: pain is dangerous, difference is psychopathology. Less able to tolerate pain.</summary> 
