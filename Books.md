@@ -573,6 +573,7 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
 <!--
 ### Fiction
 - Fantasy
+  - [Carmilla<!--1872->](https://www.amazon.com/dp/0815633114)
   - [Mistborn<!--2002->](https://www.amazon.com/dp/076531178X)
   - [The Name of the Wind<!--2007->](https://www.amazon.com/dp/1473223075)
   - [The Way of Kings<!--2010->](https://www.amazon.com/dp/0765326353)
