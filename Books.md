@@ -45,6 +45,8 @@ Think deeply, make pictures, name things, strip away until only the essential is
 - [Elon Musk<!--2017-->](https://www.amazon.com/dp/0062463276)
 - [Educated<!--2018-->](https://www.amazon.com/dp/0399590501)
 - [Make Life Beautiful<!--2020-->](https://www.amazon.com/dp/0785233873)
+- [Untamed<!--2020-->](https://www.amazon.com/dp/1984801252)
+- [Wintering<!--2020-->](https://www.amazon.com/dp/0593189485)
 
 ### Culture
 - The Failures of Capitalism
