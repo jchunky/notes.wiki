@@ -64,6 +64,7 @@ Consumerism takes the labor theory of value and says that what is valuable about
 The internet provides the best education for free, but very few people take advantage of it, and it will never be the dominant business model. Certification must be costly to facilitate rationing of positions in the status hierarchy.
   </details> 
 
+  - [How to Change Everything<!--2021-->](https://www.amazon.com/dp/1534474528)
 - The Fragile Millennials
   - [**The Coddling of the American Mind<!--2018-->**](https://www.amazon.com/dp/0735224897): The 3 Great Untruths: what doesn't kill you makes you weaker, always trust your feelings, and life is a battle between good people and evil people. Minimize screen time, maximize unsupervised outdoor play.
 <!--
