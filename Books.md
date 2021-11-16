@@ -84,6 +84,7 @@ New heroes: Miles Morales (2011), Kamala Khan (2013), Jane Foster (2014), Falcon
   </details> 
 -->
 <!--
+- [K-Punk](https://www.amazon.com/dp/): Batman Begins (action over introspection). The History of Violence (we are psychopaths dreaming of being innocent). V for Vendetta (class struggle, and the powerlessness of inferiority). Terminator Genesis.
 - [On Tyranny](https://www.amazon.com/dp/0804190119): On the patterns and presence of tyranny in the modern world.
 - [Homo Deus<!--2017->](https://www.amazon.com/dp/0062464310): The future of humanity. What holds humanities attention once war, disease, and poverty are overcome.
 - [Nordic model](https://en.wikipedia.org/wiki/Nordic_model#Misconceptions): Americans imagine that "welfare state" means the U.S. welfare system on steroids. Actually, the Nordics scrapped their American-style welfare system at least 60 years ago, and substituted universal services, which means everyone—rich and poor—gets free higher education, free medical services, free eldercare, etc.
