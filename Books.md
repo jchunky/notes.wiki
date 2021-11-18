@@ -50,8 +50,10 @@ Think deeply, make pictures, name things, strip away until only the essential is
 - [Wintering<!--2020-->](https://www.amazon.com/dp/0593189485)
 
 ### Culture
-- The Failures of Capitalism
+- Climate Change
   - [We Are the Weather Makers<!--2007-->](https://www.amazon.com/dp/0763636568)
+  - [How to Change Everything<!--2021-->](https://www.amazon.com/dp/1534474528)
+- The Failures of Capitalism
   - [**Pound Foolish<!--2012-->**](https://www.amazon.com/dp/1591844894): The idea of "personal finance" is a myth propagated by the personal finance industry.
   - [**Drug Dealer, MD<!--2016-->**](https://www.amazon.com/dp/1421421402):<details><summary>
 Recent phenomena: pain is dangerous, difference is psychopathology. Less able to tolerate pain.</summary> 
@@ -67,7 +69,6 @@ Consumerism takes the labor theory of value and says that what is valuable about
 The internet provides the best education for free, but very few people take advantage of it, and it will never be the dominant business model. Certification must be costly to facilitate rationing of positions in the status hierarchy.
   </details> 
 
-  - [How to Change Everything<!--2021-->](https://www.amazon.com/dp/1534474528)
 - The Fragile Millennials
   - [**The Coddling of the American Mind<!--2018-->**](https://www.amazon.com/dp/0735224897): The 3 Great Untruths: what doesn't kill you makes you weaker, always trust your feelings, and life is a battle between good people and evil people. Minimize screen time, maximize unsupervised outdoor play.
 <!--
