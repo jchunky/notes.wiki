@@ -424,7 +424,7 @@ Opening: context, purpose, organization. Closing: summarize, major points, impor
 
 ### Money
 - [The Index Card<!--2016-->](https://www.amazon.com/dp/1591847680): The basics of personal finance.
-- [The Psychology of Money<!--2021-->](https://www.amazon.com/dp/0857199099)
+- [**The Psychology of Money<!--2021-->**](https://www.amazon.com/dp/0857199099)
 - [The Young Adult's Guide to Investing<!--2021-->](https://www.amazon.com/dp/1631585371)
 <!--
 - [The Wealthy Barber](http://www.amazon.com/dp/0761513116)
