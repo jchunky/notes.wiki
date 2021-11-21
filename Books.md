@@ -694,6 +694,7 @@ Genes could determine aggression, altruism, and other behaviors. Heredity intera
 - [Shortcomings]
 - [Solutions and Other Problems]: Women recognizes the meaninglessness of dance, music, movies.
 - [The Adventures of Johnny Bunko<!--2008->](https://www.amazon.com/dp/1594482918)
+- [The Book Tour]
 - [The Life-Changing Manga of Tidying Up<!--2017->](https://www.amazon.com/dp/0399580530)
 - [The Loneliness of the Long-Distance Cartoonist]: Being a narcissistic overly-sensitive cartoonist.
 - [The Man Without Talent]
