@@ -182,7 +182,7 @@ A split routine should be invoked as soon as the the trainee witnesses a slowdow
   </details>
 
   - [The Barbell Prescription<!--2016-->](https://www.amazon.com/dp/0982522770): Squat, deadlift, press, bench press. 
-  - [The Time-Saver's Workout<!--2019-->](https://www.amazon.com/dp/1510733302): <details><summary>
+  - [**The Time-Saver's Workout<!--2019-->**](https://www.amazon.com/dp/1510733302): <details><summary>
 Three sets of ten reps (increase weight between sets). 30 seconds to 1 minute rest between sets. Machine workout: leg press, seated row, chest press. Free weight workout: military press, bench press, bent-over row, curls, squats; optional: deadlift, toe raises, bent-leg sit-ups.</summary> 
 Exercising when stressed will decrease your health. Some people (due to their genes) cannot benefit from exercise. Excessive exercise is an unhealthy addiction. If you're going to run, doing 5 to 10 minutes of high-intensity interval runs beats jogging for 3 hours. Yoga is not useful. Stretching is not useful. Competitive sports are not healthy due to injury. Food supplements are not useful. Most people do not have a genetic predisposition to build large muscles. Genetics is a large determiner of the best athletes. Conservation of Energy Phenomenon.
   </details> 
