@@ -518,7 +518,7 @@ Reference stories, create memories. Stories give children practice in being brav
   </details>
 - Parent as servant leader
   - [The Continuum Concept<!--1975-->](https://www.amazon.com/dp/0201050714): An account of how the Yequana South American Indians raise their children. The Yequana hold their children continuously for the first year. They don't protect their children, and they don't coerce or make decisions for their children. The impact of these behaviors on the children is remarkable.
-  - [**NurtureShock<!--2009-->**](https://www.amazon.com/dp/0446504122)
+  - [**NurtureShock<!--2009-->**](https://www.amazon.com/dp/0446504122): Plan. Verbalize. Spot errors. Arguing vs lying. Play prompts. Comparisons.
   - [No-Drama Discipline<!--2014-->](https://www.amazon.com/dp/0345548043):<details><summary>
 First connect, then redirect. Three questions: why did my child act this way? what lesson do you want to teach? how can you best teach it?</summary> 
 Three mindsight outcomes: insight (help kids understand their own feelings and their responses to difficult situations), empathy (give kids practice reflecting on how their actions impact others), repair (ask kids what they can do to make things right).
