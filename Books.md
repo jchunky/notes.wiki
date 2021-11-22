@@ -229,7 +229,7 @@ Google translation uses deep learning, not grammar. Deep learning is the emergen
 - Avoid deception
   - [**Games Criminals Play<!--1981-->**](https://www.amazon.com/dp/0960522603): In any interaction, the person with the strongest agenda and preparation will determine the outcome. Any time you feel like you can't talk to someone (because of embarrassment or fear), you should immediately talk to someone to gain perspective and insight.
   - [**Influence<!--1984-->**](https://www.amazon.com/dp/0062937650): Defense from reciprocation: distinguish between favor and compliance trick. Defense from consistency: follow your gut; tell person the trick they are employing; ask yourself if you would do the same thing if you could go back in time.
-  - [**Never Split the Difference<!--2016-->**](https://www.amazon.com/dp/0062407805)
+  - [**Never Split the Difference<!--2016-->**](https://www.amazon.com/dp/0062407805): Tone. Mirroring. Tactical empathy. Labelling. Speak directly to the negative.
 - Avoid self-deception
   - [Sperm Wars<!--1964-->](http://www.amazon.com/dp/1541675428): We are built for opportunistic infidelity, and opportunistic rape. Homosexuality receives hostility, since it confers reproductive advantage.
   - [The Red Queen<!--1993-->](http://www.amazon.com/dp/0060556579): How to account for sex? Answer: parasites. The cost of the brain is tremendous. The only advantage is the red queen race of sexual selection: humor and foreplay. Brains are like peacock's feathers: arbitrary, perverse, and conferring no relative advantage.
@@ -425,7 +425,7 @@ Opening: context, purpose, organization. Closing: summarize, major points, impor
 
 ### Money
 - [The Index Card<!--2016-->](https://www.amazon.com/dp/1591847680): The basics of personal finance.
-- [**The Psychology of Money<!--2021-->**](https://www.amazon.com/dp/0857199099)
+- [**The Psychology of Money<!--2021-->**](https://www.amazon.com/dp/0857199099): For most investors, dollar-cost averaging into low-cost index funds will provide the highest odds of long-term success.
 - [The Young Adult's Guide to Investing<!--2021-->](https://www.amazon.com/dp/1631585371)
 <!--
 - [The Wealthy Barber](http://www.amazon.com/dp/0761513116)
