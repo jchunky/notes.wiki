@@ -684,6 +684,7 @@ Genes could determine aggression, altruism, and other behaviors. Heredity intera
   - [My Begging Chart<!--2021->](https://www.amazon.com/dp/1770464581): Woman with depression and MS captures mundane and funny moments of life.
   - [Parenthesis<!--2021->](https://www.amazon.com/dp/1603094814): Young woman with epileptic seizures recounts her period of illness and recovery.
   - [Sylvie<!--2021->](https://www.amazon.com/dp/1536207632): Girl in France discovers her love of teaching and art.
+  - [The Secret to Superhuman Strength<!--2021->](https://www.amazon.com/dp/0544387651)
 -->
 
 <!--
