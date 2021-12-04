@@ -35,19 +35,21 @@ Think deeply, make pictures, name things, strip away until only the essential is
   </details>
 - [**The Story of a Soul<!--1898-->**](https://www.amazon.com/dp/0385029039)
 - [Surely You're Joking, Mr. Feynman<!--1985-->](https://www.amazon.com/dp/0393019217)
-- [Words of the Dragon<!--1997-->](https://www.amazon.com/dp/0804850003)
-- [Moneyball<!--2003-->](https://www.amazon.com/dp/0393324818)
-- [The Year of Magical Thinking<!--2005-->](https://www.amazon.com/dp/140004314X)
-- [Eat Me<!--2008-->](https://www.amazon.com/dp/0307264939): Work 'with' people, not 'for' people. Only work with people you love. Create a system that forces confrontation and filters out relationships that lack mutual love.
-- [What I Talk About When I Talk About Running<!--2008-->](https://www.amazon.com/dp/0307269191): Pain is inevitable, suffering is optional. <!-- Do not mix friends, and work, and sex. --> Run every day to compensate for the toxicity of writing.
-- [Pimp<!--2011-->](https://www.amazon.com/dp/1451617135)
-- [Hillbilly Elegy<!--2016-->](https://www.amazon.com/dp/0062300547)
-- [Arbitrary Stupid Goal<!--2017-->](https://www.amazon.com/dp/0374105863)
-- [Elon Musk<!--2017-->](https://www.amazon.com/dp/0062463276)
-- [Educated<!--2018-->](https://www.amazon.com/dp/0399590501)
-- [Make Life Beautiful<!--2020-->](https://www.amazon.com/dp/0785233873)
-- [Untamed<!--2020-->](https://www.amazon.com/dp/1984801252)
-- [Wintering<!--2020-->](https://www.amazon.com/dp/0593189485)
+<!--
+- [Words of the Dragon<!--1997->](https://www.amazon.com/dp/0804850003)
+- [Moneyball<!--2003->](https://www.amazon.com/dp/0393324818)
+- [The Year of Magical Thinking<!--2005->](https://www.amazon.com/dp/140004314X)
+- [Eat Me<!--2008->](https://www.amazon.com/dp/0307264939): Work 'with' people, not 'for' people. Only work with people you love. Create a system that forces confrontation and filters out relationships that lack mutual love.
+- [What I Talk About When I Talk About Running<!--2008->](https://www.amazon.com/dp/0307269191): Pain is inevitable, suffering is optional. Do not mix friends, and work, and sex. Run every day to compensate for the toxicity of writing.
+- [Pimp<!--2011->](https://www.amazon.com/dp/1451617135)
+- [Hillbilly Elegy<!--2016->](https://www.amazon.com/dp/0062300547)
+- [Arbitrary Stupid Goal<!--2017->](https://www.amazon.com/dp/0374105863)
+- [Elon Musk<!--2017->](https://www.amazon.com/dp/0062463276)
+- [Educated<!--2018->](https://www.amazon.com/dp/0399590501)
+- [Make Life Beautiful<!--2020->](https://www.amazon.com/dp/0785233873)
+- [Untamed<!--2020->](https://www.amazon.com/dp/1984801252)
+- [Wintering<!--2020->](https://www.amazon.com/dp/0593189485)
+-->
 
 ### Culture
 - The Failures of Capitalism
