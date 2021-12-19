@@ -131,6 +131,7 @@ Trees depend on fungal network for water and nutrients. Trees sleep: they die if
 - [Understanding Comics<!--1993->](https://www.amazon.com/dp/006097625X)
 - [John Howe Fantasy Art Workshop<!--2007->](https://www.amazon.com/dp/1600610102)
 - [How to Draw Fantasy Art and RPG Maps<!--2015->](https://www.amazon.com/dp/1440340242)
+- [The Paper Time Machine<!--2017->]()
 - [A Middle-earth Traveler<!--2018->](https://www.amazon.com/dp/1328557510)
 - [Drawing on the Dominant Eye<!--2020->](https://www.amazon.com/dp/0593329643): Drawing is about perception. Perception has five fundamental skills. These skills are essential for human development and problem solving. Identify and speak to the dominant eye of others. For hostile individuals, speak to the subdominant eye.
 -->
