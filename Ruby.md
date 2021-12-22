@@ -218,6 +218,8 @@
 - [Refactoring in Ruby<!--2009-->](https://www.informit.com/store/refactoring-in-ruby-9780132651400)
   - [Code](https://github.com/jchunky/rrwb-code)
   - [Reference](https://docs.google.com/spreadsheets/d/1LaZZSj-O5Pq94RWJP_26BQaaHoVeaxLoAsGpQNcC9kU/edit?usp=sharing)
+- [Refactoring<!--2018-->](https://www.amazon.com/dp/0134757599)
+  - [Code](https://github.com/jchunky/Theatrical-Players-Refactoring-Kata)
 - [Practical Object-Oriented Design in Ruby<!--2012-->](https://www.amazon.com/dp/0134456475): The goal of design is to reduce the cost of change. Interrogate. Cohesion. Depend on things that change less often. Hook methods. Shallow hierarchies. Let objects speak for themselves. No Services. Inheritance is evil; prefer composition. Use 'instance_double', not 'double'.
   - [Code](https://github.com/skmetz/poodr2)
 <!--
