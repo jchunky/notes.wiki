@@ -736,6 +736,8 @@ Increases in productivity happen because labor got cheaper. Mill: use taxation t
 - [At the Back of the North Wind<!--1864->](https://www.amazon.com/dp/0375413359)
 - [The Wonder Clock<!--1887->](https://www.amazon.com/dp/048621446X)
 - [The Veil of Snows<!--1997->](https://www.amazon.com/dp/0670874914)
+- [MirrorMask<!--2008->]()
+- [Stonecutter<!--2009->]()
 - [East of the Sun, West of the Moon<!--2013->]()
 - [The Broken Mirror<!--2017->]()
 -->
