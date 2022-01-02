@@ -45,6 +45,7 @@ Think deeply, make pictures, name things, strip away until only the essential is
 - [Hillbilly Elegy<!--2016->](https://www.amazon.com/dp/0062300547)
 - [Arbitrary Stupid Goal<!--2017->](https://www.amazon.com/dp/0374105863)
 - [Elon Musk<!--2017->](https://www.amazon.com/dp/0062463276)
+- [Can't Hurt Me<!--2018->](https://www.amazon.com/dp/1544512287)
 - [Educated<!--2018->](https://www.amazon.com/dp/0399590501)
 - [Make Life Beautiful<!--2020->](https://www.amazon.com/dp/0785233873)
 - [Untamed<!--2020->](https://www.amazon.com/dp/1984801252)
