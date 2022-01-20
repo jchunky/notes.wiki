@@ -101,10 +101,6 @@
 - [entr](https://github.com/eradman/entr): A utility for running arbitrary commands when files change.
   - [Run JavaScript tests](https://github.com/jchunky/dotfiles/blob/main/.bin/.seed_js/run)
   - [Run Ruby tests](https://github.com/jchunky/dotfiles/blob/main/.bin/.seed_ruby/run)
-- [fzf](https://github.com/junegunn/fzf#key-bindings-for-command-line): 
-  - <Control+T> - Select file
-  - <Control+R> - Select command from history
-  - 'kill -9 &lt;Tab&gt;' - Select process id
 - [Homebrew](https://brew.sh/): Package Manager for macOS.
   - [brew bundle](https://github.com/Homebrew/homebrew-bundle): Bundler for Homebrew.
   - [brew rmtree](https://github.com/beeftornado/homebrew-rmtree): Remove a formula and its unused dependencies.
@@ -131,6 +127,10 @@
   echo "gem: --no-document" >> ~/.gemrc
   ```
 <!--
+- [fzf](https://github.com/junegunn/fzf#key-bindings-for-command-line): 
+  - <Control+T> - Select file
+  - <Control+R> - Select command from history
+  - 'kill -9 &lt;Tab&gt;' - Select process id
 - [rbenv-default-gems](https://github.com/rbenv/rbenv-default-gems)
 - [Remove .DS_Store files from a Git repository](https://stackoverflow.com/questions/107701#6701239)
 -->
