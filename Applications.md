@@ -1,6 +1,7 @@
 ### Chrome Extensions
 - [Animation Policy](https://chrome.google.com/webstore/detail/animation-policy/ncigbofjfbodhkaffojakplpmnleeoee?hl=en): Disable animated GIFs.
 - [Chrome Theme Creator](https://www.themebeta.com/chrome-theme-creator-online.html)
+- [Disable HTML5 Autoplay](https://chrome.google.com/webstore/detail/disable-html5-autoplay/efdhoaajjjgckpbkoglidkeendpkolai?hl=en)
 - [Ghostery](https://chrome.google.com/webstore/detail/ghostery-%E2%80%93-privacy-ad-blo/mlomiejdfkolichcflejclcbmpeaniij?hl=en): Ad blocker.
 - [Mediumship](https://github.com/swapagarwal/mediumship): Disable Medium paywall.
 - [Stylus](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne): Use this [instead of Stylish.](https://news.ycombinator.com/item?id=17447816)
