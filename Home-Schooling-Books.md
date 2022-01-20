@@ -17,7 +17,7 @@
 -->
 
 ### History
-- [Story of the World](https://www.amazon.com/gp/bookseries/B00CKDHK94) (grades 1-6)
+- [Story of the World](https://www.amazon.com/gp/bookseries/B074CCHY62) (grades 1-6)
 - [History of the World](https://www.amazon.com/s?k=history+of+the+world+bauer&i=digital-text&i=stripbooks-intl-ship) (grades 9-12)
 - [A Little History of the World](https://www.amazon.com/dp/0300197187) (age 13)
 <!--
