@@ -592,7 +592,7 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
 - [Mistborn<!--2002-->](https://www.amazon.com/dp/076531178X)
 - [The Name of the Wind<!--2007-->](https://www.amazon.com/dp/1473223075)
 - [The Way of Kings<!--2010-->](https://www.amazon.com/dp/0765326353)
-- [The Emperor's Soul<!--2012-->](https://www.amazon.com/dp/1616960922)
+- [**The Emperor's Soul<!--2012-->**](https://www.amazon.com/dp/1616960922)
 - [Uprooted<!--2015-->](https://www.amazon.com/dp/0804179034)
 <!--
 ----6
@@ -615,7 +615,7 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
 - [Stories of Your Life<!--2002-->](https://www.amazon.com/dp/1101972122)
 - [Ready Player One<!--2011-->](https://www.amazon.com/dp/030788743X)
 - [Wool<!--2012-->](https://www.amazon.com/dp/0358447836)
-- [Exhalation<!--2019-->](https://www.amazon.com/dp/1101947888)<!--Entropy. AI emergence as children being nurtured. Multiple dimensions as source of addiction. Self-deception in personal narratives. Evidence of both God and that we are not the center. Proof that we have no free will.-->
+- [**Exhalation<!--2019-->**](https://www.amazon.com/dp/1101947888)<!--Entropy. AI emergence as children being nurtured. Multiple dimensions as source of addiction. Self-deception in personal narratives. Evidence of both God and that we are not the center. Proof that we have no free will.-->
 <!--
 ----6
 - [Stranger in a Strange Land<!--1961->]()
