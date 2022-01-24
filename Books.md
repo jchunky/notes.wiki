@@ -12,10 +12,10 @@
 Assess the ethical value of all habits. Change your motivation to align with ethical value. Work continuously to close the gap between behavior and ethical value. True freedom is liberation from error and passion.</summary> 
 Think deeply, make pictures, name things, strip away until only the essential is left and identified. The Stoics held that virtue was knowledge. Wisdom is knowledge of good and bad; courage is knowledge of what to fear and what not to fear; moderation is knowledge of what to pursue and what to avoid; justice is knowledge of what to give or what not to give others.
   </details>
+- [The Stoic Challenge<!--2019-->](http://www.amazon.com/dp/0393652491): The stoic reframes all setbacks as tests from the stoic gods. The point of reframing is not to suffer setbacks while remaining calm. The point is to experience setbacks without suffering.
 <!--
 - [A Guide to the Good Life<!--2008->](https://www.amazon.com/dp/0195374614): An introduction to Stoic thinking.
 - [How to Think Like a Roman Emperor<!--2019->](https://www.amazon.com/dp/1250196620): So what. What next. Decatastrophizing language.  Always be polite. Honesty is valuable only if it benefits the listener. Imagine your role models always present with you. Write down the principles of your role models. 
-- [The Stoic Challenge<!--2019->](http://www.amazon.com/dp/0393652491): The stoic reframes all setbacks as tests from the stoic gods. The point of reframing is not to suffer setbacks while remaining calm. The point is to experience setbacks without suffering.
 - [Ego Is the Enemy](http://www.amazon.com/dp/1591847818)
 - [Godel, Escher, Bach](http://www.amazon.com/dp/0465026567)
 - [How to Think More About Sex](http://www.amazon.com/dp/125003065X)
@@ -591,7 +591,6 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
 <!--
 ### Fiction
 - Fantasy
-  - [Carmilla<!--1872->](https://www.amazon.com/dp/0815633114)
   - [Mistborn<!--2002->](https://www.amazon.com/dp/076531178X)
   - [The Name of the Wind<!--2007->](https://www.amazon.com/dp/1473223075)
   - [The Way of Kings<!--2010->](https://www.amazon.com/dp/0765326353)
@@ -605,6 +604,7 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
 - [A Darker Shade of Magic<!--2015->]()
 - [Six of Crows<!--2015->]()
 ----5
+- [Carmilla<!--1872->](https://www.amazon.com/dp/0815633114)
 - [The Gormenghast Novels<!--1959->](http://www.amazon.com/dp/0879516283)
 - [The Emperor's Blades<!--2014->]()
 - [Spinning Silver<!--2018->]()
@@ -736,7 +736,6 @@ Increases in productivity happen because labor got cheaper. Mill: use taxation t
 - [Milk and Honey<!--2014->]()
 - [The Sun and Her Flowers<!--2017->]()
 - [Home Body<!--2020->]()
-- [The Unwinding<!--2021->]()
 -->
 
 <!--
@@ -749,6 +748,7 @@ Increases in productivity happen because labor got cheaper. Mill: use taxation t
 - [East of the Sun, West of the Moon<!--2013->]()
 - [Hansel and Gretel<!--2014->]()
 - [The Broken Mirror<!--2017->]()
+- [The Unwinding<!--2021->]()
 -->
 
 <!--
