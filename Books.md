@@ -588,15 +588,12 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
 - [Ultimate Book of Card Games](https://www.amazon.com/dp/0811866424)
 -->
 
-<!--
-### Fiction
-- Fantasy
-  - [Mistborn<!--2002->](https://www.amazon.com/dp/076531178X)
-  - [The Name of the Wind<!--2007->](https://www.amazon.com/dp/1473223075)
-  - [The Way of Kings<!--2010->](https://www.amazon.com/dp/0765326353)
-  - [The Emperor's Soul<!--2012->](https://www.amazon.com/dp/1616960922)
-  - [Uprooted<!--2015->](https://www.amazon.com/dp/0804179034)
--->
+### Fantasy
+- [Mistborn<!--2002->](https://www.amazon.com/dp/076531178X)
+- [The Name of the Wind<!--2007->](https://www.amazon.com/dp/1473223075)
+- [The Way of Kings<!--2010->](https://www.amazon.com/dp/0765326353)
+- [The Emperor's Soul<!--2012->](https://www.amazon.com/dp/1616960922)
+- [Uprooted<!--2015->](https://www.amazon.com/dp/0804179034)
 <!--
 ----6
 - [The Lies of Locke Lamora<!--2006->]()
@@ -609,17 +606,16 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
 - [The Emperor's Blades<!--2014->]()
 - [Spinning Silver<!--2018->]()
 -->
-<!--
-- Science Fiction
-  - [I, Robot<!--1950->](https://www.amazon.com/dp/0008279551)
-  - [Foundation<!--1951->](https://www.amazon.com/dp/0593497481)
-  - [Dune<!--1965->](https://www.amazon.com/dp/044100590X)
-  - [Ender's Game<!--1985->](https://www.amazon.com/dp/0765394863)
-  - [Stories of Your Life<!--2002->](https://www.amazon.com/dp/1101972122)
-  - [Ready Player One<!--2011->](https://www.amazon.com/dp/030788743X)
-  - [Wool<!--2012->](https://www.amazon.com/dp/0358447836)
-  - [Exhalation<!--2019->](https://www.amazon.com/dp/1101947888)<!--: Entropy. AI emergence as children being nurtured. Multiple dimensions as source of addiction. Self-deception in personal narratives. Evidence of both God and that we are not the center. Proof that we have no free will.->
--->
+
+### Science Fiction
+- [I, Robot<!--1950->](https://www.amazon.com/dp/0008279551)
+- [Foundation<!--1951->](https://www.amazon.com/dp/0593497481)
+- [Dune<!--1965->](https://www.amazon.com/dp/044100590X)
+- [Ender's Game<!--1985->](https://www.amazon.com/dp/0765394863)
+- [Stories of Your Life<!--2002->](https://www.amazon.com/dp/1101972122)
+- [Ready Player One<!--2011->](https://www.amazon.com/dp/030788743X)
+- [Wool<!--2012->](https://www.amazon.com/dp/0358447836)
+- [Exhalation<!--2019->](https://www.amazon.com/dp/1101947888)<!--: Entropy. AI emergence as children being nurtured. Multiple dimensions as source of addiction. Self-deception in personal narratives. Evidence of both God and that we are not the center. Proof that we have no free will.->
 <!--
 ----6
 - [Stranger in a Strange Land<!--1961->]()
@@ -633,14 +629,13 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
 - [Anathem<!--2008->](http://www.amazon.com/dp/0061694940)
 - [One Word Kill<!--2019->]()
 -->
-<!--
-- Literature
-  - [Pride and Prejudice<!--1813->](https://www.amazon.com/dp/190962165X)
-  - [Middlemarch<!--1871->](https://www.amazon.com/dp/0143123815)
-  - [Lady Chatterley's Lover<!--1923->](https://www.amazon.com/dp/1515420116)
-  - [The Little Prince<!--1943->](https://www.amazon.com/dp/0156012197)
-  - [Jonathan Livingston Seagull<!--1970->](https://www.amazon.com/dp/0684846845)
--->
+
+### Literature
+- [Pride and Prejudice<!--1813->](https://www.amazon.com/dp/190962165X)
+- [Middlemarch<!--1871->](https://www.amazon.com/dp/0143123815)
+- [Lady Chatterley's Lover<!--1923->](https://www.amazon.com/dp/1515420116)
+- [The Little Prince<!--1943->](https://www.amazon.com/dp/0156012197)
+- [Jonathan Livingston Seagull<!--1970->](https://www.amazon.com/dp/0684846845)
 <!--
 ----7
 - [The Alchemist<!--1988->]()
