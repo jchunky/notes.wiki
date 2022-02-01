@@ -12,7 +12,9 @@
 ### Articles
 - [Why This Opportunity Solution Tree is Changing the Way Product Teams Work (2016)](https://www.producttalk.org/2016/08/opportunity-solution-tree/)
 - [Prioritize Opportunities, Not Solutions (2019)](https://www.producttalk.org/2019/02/prioritize-opportunities/)
+- [Empower Product Teams with Product Outcomes, Not Business Outcomes (2019)](https://www.producttalk.org/2020/05/product-outcomes/)
 - [Engaging Stakeholders with Opportunity Solution Trees: 3 Tactics to Try (2019)](https://www.producttalk.org/2019/06/engaging-stakeholders/)
+- [Everyone Thinks They’re Managing by Outcomes. Here’s How to Actually Do it. (2019)](https://www.producttalk.org/2019/10/managing-outcomes/)
 <!--
 - [Show Your Work: How to Justify Your Decisions & Get Stakeholder Buy-In (2019)](https://www.producttalk.org/2019/08/show-your-work/)
 -->
