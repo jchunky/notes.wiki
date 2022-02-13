@@ -419,7 +419,10 @@ Opening: context, purpose, organization. Closing: summarize, major points, impor
 
   - [10 Steps to Successful Business Writing<!--2008-->](https://www.amazon.com/dp/1947308300): Keep your writing concise, clear, and consistent.
   - [Writing to Persuade<!--2019-->](https://www.amazon.com/dp/1631493051): Summarize other people's work as deliberate practice. Be concise. Use conversational tone. Speak to the moral values of your audience. Be concrete. Be personal. Share your personal narrative. Be curious; ask questions. Avoid jargon. Edit. Set the frame.
-  - [**A Swim in a Pond in the Rain<!--2021-->**](https://www.amazon.com/dp/1984856022): The craft of the short story. Lessons in how to write, read, and think.
+  - [**A Swim in a Pond in the Rain<!--2021-->**](https://www.amazon.com/dp/1984856022): <details><summary>The craft of the short story. Lessons in how to write, read, and think.</summary> 
+What makes a piece of writing a story is that something happens within it that changes the character forever. The true beauty of a story is not in the apparent conclusion but in the alteration in the mind of the reader that has occurred along the way. Characters are present so that we can accurately assess events based on their reactions. Continuous incremental editing. Eliminate everything extraneous. Pattern. Escalation. Specificity. Variation.
+  </details>
+
 - Speak well
   - [Words That Work In Business<!--2010-->](https://www.amazon.com/dp/1934336157): A simple recipe for how to apply Non-Violent Communication.
 - Present well
