@@ -202,7 +202,7 @@
   - [Smells to Refactorings](https://www.industriallogic.com/img/blog/2005/09/smellstorefactorings.pdf)
 -->
 
-### Books - Ruby
+### Ruby Books
 - [Head First Ruby<!--2015-->](https://www.amazon.com/dp/1449372651)
 - [99 Bottles of OOP<!--2016-->](https://www.sandimetz.com/99bottles)
   - [Code](https://exercism.org/tracks/ruby/exercises/beer-song)
@@ -226,7 +226,7 @@
 - [**Rails 5 Test Prescriptions<!--2017->**](https://www.amazon.com/dp/1680502506)
 -->
 
-### Books - Design
+### Design Books
 - [xUnit Test Patterns<!--2003-->](https://www.amazon.com/dp/0131495054)
 - [Head First Design Patterns<!--2004-->](https://www.amazon.com/dp/149207800X)
 - [Refactoring<!--2018-->](https://www.amazon.com/dp/0134757599)
