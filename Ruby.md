@@ -1,6 +1,7 @@
 ### Practice
 - [Codecademy](http://www.codecademy.com)
 - [Exercism](http://exercism.org/)
+- [LeetCode](https://leetcode.com/)
 <!--
 - [Advent of Code](https://adventofcode.com/)
 - [CodeCombat](http://codecombat.com)
@@ -9,7 +10,6 @@
 - [Codewars](http://www.codewars.com)
 - [Coursera](https://www.coursera.org/)
 - [HackerRank](https://www.hackerrank.com/)
-- [LeetCode](https://leetcode.com/)
 - [Project Euler](https://projecteuler.net/)
 - [Rubeque](http://www.rubeque.com/problems)
 - [Ruby Koans](http://rubykoans.com/)
