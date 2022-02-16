@@ -229,6 +229,7 @@
 ### Design Books
 - [xUnit Test Patterns<!--2003-->](https://www.amazon.com/dp/0131495054)
 - [Head First Design Patterns<!--2004-->](https://www.amazon.com/dp/149207800X)
+- [Clean Code<!--2007->](http://www.amazon.com/dp/0132350882)
 - [Refactoring<!--2018-->](https://www.amazon.com/dp/0134757599)
   - [Code](https://github.com/jchunky/Theatrical-Players-Refactoring-Kata)
 - [A Common-Sense Guide to Data Structures and Algorithms<!--2020-->](https://www.amazon.com/dp/1680507222)
@@ -245,7 +246,6 @@
 - [**Working Effectively with Legacy Code<!--2004->**](http://www.amazon.com/dp/0131177052)
 - [**Implementation Patterns<!--2006->**](http://www.amazon.com/dp/0321413091)
 - [Implementing Lean Software Development<!--2006->](http://www.amazon.com/dp/0321437381)
-- [**Clean Code<!--2007->**](http://www.amazon.com/dp/0132350882)
 - [Release It<!--2007->](http://www.amazon.com/dp/0978739213)
 - [Growing Object-Oriented Software<!--2009->](http://www.amazon.com/dp/0321503627)
 - [Continuous Delivery<!--2010->](http://www.amazon.com/dp/0321601912)
