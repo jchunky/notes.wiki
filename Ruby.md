@@ -230,7 +230,7 @@
 
 ### Design
 - [xUnit Test Patterns<!--2003-->](https://www.amazon.com/dp/0131495054)
-- [**Head First Design Patterns<!--2004-->**](https://www.amazon.com/dp/149207800X)
+- [Head First Design Patterns<!--2004-->](https://www.amazon.com/dp/149207800X)
 - [A Common-Sense Guide to Data Structures and Algorithms<!--2020-->](https://www.amazon.com/dp/1680507222)
 <!--
 - [Structure and Interpretation of Computer Programs<!--1984->](http://mitpress.mit.edu/sicp/full-text/book/book.html)
