@@ -1,6 +1,8 @@
 ### Books
+- [Pure React<!--2017-->](https://www.purereact.com/)
 - [Refactoring JavaScript<!--2017-->](https://www.amazon.com/dp/1491964928)
 - [Rediscovering JavaScript<!--2018-->](https://www.amazon.com/dp/1680505467)
+- [Learning React<!--2020-->](https://www.amazon.com/dp/1492051721)
 <!--
 - [JavaScript: The Good Parts<!--2008->](http://www.amazon.com/dp/0596517742)
 - [Secrets of the JavaScript Ninja<!--2008->](https://www.amazon.com/dp/193398869X)
