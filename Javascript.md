@@ -43,8 +43,11 @@
 - [TodoMVC](http://todomvc.com/)
 -->
 
-<!--
 ### Video
+- [Rails 7 Demo Featuring Live Events Using Redis](https://www.youtube.com/watch?v=mpWFrUwAN88)
+- [Using Importmaps in Rails 7 to use JS with no transpilation/node](https://www.youtube.com/watch?v=k73LKxim6tw)
+- [Use esbuild as a JS bundler](https://www.youtube.com/watch?v=Chiu-0EVW3g)
+<!--
 - [Derek Banas](https://www.youtube.com/playlist?list=PLGLfVvz_LVvSX7fVd4OUFp_ODd86H0ZIY)
 - [Hey Underscore, You're Doing It Wrong by Brian Lonsdorf](http://www.youtube.com/watch?v=m3svKOdZijA)
 - [The Net Ninja](https://www.youtube.com/channel/UCW5YeuERMmlnqo4oq8vwUpg/playlists)
