@@ -229,7 +229,7 @@
 ### Design Books
 - [xUnit Test Patterns<!--2003-->](https://www.amazon.com/dp/0131495054)
 - [Head First Design Patterns<!--2004-->](https://www.amazon.com/dp/149207800X)
-- [Clean Code<!--2007->](http://www.amazon.com/dp/0132350882)
+- [Clean Code<!--2007-->](http://www.amazon.com/dp/0132350882)
 - [Refactoring<!--2018-->](https://www.amazon.com/dp/0134757599)
   - [Code](https://github.com/jchunky/Theatrical-Players-Refactoring-Kata)
 - [A Common-Sense Guide to Data Structures and Algorithms<!--2020-->](https://www.amazon.com/dp/1680507222)
