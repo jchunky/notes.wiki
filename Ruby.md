@@ -228,8 +228,11 @@
 - [**Rails 5 Test Prescriptions<!--2017->**](https://www.amazon.com/dp/1680502506)
 -->
 
-<!--
 ### Design
+- [xUnit Test Patterns<!--2003->](https://www.amazon.com/dp/0131495054)
+- [**Head First Design Patterns<!--2004->**](https://www.amazon.com/dp/149207800X)
+- [A Common-Sense Guide to Data Structures and Algorithms<!--2020->](https://www.amazon.com/dp/1680507222)
+<!--
 - [Structure and Interpretation of Computer Programs<!--1984->](http://mitpress.mit.edu/sicp/full-text/book/book.html)
 - [**Refactoring<!--1999->**](https://www.amazon.com/dp/0134757599)
   - [Code](https://github.com/jchunky/Theatrical-Players-Refactoring-Kata)
@@ -237,9 +240,7 @@
 - [**Streamlined Object Modeling<!--2001->**](http://www.amazon.com/dp/0130668397)
 - [**Test Driven Development<!--2002->**](http://www.amazon.com/dp/0321146530)
 - [Domain-Driven Design<!--2003->](http://www.amazon.com/dp/0321125215)
-- [xUnit Test Patterns<!--2003->](https://www.amazon.com/dp/0131495054)
 - [Hackers and Painters<!--2004->](http://www.amazon.com/dp/1449389554)
-- [**Head First Design Patterns<!--2004->**](https://www.amazon.com/dp/149207800X)
 - [Refactoring to Patterns<!--2004->](http://www.amazon.com/dp/0321213351)
 - [**Working Effectively with Legacy Code<!--2004->**](http://www.amazon.com/dp/0131177052)
 - [**Implementation Patterns<!--2006->**](http://www.amazon.com/dp/0321413091)
