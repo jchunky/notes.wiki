@@ -202,7 +202,7 @@
   - [Smells to Refactorings](https://www.industriallogic.com/img/blog/2005/09/smellstorefactorings.pdf)
 -->
 
-### Books
+### Books - Ruby
 - [Head First Ruby<!--2015-->](https://www.amazon.com/dp/1449372651)
 - [99 Bottles of OOP<!--2016-->](https://www.sandimetz.com/99bottles)
   - [Code](https://exercism.org/tracks/ruby/exercises/beer-song)
@@ -218,8 +218,6 @@
 - [Refactoring in Ruby<!--2009-->](https://www.informit.com/store/refactoring-in-ruby-9780132651400)
   - [Code](https://github.com/jchunky/rrwb-code)
   - [Reference](https://docs.google.com/spreadsheets/d/1LaZZSj-O5Pq94RWJP_26BQaaHoVeaxLoAsGpQNcC9kU/edit?usp=sharing)
-- [Refactoring<!--2018-->](https://www.amazon.com/dp/0134757599)
-  - [Code](https://github.com/jchunky/Theatrical-Players-Refactoring-Kata)
 - [Practical Object-Oriented Design in Ruby<!--2012-->](https://www.amazon.com/dp/0134456475): The goal of design is to reduce the cost of change. Interrogate. Cohesion. Depend on things that change less often. Hook methods. Shallow hierarchies. Let objects speak for themselves. No Services. Inheritance is evil; prefer composition. Use 'instance_double', not 'double'.
   - [Code](https://github.com/skmetz/poodr2)
 <!--
@@ -228,9 +226,11 @@
 - [**Rails 5 Test Prescriptions<!--2017->**](https://www.amazon.com/dp/1680502506)
 -->
 
-### Design
+### Books - Design
 - [xUnit Test Patterns<!--2003-->](https://www.amazon.com/dp/0131495054)
 - [Head First Design Patterns<!--2004-->](https://www.amazon.com/dp/149207800X)
+- [Refactoring<!--2018-->](https://www.amazon.com/dp/0134757599)
+  - [Code](https://github.com/jchunky/Theatrical-Players-Refactoring-Kata)
 - [A Common-Sense Guide to Data Structures and Algorithms<!--2020-->](https://www.amazon.com/dp/1680507222)
 <!--
 - [Structure and Interpretation of Computer Programs<!--1984->](http://mitpress.mit.edu/sicp/full-text/book/book.html)
