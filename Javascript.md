@@ -1,5 +1,5 @@
 ### Books
-- [Async JavaScript<!--2012->](https://www.amazon.com/dp/1937785270)
+- [Async JavaScript<!--2012-->](https://www.amazon.com/dp/1937785270)
 - [Pure React<!--2017-->](https://www.purereact.com/)
 - [Refactoring JavaScript<!--2017-->](https://www.amazon.com/dp/1491964928)
 - [Rediscovering JavaScript<!--2018-->](https://www.amazon.com/dp/1680505467)
