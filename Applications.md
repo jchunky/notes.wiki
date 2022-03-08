@@ -71,6 +71,11 @@
 - [Three Finger Drag](https://support.apple.com/en-ca/HT204609): System Preferences -> Accessibility -> Mouse & Trackpad -> Trackpad Options -> Enable dragging -> three finger drag.
 - Turn off Transparency in Accessibility options
 - Turn off sound on startup
+<!--
+- [.macos](https://github.com/mathiasbynens/dotfiles/blob/master/.macos): Script to configure macOS.
+- [Disable tailspind and spindump to Speed Up your Mac](https://www.macobserver.com/tips/how-to/disable-tailspind-spindump-macos-cpu-speed/)
+- [Enable Touch ID for sudo](https://apple.stackexchange.com/a/306324)
+- [Resolve 'Error: &lt;application&gt; cannot be opened because the developer cannot be verified'](https://stackoverflow.com/questions/60362018)
 - Miscellaneous:
   ```
   # Disable power chime
@@ -88,11 +93,6 @@
   # Disable popup showing accented characters when holding down a key
   defaults write -g ApplePressAndHoldEnabled -bool false
   ```
-<!--
-- [.macos](https://github.com/mathiasbynens/dotfiles/blob/master/.macos): Script to configure macOS.
-- [Disable tailspind and spindump to Speed Up your Mac](https://www.macobserver.com/tips/how-to/disable-tailspind-spindump-macos-cpu-speed/)
-- [Enable Touch ID for sudo](https://apple.stackexchange.com/a/306324)
-- [Resolve 'Error: &lt;application&gt; cannot be opened because the developer cannot be verified'](https://stackoverflow.com/questions/60362018)
 -->
 
 ### Developer Setup
