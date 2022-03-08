@@ -69,8 +69,8 @@
 - Exclude home directory from Spotlight (eliminate needless indexing).
 - Show Battery percentage
 - [Three Finger Drag](https://support.apple.com/en-ca/HT204609): System Preferences -> Accessibility -> Mouse & Trackpad -> Trackpad Options -> Enable dragging -> three finger drag.
-- Turn off Transparency in Accessibility options
 - Turn off sound on startup
+- Turn off Transparency in Accessibility options
 <!--
 - [.macos](https://github.com/mathiasbynens/dotfiles/blob/master/.macos): Script to configure macOS.
 - [Disable tailspind and spindump to Speed Up your Mac](https://www.macobserver.com/tips/how-to/disable-tailspind-spindump-macos-cpu-speed/)
