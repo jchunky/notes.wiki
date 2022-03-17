@@ -210,7 +210,6 @@
 - [Effective Testing with RSpec 3<!--2017-->](https://www.amazon.com/dp/1680501984)
   - [RSpec Cheat Sheet](https://kapeli.com/cheat_sheets/RSpec_Expectations.docset/Contents/Resources/Documents/index)
 - [Ruby on Rails Tutorial<!--2020-->](https://www.amazon.com/dp/0136702651)
-- [Modern Front-End Development for Rails<!--2021-->](https://www.amazon.com/dp/1680507214)
 - [Design Patterns in Ruby<!--2007-->](https://www.amazon.com/dp/0321490452)
   - [Reference](https://github.com/davidgf/design-patterns-in-ruby)
 - [Refactoring: Ruby Edition<!--2009-->](https://www.amazon.com/dp/0321984137)
@@ -224,6 +223,7 @@
 - [**Rails AntiPatterns<!--2010->**](http://www.amazon.com/dp/0321604814)
 - [Eloquent Ruby<!--2011->](https://www.amazon.com/dp/0321584104)
 - [**Rails 5 Test Prescriptions<!--2017->**](https://www.amazon.com/dp/1680502506)
+- [Modern Front-End Development for Rails<!--2021->](https://www.amazon.com/dp/1680507214)
 -->
 
 ### Design Books
