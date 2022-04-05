@@ -1,4 +1,10 @@
-1. Create a github access token
+1. Create a github personal access token:
+    1. Go here:
+
+        https://github.com/settings/tokens
+
+    2. Generate a new token with 'repo' and 'workflow' rights.
+
 2. Set the GITHUB_TOKEN environment variable in your shell config (e.g. ~/.zshrc):
     ```
     export GITHUB_TOKEN=<your github access token>
@@ -7,7 +13,7 @@
     ```
     git remote set-head origin main
     ```
-4. Add this entry shell config (e.g. ~/.zshrc):
+4. Add this entry to your shell config (e.g. ~/.zshrc):
     ```
     function mkpr {
       BRANCH_NAME=$(git rev-parse --abbrev-ref HEAD);
