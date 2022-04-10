@@ -617,7 +617,7 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
 - [Foundation<!--1951-->](https://www.amazon.com/dp/0593497481)
 - [Dune<!--1965-->](https://www.amazon.com/dp/044100590X)
 - [Ender's Game<!--1985-->](https://www.amazon.com/dp/0765394863)
-- [Stories of Your Life<!--2002-->](https://www.amazon.com/dp/1101972122)
+- [Stories of Your Life and Others<!--2002-->](https://www.amazon.com/dp/1101972122)
 - [Ready Player One<!--2011-->](https://www.amazon.com/dp/030788743X)
 - [Wool<!--2012-->](https://www.amazon.com/dp/0358447836)
 - [Exhalation<!--2019-->](https://www.amazon.com/dp/1101947888)<!--Entropy. AI emergence as children being nurtured. Multiple dimensions as source of addiction. Self-deception in personal narratives. Evidence of both God and that we are not the center. Proof that we have no free will.-->
