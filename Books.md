@@ -545,6 +545,7 @@ Three mindsight outcomes: insight (help kids understand their own feelings and t
 - Cultivate a growth mindset
   - [Mindset<!--2006-->](https://www.amazon.com/dp/1400062756): Growth mindset vs fixed mindset. The consequences of calling your child "smart".
   - [Grit<!--2016-->](https://www.amazon.com/dp/1501111108): How to cultivate persistence and hard work.
+  - [Imagine If<!--2022-->](https://www.amazon.com/dp/0143134167)
 <!--
 - [1-2-3 Magic](https://www.amazon.com/dp/0963386190): How to avoid throwing a tantrum yourself when your child is frustrating you. This book is less about discipline, and more about how you can allow your child to develop and take responsibility for their own behavior.
 - [Birth Story (Movie)](http://www.imdb.com/title/tt2395155): Origins of the modern midwifery movement in the United States.
