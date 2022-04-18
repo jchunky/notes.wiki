@@ -545,13 +545,13 @@ Three mindsight outcomes: insight (help kids understand their own feelings and t
 - Cultivate a growth mindset
   - [Mindset<!--2006-->](https://www.amazon.com/dp/1400062756): Growth mindset vs fixed mindset. The consequences of calling your child "smart".
   - [Grit<!--2016-->](https://www.amazon.com/dp/1501111108): How to cultivate persistence and hard work.
-  - [Imagine If<!--2022-->](https://www.amazon.com/dp/0143134167)
 <!--
 - [1-2-3 Magic](https://www.amazon.com/dp/0963386190): How to avoid throwing a tantrum yourself when your child is frustrating you. This book is less about discipline, and more about how you can allow your child to develop and take responsibility for their own behavior.
 - [Birth Story (Movie)](http://www.imdb.com/title/tt2395155): Origins of the modern midwifery movement in the United States.
 - [Bringing Up Bebe](https://www.amazon.com/dp/0143123580): How the French focus on socializing their children, and how the role of "Parent" does not dominate their identity the way it does for Americans.
 - [Hold On to Your Kids](https://www.amazon.com/dp/0375760288): How peer relationships take over parental relationships, and why this is a bad thing.
 - [How to Talk So Kids Will Listen](https://www.amazon.com/dp/0380811960): Ostensibly, a guide for parents on how to talk with their children. Really, it's about how to talk with human beings.
+- [Imagine If<!--2022->](https://www.amazon.com/dp/0143134167)
 - [Kids, Sex & Screens](https://www.amazon.com/dp/1592338526): How to cultivate strong boundaries in kids to protect them from online and offline threats and vulnerabilities.
 - [Little Rabbit's New Baby](http://www.amazon.com/dp/1561459151): A children's book to help the first child prepare for the arrival of the second child.
 - [Peaceful Parent, Happy Kids<!--2012->](https://www.amazon.com/dp/0399160280): No punishment, no yelling, rough housing, do over, explain reasoning.
