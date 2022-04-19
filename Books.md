@@ -429,6 +429,7 @@ What makes a piece of writing a story is that something happens within it that c
   - [Words That Work In Business<!--2010-->](https://www.amazon.com/dp/1934336157): A simple recipe for how to apply Non-Violent Communication.
 - Present well
   - [Made to Stick<!--2006-->](https://www.amazon.com/dp/1400064287): How to present ideas in a compelling manner.
+  - [Presentation Patterns<!--2012-->](https://www.amazon.com/dp/0321820800)
 <!--
 - [Crucial Conversations](http://www.amazon.com/dp/0071771328)
 - [How to Be Great at Your Job<!--2018->](https://www.amazon.com/dp/1452169136): Presentation structure: one-sentence overview, explain the structure, give them the headlines, present each topic, tell them what's next, the one-sentence conclusion. Presentation content: hero fact, find the number, set the context, make it surprising. Emails: subject, deadlines, bullet points, jump to conclusions, white space, the attachment trap.
