@@ -233,6 +233,7 @@
   - [Code](https://github.com/jchunky/Theatrical-Players-Refactoring-Kata)
 - [A Common-Sense Guide to Data Structures and Algorithms<!--2020-->](https://www.amazon.com/dp/1680507222)
 - [Code That Fits in Your Head<!--2021-->](https://www.amazon.com/dp/0137464401)
+- [Five Lines of Code<!--2021-->](https://www.amazon.com/dp/161729831X)
 - [Introduction to Algorithms<!--2022-->](https://www.amazon.com/dp/026204630X)
 <!--
 - [Structure and Interpretation of Computer Programs<!--1984->](http://mitpress.mit.edu/sicp/full-text/book/book.html)
