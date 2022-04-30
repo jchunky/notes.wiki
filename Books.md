@@ -185,6 +185,7 @@ We crave suburbs and lawns because they mimic the savannahs, but the suburbs are
   - [In Defense of Food<!--2008-->](https://www.amazon.com/dp/1594201455): Eat food. Not too much. Mostly plants.
   - [Why We Get Fat<!--2010-->](http://www.amazon.com/dp/0307272702): Body weight is not determined by calorie intake. It's determined by insulin levels. Insulin levels are determined by the amount of sugar and carbs consumed.
   - [Your Food Is Fooling You<!--2012-->](https://www.amazon.com/dp/1596438312): Eat at mealtimes. Don't snack. Don't eat while doing something else, like watching TV.
+  - [How Not to Die<!--2015-->](https://www.amazon.com/dp/1250066115): Eat whole, plant-based foods and minimize meats, dairy products, and eggs as well as refined and processed foods.
   - [The Omnivore's Dilemma<!--2015-->](https://www.amazon.com/dp/1101993839): Prefer local. Prefer grass-fed beef. Prefer free-range chickens. Prefer organic. 
   - [Fast Carbs, Slow Carbs<!--2020-->](http://www.amazon.com/dp/0062996975): Avoid processed foods, processed meat, bread, breakfast cereals, pop, juice, smoothies. Eat mostly plants. Carbs cause high blood sugar levels, which cause diabetes. Saturated fats cause high cholesterol blood levels, which cause cardiovascular disease.
 - Exercise
