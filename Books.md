@@ -178,12 +178,6 @@ Don't add salt (during cooking or after). Avoid eating out (fast-food or non-fas
   </details> 
 
 - Exercise
-  - [Body by Science<!--2009-->](https://www.amazon.com/dp/0071597174): <details><summary>
-One set to failure. Exercise in accord with muscle and joint function. Train once per week. No more than 90 seconds under load. Big-Five workout: seated row, chest press, pulldown, overhead press, leg press. Move slowly (5 seconds up, 5 seconds down per rep). Don't hold your breath.</summary> 
-A split routine should be invoked as soon as the the trainee witnesses a slowdown in recordable progress. Avoid injury by using slow movements and plateau every 3 months to allow tendons to catch up to muscle growth. Low intensity exercise does not increase health, strength or performance. Running decreases health because of wear-and-tear injuries. The principle source of improvement in human life expectancy at the turn of the twentieth century was not medical advances; it was technological advances to mitigate the dangers of contagion (sewers and subways). Obesity is due to food abundance. Drinking cold water burns calories. Digesting natural foods burns calories. Muscles burn calories. Too much exercise while dieting prevents muscle gain and fat loss. Stretching is not useful. Cross-training is not useful. 
-  </details>
-
-  - [The Barbell Prescription<!--2016-->](https://www.amazon.com/dp/0982522770): Squat, deadlift, press, bench press. 
   - [The Time-Saver's Workout<!--2019-->](https://www.amazon.com/dp/1510733302): <details><summary>
 Three sets of ten reps (increase weight between sets). 30 seconds to 1 minute rest between sets. Machine workout: leg press, seated row, chest press. Free weight workout: military press, bench press, bent-over row, curls, squats; optional: deadlift, toe raises, bent-leg sit-ups.</summary> 
 Exercising when stressed will decrease your health. Some people (due to their genes) cannot benefit from exercise. Excessive exercise is an unhealthy addiction. If you're going to run, doing 5 to 10 minutes of high-intensity interval runs beats jogging for 3 hours. Yoga is not useful. Stretching is not useful. Competitive sports are not healthy due to injury. Food supplements are not useful. Most people do not have a genetic predisposition to build large muscles. Genetics is a large determiner of the best athletes. Conservation of Energy Phenomenon.
@@ -214,6 +208,11 @@ We crave suburbs and lawns because they mimic the savannahs, but the suburbs are
 - [Your Food Is Fooling You<!--2012->](https://www.amazon.com/dp/1596438312): Eat at mealtimes. Don't snack. Don't eat while doing something else, like watching TV.
 - [The Omnivore's Dilemma<!--2015->](https://www.amazon.com/dp/1101993839): Prefer local. Prefer grass-fed beef. Prefer free-range chickens. Prefer organic. 
 - [Fast Carbs, Slow Carbs<!--2020->](http://www.amazon.com/dp/0062996975): Avoid processed foods, processed meat, bread, breakfast cereals, pop, juice, smoothies. Eat mostly plants. Carbs cause high blood sugar levels, which cause diabetes. Saturated fats cause high cholesterol blood levels, which cause cardiovascular disease.
+- [Body by Science<!--2009->](https://www.amazon.com/dp/0071597174): <details><summary>
+One set to failure. Exercise in accord with muscle and joint function. Train once per week. No more than 90 seconds under load. Big-Five workout: seated row, chest press, pulldown, overhead press, leg press. Move slowly (5 seconds up, 5 seconds down per rep). Don't hold your breath.</summary> 
+A split routine should be invoked as soon as the the trainee witnesses a slowdown in recordable progress. Avoid injury by using slow movements and plateau every 3 months to allow tendons to catch up to muscle growth. Low intensity exercise does not increase health, strength or performance. Running decreases health because of wear-and-tear injuries. The principle source of improvement in human life expectancy at the turn of the twentieth century was not medical advances; it was technological advances to mitigate the dangers of contagion (sewers and subways). Obesity is due to food abundance. Drinking cold water burns calories. Digesting natural foods burns calories. Muscles burn calories. Too much exercise while dieting prevents muscle gain and fat loss. Stretching is not useful. Cross-training is not useful. 
+  </details>
+- [The Barbell Prescription<!--2016->](https://www.amazon.com/dp/0982522770): Squat, deadlift, press, bench press. 
 -->
 
 ### Psychology
