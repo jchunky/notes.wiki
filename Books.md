@@ -187,7 +187,7 @@ We crave suburbs and lawns because they mimic the savannahs, but the suburbs are
   - [Your Food Is Fooling You<!--2012-->](https://www.amazon.com/dp/1596438312): Eat at mealtimes. Don't snack. Don't eat while doing something else, like watching TV.
   - [**How Not to Die<!--2015-->**](https://www.amazon.com/dp/1250066115): <details><summary>
 Eat whole, plant-based foods. Minimize meats, dairy products, eggs, and refined and processed foods.</summary> 
-Don't add salt (during cooking or after). Avoid eating out (fast-food or non-fast-food). Avoid eating processed food.
+Don't add salt (during cooking or after). Avoid eating out (fast-food or non-fast-food). Avoid eating processed food. Avoid Aspartame. Avoid alcohol. Sweet potato > white potato > french fries. Avoid sugary drinks. Avoid processed meat: bacon, ham, hot dogs, sausage, lunch meats. Tomato juice (without salt) is good. Brown rice > white rice. Cocoa power > chocolate (sugar). Almonds are good. Almond butter (without salt) is good. Almond milk is not good. Oatmeal (without salt or sugar) is good. 
   </details> 
 
   - [The Omnivore's Dilemma<!--2015-->](https://www.amazon.com/dp/1101993839): Prefer local. Prefer grass-fed beef. Prefer free-range chickens. Prefer organic. 
