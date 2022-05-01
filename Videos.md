@@ -1,6 +1,6 @@
 - [Fork Over Knives](https://www.forksoverknives.com/the-film/)
 - [HyperNormalisation](https://www.youtube.com/watch?v=thLgkQBFTPw&t=12s)
-- [Strong Towns](https://www.youtube.com/playlist?list=PLJp5q-R0lZ0_FCUbeVWK6OGLN69ehUTVa)
+- [Strong Towns](https://www.youtube.com/watch?v=ORzNZUeUHAM&list=PLJp5q-R0lZ0_FCUbeVWK6OGLN69ehUTVa&index=6)
 - [Why We Won't Raise Our Kids in Suburbia](https://www.youtube.com/watch?v=ul_xzyCDT98)
 <!--
 - [Bruce Lee by Dan Inosanto](https://www.youtube.com/watch?v=PpFSwQztptQ)
