@@ -3,7 +3,7 @@
 - [Zealot<!--2013-->](https://www.amazon.com/dp/140006922X): The history of Jesus Christ and the creation of Christianity.
 - [Origin Story<!--2018-->](https://www.amazon.com/dp/0316392006): <details><summary>
 The drive toward systems of increasing complexity in history. </summary> 
-Big bang. Stars. Heavy metals. Planets. Life. Photosynthesis. Large organisms. Fire. Domesticated animals. Farming. Politics. Ships. Merchants. Science. Fossil fuels. Steam engine. Industrialization. Capitalism.
+Big bang. Stars. Heavy metals. Planets. Life. Photosynthesis. Animals. Large organisms. Fire. Domesticated animals. Farming. Politics. Ships. Merchants. Science. Fossil fuels. Steam engine. Industrialization. Capitalism.
   </details>
 <!--
 - [The Lessons of History](http://www.amazon.com/dp/143914995X)
