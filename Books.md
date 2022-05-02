@@ -152,7 +152,6 @@ Trees depend on fungal network for water and nutrients. Trees sleep: they die if
   - [Beautiful Evidence<!--2006-->](https://www.amazon.com/dp/0961392177): Avoid PowerPoint.
 - Urban Design
   - [Building the Cycling City<!--2018-->](https://www.amazon.com/dp/1610918797): First, maximize pedestrian safety; next, cyclist safety; last, driver safety.
-  - [The 99% Invisible City<!--2020-->](https://www.amazon.com/dp/0358126606)
 - Application Design
   - [The Design of Everyday Things<!--1988-->](https://www.amazon.com/dp/0465050654): Design to maximize ease of user acquiring the same mental model as the designer.
   - [Don't Make Me Think<!--2000-->](https://www.amazon.com/dp/0321965515)
@@ -160,6 +159,7 @@ Trees depend on fungal network for water and nutrients. Trees sleep: they die if
   - [The Non-Designer's Design Book<!--2011-->](https://www.amazon.com/dp/0133966151)
   - [Hello Web Design<!--2021-->](https://www.amazon.com/dp/1718501382)
 <!--
+- [The 99% Invisible City<!--2020->](https://www.amazon.com/dp/0358126606)
 - [Theory of Fun for Game Design<!--2013->](https://www.amazon.com/dp/1449363210)
 - [The Art of Game Design<!--2019->](https://www.amazon.com/dp/1138632058)
 - [Grid Systems in Graphic Design](http://www.amazon.com/dp/3721201450)
