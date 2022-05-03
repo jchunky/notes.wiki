@@ -1,5 +1,6 @@
 - [Fork Over Knives](https://www.forksoverknives.com/the-film/)
 - [HyperNormalisation](https://www.youtube.com/watch?v=thLgkQBFTPw&t=12s)
+- [The Social Dilemma](https://www.netflix.com/ca/title/81254224)
 - [Why We Won't Raise Our Kids in Suburbia](https://www.youtube.com/watch?v=ul_xzyCDT98)
 <!--
 - [Bruce Lee by Dan Inosanto](https://www.youtube.com/watch?v=PpFSwQztptQ)
