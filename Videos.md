@@ -1,6 +1,5 @@
 - [Fork Over Knives](https://www.youtube.com/watch?v=mZGs0XsS_lI)
 - [HyperNormalisation](https://www.youtube.com/watch?v=thLgkQBFTPw&t=12s)
-- [The Social Dilemma](https://en.wikipedia.org/wiki/The_Social_Dilemma)
 - [Why We Won't Raise Our Kids in Suburbia](https://www.youtube.com/watch?v=ul_xzyCDT98)
 <!--
 - [Bruce Lee by Dan Inosanto](https://www.youtube.com/watch?v=PpFSwQztptQ)
@@ -11,4 +10,5 @@
 - [Productivity Game](https://www.youtube.com/channel/UC02x9yG9ZFF_VZp1VnMoptg/videos)
 - [Strong Towns](https://www.youtube.com/watch?v=ORzNZUeUHAM&list=PLJp5q-R0lZ0_FCUbeVWK6OGLN69ehUTVa&index=6)
 - [The Pleasure of Finding Things Out](https://www.youtube.com/watch?v=7XA_NVn7XnE&list=PLS8LbL7GIZiAHmR64oluOWzz1igsXU6GG)
+- [The Social Dilemma](https://en.wikipedia.org/wiki/The_Social_Dilemma)
 -->
