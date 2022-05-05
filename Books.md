@@ -16,7 +16,6 @@ Assess the ethical value of all habits. Change your motivation to align with eth
 Think deeply, make pictures, name things, strip away until only the essential is left and identified. The Stoics held that virtue was knowledge. Wisdom is knowledge of good and bad; courage is knowledge of what to fear and what not to fear; moderation is knowledge of what to pursue and what to avoid; justice is knowledge of what to give or what not to give others.
   </details>
 - [**The Stoic Challenge<!--2019-->**](http://www.amazon.com/dp/0393652491): The stoic reframes all setbacks as tests from the stoic gods. The point of reframing is not to suffer setbacks while remaining calm. The point is to experience setbacks without suffering.
-- [When Breath Becomes Air<!--2019-->](http://www.amazon.com/dp/081298840X)
 <!--
 - [A Guide to the Good Life<!--2008->](https://www.amazon.com/dp/0195374614): An introduction to Stoic thinking.
 - [How to Think Like a Roman Emperor<!--2019->](https://www.amazon.com/dp/1250196620): So what. What next. Decatastrophizing language.  Always be polite. Honesty is valuable only if it benefits the listener. Imagine your role models always present with you. Write down the principles of your role models. 
@@ -39,6 +38,7 @@ Think deeply, make pictures, name things, strip away until only the essential is
   </details>
 - [The Story of a Soul<!--1898-->](https://www.amazon.com/dp/0385029039)
 - [**Surely You're Joking, Mr. Feynman<!--1985-->**](https://www.amazon.com/dp/0393019217)
+- [When Breath Becomes Air<!--2019-->](http://www.amazon.com/dp/081298840X)
 <!--
 - [Words of the Dragon<!--1997->](https://www.amazon.com/dp/0804850003)
 - [Moneyball<!--2003->](https://www.amazon.com/dp/0393324818)
