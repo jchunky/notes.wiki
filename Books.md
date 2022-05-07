@@ -217,6 +217,10 @@ One set to failure. Exercise in accord with muscle and joint function. Train onc
 A split routine should be invoked as soon as the the trainee witnesses a slowdown in recordable progress. Avoid injury by using slow movements and plateau every 3 months to allow tendons to catch up to muscle growth. Low intensity exercise does not increase health, strength or performance. Running decreases health because of wear-and-tear injuries. The principle source of improvement in human life expectancy at the turn of the twentieth century was not medical advances; it was technological advances to mitigate the dangers of contagion (sewers and subways). Obesity is due to food abundance. Drinking cold water burns calories. Digesting natural foods burns calories. Muscles burn calories. Too much exercise while dieting prevents muscle gain and fat loss. Stretching is not useful. Cross-training is not useful. 
   </details>
 - [The Barbell Prescription<!--2016->](https://www.amazon.com/dp/0982522770): Squat, deadlift, press, bench press. 
+- [The Secrets of People Who Never Get Sick](): Caloric reduction. Cold showers. Friends. Lifting weights. Napping. Plant-based diet. Positive attitude. Running. Spirituality. Stresslessness. Stretching. 
+- [72 Reasons to Be Vegan]()
+- [How Not to Diet](): 
+- [Living the Farm Sanctuary Life]()
 -->
 
 ### Psychology
