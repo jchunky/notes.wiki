@@ -219,7 +219,7 @@ A split routine should be invoked as soon as the the trainee witnesses a slowdow
 - [The Barbell Prescription<!--2016->](https://www.amazon.com/dp/0982522770): Squat, deadlift, press, bench press. 
 - [The Secrets of People Who Never Get Sick](): Caloric reduction. Cold showers. Friends. Lifting weights. Napping. Plant-based diet. Positive attitude. Running. Spirituality. Stresslessness. Stretching. 
 - [72 Reasons to Be Vegan]()
-- [How Not to Diet](): Preload with water. Preload with "negative calorie" foods. Enjoy undistracted meals. Follow the 20-minute rule. Don't eat at 7pm. Exercise in the morning. How to lower stress: exercise, use mindfulness to address addictions, favor plant-based diet.
+- [How Not to Diet](): Preload with water. Preload with "negative calorie" foods. Enjoy undistracted meals. Follow the 20-minute rule. Don't eat after 7pm. Ensure 12 hours between the last meal of the day and the first meal of the following day. Exercise in the morning. How to lower stress: exercise, use mindfulness to address addictions, favor plant-based diet.
 - [Living the Farm Sanctuary Life]()
 -->
 
