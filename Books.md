@@ -226,12 +226,11 @@ A split routine should be invoked as soon as the the trainee witnesses a slowdow
 ### Cookbooks
 - [Living the Farm Sanctuary Life](): Easy foods to grow at home: basil, carrots, spinach, kale, tomatoes, cucumbers, zucchini.
 - [Skinny Bitch: Ultimate Everyday Cookbook]()
-- [The How Not to Die Cookbook]()
+- [The How Not to Die Cookbook](): Sample menu for 14 days.
 - [The How Not to Diet Cookbook]()
 - [Thug Kitchen]()
 - [Thug Kitchen 101]()
 -->
-
 
 ### Psychology
 - Understand healthy and unhealthy patterns in psychological development
