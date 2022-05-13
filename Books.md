@@ -354,7 +354,6 @@ Fact questions vs theme questions. Pre-read. Summarize each paragraph in the mar
   - [The Miracle Morning<!--2012-->](https://www.amazon.com/dp/097901977X): Keep a metrics journal. Develop self-awareness. Change your relationship with yourself to intentionally become the person you want to be.
   - [Better Than Before<!--2015-->](https://www.amazon.com/dp/1444769014): Know thyself. Do only once or every day.
   - [**Atomic Habits<!--2018-->**](https://www.amazon.com/dp/0735211299): Identity and habits form a feedback loop. Point and call: make all habits conscious. Inventory and evaluate all habits. Habit stacking. One space, one use. Social norms. Fall in love with boredom.
-  - [Limitless<!--2020-->](https://www.amazon.com/dp/1401958230): Second-order thinking: longer chains of consequences across longer time periods. Exponential thinking: deep reframing of the problem, play 'what if' scenarios to generate creative alternatives, read, extrapolate.
 <!--
 - [Digital Barbarism<!--2009->](https://www.amazon.com/dp/0061733113)
 - [Margin](http://www.amazon.com/dp/1576836827): The amount of genuine leisure available in a society is generally in inverse proportion to the amount of labor-saving machinery it employs. -- E. F. Schumacher
@@ -385,6 +384,7 @@ Seek a single reason for a potentially expensive action. Can you accomplish a 10
   </details> 
 - [**12 Rules for Life<!--2018-->**](https://www.amazon.com/dp/0345816021): How to live well? Take on the maximum responsibility you can bear.
 - [**Can't Hurt Me<!--2018-->**](https://www.amazon.com/dp/1544512287): All negative experience callouses the mind. You choose whether it creates bitterness or resilience.
+- [Limitless<!--2020-->](https://www.amazon.com/dp/1401958230): Second-order thinking: longer chains of consequences across longer time periods. Exponential thinking: deep reframing of the problem, play 'what if' scenarios to generate creative alternatives, read, extrapolate.
 - [Successful Aging<!--2020-->](https://www.amazon.com/dp/1524744182): <details><summary>
 COACH: Curiosity, Openness, Associations, Conscientiousness, Healthy.</summary> 
 Big Five dimensions of personality: extraversion, agreeableness, conscientiousness, emotional stability, openness. Avoid thinking of yourself as privileged or special. Personality is changeable. There are 10 different kinds of intelligences. People who excel at 1 or 2 intelligences tend to be deficient at the rest of the intelligences. Precursors to wisdom (empathy, emotion regulation, critical thinking) can be modeled and taught. Distraction is better than rumination for depression. Perseverative thought and an intense focus on yourself is bad for the brain. 
