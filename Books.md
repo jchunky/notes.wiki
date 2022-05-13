@@ -384,7 +384,6 @@ Seek a single reason for a potentially expensive action. Can you accomplish a 10
   </details> 
 - [**12 Rules for Life<!--2018-->**](https://www.amazon.com/dp/0345816021): How to live well? Take on the maximum responsibility you can bear.
 - [**Can't Hurt Me<!--2018-->**](https://www.amazon.com/dp/1544512287): All negative experience callouses the mind. You choose whether it creates bitterness or resilience.
-- [Limitless<!--2020-->](https://www.amazon.com/dp/1401958230): Second-order thinking: longer chains of consequences across longer time periods. Exponential thinking: deep reframing of the problem, play 'what if' scenarios to generate creative alternatives, read, extrapolate.
 - [Successful Aging<!--2020-->](https://www.amazon.com/dp/1524744182): <details><summary>
 COACH: Curiosity, Openness, Associations, Conscientiousness, Healthy.</summary> 
 Big Five dimensions of personality: extraversion, agreeableness, conscientiousness, emotional stability, openness. Avoid thinking of yourself as privileged or special. Personality is changeable. There are 10 different kinds of intelligences. People who excel at 1 or 2 intelligences tend to be deficient at the rest of the intelligences. Precursors to wisdom (empathy, emotion regulation, critical thinking) can be modeled and taught. Distraction is better than rumination for depression. Perseverative thought and an intense focus on yourself is bad for the brain. 
@@ -397,6 +396,7 @@ Big Five dimensions of personality: extraversion, agreeableness, conscientiousne
 - [Braving the Wilderness<!--2017->](https://www.amazon.com/dp/0812995848): Acknowledge your pain, gain empathy. High lonesome: Civility and tolerance. Lack of tolerance for vulnerable, tough conversations is driving our self-sorting and disconnection. People are hard to hate close up, move in: Tell me more. Listen. Move conversations up a level. Talk about why someone feels their point is important. Dig into the real root of disagreement. Emotion behind answers hurts problem solving. Hold hands, with strangers: Collective moments of joy and pain. Joy: concerts, plays, sports. Pain: funerals. Common enemy intimacy, gossip, hate. Face-to-face contact. Strong back, soft front, wild heart: Foreboding joy vs gratitude.
 - [Everything Is F*cked<!--2019->](https://www.amazon.com/dp/0062888439): We are hardcoded for 7 happiness. You will never be happier than right now. Now is the happiest point of your life.
 - [Congratulations, by the way]
+- [Limitless<!--2020->](https://www.amazon.com/dp/1401958230): Second-order thinking: longer chains of consequences across longer time periods. Exponential thinking: deep reframing of the problem, play 'what if' scenarios to generate creative alternatives, read, extrapolate.
 -->
 
 ### Critical Thinking
