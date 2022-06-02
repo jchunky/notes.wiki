@@ -29,6 +29,7 @@
 ### Katas
 - [English Number](https://github.com/jchunky/english_number_kata)
 - [Exos](https://github.com/jchunky/exos)
+- [Fantasy Battle](https://github.com/jchunky/FantasyBattle-Refactoring-Kata)
 - [Gilded Rose](https://github.com/jchunky/GildedRose-Refactoring-Kata)
 - [Medicine Clash](https://github.com/jchunky/KataMedicineClash)
 - [Parrot](https://github.com/jchunky/Parrot-Refactoring-Kata)
