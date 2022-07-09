@@ -284,6 +284,7 @@ Givers see the best in people, and their expectations usually cause others to me
 Trying to be vigilant does not reduce risk, it increases the allure of transgression. Great relationships have great communication and the ability to maintain spark by playing with the edge of transgression (e.g. flirting).</summary> 
 Once upon a time people never expected love in their marriage, and they sought it elsewhere. Now, people expect it, are disappointed when they don't find it, and then seek it elsewhere. In the past, people believed marriages took work. Now, because of the development of individuality, consumerism and a sense of entitlement to personal happiness, people are more likely to have affairs. Consensual open relationships are just as vulnerable to infidelity, because they are equally prone to the temptations of transgression. Sufferers hang on to the past. Builders seek security and safety. Explorers meet ambiguity, uncertainty and challenge with playfulness, vulnerability and communication.
   </details> 
+  - [How to Not Die Alone<!--2021-->](https://www.amazon.com/dp/0349428298): Seek emotional stability, kindness, loyalty (someone with old friends), growth mindset, brings out the best in you, skills to fight well, ability to repair, ability to make hard decisions with you. Support response vs shift response. Deciding vs sliding. Define the relationship. Ditchers and hitchers.
 
 <!--
 - [A Whole New Mind](https://www.amazon.com/dp/1573223085)
