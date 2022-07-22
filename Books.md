@@ -376,6 +376,10 @@ Timing is often the biggest component of success; try different things until you
 All problems are interpersonal relationship problems. Separation of tasks: who will receive result of decision made. </summary> 
 Etiology vs teleology. Freedom is being disliked by other people. Listen to the voice of the larger community. Do not rebuke or praise. Horizontal relationships. Intervention vs assistance. Encouragement. Praise vs gratitude. We choose our problems and emotions to justify not taking on the challenge of changing our lifestyles. Inferiority complex. Superiority complex. Bragging of one's hardships. Two objectives: be self-reliant, live in harmony with society.
   </details>
+- [**Unfuck Yourself<!--2016-->**](https://www.amazon.com/dp/0062803832):  <details><summary>
+How to eliminate negative self-talk and reframe struggle as opportunity. </summary> 
+I am willing. I am wired to win. I got this. I embrace the uncertainty. I am not my thoughts; I am what I do. I am relentless. I expect nothing and accept everything.
+  </details>
 - [**12 Rules for Life<!--2018-->**](https://www.amazon.com/dp/0345816021): How to live well? Take on the maximum responsibility you can bear.
 - [**Can't Hurt Me<!--2018-->**](https://www.amazon.com/dp/1544512287): All negative experience callouses the mind. You choose whether it creates bitterness or resilience.
 - [Your Turn<!--2021-->](https://www.amazon.com/dp/1250137772): How to be an adult. The difference between a child and an adult is that an adult holds himself accountable. How to mature = have to + learn + want; the problem is that helicopter parents eliminate the "have to". Flashlight: hand (intention), beam (attention), spotlight (awareness).
