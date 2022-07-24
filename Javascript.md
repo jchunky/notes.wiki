@@ -16,6 +16,7 @@
 - [Free Code Camp](https://www.freecodecamp.com)
 - [Javascript Katas](https://jskatas.org/)
 <!--
+- [Epic React](https://epicreact.dev/)
 - [Exercism Mentor Notes](https://github.com/exercism/website-copy/tree/master/tracks)
 - [Functional Programming in Javascript](http://reactivex.io/learnrx/)
   - [Functional Programming in Javascript (lectures)](https://www.youtube.com/watch?v=LB4lhFJBBq0)
