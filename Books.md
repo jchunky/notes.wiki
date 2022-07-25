@@ -260,8 +260,8 @@ Google translation uses deep learning, not grammar. Deep learning is the emergen
   </details> 
 
   - [**Dopamine Nation<!--2021-->**](https://www.amazon.com/dp/152474672X): <details><summary>
-Hedonism, the pursuit of pleasure for its own sake, lead to anhedonia, which is the inability to enjoy pleasure of any kind. Those prone to gambling addiction receive more dopamine when they lose. Loss chasing. Methamphetamine inhibits learning. With prolonged and repeated exposure to pleasurable stimuli, our capacity to tolerate pain decreases, and our threshold for experiencing pleasure increases. Our brains are well-adapted to environments of scarcity, not abundance.</summary> 
-Dopamine fasting. Data. Objectives. Problems. Abstinence. Mindfulness. Insight. Next steps. Experiment. Self-binding.
+Hedonism, the pursuit of pleasure for its own sake, lead to anhedonia, which is the inability to enjoy pleasure of any kind. Those prone to gambling addiction receive more dopamine when they lose. Loss chasing. Methamphetamine inhibits learning. </summary> 
+With prolonged and repeated exposure to pleasurable stimuli, our capacity to tolerate pain decreases, and our threshold for experiencing pleasure increases. Our brains are well-adapted to environments of scarcity, not abundance. Dopamine fasting. Data. Objectives. Problems. Abstinence. Mindfulness. Insight. Next steps. Experiment. Self-binding.
   </details> 
 
 - Avoid deception
