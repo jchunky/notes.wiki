@@ -27,8 +27,8 @@
   - [[Create alias for making pull requests]]
 - [KeepingYouAwake](https://github.com/newmarcel/KeepingYouAwake#keepingyouawake): Keep Mac awake.
 - [pgAdmin](https://www.pgadmin.org/): SQL client.
-- [Sourcetree](https://www.sourcetreeapp.com/): Git client.
-- [Spectacle](https://www.spectacleapp.com/): Move and resize windows with keyboard shortcuts.
+- [Rectangle](https://github.com/rxhanson/Rectangle): Move 
+- [Sourcetree](https://www.sourcetreeapp.com/): Git client.and resize windows with keyboard shortcuts.
 - [iTerm2](http://iterm2.com/): Replaces Terminal on my Mac.
   - How to see invisible text in iTerm2: iTerm2 -> Preferences -> Profiles -> Colors -> Minimum contrast -> Move slider about a third of the way.
   - Open new tabs in iTerm in the current directory: iTerm2 -> Preferences -> Profiles -> General -> Working Directory -> Reuse previous session's directory.
@@ -57,6 +57,7 @@
 - [PosteRazor](http://posterazor.sourceforge.net/): Posterize an image (i.e. convert an image into a multi-page PDF).
 - [Postgres.app](http://postgresapp.com/): Simple Mac Postgres server.
 - [Scroll Reverser](https://pilotmoon.com/scrollreverser/): Quickly toggle scroll direction.
+- [Spectacle](https://www.spectacleapp.com/): Move and resize windows with keyboard shortcuts.
 - [UMLGraph](http://www.umlgraph.org/): Declarative drawing of UML diagrams.
   - [Ant build file for UMLGraph](http://gist.github.com/326158)
   - UMLGraph recognizes [X-Windows Colors](http://cubit.sandia.gov/help-version8.1/Appendix/X-Windows_Colors.html).
