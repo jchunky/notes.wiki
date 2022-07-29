@@ -260,7 +260,7 @@ Google translation uses deep learning, not grammar. Deep learning is the emergen
   </details> 
 
   - [**A Hunter-Gatherer's Guide to the 21st Century<!--2021-->**](https://www.amazon.com/dp/0593086880): <details><summary>
-The modern world is hyper-novel: we have now created an environment where the pace of change outstrips our ability to adapt to it.</summary> 
+The modern world is hyper-novel: we have created an environment where the pace of change outstrips our ability to adapt to it.</summary> 
   </details> 
 
   - [**Dopamine Nation<!--2021-->**](https://www.amazon.com/dp/152474672X): <details><summary>
