@@ -242,6 +242,7 @@ Live as if you were living already for the second time and as if you had acted t
   </details>
 
   - [The Road Less Traveled<!--1978-->](http://www.amazon.com/dp/0743243153): On infatuation, love, and the development of ego boundaries.
+  - [The Well-Played Game<!--1978-->](http://www.amazon.com/dp/0262019175): Fun is more important than winning. Modify games to maximize fun. Players can quit at any time without reason or consequence. Players are free to join at any time.
   - [The Developing Mind<!--1999-->](https://www.amazon.com/dp/1462542751): The brain is principally a tool for social navigation. Consequently, the most influential stimulus in the development of a child is the quality of the emotional interaction the child has with adults.
   - [When the Body Says No<!--2003-->](https://www.amazon.com/dp/1630262560): If you don't say "no", your body will do so in the form of illness.
   - [In the Realm of Hungry Ghosts<!--2007-->](https://www.amazon.com/dp/B01MQZYGUV): <details><summary>
