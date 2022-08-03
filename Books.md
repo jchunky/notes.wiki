@@ -386,14 +386,14 @@ Timing is often the biggest component of success; try different things until you
 All problems are interpersonal relationship problems. Separation of tasks: who will receive result of decision made. </summary> 
 Etiology vs teleology. Freedom is being disliked by other people. Listen to the voice of the larger community. Do not rebuke or praise. Horizontal relationships. Intervention vs assistance. Encouragement. Praise vs gratitude. We choose our problems and emotions to justify not taking on the challenge of changing our lifestyles. Inferiority complex. Superiority complex. Bragging of one's hardships. Two objectives: be self-reliant, live in harmony with society.
   </details>
-- [Unfuck Yourself<!--2016-->](https://www.amazon.com/dp/0062803832):  <details><summary>
-How to eliminate negative self-talk and reframe struggle as opportunity. </summary> 
-I am willing. I am wired to win. I got this. I embrace the uncertainty. I am not my thoughts; I am what I do. I am relentless. I expect nothing and accept everything.
-  </details>
 - [**12 Rules for Life<!--2018-->**](https://www.amazon.com/dp/0345816021): How to live well? Take on the maximum responsibility you can bear.
 - [**Can't Hurt Me<!--2018-->**](https://www.amazon.com/dp/1544512287): All negative experience callouses the mind. You choose whether it creates bitterness or resilience.
 - [Your Turn<!--2021-->](https://www.amazon.com/dp/1250137772): How to be an adult. The difference between a child and an adult is that an adult holds himself accountable. How to mature = have to + learn + want; the problem is that helicopter parents eliminate the "have to". Flashlight: hand (intention), beam (attention), spotlight (awareness).
 <!--
+- [Unfuck Yourself<!--2016->](https://www.amazon.com/dp/0062803832):  <details><summary>
+How to eliminate negative self-talk and reframe struggle as opportunity. </summary> 
+I am willing. I am wired to win. I got this. I embrace the uncertainty. I am not my thoughts; I am what I do. I am relentless. I expect nothing and accept everything.
+  </details>
 - [Love and Work<!--2022->](https://www.amazon.com/dp/1647821231): Focus on red threads: activities you love. Most empathic people say they know they are good listeners because people keep talking. Don't base your identity on a group, but on your personal peculiarities. Focus on what you love, not what you are good at, not on money, prestige, or titles. The best sales people love the close. Ignore the advice of others, but pay attention to the reactions of others. Lean into fear. Avoid comparing yourself to others. If you don't love at least 20% of your job, you will burn out.
 - [Happier at Home<!--2012->](https://www.amazon.com/dp/0307886786): Identify your personal principles. Stay true to yourself. Experiment.
 - [So Good They Can't Ignore You<!--2012->](https://www.amazon.com/dp/1455509124):<details><summary>
