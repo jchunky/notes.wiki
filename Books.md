@@ -340,8 +340,7 @@ Internet and television create attention deficit disorder and low frustration re
   - [Digital Minimalism<!--2019-->](https://www.amazon.com/dp/0525536515): We are losing the capacity for solace. High quality leisure. Renunciation creates more well being than the benefits of what is being renounced. This is only true if the person renouncing has a clear picture of what they value, and how the act of renunciation is optimizing for what they value.
   - [**How to Do Nothing<!--2019-->**](https://www.amazon.com/dp/1612197493): Reframe: see that others may have a bad day or urgent needs. 3D Render. Digital news is context free: lacking connection to time and place. Self-discipline has no hope against the algorithms of social media; equally likely to use mindfulness to win against a chess AI. Manifest dismantling. Do-nothing farming.
   - [**A Hunter-Gatherer's Guide to the 21st Century<!--2021-->**](https://www.amazon.com/dp/0593086880): <details><summary>
-The modern world is hyper-novel: we have created an environment where the pace of change outstrips our ability to adapt to it.</summary>
-Consciousness: thoughts packaged for communication. Culture: internalized habitual thoughts. When things are well, follow culture; when things are poor, challenge culture. 
+The modern world is hyper-novel: we have created an environment where the pace of change outstrips our ability to adapt to it. Consciousness: thoughts packaged for communication. Culture: internalized habitual thoughts. When things are well, follow culture; when things are poor, challenge culture.</summary> 
   </details> 
 
   - [**Dopamine Nation<!--2021-->**](https://www.amazon.com/dp/152474672X): <details><summary>
@@ -350,8 +349,8 @@ With prolonged and repeated exposure to pleasurable stimuli, our capacity to tol
   </details> 
 
   - [**Four Thousand Weeks<!--2021-->**](https://www.amazon.com/dp/0374159122): <details><summary>
-We make ourselves busy to numb ourselves to ourselves. Task oriented vs timeline oriented. Procrastination: we can't fail at what we don't start.</summary> 
-Labor-saving devices don't save time, since standards rise to offset benefits. The Efficiency Trap: becoming more efficient increases demands that offsets any benefits. Existential angst leads people to pack their lives with as much experience as possible. Convenience removes the benefits of friction: social ties in community; less likely to make frivolous purchases. Human existence is defined by its finitude. All decisions are radically limited: history constrains what decisions are possible; to decide anything is to give up the infinite alternatives. To avoid existential angst we seek distraction and busyness. Encountering death produces bright sadness, stubborn gladness, sober joy. Finite is depressing compared to infinite, but joyful compared to zero. The joy of missing out.
+We make ourselves busy to numb ourselves to ourselves. Task oriented vs timeline oriented. Procrastination: we can't fail at what we don't start. Labor-saving devices don't save time, since standards rise to offset benefits. The Efficiency Trap: becoming more efficient increases demands that offsets any benefits.</summary> 
+Existential angst leads people to pack their lives with as much experience as possible. Convenience removes the benefits of friction: social ties in community; less likely to make frivolous purchases. Human existence is defined by its finitude. All decisions are radically limited: history constrains what decisions are possible; to decide anything is to give up the infinite alternatives. To avoid existential angst we seek distraction and busyness. Encountering death produces bright sadness, stubborn gladness, sober joy. Finite is depressing compared to infinite, but joyful compared to zero. The joy of missing out.
   </details> 
 
 - Eliminate clutter
