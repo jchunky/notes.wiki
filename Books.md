@@ -57,7 +57,7 @@ Think deeply, make pictures, name things, strip away until only the essential is
 
 ### Culture
 - The Failures of Capitalism
-  - [Pound Foolish<!--2012-->](https://www.amazon.com/dp/1591844894): The idea of "personal finance" is a myth propagated by the personal finance industry.
+  - [**Pound Foolish<!--2012-->**](https://www.amazon.com/dp/1591844894): The idea of "personal finance" is a myth propagated by the personal finance industry.
   - [Drug Dealer, MD<!--2016-->](https://www.amazon.com/dp/1421421402):<details><summary>
 Recent phenomena: pain is dangerous, difference is psychopathology. Less able to tolerate pain.</summary> 
 Response to drug validates identity of addict. Mental illness is a means for institutions to exert control. Psychiatry becomes reductionist and moves from talk therapy to drug dispensation. Financial incentives. Millennials are the first generation to embrace better living through chemistry. Nothing was as rewarding as working. Maintaining income means perpetuating illness status. Professional patients. Social roles. Previously, patient role was to get better, and doctor role was to improve health of patient. Now, patient role is to earn income through illness, and doctor role is to maximize income of patient via diagnosis. Two changes: value of social security went up, and shift to emphasizing reported pain and distress. Victim narrative. Culture creates people who didn't exist before. Maiming for profit. Drug dealer pretending to be a doctor. Billing targets. Patient satisfaction surveys. Privacy laws. All addictive drugs work on the same brain reward pathway (marijuana, alcohol, opioids, heroin). Lies propagated by Big Pharma: opioids are effective for treating chronic pain, can't overdose on opioids, opioids aren't addictive. Neuroadaptation and the pleasure-pain balance. A hijacked brain takes over basic survival mechanisms to pursue addiction. Narcissistic injury and the primitive defense. Psychological defense mechanisms: passive aggression, projection, splitting, denial, wishful thinking, rationalization, humor. Insurance companies won't pay for addiction and mental illness. AA works. Building community works. Methadone works. 
@@ -338,7 +338,7 @@ Internet and television create attention deficit disorder and low frustration re
 
   - [Ten Arguments for Deleting Your Social Media Accounts Right Now<!--2018-->](http://www.amazon.com/dp/125019668X)
   - [Digital Minimalism<!--2019-->](https://www.amazon.com/dp/0525536515): We are losing the capacity for solace. High quality leisure. Renunciation creates more well being than the benefits of what is being renounced. This is only true if the person renouncing has a clear picture of what they value, and how the act of renunciation is optimizing for what they value.
-  - [**How to Do Nothing<!--2019-->**](https://www.amazon.com/dp/1612197493): Reframe: see that others may have a bad day or urgent needs. 3D Render. Digital news is context free: lacking connection to time and place. Self-discipline has no hope against the algorithms of social media; equally likely to use mindfulness to win against a chess AI. Manifest dismantling. Do-nothing farming.
+  - [How to Do Nothing<!--2019-->](https://www.amazon.com/dp/1612197493): Reframe: see that others may have a bad day or urgent needs. 3D Render. Digital news is context free: lacking connection to time and place. Self-discipline has no hope against the algorithms of social media; equally likely to use mindfulness to win against a chess AI. Manifest dismantling. Do-nothing farming.
   - [**A Hunter-Gatherer's Guide to the 21st Century<!--2021-->**](https://www.amazon.com/dp/0593086880): <details><summary>
 The modern world is hyper-novel: we have created an environment where the pace of change outstrips our ability to adapt to it. Consciousness: thoughts packaged for communication. Culture: internalized habitual thoughts. When things are well, follow culture; when things are poor, challenge culture.</summary> 
   </details> 
@@ -486,7 +486,7 @@ What makes a piece of writing a story is that something happens within it that c
 -->
 
 ### Money
-- [**The Psychology of Money<!--2021-->**](https://www.amazon.com/dp/0857199099): For most investors, dollar-cost averaging into low-cost index funds will provide the highest odds of long-term success.
+- [The Psychology of Money<!--2021-->](https://www.amazon.com/dp/0857199099): For most investors, dollar-cost averaging into low-cost index funds will provide the highest odds of long-term success.
 <!--
 - [The Wealthy Barber](http://www.amazon.com/dp/0761513116)
 - [Your Money or Your Life](http://www.amazon.com/dp/0143115766)
