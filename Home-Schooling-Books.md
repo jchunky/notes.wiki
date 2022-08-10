@@ -1,11 +1,12 @@
 ### Drawing
 - [Step-by-step Drawing Book](https://www.amazon.com/dp/140956519X) (age 5)
 
+<!--
 ### Encyclopedia
 - [Natural History](https://www.amazon.com/dp/0756667526) (age 5)
 - [Visual Encyclopedia](https://www.amazon.com/dp/1465499946) (age 9)
 - [The Way Things Work Now](https://www.amazon.com/dp/0544824385) (age 12)
-<!--
+----
 - [My Encyclopedia of Very Important Things](https://www.amazon.com/dp/146544968X) (age 5)
 - [One Million Things](https://www.amazon.com/dp/146548051X) (age 5)
 - [The Arts](https://www.amazon.com/dp/1465461787) (age 8)
@@ -16,21 +17,23 @@
 - [Philosophy](https://www.amazon.com/dp/0744029120) (age 11)
 -->
 
+<!--
 ### History
 - [Story of the World](https://www.amazon.com/dp/B074CCHY62) (grades 1-6)
 - [History of the World](https://www.amazon.com/dp/B08DKFWDKG) (grades 9-12)
 - [A Little History of the World](https://www.amazon.com/dp/0300197187) (age 13)
-<!--
+----
 - [Let's Get Gardening](https://www.amazon.com/dp/146548549X) (age 5)
 -->
 
 ### Language 
 - [Teach Your Child to Read in 100 Easy Lessons](https://www.amazon.com/dp/0671631985) (age 5)
-- [Phonics Pathways](https://www.amazon.com/dp/1118022432) (age 5)
 - [First Language Lessons](https://www.amazon.com/dp/B09GK1BQF3) (grades 1-4)
+<!--
+- [Phonics Pathways](https://www.amazon.com/dp/1118022432) (age 5)
 - [Merriam-Webster Children's Dictionary](https://www.amazon.com/dp/1465488820) (age 6)
 - [Merriam-Webster Collegiate Dictionary](https://www.amazon.com/dp/0877798095)
-<!--
+----
 - [First Illustrated Grammar And Punctuation](https://www.amazon.com/dp/1474924514) (age 8)
 - [Scholastic Pocket Dictionary of Synonyms, Antonyms, Homonyms](https://www.amazon.com/dp/0545426677) (age 8)
 - [Grammar for the Well-Trained Mind](https://www.amazon.com/s?k=%22grammar+well+trained%22+susan&i=stripbooks-intl-ship) (grades 5-8) 
@@ -41,8 +44,8 @@
 
 ### Math
 - [Singapore Math](https://www.amazon.com/s?i=stripbooks&rh=p_27%3ASingapore+Asian+Publishers) (grades 1-6)
-- [Jump at Home](https://www.amazon.com/s?k=jump+at+home+john+mighton&i=stripbooks) (grades 1-8)
 <!--
+- [Jump at Home](https://www.amazon.com/s?k=jump+at+home+john+mighton&i=stripbooks) (grades 1-8)
 - [How to Be Good at Math](https://www.amazon.com/dp/1465435751) (age 7)
 - [How to Be Good at Science](https://www.amazon.com/dp/1465473599) (age 9)
 - [What's the Point of Math?](https://www.amazon.com/dp/1465481737) (age 9)
