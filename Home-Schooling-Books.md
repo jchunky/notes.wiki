@@ -1,7 +1,5 @@
-<!--
 ### Drawing
 - [Step-by-step Drawing Book](https://www.amazon.com/dp/140956519X) (age 5)
--->
 
 <!--
 ### Encyclopedia
