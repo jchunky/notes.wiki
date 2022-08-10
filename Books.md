@@ -15,7 +15,7 @@ Big bang. Stars. Heavy metals. Planets. Life. Photosynthesis. Animals. Large org
 Assess the ethical value of all habits. Change your motivation to align with ethical value. Work continuously to close the gap between behavior and ethical value. True freedom is liberation from error and passion.</summary> 
 Think deeply, make pictures, name things, strip away until only the essential is left and identified. The Stoics held that virtue was knowledge. Wisdom is knowledge of good and bad; courage is knowledge of what to fear and what not to fear; moderation is knowledge of what to pursue and what to avoid; justice is knowledge of what to give or what not to give others.
   </details>
-- [**The Stoic Challenge<!--2019-->**](http://www.amazon.com/dp/0393652491): The stoic reframes all setbacks as tests from the stoic gods. The point of reframing is not to suffer setbacks while remaining calm. The point is to experience setbacks without suffering.
+- [The Stoic Challenge<!--2019-->](http://www.amazon.com/dp/0393652491): The stoic reframes all setbacks as tests from the stoic gods. The point of reframing is not to suffer setbacks while remaining calm. The point is to experience setbacks without suffering.
 <!--
 - [A Guide to the Good Life<!--2008->](https://www.amazon.com/dp/0195374614): An introduction to Stoic thinking.
 - [How to Think Like a Roman Emperor<!--2019->](https://www.amazon.com/dp/1250196620): So what. What next. Decatastrophizing language.  Always be polite. Honesty is valuable only if it benefits the listener. Imagine your role models always present with you. Write down the principles of your role models. 
@@ -57,7 +57,7 @@ Think deeply, make pictures, name things, strip away until only the essential is
 
 ### Culture
 - The Failures of Capitalism
-  - [**Pound Foolish<!--2012-->**](https://www.amazon.com/dp/1591844894): The idea of "personal finance" is a myth propagated by the personal finance industry.
+  - [Pound Foolish<!--2012-->](https://www.amazon.com/dp/1591844894): The idea of "personal finance" is a myth propagated by the personal finance industry.
   - [Drug Dealer, MD<!--2016-->](https://www.amazon.com/dp/1421421402):<details><summary>
 Recent phenomena: pain is dangerous, difference is psychopathology. Less able to tolerate pain.</summary> 
 Response to drug validates identity of addict. Mental illness is a means for institutions to exert control. Psychiatry becomes reductionist and moves from talk therapy to drug dispensation. Financial incentives. Millennials are the first generation to embrace better living through chemistry. Nothing was as rewarding as working. Maintaining income means perpetuating illness status. Professional patients. Social roles. Previously, patient role was to get better, and doctor role was to improve health of patient. Now, patient role is to earn income through illness, and doctor role is to maximize income of patient via diagnosis. Two changes: value of social security went up, and shift to emphasizing reported pain and distress. Victim narrative. Culture creates people who didn't exist before. Maiming for profit. Drug dealer pretending to be a doctor. Billing targets. Patient satisfaction surveys. Privacy laws. All addictive drugs work on the same brain reward pathway (marijuana, alcohol, opioids, heroin). Lies propagated by Big Pharma: opioids are effective for treating chronic pain, can't overdose on opioids, opioids aren't addictive. Neuroadaptation and the pleasure-pain balance. A hijacked brain takes over basic survival mechanisms to pursue addiction. Narcissistic injury and the primitive defense. Psychological defense mechanisms: passive aggression, projection, splitting, denial, wishful thinking, rationalization, humor. Insurance companies won't pay for addiction and mental illness. AA works. Building community works. Methadone works. 
@@ -331,7 +331,7 @@ Once upon a time people never expected love in their marriage, and they sought i
 
 ### Productivity
 - Create a wealth of attention
-  - [**Supernormal Stimuli<!--2010-->**](https://www.amazon.com/dp/039306848X): <details><summary>
+  - [Supernormal Stimuli<!--2010-->](https://www.amazon.com/dp/039306848X): <details><summary>
 Make the ordinary seem strange. Agriculture, population density, territoriality, capitalism, consumerism. Television is addictive because we are hardwired to seek adventure, athletics and social interaction, and to avoid expending unnecessary physical energy.</summary> 
 Internet and television create attention deficit disorder and low frustration response. Hunter-gatherer woman's body and mind both mature at 18. Because of diet, a modern-day woman's body matures at 12, and her brain matures at 20. Threat perception, double minority, overrated threats. Technology creates distance, which reduces the ability to see surrender signaling and the impact of an attack. Pseudospecies are illusory. Prolonged childhood facilitates strong identity formation based on subgroup. Politicians use propaganda to create national identity and hostility towards outsiders, and moral envy to create conflict between subgroups.
   </details> 
@@ -581,7 +581,7 @@ Reference stories, create memories. Stories give children practice in being brav
   </details>
 - Parent as servant leader
   - [The Continuum Concept<!--1975-->](https://www.amazon.com/dp/0201050714): An account of how the Yequana South American Indians raise their children. The Yequana hold their children continuously for the first year. They don't protect their children, and they don't coerce or make decisions for their children. The impact of these behaviors on the children is remarkable.
-  - [**NurtureShock<!--2009-->**](https://www.amazon.com/dp/0446504122): Teen rebellion: arguing vs lying. Teaching discipline: plan, verbalize, comparisons, spot errors, play prompts.
+  - [NurtureShock<!--2009-->](https://www.amazon.com/dp/0446504122): Teen rebellion: arguing vs lying. Teaching discipline: plan, verbalize, comparisons, spot errors, play prompts.
   - [No-Drama Discipline<!--2014-->](https://www.amazon.com/dp/0345548043):<details><summary>
 First connect, then redirect. Three questions: why did my child act this way? what lesson do you want to teach? how can you best teach it?</summary> 
 Three mindsight outcomes: insight (help kids understand their own feelings and their responses to difficult situations), empathy (give kids practice reflecting on how their actions impact others), repair (ask kids what they can do to make things right).
