@@ -20,7 +20,7 @@
   - [Bypass Medium Paywall with Incognito Mode](https://news.ycombinator.com/item?id=27263183)
   - [How to Disable Chrome Bookmarks Side Panel](https://www.howtogeek.com/794197/)
   - [How to Disable Chrome Reading List](https://www.howtogeek.com/719439/)
-- [GitX](https://github.com/rowanj/gitx): `brew cask install rowanj-gitx`
+- [GitX](https://github.com/gitx/gitx/releases)
 - Gmail
   - [Gmail Search Operators](https://support.google.com/mail/answer/7190?hl=en): In particular, `{}` braces for "OR", and `has:nouserlabels` are very useful for custom filters.
 - [Hub](https://hub.github.com/)
