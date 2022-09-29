@@ -394,13 +394,13 @@ Etiology vs teleology. Freedom is being disliked by other people. Listen to the 
   </details>
 - [**12 Rules for Life<!--2018-->**](https://www.amazon.com/dp/0345816021): How to live well? Take on the maximum responsibility you can bear.
 - [**Can't Hurt Me<!--2018-->**](https://www.amazon.com/dp/1544512287): All negative experience callouses the mind. You choose whether it creates bitterness or resilience.
-- [Your Turn<!--2021-->](https://www.amazon.com/dp/1250137772): How to be an adult. The difference between a child and an adult is that an adult holds himself accountable. How to mature = have to + learn + want; the problem is that helicopter parents eliminate the "have to". Flashlight: hand (intention), beam (attention), spotlight (awareness).
-- [Don't Trust Your Gut<!--2022-->](https://www.amazon.com/dp/0062880918): <details><summary>
+- [**Don't Trust Your Gut<!--2022-->**](https://www.amazon.com/dp/0062880918): <details><summary>
 What predicts romantic happiness? Whether people are happy with themselves before meeting their partner. Best partners: satisfaction with life, secure attachment style, conscientiousness, growth mindset. Happy couples are likely to be happy in the future. Unhappy couples are likely to be unhappy in the future.</summary> 
 The vast majority of decisions that parents make don't have an impact on children. There is only one decision that has a significant impact on children--neighborhood. Best neighborhoods: percent of residents who are college graduates, percent of two-parent households, percent of people who return their census forms. Having the right adult role models. Rich people own businesses; their businesses have a path to avoid ruthless price competition; their businesses have a path to avoid being dominated by a global behemoth.
   </details>
 
 <!--
+- [Your Turn<!--2021->](https://www.amazon.com/dp/1250137772): How to be an adult. The difference between a child and an adult is that an adult holds himself accountable. How to mature = have to + learn + want; the problem is that helicopter parents eliminate the "have to". Flashlight: hand (intention), beam (attention), spotlight (awareness).
 - [Unfuck Yourself<!--2016->](https://www.amazon.com/dp/0062803832):  <details><summary>
 How to eliminate negative self-talk and reframe struggle as opportunity. </summary> 
 I am willing. I am wired to win. I got this. I embrace the uncertainty. I am not my thoughts; I am what I do. I am relentless. I expect nothing and accept everything.
