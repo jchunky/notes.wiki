@@ -60,3 +60,9 @@
 - [Revitalizing a Cross-Functional Product Organization](http://www.se-radio.net/2018/10/se-radio-episode-340)
 - [The ScrumMaster - How to develop a team](https://www.youtube.com/watch?v=yuHuSHoZlmk)
 -->
+
+### Chelsea Troy
+- [A Framework for Addressing Technical Debt](https://www.youtube.com/watch?v=U35IY0zQJOw)
+- [Quantifying Technical Debt](https://chelseatroy.com/2021/01/14/quantifying-technical-debt/)
+- [Avoiding Technical Debt](https://chelseatroy.com/2021/01/18/avoiding-technical-debt/)
+- [Reducing Technical Debt](https://chelseatroy.com/2021/01/21/reducing-technical-debt/)
