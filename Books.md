@@ -256,7 +256,7 @@ CBT five-part model: situation, emotions, thoughts, body, behavior. Serenity pra
   </details> 
 
   - [**On Mental Toughness<!--2018-->**](http://www.amazon.com/dp/1633694364): <details><summary>Resilient people have certain traits. Tendency to orient towards the future and **focus on solutions**, rather than tendency to focus on the past and focus on problems. Physically strong. Always learning. Seek competition. Open to critique. Encourage debate.</summary>
-Find meaning in adversity. React optimistically to failure. Collaborate with others to generate solutions. Walk the floor to remain in touch with people and have access to their perspectives. Maintain good habits. Have mentors and proteges. Rooted in their values. Motivated by a higher cause. Reflect deeply.
+Find meaning in adversity. React optimistically to failure. Collaborate with others to generate solutions. Walk the floor to remain in touch with people and have access to their perspectives. Maintain good habits. Have mentors and proteges. Rooted in their values. Motivated by a higher cause. Reflect deeply. Participative management.
   </details> 
 
   - [Our Minds, Our Selves<!--2018-->](http://www.amazon.com/dp/069117508X): <details><summary>
