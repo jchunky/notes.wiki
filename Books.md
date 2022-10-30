@@ -396,6 +396,7 @@ Timing is often the biggest component of success; try different things until you
 All problems are interpersonal relationship problems. Separation of tasks: who will receive result of decision made. </summary> 
 Etiology vs teleology. Freedom is being disliked by other people. Listen to the voice of the larger community. Do not rebuke or praise. Horizontal relationships. Intervention vs assistance. Encouragement. Praise vs gratitude. We choose our problems and emotions to justify not taking on the challenge of changing our lifestyles. Inferiority complex. Superiority complex. Bragging of one's hardships. Two objectives: be self-reliant, live in harmony with society.
   </details>
+- [101 Essays That Will Change the Way You Think<!--2016-->](https://www.amazon.com/dp/1945796065): The way that non-resistance was intended to be practiced was by striking a fine balance between what you can and cannot control in your life. To put it metaphorically, it is to steer the ship along with the current, not against it. It does not mean to surrender all control or effort, it simply means to wield it more wisely.
 - [12 Rules for Life<!--2018-->](https://www.amazon.com/dp/0345816021): How to live well? Take on the maximum responsibility you can bear.
 - [Can't Hurt Me<!--2018-->](https://www.amazon.com/dp/1544512287): All negative experience callouses the mind. You choose whether it creates bitterness or resilience.
 - [**Don't Trust Your Gut<!--2022-->**](https://www.amazon.com/dp/0062880918): <details><summary>
