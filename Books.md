@@ -339,7 +339,6 @@ Once upon a time people never expected love in their marriage, and they sought i
 
 ### Productivity
 - Create a wealth of attention
-  - [**Digital Minimalism<!--2019-->**](https://www.amazon.com/dp/0525536515): We are losing the capacity for solace. High quality leisure. **Renunciation** creates more well being than the benefits of what is being renounced. This is only true if the person renouncing has a clear picture of what they value, and how the act of renunciation is optimizing for what they value.
   - [Supernormal Stimuli<!--2010-->](https://www.amazon.com/dp/039306848X): <details><summary>
 Make the ordinary seem strange. Agriculture, population density, territoriality, capitalism, consumerism. Television is addictive because we are hardwired to seek adventure, athletics and social interaction, and to avoid expending unnecessary physical energy.</summary> 
 Internet and television create attention deficit disorder and low frustration response. Hunter-gatherer woman's body and mind both mature at 18. Because of diet, a modern-day woman's body matures at 12, and her brain matures at 20. Threat perception, double minority, overrated threats. Technology creates distance, which reduces the ability to see surrender signaling and the impact of an attack. Pseudo-species are illusory. Prolonged childhood facilitates strong identity formation based on subgroup. Politicians use propaganda to create national identity and hostility towards outsiders, and moral envy to create conflict between subgroups.
