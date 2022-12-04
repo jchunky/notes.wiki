@@ -349,8 +349,8 @@ Internet and television create attention deficit disorder and low frustration re
   - [**Digital Minimalism<!--2019-->**](https://www.amazon.com/dp/0525536515): We are losing the capacity for solace. High quality leisure. **Renunciation** creates more well being than the benefits of what is being renounced. This is only true if the person renouncing has a clear picture of what they value, and how the act of renunciation is optimizing for what they value.
   - [How to Do Nothing<!--2019-->](https://www.amazon.com/dp/1612197493): Reframe: see that others may have a bad day or urgent needs. 3D Render. Digital news is context free: lacking connection to time and place. Self-discipline has no hope against the algorithms of social media; equally likely to use mindfulness to win against a chess AI. Manifest dismantling. Do-nothing farming.
   - [Indistractable<!--2019-->](https://www.amazon.com/dp/194883653X): <details><summary>
-Motivation is a desire to escape discomfort. Learn to deal with discomfort rather than attempting to escape it with distraction. Your belief about whether your willpower is limited or not becomes reality.</summary> 
-Without visibility into how you spend your time, colleagues and managers are more likely to distract you with superfluous tasks. Prevent distraction with (effort, price, identity) pacts. People need autonomy, competence and relatedness. Teach children to timebox their schedule.
+Motivation is a desire to escape discomfort. **Learn to deal with discomfort** rather than attempting to escape it with distraction. Your belief about whether your willpower is limited or not becomes reality.</summary> 
+Without visibility into how you spend your time, colleagues and managers are more likely to distract you with superfluous tasks. Prevent distraction with (effort, price, identity) pacts. People need autonomy, competence and relatedness. Teach children to **timebox** their schedule.
   </details>
 
   - [A Hunter-Gatherer's Guide to the 21st Century<!--2021-->](https://www.amazon.com/dp/0593086880): <details><summary>
