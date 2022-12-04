@@ -389,10 +389,7 @@ Emotions and excellence are contagious, so spend more time with the most positiv
   </details>
 
   - [Atomic Habits<!--2018-->](https://www.amazon.com/dp/0735211299): Identity and habits form a feedback loop. Point and call: make all habits conscious. Inventory and evaluate all habits. Habit stacking. One space, one use. Social norms. Fall in love with boredom.
-  - [Tiny Habits<!--2019-->](https://www.amazon.com/dp/0358362776): <details><summary>
-Steps in behavior design: clarify the aspiration; explore behavior options; match with specific behaviors; start tiny; find a good prompt; celebrate successes; troubleshoot, iterate, and expand.</summary> 
-Emotions and excellence are contagious, so spend more time with the most positive and successful people in your peer group. Develop competence. Be congruent. Enjoy connecting. Be curious. High performers love to develop influence with others. They enjoy connecting with people and learning how they think, what challenges the face, and what they are trying to stand for in this world. They also like sharing those things with others. They've discovered that it is by connecting with others that they learn more about themselves and the world.
-  </details>
+  - [Tiny Habits<!--2019-->](https://www.amazon.com/dp/0358362776): Steps in behavior design: clarify the aspiration; explore behavior options; match with specific behaviors; start tiny; find a good prompt; celebrate successes; troubleshoot, iterate, and expand.
 <!--
 - [Digital Barbarism<!--2009->](https://www.amazon.com/dp/0061733113)
 - [Margin](http://www.amazon.com/dp/1576836827): The amount of genuine leisure available in a society is generally in inverse proportion to the amount of labor-saving machinery it employs. -- E. F. Schumacher
