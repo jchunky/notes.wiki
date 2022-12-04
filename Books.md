@@ -386,6 +386,11 @@ Fact questions vs theme questions. Pre-read. Summarize each paragraph in the mar
 - Be intentional about your habits
   - [Eat That Frog<!--2001-->](https://www.amazon.com/dp/162656941X): Use technology to eliminate distraction.
   - [**The Miracle Morning<!--2012-->**](https://www.amazon.com/dp/097901977X): Keep a **metrics journal**. Develop self-awareness. Change your relationship with yourself to intentionally become the person you want to be.
+  - [**The One Thing<!--2012-->**](https://www.amazon.com/dp/1885167776): <details><summary>
+Extraordinary results are directly determined by how narrow you can make your focus. Success is actually a short race--a sprint fueled by discipline just long enough for habit to kick in and take over.</summary> 
+Accountable people achieve results others only dream of. Highly successful people are clear about their role in the events of their life. The single most important difference between amateurs and elite performers is that future elite performers seek out teachers and coaches and engage in supervised training.
+  </details>
+
   - [**Better Than Before<!--2015-->**](https://www.amazon.com/dp/1444769014): **Know thyself.** Do only once or every day.
   - [High Performance Habits<!--2017-->](https://www.amazon.com/dp/1401964117): <details><summary>
 Envision the future four: self, social, skills, service. Have vision and consistently set clear intentions for who you want to be each day, how you want to interact with others, what skills you must develop to win in the future, and how you can make a difference and serve with excellence.</summary> 
