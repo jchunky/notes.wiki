@@ -547,7 +547,7 @@ What makes a piece of writing a story is that something happens within it that c
 ### Business
 - Build effective teams
   - [Extreme Programming Explained<!--1999-->](http://www.amazon.com/dp/0321278658): Use test-driven development, pairing programming, refactoring, and simple design to build sustainable software.
-  - [**The Five Dysfunctions of a Team<!--2002-->**](https://www.amazon.com/dp/0787960756): Many teams never overcome "avoid conflict". Only teams that can engage in **catalytic conflict** have a hope of becoming strong teams.
+  - [The Five Dysfunctions of a Team<!--2002-->](https://www.amazon.com/dp/0787960756): Many teams never overcome "avoid conflict". Only teams that can engage in **catalytic conflict** have a hope of becoming strong teams.
   - [**Extreme Ownership<!--2015-->**](https://www.amazon.com/dp/1250183863): Cover and move. Simple. Prioritize and execute. Decentralized command. Ask questions until you understand the 'why'. Propagate the 'why' to others. Place the **shared mission above personal agendas** (yours and others).
   - [Nine Lies About Work<!--2019-->](https://www.amazon.com/dp/1633696308): Why corporate management is ineffective. How, instead, to cultivate great teams.
   - [**A World Without Email<!--2021-->**](https://www.amazon.com/dp/0525536558): <details><summary>
