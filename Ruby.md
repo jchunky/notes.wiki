@@ -29,7 +29,6 @@
 ### Katas
 - [English Number](https://github.com/jchunky/english_number_kata)
 - [Exos](https://github.com/jchunky/exos)
-- [Fantasy Battle](https://github.com/jchunky/FantasyBattle-Refactoring-Kata)
 - [Gilded Rose](https://github.com/jchunky/GildedRose-Refactoring-Kata)
 - [Medicine Clash](https://github.com/jchunky/KataMedicineClash)
 - [Parrot](https://github.com/jchunky/Parrot-Refactoring-Kata)
@@ -44,6 +43,7 @@
 - [Emily Bache: Refactoring Katas](https://github.com/emilybache)
 - [Data Munging](http://codekata.com/kata/kata04-data-munging/)
 - [Diamond](https://github.com/jchunky/DiamondKata)
+- [Fantasy Battle](https://github.com/jchunky/FantasyBattle-Refactoring-Kata)
 - [Fp4rd](https://github.com/jchunky/fp4rd)
 - [Racing Car](https://github.com/jchunky/Racing-Car-Katas)
 - [Statement](https://github.com/jchunky/statement_kata)
