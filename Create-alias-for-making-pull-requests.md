@@ -1,6 +1,6 @@
 1. Install hub:
     ```
-    brew install hub
+    brew install gh
     ```
 2. Create a github personal access token:
     1. Go here:
@@ -19,9 +19,7 @@
     ```
 5. Add this entry to your shell config (e.g. ~/.zshrc):
     ```
-    function mkpr {
-      BRANCH_NAME=$(git rev-parse --abbrev-ref HEAD);
-      hub pull-request -m "${BRANCH_NAME}"
-    }
+    alias mkpr='gh pr create -f'
+    alias vwpr='mkpr; gh pr view --web'
 
     ```
