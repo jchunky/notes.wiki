@@ -17,7 +17,7 @@
     ```
     git remote set-head origin main
     ```
-5. Add this entry to your shell config (e.g. ~/.zshrc):
+5. Add this lines to your shell config (e.g. ~/.zshrc):
     ```
     alias mkpr='gh pr create -f'
     alias vwpr='mkpr; gh pr view --web'
