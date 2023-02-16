@@ -798,6 +798,7 @@ Genes could determine aggression, altruism, and other behaviors. Heredity intera
   - [Parenthesis<!--2021->](https://www.amazon.com/dp/1603094814): Young woman with epileptic seizures recounts her period of illness and recovery.
   - [Sylvie<!--2021->](https://www.amazon.com/dp/1536207632): Girl in France discovers her love of teaching and art.
   - [The Secret to Superhuman Strength<!--2021->](https://www.amazon.com/dp/0544387651)
+  - [Smahtguy: the life and times of Barney Frank<!--2022->]()
 -->
 
 <!--
@@ -841,12 +842,14 @@ Increases in productivity happen because labor got cheaper. Mill: use taxation t
 ### Children's Books for Adults
 - [At the Back of the North Wind<!--1864->](https://www.amazon.com/dp/0375413359)
 - [The Wonder Clock<!--1887->](https://www.amazon.com/dp/048621446X)
+- [A Wizard of Earth Sea<!--1968->]()
 - [The Veil of Snows<!--1997->](https://www.amazon.com/dp/0670874914)
 - [MirrorMask<!--2008->]()
 - [Stonecutter<!--2009->]()
 - [East of the Sun, West of the Moon<!--2013->]()
 - [Hansel and Gretel<!--2014->]()
 - [The Broken Mirror<!--2017->]()
+- [Where the Mountain Meets the Moon<!--20??->]()
 - [The Unwinding<!--2021->]()
 -->
 
