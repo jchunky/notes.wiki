@@ -44,7 +44,6 @@ Avoid needless cruelty. Utilitarianism. Hedonism. Integrity. Deontology: followi
   </details>
 - [The Story of a Soul<!--1898-->](https://www.amazon.com/dp/0385029039)
 - [Surely You're Joking, Mr. Feynman<!--1985-->](https://www.amazon.com/dp/0393019217)
-- [When Breath Becomes Air<!--2016-->](http://www.amazon.com/dp/081298840X)
 <!--
 - [Words of the Dragon<!--1997->](https://www.amazon.com/dp/0804850003)
 - [Moneyball<!--2003->](https://www.amazon.com/dp/0393324818)
@@ -53,6 +52,7 @@ Avoid needless cruelty. Utilitarianism. Hedonism. Integrity. Deontology: followi
 - [What I Talk About When I Talk About Running<!--2008->](https://www.amazon.com/dp/0307269191): Pain is inevitable, suffering is optional. Do not mix friends, and work, and sex. Run every day to compensate for the toxicity of writing.
 - [Pimp<!--2011->](https://www.amazon.com/dp/1451617135)
 - [Hillbilly Elegy<!--2016->](https://www.amazon.com/dp/0062300547)
+- [When Breath Becomes Air<!--2016->](http://www.amazon.com/dp/081298840X)
 - [Arbitrary Stupid Goal<!--2017->](https://www.amazon.com/dp/0374105863)
 - [Elon Musk<!--2017->](https://www.amazon.com/dp/0062463276)
 - [Educated<!--2018->](https://www.amazon.com/dp/0399590501)
