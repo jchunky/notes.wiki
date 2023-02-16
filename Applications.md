@@ -58,7 +58,7 @@
 - [Postgres.app](http://postgresapp.com/): Simple Mac Postgres server.
 - [Scroll Reverser](https://pilotmoon.com/scrollreverser/): Quickly toggle scroll direction.
 - [Spectacle](https://www.spectacleapp.com/): Move and resize windows with keyboard shortcuts.
-- [UMLGraph](http://www.umlgraph.org/): Declarative drawing of UML diagrams.
+- [UMLGraph](https://www.spinellis.gr/umlgraph/): Declarative drawing of UML diagrams.
   - [Ant build file for UMLGraph](http://gist.github.com/326158)
   - UMLGraph recognizes [X-Windows Colors](http://cubit.sandia.gov/help-version8.1/Appendix/X-Windows_Colors.html).
 - [VirtualBox](https://www.virtualbox.org/): Free VM software.
