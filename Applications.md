@@ -27,6 +27,7 @@
   - [[Create alias for making pull requests]]
 - [KeepingYouAwake](https://github.com/newmarcel/KeepingYouAwake#keepingyouawake): Keep Mac awake.
 - [pgAdmin](https://www.pgadmin.org/): SQL client.
+- [PlantUML](https://plantuml.com/): Declarative drawing of UML diagrams.
 - [Rectangle](https://github.com/rxhanson/Rectangle): Move and resize windows with keyboard shortcuts.
 - [Sourcetree](https://www.sourcetreeapp.com/): Git client.
 - [iTerm2](http://iterm2.com/): Replaces Terminal on my Mac.
