@@ -11,6 +11,10 @@ Big bang. Stars. Heavy metals. Planets. Life. Photosynthesis. Animals. Large org
 
 ### Philosophy <!--7th century bc-->
 - [Tao Te Ching<!---600-->](https://www.amazon.com/dp/1250209064): Taoism seeks harmony by freeing the individual from the caustic effects of judgmental thinking, desire, and greed.
+- [Meditations<!--180-->](http://www.amazon.com/dp/B006QV7YN8): <details><summary>
+Assess the ethical value of all habits. Change your motivation to align with ethical value. Work continuously to close the gap between behavior and ethical value. True freedom is liberation from error and passion.</summary> 
+Think deeply, make pictures, name things, strip away until only the essential is left and identified. The Stoics held that virtue was knowledge. Wisdom is knowledge of good and bad; courage is knowledge of what to fear and what not to fear; moderation is knowledge of what to pursue and what to avoid; justice is knowledge of what to give or what not to give others.
+  </details>
 - [The Stoic Challenge<!--2019-->](http://www.amazon.com/dp/0393652491): The stoic reframes all setbacks as tests from the stoic gods. The point of reframing is not to suffer setbacks while remaining calm. The point is to experience setbacks without suffering.
 - [How to Be Perfect<!--2022-->](https://www.amazon.com/dp/059319148X): <details><summary>
 The big 3: virtue ethics, deontology, utilitarianism. Virtuous people are flourishing. The path to becoming virtuous is to practice virtue...habituation. Every virtue must be in balance: no deficit, no excess. Be pliable: constant learning, constant trying, constant searching. Practicing virtue makes us flexible, inquisitive, adaptable, and better people.</summary> 
@@ -36,10 +40,6 @@ Avoid needless cruelty. Utilitarianism. Hedonism. Integrity. Deontology: followi
 -->
 
 ### Biography 
-- [Meditations<!--180-->](http://www.amazon.com/dp/B006QV7YN8): <details><summary>
-Assess the ethical value of all habits. Change your motivation to align with ethical value. Work continuously to close the gap between behavior and ethical value. True freedom is liberation from error and passion.</summary> 
-Think deeply, make pictures, name things, strip away until only the essential is left and identified. The Stoics held that virtue was knowledge. Wisdom is knowledge of good and bad; courage is knowledge of what to fear and what not to fear; moderation is knowledge of what to pursue and what to avoid; justice is knowledge of what to give or what not to give others.
-  </details>
 - [The Autobiography of Benjamin Franklin<!--1791-->](https://www.amazon.com/dp/0393935612): <details><summary>Franklin's virtues: 1. Temperance: Eat not to dulness. Drink not to elevation. 2. Silence: Speak not but what may benefit others or your self. Avoiding trifling conversation. 3. Order: Let all your things have their places. Let each part of your business have its time. </summary>4. Resolution: Resolve to perform what you ought. Perform without fail what you resolve. 5. Frugality: Make no expense but to do good to others or yourself (i.e. waste nothing). 6. Industry: Lose no time. Be always employed in something useful. Cut off all unnecessary actions. 7. Sincerity: Use no hurtful deceit. Think innocently and justly; and, if you speak; speak accordingly. 8. Justice: Wrong none, by doing injuries or omitting the benefits that are your duty. 9. Moderation: Avoid extremes. Forbear resenting injuries so much as you think they deserve. 10. Cleanliness: Tolerate no uncleanness in body, clothes or habitation. 11. Tranquility: Be not disturbed at trifles, or at accidents common or unavoidable. 12. Chastity: Rarely use venery but for health or offspring; never to dulness, weakness, or the injury of your own or another's peace or reputation. 13. Humility: Imitate Jesus and Socrates.
   </details>
 - [The Story of a Soul<!--1898-->](https://www.amazon.com/dp/0385029039)
