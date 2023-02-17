@@ -36,6 +36,7 @@
   - [[Configure RubyMine Keyboard Shortcuts in iTerm2]]
 - [RubyMine](https://www.jetbrains.com/ruby/): Ruby IDE.
   - [CamelCase](https://plugins.jetbrains.com/plugin/7160-camelcase): Switch easily between kebab-case, SNAKE_CASE, PascalCase, camelCase, snake_case or space case. 
+    - Configure plugin: Preferences -> Editor -> Camel Case
   - [[Configure Sublime Keyboard Shortcuts in RubyMine]]
   - Disable extraneous RubyMine plugins
   - [Enable mnemonics](https://stackoverflow.com/questions/44542792/how-to-access-mnemonics-in-intellij-2017-on-mac/44543906#44543906): For enabling keyboard shortcuts in dialog prompts during refactoring.
