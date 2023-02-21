@@ -35,7 +35,7 @@
   - Open new tabs in iTerm in the current directory: iTerm2 -> Preferences -> Profiles -> General -> Working Directory -> Reuse previous session's directory.
   - [[Configure RubyMine Keyboard Shortcuts in iTerm2]]
 - [RubyMine](https://www.jetbrains.com/ruby/): Ruby IDE.
-  - [CamelCase](https://plugins.jetbrains.com/plugin/7160-camelcase): Switch easily between kebab-case, SNAKE_CASE, PascalCase, camelCase, snake_case or space case. 
+  - [CamelCase](https://plugins.jetbrains.com/plugin/7160-camelcase): Switch easily between SNAKE_CASE, PascalCase, camelCase, snake_case. 
     - Configure plugin: Preferences -> Editor -> Camel Case
   - [[Configure Sublime Keyboard Shortcuts in RubyMine]]
   - Disable extraneous RubyMine plugins
