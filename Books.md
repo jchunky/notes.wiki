@@ -783,6 +783,12 @@ Genes could determine aggression, altruism, and other behaviors. Heredity intera
 - Biography
   - [Fun Home<!--2007->]()
   - [Are You My Mother?<!--2013->]()
+  - [The Secret to Superhuman Strength<!--2021->](https://www.amazon.com/dp/0544387651)
+  - [March<!--2013->](https://www.amazon.com/dp/B07JJKYJ3T): John Lewis using non-violent sit-ins to protest racism.
+  - [Run<!--2021->](https://www.amazon.com/dp/141973069X): John Lewis after his time as an activist.
+  - [Smahtguy: the life and times of Barney Frank<!--2022->]()
+  - [Verissimus<!--2022->]()
+  ----
   - [Belonging<!--2018->](https://www.amazon.com/dp/1476796629): A German woman realizes her family was ignoble during World War II.
   - [The Best We Could Do<!--2018->](https://www.amazon.com/dp/1419718789): A family emigrates from Vietnam to the US.
   - [Dear Scarlet<!--2019->](https://www.amazon.com/dp/1551527650): Postpartum depression.
@@ -797,9 +803,6 @@ Genes could determine aggression, altruism, and other behaviors. Heredity intera
   - [My Begging Chart<!--2021->](https://www.amazon.com/dp/1770464581): Woman with depression and MS captures mundane and funny moments of life.
   - [Parenthesis<!--2021->](https://www.amazon.com/dp/1603094814): Young woman with epileptic seizures recounts her period of illness and recovery.
   - [Sylvie<!--2021->](https://www.amazon.com/dp/1536207632): Girl in France discovers her love of teaching and art.
-  - [The Secret to Superhuman Strength<!--2021->](https://www.amazon.com/dp/0544387651)
-  - [Smahtguy: the life and times of Barney Frank<!--2022->]()
-  - [Verissimus<!--2022->]()
 -->
 
 <!--
@@ -819,8 +822,6 @@ Genes could determine aggression, altruism, and other behaviors. Heredity intera
 - [The Swamp]
 - [Tono Monogatari]: Woman rewarded with magic rice cup for refraining from stealing.
 - [Yvain, the Knight of the Lion]
-- [March<!--2013->](https://www.amazon.com/dp/B07JJKYJ3T): John Lewis using non-violent sit-ins to protest racism.
-- [Run<!--2021->](https://www.amazon.com/dp/141973069X): John Lewis after his time as an activist.
 - [Open Borders<!--2019->](https://www.amazon.com/dp/1250316979): The science and ethics of immigration.
 - [Sapiens: A Graphic History<!--2020->](https://www.amazon.com/dp/0063055082)
 - [Introducing Logic<!--2001->](http://www.amazon.com/dp/1848310129): <details><summary>
