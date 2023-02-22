@@ -639,7 +639,7 @@ Three mindsight outcomes: insight (help kids understand their own feelings and t
   - [Grit<!--2016-->](https://www.amazon.com/dp/1501111108): How to cultivate persistence and hard work.
   - [Dedicated<!--2021-->](https://www.amazon.com/dp/1982140909):<details><summary>
 Fears: regret, association, missing out. Long-haul heroes vs dragon slayers. Arcadians, utopians. People want novelty, flexibility, authenticity without paralysis, anomie, shallowness. Boomers vs stickers.</summary> 
-The taste gap. Novelty vs purpose. Threats to depth: boredom, distraction, uncertainty, temptation, mission creep, pain, exhaustion. Vows of poverty. Dull the highs and the lows. Purpose, friends, depth.
+The taste gap. Novelty vs purpose. Threats to depth: boredom, distraction, uncertainty, temptation, mission creep, pain, exhaustion. Vows of poverty. Dull the highs and the lows. Purpose, friends, depth. Anomie is the lack of community, cultural norms, moral guidance, rules, and the accountability that comes with being part of a mission-driven community. Building virtue is the art of balancing extremes.
   </details> 
 
 <!--
