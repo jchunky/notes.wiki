@@ -822,11 +822,14 @@ Genes could determine aggression, altruism, and other behaviors. Heredity intera
 - [Solutions and Other Problems]: Women recognizes the meaninglessness of dance, music, movies.
 - [The Adventures of Johnny Bunko<!--2008->](https://www.amazon.com/dp/1594482918)
 - [The Book Tour]
+- [The History of Science Fiction]
 - [The Life-Changing Manga of Tidying Up<!--2017->](https://www.amazon.com/dp/0399580530)
 - [The Loneliness of the Long-Distance Cartoonist]: Being a narcissistic overly-sensitive cartoonist.
 - [The Man Without Talent]
+- [The Middle Ages]
 - [The Swamp]
 - [Tono Monogatari]: Woman rewarded with magic rice cup for refraining from stealing.
+- [Two Heads]
 - [Yvain, the Knight of the Lion]
 - [Open Borders<!--2019->](https://www.amazon.com/dp/1250316979): The science and ethics of immigration.
 - [Sapiens: A Graphic History<!--2020->](https://www.amazon.com/dp/0063055082)
