@@ -812,6 +812,22 @@ Genes could determine aggression, altruism, and other behaviors. Heredity intera
 -->
 
 <!--
+### Graphic Novel - Non-Fiction
+- [The History of Science Fiction]
+- [The Middle Ages]
+- [Two Heads]
+- [Open Borders<!--2019->](https://www.amazon.com/dp/1250316979): The science and ethics of immigration.
+- [Sapiens: A Graphic History<!--2020->](https://www.amazon.com/dp/0063055082)
+- [Introducing Logic<!--2001->](http://www.amazon.com/dp/1848310129): <details><summary>
+Scientific method is not powerful because of deduction or induction; it's powerful because of disconfirmation. Fuzzy logic enables electronic keyboards and text search. Some paradoxes are created by mixing types (language vs metalanguage).</summary>
+Neural nets and the human brain are good for pattern recognition, but poor at math and symbolic manipulation. Language has innate grammar. The human brain is a logic engine for rational decision making.
+  </details>  
+- [Capitalism<!--2019->](https://www.amazon.com/dp/1785785141): <details><summary>Knights Templar became the first bankers. Trade. Merchants. Colonialism. Stocks. Hobbes: primacy of the individual, and the Social Contract. Locke: private property. Smith: the invisible hand. Specialization of skills. Free trade. The slave trade. Industrialization. The Opium Wars.</summary> 
+Increases in productivity happen because labor got cheaper. Mill: use taxation to fund education, health to satisfy Utilitarianism. Slums. The Great Famine. Voting rights. Marx: history of class struggle. Liberal democratic politics always favors the individual with the most money. Marx predicts 1) dominance of capitalism, 2) technological advance due to capitalism, 3) demise of capitalism, since increasing profits is unsustainable. Three ways to increase profits: expand market, increase level of exploitation, improve technology. Britain and France were the imperial nations. USA, Germany, and Japan became non-imperialist capitalist nations. Production line. The Crash and the Great Depression. The New Deal. Keynes: money has to keep circulating. State capitalism: China, Singapore, South Korea, Germany. Friedman: Monetarism. Post-industrial society: dominated by consumers in hedonistic chase after instant gratification. Service economy. Information and knowledge society. Rise of intangible assets (e.g. software, databases, patents, movies, music, market research, brands): scalability, sunkenness, spillovers, synergies. Low paid jobs don't have a lot of routine. Middle income jobs are full of rote tasks. The Gig Economy. The Protestant ethics was a project of rationalizing social existence. Employees and customers became a means to profits. Constant push to make workers more productive, and extract more sales from customers. Goods have become completely disposable in an everlasting race in adoration on the new. Education is the only means to realize the totalitarian elements embedded in consumer culture. A side-effect of mass culture is the gradual disappearance of any "serious" art, art which can criticize and transform social reality. As things become increasingly commodified, the spectacle comes to permeate the whole culture. Debates of party politics and theories of so-called alternative lifestyles are in fact doing nothing but offering the same basic system--they are nothing but a commodity in a new spectacular wrapper. In modernity, people are not related to any location, history or value system. Whatever value life may have had has been completely taken over by mass culture that pervades all areas of life. The core values of capitalism: desire, egotism, greed. Capitalism fails to recognize the value of women's unpaid labor, rain forests, and the costs of pollution, depletion of fish stocks. Rawls: Veil of Ignorance. Difference Principle: greatest benefit to the least-advantaged. Inherited wealth is increasingly important.
+  </details> 
+-->
+
+<!--
 ### Graphic Novel - Miscellaneous
 - [Beowulf]
 - [Killing and Dying]
@@ -822,24 +838,12 @@ Genes could determine aggression, altruism, and other behaviors. Heredity intera
 - [Solutions and Other Problems]: Women recognizes the meaninglessness of dance, music, movies.
 - [The Adventures of Johnny Bunko<!--2008->](https://www.amazon.com/dp/1594482918)
 - [The Book Tour]
-- [The History of Science Fiction]
 - [The Life-Changing Manga of Tidying Up<!--2017->](https://www.amazon.com/dp/0399580530)
 - [The Loneliness of the Long-Distance Cartoonist]: Being a narcissistic overly-sensitive cartoonist.
 - [The Man Without Talent]
-- [The Middle Ages]
 - [The Swamp]
 - [Tono Monogatari]: Woman rewarded with magic rice cup for refraining from stealing.
-- [Two Heads]
 - [Yvain, the Knight of the Lion]
-- [Open Borders<!--2019->](https://www.amazon.com/dp/1250316979): The science and ethics of immigration.
-- [Sapiens: A Graphic History<!--2020->](https://www.amazon.com/dp/0063055082)
-- [Introducing Logic<!--2001->](http://www.amazon.com/dp/1848310129): <details><summary>
-Scientific method is not powerful because of deduction or induction; it's powerful because of disconfirmation. Fuzzy logic enables electronic keyboards and text search. Some paradoxes are created by mixing types (language vs metalanguage).</summary>
-Neural nets and the human brain are good for pattern recognition, but poor at math and symbolic manipulation. Language has innate grammar. The human brain is a logic engine for rational decision making.
-  </details>  
-- [Capitalism<!--2019->](https://www.amazon.com/dp/1785785141): <details><summary>Knights Templar became the first bankers. Trade. Merchants. Colonialism. Stocks. Hobbes: primacy of the individual, and the Social Contract. Locke: private property. Smith: the invisible hand. Specialization of skills. Free trade. The slave trade. Industrialization. The Opium Wars.</summary> 
-Increases in productivity happen because labor got cheaper. Mill: use taxation to fund education, health to satisfy Utilitarianism. Slums. The Great Famine. Voting rights. Marx: history of class struggle. Liberal democratic politics always favors the individual with the most money. Marx predicts 1) dominance of capitalism, 2) technological advance due to capitalism, 3) demise of capitalism, since increasing profits is unsustainable. Three ways to increase profits: expand market, increase level of exploitation, improve technology. Britain and France were the imperial nations. USA, Germany, and Japan became non-imperialist capitalist nations. Production line. The Crash and the Great Depression. The New Deal. Keynes: money has to keep circulating. State capitalism: China, Singapore, South Korea, Germany. Friedman: Monetarism. Post-industrial society: dominated by consumers in hedonistic chase after instant gratification. Service economy. Information and knowledge society. Rise of intangible assets (e.g. software, databases, patents, movies, music, market research, brands): scalability, sunkenness, spillovers, synergies. Low paid jobs don't have a lot of routine. Middle income jobs are full of rote tasks. The Gig Economy. The Protestant ethics was a project of rationalizing social existence. Employees and customers became a means to profits. Constant push to make workers more productive, and extract more sales from customers. Goods have become completely disposable in an everlasting race in adoration on the new. Education is the only means to realize the totalitarian elements embedded in consumer culture. A side-effect of mass culture is the gradual disappearance of any "serious" art, art which can criticize and transform social reality. As things become increasingly commodified, the spectacle comes to permeate the whole culture. Debates of party politics and theories of so-called alternative lifestyles are in fact doing nothing but offering the same basic system--they are nothing but a commodity in a new spectacular wrapper. In modernity, people are not related to any location, history or value system. Whatever value life may have had has been completely taken over by mass culture that pervades all areas of life. The core values of capitalism: desire, egotism, greed. Capitalism fails to recognize the value of women's unpaid labor, rain forests, and the costs of pollution, depletion of fish stocks. Rawls: Veil of Ignorance. Difference Principle: greatest benefit to the least-advantaged. Inherited wealth is increasingly important.
-  </details> 
 -->
 
 <!--
