@@ -2,6 +2,7 @@
 - [Codecademy](http://www.codecademy.com)
 - [Exercism](http://exercism.org/)
 - [LeetCode](https://leetcode.com/)
+- [RubyMonk](https://rubymonk.com/)
 <!--
 - [Advent of Code](https://adventofcode.com/)
 - [CodeCombat](http://codecombat.com)
@@ -13,7 +14,6 @@
 - [Project Euler](https://projecteuler.net/)
 - [Rubeque](http://www.rubeque.com/problems)
 - [Ruby Koans](http://rubykoans.com/)
-- [RubyMonk](https://rubymonk.com/)
 - [Ruby Warrior](https://github.com/ryanb/ruby-warrior)
 -->
 
