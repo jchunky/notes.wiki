@@ -205,6 +205,7 @@
 
 ### Ruby Books
 - [Head First Ruby<!--2015-->](https://www.amazon.com/dp/1449372651)
+- [The Well-Grounded Rubyist<!--2019-->](https://www.amazon.com/dp/1617295213)
 - [99 Bottles of OOP<!--2016-->](https://www.sandimetz.com/99bottles)
   - [Code](https://exercism.org/tracks/ruby/exercises/beer-song)
 - [Metaprogramming Ruby 2<!--2014-->](https://pragprog.com/titles/ppmetr2/metaprogramming-ruby-2/)
