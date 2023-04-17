@@ -696,14 +696,14 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
 - [Ultimate Book of Card Games](https://www.amazon.com/dp/0811866424)
 -->
 
-<!--
 ### Fantasy
-- [Mistborn<!--2002->](https://www.amazon.com/dp/076531178X)
-- [The Name of the Wind<!--2007->](https://www.amazon.com/dp/1473223075)
-- [The Way of Kings<!--2010->](https://www.amazon.com/dp/0765326353)
-- [The Emperor's Soul<!--2012->](https://www.amazon.com/dp/1616960922)
-- [Uprooted<!--2015->](https://www.amazon.com/dp/0804179034)
--->
+- [Mistborn<!--2002-->](https://www.amazon.com/dp/076531178X)
+- [The Name of the Wind<!--2007-->](https://www.amazon.com/dp/1473223075)
+- [The Way of Kings<!--2010-->](https://www.amazon.com/dp/0765326353)
+- [The Emperor's Soul<!--2012-->](https://www.amazon.com/dp/1616960922)
+- [Uprooted<!--2015-->](https://www.amazon.com/dp/0804179034)
+- [The House in the Cerulean Sea<!--2020-->](https://www.amazon.com/dp/1250217288)
+
 <!--
 ----6
 - [The Lies of Locke Lamora<!--2006->]()
@@ -717,25 +717,24 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
 - [Spinning Silver<!--2018->]()
 -->
 
-<!--
 ### Science Fiction
 
-- [I, Robot<!--1950->](https://www.amazon.com/dp/0008279551)
-- [Foundation<!--1951->](https://www.amazon.com/dp/0593497481)
-- [Dune<!--1965->](https://www.amazon.com/dp/044100590X)
-- [Ender's Game<!--1985->](https://www.amazon.com/dp/0765394863)
-- [Stories of Your Life and Others<!--2002->](https://www.amazon.com/dp/1101972122)
-- [Ready Player One<!--2011->](https://www.amazon.com/dp/030788743X)
-- [Wool<!--2012->](https://www.amazon.com/dp/0358447836)
-- [All Systems Red<!--2017->](https://www.amazon.com/dp/1250214718)
-- [Exhalation<!--2019->](https://www.amazon.com/dp/1101947888)<!--Entropy. AI emergence as children being nurtured. Multiple dimensions as source of addiction. Self-deception in personal narratives. Evidence of both God and that we are not the center. Proof that we have no free will.->
--->
+- [I, Robot<!--1950-->](https://www.amazon.com/dp/0008279551)
+- [Foundation<!--1951-->](https://www.amazon.com/dp/0593497481)
+- [Dune<!--1965-->](https://www.amazon.com/dp/044100590X)
+- [Ender's Game<!--1985-->](https://www.amazon.com/dp/0765394863)
+- [Stories of Your Life and Others<!--2002-->](https://www.amazon.com/dp/1101972122)
+- [Ready Player One<!--2011-->](https://www.amazon.com/dp/030788743X)
+- [Wool<!--2012-->](https://www.amazon.com/dp/0358447836)
+- [Red Rising<!--2014-->]()
+- [All Systems Red<!--2017-->](https://www.amazon.com/dp/1250214718)
+- [Exhalation<!--2019-->](https://www.amazon.com/dp/1101947888)<!--Entropy. AI emergence as children being nurtured. Multiple dimensions as source of addiction. Self-deception in personal narratives. Evidence of both God and that we are not the center. Proof that we have no free will.->
+
 <!--
 ----6
 - [Stranger in a Strange Land<!--1961->]()
 - [The Dispossessed<!--1974->]()
 - [Neuromancer<!--1984->]()
-- [Red Rising<!--2014->]()
 ----5
 - [More Than Human<!--1953->](http://www.amazon.com/dp/0375703713)
 - [Diamond Age<!--1995->]()
