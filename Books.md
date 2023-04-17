@@ -381,6 +381,7 @@ Existential angst leads people to pack their lives with as much experience as po
   </details> 
 
 - Eliminate clutter
+
   - [Getting Things Done<!--2001-->](http://www.amazon.com/dp/0143126563): The brain is a poor tool for holding to do lists.
   - [The Life-Changing Magic of Tidying Up<!--2011-->](https://www.amazon.com/dp/1607747308): Minimalism plus optimizing for joy.
   - [Spark Joy<!--2016-->](https://www.amazon.com/dp/1607749726): Optimize for joy. Most people have three categories: things you love, things you don't love, and things you have to keep. Marie Kondo refuses to accept the third category. This uncompromising attitude allows her to optimize for joy in creative and surprisingly effective ways.
@@ -388,6 +389,7 @@ Existential angst leads people to pack their lives with as much experience as po
 Minimize number of words. One line per item. Habit tracking. Prefer concrete over abstract.</summary> 
 Success and improvement is empty and addictive if not connected to meaning and purpose. Pleasure used to be rare; now, it's a commodity. Contentedness is a byproduct of personal industry. Meaning is found in passion. Passion is found in curiosity. Safely indulge curiosity, try things on for size, without wasting time. Prefer small changes. Use the structure and urgency of time boxing to create flow. Focus on process, not goals/outcomes/achievements. Express gratitude: dig deep each day to find something new to be thankful for. Challenge yourself: what to learn, why, how, baby steps. Understand the value of mundane chores. Face challenge: 5 whys, brainstorm options, pick option based on enthusiasm, breakdown option into baby steps. Wabi-sabi: celebrate imperfection.
   </details>
+  - [Love Your Home Again<!--2022-->](http://www.amazon.com/dp/1797216872)
 - Read well
   - [**How to Read a Book<!--1940-->**](https://www.amazon.com/dp/0671212095): How to read non-fiction efficiently.
   - [The Well-Educated Mind<!--2003-->](https://www.amazon.com/dp/039308096X): How to participate in the great human conversation. Keep a reading journal. Only write one sentence per chapter. Write a succinct and descriptive title for each book.
