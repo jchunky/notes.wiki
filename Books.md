@@ -389,6 +389,7 @@ Existential angst leads people to pack their lives with as much experience as po
 Minimize number of words. One line per item. Habit tracking. Prefer concrete over abstract.</summary> 
 Success and improvement is empty and addictive if not connected to meaning and purpose. Pleasure used to be rare; now, it's a commodity. Contentedness is a byproduct of personal industry. Meaning is found in passion. Passion is found in curiosity. Safely indulge curiosity, try things on for size, without wasting time. Prefer small changes. Use the structure and urgency of time boxing to create flow. Focus on process, not goals/outcomes/achievements. Express gratitude: dig deep each day to find something new to be thankful for. Challenge yourself: what to learn, why, how, baby steps. Understand the value of mundane chores. Face challenge: 5 whys, brainstorm options, pick option based on enthusiasm, breakdown option into baby steps. Wabi-sabi: celebrate imperfection.
   </details>
+
   - [Love Your Home Again<!--2022-->](http://www.amazon.com/dp/1797216872)
 - Read well
   - [**How to Read a Book<!--1940-->**](https://www.amazon.com/dp/0671212095): How to read non-fiction efficiently.
