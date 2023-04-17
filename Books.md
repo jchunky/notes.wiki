@@ -702,7 +702,6 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
 - [The Way of Kings<!--2010-->](https://www.amazon.com/dp/0765326353)
 - [The Emperor's Soul<!--2012-->](https://www.amazon.com/dp/1616960922)
 - [Uprooted<!--2015-->](https://www.amazon.com/dp/0804179034)
-- [The House in the Cerulean Sea<!--2020-->](https://www.amazon.com/dp/1250217288)
 
 <!--
 ----6
@@ -710,6 +709,7 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
 - [Vicious<!--2013->]()
 - [A Darker Shade of Magic<!--2015->]()
 - [Six of Crows<!--2015->]()
+- [The House in the Cerulean Sea<!--2020->](https://www.amazon.com/dp/1250217288)
 ----5
 - [Carmilla<!--1872->](https://www.amazon.com/dp/0815633114)
 - [The Gormenghast Novels<!--1959->](http://www.amazon.com/dp/0879516283)
