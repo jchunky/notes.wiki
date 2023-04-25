@@ -1,115 +1,115 @@
 ### History
-- [Sapiens<!--2011-->](https://www.amazon.com/dp/0062316095): The history of humanity. The arrow of history. Impacted how I think about colonialism, religion, and money.
-- [Zealot<!--2013-->](https://www.amazon.com/dp/140006922X): The history of Jesus Christ and the creation of Christianity.
-- [Origin Story<!--2018-->](https://www.amazon.com/dp/0316392006): <details><summary>
+- [Sapiens<!--2011-->](https://www.goodreads.com/book/show/23692271): The history of humanity. The arrow of history. Impacted how I think about colonialism, religion, and money.
+- [Zealot<!--2013-->](https://www.goodreads.com/book/show/17568801): The history of Jesus Christ and the creation of Christianity.
+- [Origin Story<!--2018-->](https://www.goodreads.com/book/show/36204285): <details><summary>
 The drive toward systems of increasing complexity in history. </summary> 
 Big bang. Stars. Heavy metals. Planets. Life. Photosynthesis. Animals. Large organisms. Language. Culture. Fire. Domesticated animals. Farming. Politics. Accounting. Ships. Slavery. Merchants. Science. Fossil fuels. Steam engine. Industrialization. Capitalism. Electricity. War. Atomic bomb. Cold war. Nuclear power. Artificial fertilizer. Middle class. Democracy. Government. Nationalism. Consumerism. Internet. Global warming.
   </details>
 <!--
-- [The Lessons of History](http://www.amazon.com/dp/143914995X)
+- [The Lessons of History](https://www.goodreads.com/book/show/???)
 -->
 
 ### Philosophy <!--7th century bc-->
-- [Tao Te Ching<!---600-->](https://www.amazon.com/dp/1250209064): Taoism seeks harmony by freeing the individual from the caustic effects of judgmental thinking, desire, and greed.
-- [Meditations<!--180-->](http://www.amazon.com/dp/B006QV7YN8): <details><summary>
+- [Tao Te Ching<!---600-->](https://www.goodreads.com/book/show/67896): Taoism seeks harmony by freeing the individual from the caustic effects of judgmental thinking, desire, and greed.
+- [Meditations<!--180-->](https://www.goodreads.com/book/show/30659): <details><summary>
 Assess the ethical value of all habits. Change your motivation to align with ethical value. Work continuously to close the gap between behavior and ethical value. True freedom is liberation from error and passion.</summary> 
 Think deeply, make pictures, name things, strip away until only the essential is left and identified. The Stoics held that virtue was knowledge. Wisdom is knowledge of good and bad; courage is knowledge of what to fear and what not to fear; moderation is knowledge of what to pursue and what to avoid; justice is knowledge of what to give or what not to give others.
   </details>
-- [The Stoic Challenge<!--2019-->](http://www.amazon.com/dp/0393652491): The stoic reframes all setbacks as tests from the stoic gods. The point of reframing is not to suffer setbacks while remaining calm. The point is to experience setbacks without suffering.
-- [How to Be Perfect<!--2022-->](https://www.amazon.com/dp/059319148X): <details><summary>
+- [The Stoic Challenge<!--2019-->](https://www.goodreads.com/book/show/43726564): The stoic reframes all setbacks as tests from the stoic gods. The point of reframing is not to suffer setbacks while remaining calm. The point is to experience setbacks without suffering.
+- [How to Be Perfect<!--2022-->](https://www.goodreads.com/book/show/58484901): <details><summary>
 The big 3: virtue ethics, deontology, utilitarianism. Virtuous people are flourishing. The path to becoming virtuous is to practice virtue...habituation. Every virtue must be in balance: no deficit, no excess. Be pliable: constant learning, constant trying, constant searching. Practicing virtue makes us flexible, inquisitive, adaptable, and better people.</summary> 
 Avoid needless cruelty. Utilitarianism. Hedonism. Integrity. Deontology: following the right rules = acting morally (regardless of the outcome). The categorical imperative: act only according to that maxim whereby you can, at the same time, will that it should become a universal law. The **practical imperative:** act so that you treat humanity, whether in your own person or in that of another, always as an end and never as a means only. Contractualism: adopt rules that no one would veto. Beyond contractualism: be considerate. Ubuntu: a person is a person through other people. Moral exhaustion. Existentialism: life is absurd, own decisions, make decisions in the presence of others. Apologize. Forgive. Know thyself. Nothing in excess.
   </details>
 <!--
 - [The Grasshopper](https://www.amazon.com/dp/???): There are no conceptual truths. Only empirical tests can reveal truth. Concepts don't have sharp edges. There is no supreme good. Overcoming challenge is a good. Love of challenge is a good.
 - [Games: Agency As Art](https://www.amazon.com/dp/???): Achievement play vs striving play. Aesthetic harmony. Practical goals. Constraints, rules, goals, environment, obstacles. Games provide aesthetic harmony with clear shared goals. Games provide a moral challenge if we expect clear easily measured goals in real life.
-- [A Guide to the Good Life<!--2008->](https://www.amazon.com/dp/0195374614): An introduction to Stoic thinking.
-- [How to Think Like a Roman Emperor<!--2019->](https://www.amazon.com/dp/1250196620): So what. What next. Decatastrophizing language.  Always be polite. Honesty is valuable only if it benefits the listener. Imagine your role models always present with you. Write down the principles of your role models. 
-- [Ego Is the Enemy](http://www.amazon.com/dp/1591847818)
-- [Godel, Escher, Bach](http://www.amazon.com/dp/0465026567)
-- [How to Think More About Sex](http://www.amazon.com/dp/125003065X)
-- [I Am a Strange Loop](http://www.amazon.com/dp/0465030785): Self-consciousness arises in the species as soon as individuals start to model the internal states of others. At this point, individuals begin to model themselves. Godel's Incompleteness Theorem, which applies to all artificial models that support self-reference, applies to self-definition. Consequently, our description of ourselves cannot be both complete and consistent.
-- [Morality and the Meaning of Life](http://www.amazon.com/dp/0155013084): The question 'What is the meaning of life?' is meaningless in any objective sense.
-- [Morals by Agreement](http://www.amazon.com/dp/0198249926): We have very good reasons to confer moral regard on those for which there is potential for mutual cooperative gain. This single factor (potential for mutual cooperative gain) is the strongest general predictor for whether one person actually confers moral regard on another.
-- [On the Suffering of the World](http://www.amazon.com/dp/0141018941): We are born on a prison planet. The best we can hope for is compassion towards those who are not aware of this fact.
-- [Philosophy<!--2020->](http://www.amazon.com/dp/074402000X)
-- [The Consolations of Philosophy](http://www.amazon.com/dp/0679779175)
-- [The Myth of Sisyphus](http://www.amazon.com/dp/0141023996): Life is meaningful to the extent it is lived with intention.
-- [The Obstacle Is The Way](http://www.amazon.com/dp/1591846358)
-- [The Self Illusion](http://www.amazon.com/dp/0199988781)
+- [A Guide to the Good Life<!--2008->](https://www.goodreads.com/book/show/???): An introduction to Stoic thinking.
+- [How to Think Like a Roman Emperor<!--2019->](https://www.goodreads.com/book/show/???): So what. What next. Decatastrophizing language.  Always be polite. Honesty is valuable only if it benefits the listener. Imagine your role models always present with you. Write down the principles of your role models. 
+- [Ego Is the Enemy](https://www.goodreads.com/book/show/???)
+- [Godel, Escher, Bach](https://www.goodreads.com/book/show/???)
+- [How to Think More About Sex](https://www.goodreads.com/book/show/???)
+- [I Am a Strange Loop](https://www.goodreads.com/book/show/???): Self-consciousness arises in the species as soon as individuals start to model the internal states of others. At this point, individuals begin to model themselves. Godel's Incompleteness Theorem, which applies to all artificial models that support self-reference, applies to self-definition. Consequently, our description of ourselves cannot be both complete and consistent.
+- [Morality and the Meaning of Life](https://www.goodreads.com/book/show/???): The question 'What is the meaning of life?' is meaningless in any objective sense.
+- [Morals by Agreement](https://www.goodreads.com/book/show/???): We have very good reasons to confer moral regard on those for which there is potential for mutual cooperative gain. This single factor (potential for mutual cooperative gain) is the strongest general predictor for whether one person actually confers moral regard on another.
+- [On the Suffering of the World](https://www.goodreads.com/book/show/???): We are born on a prison planet. The best we can hope for is compassion towards those who are not aware of this fact.
+- [Philosophy<!--2020->](https://www.goodreads.com/book/show/???)
+- [The Consolations of Philosophy](https://www.goodreads.com/book/show/???)
+- [The Myth of Sisyphus](https://www.goodreads.com/book/show/???): Life is meaningful to the extent it is lived with intention.
+- [The Obstacle Is The Way](https://www.goodreads.com/book/show/???)
+- [The Self Illusion](https://www.goodreads.com/book/show/???)
 -->
 
 ### Biography 
-- [The Autobiography of Benjamin Franklin<!--1791-->](https://www.amazon.com/dp/0393935612): <details><summary>Franklin's virtues: 1. Temperance: Eat not to dulness. Drink not to elevation. 2. Silence: Speak not but what may benefit others or your self. Avoiding trifling conversation. 3. Order: Let all your things have their places. Let each part of your business have its time. </summary>4. Resolution: Resolve to perform what you ought. Perform without fail what you resolve. 5. Frugality: Make no expense but to do good to others or yourself (i.e. waste nothing). 6. Industry: Lose no time. Be always employed in something useful. Cut off all unnecessary actions. 7. Sincerity: Use no hurtful deceit. Think innocently and justly; and, if you speak; speak accordingly. 8. Justice: Wrong none, by doing injuries or omitting the benefits that are your duty. 9. Moderation: Avoid extremes. Forbear resenting injuries so much as you think they deserve. 10. Cleanliness: Tolerate no uncleanness in body, clothes or habitation. 11. Tranquility: Be not disturbed at trifles, or at accidents common or unavoidable. 12. Chastity: Rarely use venery but for health or offspring; never to dulness, weakness, or the injury of your own or another's peace or reputation. 13. Humility: Imitate Jesus and Socrates.
+- [The Autobiography of Benjamin Franklin<!--1791-->](https://www.goodreads.com/book/show/52309): <details><summary>Franklin's virtues: 1. Temperance: Eat not to dulness. Drink not to elevation. 2. Silence: Speak not but what may benefit others or your self. Avoiding trifling conversation. 3. Order: Let all your things have their places. Let each part of your business have its time. </summary>4. Resolution: Resolve to perform what you ought. Perform without fail what you resolve. 5. Frugality: Make no expense but to do good to others or yourself (i.e. waste nothing). 6. Industry: Lose no time. Be always employed in something useful. Cut off all unnecessary actions. 7. Sincerity: Use no hurtful deceit. Think innocently and justly; and, if you speak; speak accordingly. 8. Justice: Wrong none, by doing injuries or omitting the benefits that are your duty. 9. Moderation: Avoid extremes. Forbear resenting injuries so much as you think they deserve. 10. Cleanliness: Tolerate no uncleanness in body, clothes or habitation. 11. Tranquility: Be not disturbed at trifles, or at accidents common or unavoidable. 12. Chastity: Rarely use venery but for health or offspring; never to dulness, weakness, or the injury of your own or another's peace or reputation. 13. Humility: Imitate Jesus and Socrates.
   </details>
-- [The Story of a Soul<!--1898-->](https://www.amazon.com/dp/0385029039)
-- [Man's Search for Meaning<!--1946-->](http://www.amazon.com/dp/0807014273): <details><summary>
+- [The Story of a Soul<!--1898-->](https://www.goodreads.com/book/show/18592295)
+- [Man's Search for Meaning<!--1946-->](https://www.goodreads.com/book/show/4069): <details><summary>
 Sensitive people who were used to a rich intellectual life may have suffered much pain, but the damage to their inner selves was less. Imagining talking with his absent wife.</summary> 
 Live as if you were living already for the second time and as if you had acted the first time as wrongly as you are about to act now. The true meaning of life is to be discovered in the world rather than within man or his own psyche. Super-meaning: what is demanded of man is not to endure the meaninglessness of life, but rather his incapacity to grasp its unconditional meaningfulness in rational terms. For, in the past, nothing is irretrievably lost but everything is irrevocably stored. Anticipatory anxiety: the fear produces precisely that of which the patient is afraid (e.g. fear of blushing). Forced intention makes impossible what one forcibly wishes. Pleasure is a side-effect or by-product, and is destroyed and spoiled to the degree to which it is made a goal in itself. Make use of the human capacity for self-detachment inherent in a sense of humor. Today's society is characterized by achievement orientation, and consequently it adores people who are successful and happy and, in particular, it adores the young. It virtually ignores the value of all those who are otherwise, and in so doing blurs the decisive difference between being valuable in the sense of dignity and being valuable in the sense of usefulness. Learned meaninglessness. Tragic optimism: turn suffering into a human achievement and accomplishment; deriving from guilt the opportunity to change oneself for the better; deriving from life's transitoriness an incentive to take responsible action.
   </details>
-- [Surely You're Joking, Mr. Feynman<!--1985-->](https://www.amazon.com/dp/0393019217)
-- [How to Fail at Almost Everything and Still Win Big<!--2013-->](https://www.amazon.com/dp/1591846919): <details><summary>
+- [Surely You're Joking, Mr. Feynman<!--1985-->](https://www.goodreads.com/book/show/35167685)
+- [How to Fail at Almost Everything and Still Win Big<!--2013-->](https://www.goodreads.com/book/show/17859574): <details><summary>
 Consistency is the best marker of truth. Use lack of embarrassment to conduct aggressive experiments. Passion is bullshit. Passionate people over-invest in unlikely goals.</summary>
 Timing is often the biggest component of success; try different things until you get the timing right by luck. Systems trump goals. Produce something that was easy to reproduce in unlimited quantities. Deciding vs wanting. If you want success, figure out the price, then pay it. Our obsession with generosity causes people to think in the short term. Take care of yourself first, so you can do a better job of being generous in the long run. Wealth produces altruism, since lack of concern over your own basic needs leads to focusing outwards. One main metric: your energy. Capitalism inspires people to work hard, to take reasonable risks, and to create value for customers. Simplifiers vs optimizers. If the situation involves communication with others, simplification is almost always the right answer. Pick practical illusions. Adopt ways of looking at the world that have a positive impact on you. Things that will someday work out well start out well. Things that will never work out start out bad and stay that way. Good + Good > Excellent. Read primarily for pleasure to ensure that you develop the habit of reading, which will naturally snowball into expanding knowledge. No criticism. Praise. The vast majority of decision are completely irrational. Story: setup, twist, punch line or thought. To overcome shyness, act. Pessimism is often a failure of imagination. The big five: flexible schedule, imagination, sleep, diet, exercise. You can reprogram your food preferences. <!-- Power of simplicity. Failure is a resource that can be managed. Fail towards success. Execution is more valuable than ideas. Seek opportunities in which you have an advantage. Learn skills. Acquire knowledge. Don't trust experts. Don't trust your personal investment intuition. Appearance matters. Affirmations. The most important form of selfishness involves spending time on your fitness, eating right, pursuing your career, and still spending quality time with your family and friends. Each Unnecessary Word = $100. Volunteers only. The tendency to make irrational comparisons. Business writing: remove unnecessary words; use direct, rather than passive, voice. Persuasion: because, would you mind, i'm not interested, i don't do that, i have a rule, i just wanted to clarify, is there anything you can do for me, thank you, decisiveness, energy, insanity. -->
   </details> 
-- [Can't Hurt Me<!--2018-->](https://www.amazon.com/dp/1544512287): All negative experience callouses the mind. You choose whether it creates bitterness or resilience.
+- [Can't Hurt Me<!--2018-->](https://www.goodreads.com/book/show/41721428): All negative experience callouses the mind. You choose whether it creates bitterness or resilience.
 <!--
-- [Words of the Dragon<!--1997->](https://www.amazon.com/dp/0804850003)
-- [Moneyball<!--2003->](https://www.amazon.com/dp/0393324818)
-- [The Year of Magical Thinking<!--2005->](https://www.amazon.com/dp/140004314X)
-- [Eat Me<!--2008->](https://www.amazon.com/dp/0307264939): Work 'with' people, not 'for' people. Only work with people you love. Create a system that forces confrontation and filters out relationships that lack mutual love.
-- [What I Talk About When I Talk About Running<!--2008->](https://www.amazon.com/dp/0307269191): Pain is inevitable, suffering is optional. Do not mix friends, and work, and sex. Run every day to compensate for the toxicity of writing.
-- [Pimp<!--2011->](https://www.amazon.com/dp/1451617135)
-- [Hillbilly Elegy<!--2016->](https://www.amazon.com/dp/0062300547)
-- [When Breath Becomes Air<!--2016->](http://www.amazon.com/dp/081298840X)
-- [Arbitrary Stupid Goal<!--2017->](https://www.amazon.com/dp/0374105863)
-- [Elon Musk<!--2017->](https://www.amazon.com/dp/0062463276)
-- [Educated<!--2018->](https://www.amazon.com/dp/0399590501)
-- [Make Life Beautiful<!--2020->](https://www.amazon.com/dp/0785233873)
-- [Untamed<!--2020->](https://www.amazon.com/dp/1984801252)
-- [Wintering<!--2020->](https://www.amazon.com/dp/0593189485)
+- [Words of the Dragon<!--1997->](https://www.goodreads.com/book/show/???)
+- [Moneyball<!--2003->](https://www.goodreads.com/book/show/???)
+- [The Year of Magical Thinking<!--2005->](https://www.goodreads.com/book/show/???)
+- [Eat Me<!--2008->](https://www.goodreads.com/book/show/???): Work 'with' people, not 'for' people. Only work with people you love. Create a system that forces confrontation and filters out relationships that lack mutual love.
+- [What I Talk About When I Talk About Running<!--2008->](https://www.goodreads.com/book/show/???): Pain is inevitable, suffering is optional. Do not mix friends, and work, and sex. Run every day to compensate for the toxicity of writing.
+- [Pimp<!--2011->](https://www.goodreads.com/book/show/???)
+- [Hillbilly Elegy<!--2016->](https://www.goodreads.com/book/show/???)
+- [When Breath Becomes Air<!--2016->](https://www.goodreads.com/book/show/???)
+- [Arbitrary Stupid Goal<!--2017->](https://www.goodreads.com/book/show/???)
+- [Elon Musk<!--2017->](https://www.goodreads.com/book/show/???)
+- [Educated<!--2018->](https://www.goodreads.com/book/show/???)
+- [Make Life Beautiful<!--2020->](https://www.goodreads.com/book/show/???)
+- [Untamed<!--2020->](https://www.goodreads.com/book/show/???)
+- [Wintering<!--2020->](https://www.goodreads.com/book/show/???)
 -->
 
 ### Culture
 - The Failures of Capitalism
-  - [Pound Foolish<!--2012-->](https://www.amazon.com/dp/1591844894): The idea of "personal finance" is a myth propagated by the personal finance industry.
-  - [Drug Dealer, MD<!--2016-->](https://www.amazon.com/dp/1421421402):<details><summary>
+  - [Pound Foolish<!--2012-->](https://www.goodreads.com/book/show/13542612): The idea of "personal finance" is a myth propagated by the personal finance industry.
+  - [Drug Dealer, MD<!--2016-->](https://www.goodreads.com/book/show/33116317):<details><summary>
 Recent phenomena: pain is dangerous, difference is psychopathology. Less able to tolerate pain.</summary> 
 Response to drug validates identity of addict. Mental illness is a means for institutions to exert control. Psychiatry becomes reductionist and moves from talk therapy to drug dispensation. Financial incentives. Millennials are the first generation to embrace better living through chemistry. Nothing was as rewarding as working. Maintaining income means perpetuating illness status. Professional patients. Social roles. Previously, patient role was to get better, and doctor role was to improve health of patient. Now, patient role is to earn income through illness, and doctor role is to maximize income of patient via diagnosis. Two changes: value of social security went up, and shift to emphasizing reported pain and distress. Victim narrative. Culture creates people who didn't exist before. Maiming for profit. Drug dealer pretending to be a doctor. Billing targets. Patient satisfaction surveys. Privacy laws. All addictive drugs work on the same brain reward pathway (marijuana, alcohol, opioids, heroin). Lies propagated by Big Pharma: opioids are effective for treating chronic pain, can't overdose on opioids, opioids aren't addictive. Neuroadaptation and the pleasure-pain balance. A hijacked brain takes over basic survival mechanisms to pursue addiction. Narcissistic injury and the primitive defense. Psychological defense mechanisms: passive aggression, projection, splitting, denial, wishful thinking, rationalization, humor. Insurance companies won't pay for addiction and mental illness. AA works. Building community works. Methadone works. 
   </details> 
 
-  - [Bullshit Jobs<!--2018-->](https://www.amazon.com/dp/150114331X): <details><summary>
+  - [Bullshit Jobs<!--2018-->](https://www.goodreads.com/book/show/34466958): <details><summary>
 The decline of life-cycle service and creation of a proletariat. The capitalists introduce Puritanism as a way to suppress the proletariat. The proletariat embrace the labor theory of value to combat Puritanism. Capitalists deal a killing stroke with the idea of consumerism.</summary> 
 Consumerism takes the labor theory of value and says that what is valuable about labor is the production. Moral envy permits capitalists to maintain their power through distraction. Spiritual violence of pointless work: aggression and deception. Bullshit jobs are on the rise. Modern day corporations are a form of feudalism that arose with financing and stock options. There is an inverse relation between social benefit and level of compensation. This relation is determined by class power and class loyalty. Supply has far outpaced demand in most industries, so now it is demand that is manufactured. My job is a combination of manufacturing demand and then exaggerating the usefulness of the products sold to fix it. We have come to believe that employers own the time of their employees. The modern rules of work: take orders, pretend to work, not paid to do things useful or important, paid to do things that are not useful or enjoyable, pretend to enjoy the work publicly. Bullshit jobs are on the rise: service economy, IT professionals, finance, insurance, real estate. Why do people accept bullshit jobs? What is causing the rise of bullshit jobs? Why is the rise of bullshit jobs not seen as a problem? However, previously, people thought what was valuable about labor was the social contribution that resulted. This opened the way for scientific management and viewing factory workers as extensions of machines. Most people's sense of dignity and self-worth is caught up in working for a living. Most people hate their jobs. Consumerism results in self-sacrifice of people in their work, and the pursuit of happiness outside of work. Capitalists control capital. The cultural elite have established even stronger holds over cultural enterprises than capitalists. Right-wing populists are able to attack the cultural elite to distract from the corruption of the capitalists. Instead of asking what kind of society produces the greatest wealth, ask what kind of society produces the best people. 'Value' is measurable; 'values' are unmeasurable. The mainstream Left largely controls the production of humans. The mainstream Right largely controls the production of things. The principal cause of bankruptcy in America is medical debt, and the principle force drawing young people into bullshit jobs is the need to pay student loans. Reduce working hours. Universal basic income. The distinction between power and domination (not open, cannot be reversed).
   </details> 
 
-  - [The Case Against Education<!--2018-->](https://www.amazon.com/dp/0691174652):  <details><summary>Education is driven by credential escalation, which is driven by escalating signaling of conscientiousness and conformity.</summary> 
+  - [The Case Against Education<!--2018-->](https://www.goodreads.com/book/show/36319077):  <details><summary>Education is driven by credential escalation, which is driven by escalating signaling of conscientiousness and conformity.</summary> 
 The internet provides the best education for free, but very few people take advantage of it, and it will never be the dominant business model. Certification must be costly to facilitate rationing of positions in the status hierarchy.
   </details> 
 
 - The Fragile Millennials
-  - [iGen<!--2017-->](https://www.amazon.com/dp/1501152017): Delay children getting smartphones as much as possible. Exercise. No porn. Insist children get a driver's license, and drive themselves. Restrict screen time. Don't restrict social interactions. Gap year. Encourage teens to work.
-  - [The Coddling of the American Mind<!--2018-->](https://www.amazon.com/dp/0735224897): The 3 Great Untruths: what doesn't kill you makes you weaker, always trust your feelings, and life is a battle between good people and evil people. Minimize screen time, maximize unsupervised outdoor play.
+  - [iGen<!--2017-->](https://www.goodreads.com/book/show/33268384): Delay children getting smartphones as much as possible. Exercise. No porn. Insist children get a driver's license, and drive themselves. Restrict screen time. Don't restrict social interactions. Gap year. Encourage teens to work.
+  - [The Coddling of the American Mind<!--2018-->](https://www.goodreads.com/book/show/36556202): The 3 Great Untruths: what doesn't kill you makes you weaker, always trust your feelings, and life is a battle between good people and evil people. Minimize screen time, maximize unsupervised outdoor play.
 - Climate Change
-  - [We Are the Weather Makers<!--2007-->](https://www.amazon.com/dp/0763636568)
-  - [How to Change Everything<!--2021-->](https://www.amazon.com/dp/1534474528)
+  - [We Are the Weather Makers<!--2007-->](https://www.goodreads.com/book/show/6650817)
+  - [How to Change Everything<!--2021-->](https://www.goodreads.com/book/show/54304052)
 <!--
 - The Rise of Superheroes
-  - [The Comic Book Film Adaptation<!--2016->](https://www.amazon.com/dp/149680970X): In 2000, CGI enabled the first modern superhero movie: X-Men. 
-  - [The Contemporary Superhero Film<!--2020->](https://www.amazon.com/dp/023119241X): <details><summary>
+  - [The Comic Book Film Adaptation<!--2016->](https://www.goodreads.com/book/show/???): In 2000, CGI enabled the first modern superhero movie: X-Men. 
+  - [The Contemporary Superhero Film<!--2020->](https://www.goodreads.com/book/show/???): <details><summary>
 All genres move through 3 stages: exploration and discovery, self-referential, parody. Superhero movies are simplistic, escapist, wish fullfilment. These movies do not address or challenge the main problems of society. Protagonists are white, male, heterosexual, and US-centric.</summary> 
 Before 'Wonder Woman' (2017), there is only 'Catwoman' (2004), 'Elektra' (2005), and 'My Super Ex-Girlfriend' (2006). Before 'Black Panther' (2018), there is only 'Blade' (1998) and 'Hancock' (2008). Genre: modern western; individual tragedy: revenge; villains: evil; problems can be solved by violence; powers: we can somehow have exceptionally talented individuals solve our problems; vigilantes: it's okay for the exceptional to break the law; the most difficult problems are easy to solve; the most difficult problems are related to individuals; we can perceive what is real and significant; we can trust our feelings and motivations; identity: work alone; mission.
   </details> 
 
-  - [Panthers, Hulks and Ironhearts<!--2021->](https://www.amazon.com/dp/1978809212): <details><summary>
+  - [Panthers, Hulks and Ironhearts<!--2021->](https://www.goodreads.com/book/show/???): <details><summary>
 Supernormal stimuli: CGI, what if, multiplicity, crossover events.</summary> 
 New heroes: Miles Morales (2011), Kamala Khan (2013), Jane Foster (2014), Falcon (2014), X-23 (2015), Amadeus Cho (2015), Ironheart (2016). Marvel got the old heroes to acknowledge and admire the new heroes. In 2015, Iceman comes out as gay. Spider-Verse (2018): Miles Morales makes race significant by making race a non-issue.
   </details> 
 -->
 <!--
 - [K-Punk](https://www.amazon.com/dp/): Batman Begins (action over introspection). The History of Violence (we are psychopaths dreaming of being innocent). V for Vendetta (class struggle, and the powerlessness of inferiority). Children of Men (what happens if the young are no longer capable of producing surprises). The Dark Knight (Whenever Batman resorts to torture, it either yields nothing or is counterproductive...exactly the same in geopolitical reality: the Iraq misadventure, Guantanamo Bay. Deception--of the masses by the elite--is integral to this account of virtue: what is "protected" is not the masses security but their belief. The act of deception doesn't conceal an underlying good act--it is the concealing that is the good act itself. Ledger...we get no glimpse of the actor behind the role.) Wall-E (The problem with ideology is not that it is a falsehood of which we might be persuaded, but because it is a truth that we already accept without knowing it. Anti-corporate and anti-consumerist, but also assumes the very fantasies of capitalism--that it can continue to expand infinitely; the the despoilation of the human environment on Earth is a temporary problem that will eventually be overcome; that human labor can be extirpated altogether.) Star Wars (The rebel group were the North Vietnamese, and the Empire was the US. Star Wars is an example of the postmodern nostalgia film: the young could experience as if it was new, while an older audience could satisfy their desire to relive forms familiar from their own youth. Star Wars added the spectacle of technology and the spectacle of its own success. Late capitalism can't produce many new ideas anymore, but it can reliably deliver technological upgrades. Star Wars is "hobbits in space". Star Wars invented a new kind of commodity...a whole world, a fictional system which could be added to forever (via sequels, prequels, novels, and any number of tie-ins).) The Dark Knight Rises (Hollywood thrives on anti-capitalism messages, but only within limits. Anti-capitalist comments are okay, but direct action against the rich leads to dystopian nightmare. Hollywood portrays the masses as having no agency and no organized action.) Hunger Games Catching Fire (Hunger Games is bringing people out of their depressive hedonic slumber. Hunger Games reveals the poverty, narrowness and decadence of the "freedoms" we enjoy in late, late capitalism. Ideology is a story more than it is a set of ideas, and Hunger Games produces a counter-narrative to capitalist realism. Young Adult Dystopia is not so much a literary genre as a way of life for the generations cast adrift and sold out after 2008. Capital doesn't have any solution except to load the young with debt and precarity. Hunger Games presupposes that revolution is necessary. The Web, with participation as an extension of spectacle into something more pervasive, total. Suicide is the decisive political act of our times. The personal is political because there is no personal. There is no private realm to retreat into.) Breaking Bad (On soap operas, unlike in life, villainous characters almost always face their comeuppance. The persistence of the fantasy that justice is guaranteed--a religious fantasy--wouldn't have surprised the great thinkers of modernity. Theorists such as Spinoza, Kant, Nietzsche and Marx argued that atheism was extremely difficult to practice. I's all very well professing a lack of belief in God, but it's much harder to give up the habits of thought which assume providence, divine justice and a secure distinction between good and evil.) Terminator Genesis. West World (The recurring theme of Crichton's science fiction was the impossibility of predicting and controlling emergent phenomena. The evolution of memory and consciousness. The struggle to understand one's self and one's world.)
-- [On Tyranny](https://www.amazon.com/dp/0804190119): On the patterns and presence of tyranny in the modern world.
-- [Homo Deus<!--2017->](https://www.amazon.com/dp/0062464310): The future of humanity. What holds humanities attention once war, disease, and poverty are overcome.
+- [On Tyranny](https://www.goodreads.com/book/show/???): On the patterns and presence of tyranny in the modern world.
+- [Homo Deus<!--2017->](https://www.goodreads.com/book/show/???): The future of humanity. What holds humanities attention once war, disease, and poverty are overcome.
 - [Nordic model](https://en.wikipedia.org/wiki/Nordic_model#Misconceptions): Americans imagine that "welfare state" means the U.S. welfare system on steroids. Actually, the Nordics scrapped their American-style welfare system at least 60 years ago, and substituted universal services, which means everyone—rich and poor—gets free higher education, free medical services, free eldercare, etc.
 - [Why Buddhism is True]: Wright’s essential message is that the evolutionary process that shaped the human brain did not adequately program us for life in the modern world; and that mindfulness meditation can help to correct this bad programming.
 
@@ -128,33 +128,33 @@ Explained in this way, mindfulness meditation is the mirror image of Cognitive-B
 -->
 
 ### Math 
-- [Arithmetic<!--2017-->](https://www.amazon.com/dp/0674972236): The history of counting.
+- [Arithmetic<!--2017-->](https://www.goodreads.com/book/show/34758216): The history of counting.
 
 ### Science 
-- [How We Got To Now<!--2018-->](https://www.amazon.com/dp/0425287785): Glass, cold, sound, clean, time, light.
-- [On the Origin of Species<!--2018-->](https://www.amazon.com/dp/1481462490)
-- [The Disappearing Spoon<!--2018-->](https://www.amazon.com/dp/0316388289)
-- [The Hidden Life of Trees<!--2018-->](https://www.amazon.com/dp/177164348X): <details><summary>
+- [How We Got To Now<!--2018-->](https://www.goodreads.com/book/show/38255206): Glass, cold, sound, clean, time, light.
+- [On the Origin of Species<!--2018-->](https://www.goodreads.com/book/show/38531411)
+- [The Disappearing Spoon<!--2018-->](https://www.goodreads.com/book/show/35604658)
+- [The Hidden Life of Trees<!--2018-->](https://www.goodreads.com/book/show/39345107): <details><summary>
 Acacias use scents to warn nearby trees of leaf-eating giraffes. Trees can use scents to communicate warnings to other trees, and to invite predators to feed on pests that are attacking the tree. Trees share resources with other trees through the roots. Trees enable inland rainfall. Trees encourage algae growth near the coast line.</summary> 
 Trees depend on fungal network for water and nutrients. Trees sleep: they die if exposed to continuous light. Trees hibernate: store sugars for winter, remove chloroplasts from leaves, expel toxins into leaves before shedding. Deciduous trees shed leaves so they don't offer any purchase for snow and ice, so they are less vulnerable to breaking in winds. Trees depend on other trees and older trees for nutrients, protection, care when ill or attacked by pests. 
   </details> 
-- [Astrophysics for Young People in a Hurry<!--2019-->](https://www.amazon.com/dp/1324003286)
+- [Astrophysics for Young People in a Hurry<!--2019-->](https://www.goodreads.com/book/show/40614255)
 <!--
-- [Better](http://www.amazon.com/dp/0312427654): Once birth became a professional service, natural child birth was replaced with cesarians, since they scale better.
-- [Cosmos](http://www.amazon.com/dp/0345331354): War correlates with 2 things: the suppression of sexual behavior among adolescents and the absence of physical affection for the young.
-- [Science Matters](http://www.amazon.com/dp/0307454584)
-- [The Pattern on the Stone](http://www.amazon.com/dp/046502596X): Systems that result from design can be understood by studying the parts. Systems that result from evolution cannot be understood by that method.
-- [Who Owns the Future?](http://www.amazon.com/dp/1451654979)
+- [Better](https://www.goodreads.com/book/show/???): Once birth became a professional service, natural child birth was replaced with cesarians, since they scale better.
+- [Cosmos](https://www.goodreads.com/book/show/???): War correlates with 2 things: the suppression of sexual behavior among adolescents and the absence of physical affection for the young.
+- [Science Matters](https://www.goodreads.com/book/show/???)
+- [The Pattern on the Stone](https://www.goodreads.com/book/show/???): Systems that result from design can be understood by studying the parts. Systems that result from evolution cannot be understood by that method.
+- [Who Owns the Future?](https://www.goodreads.com/book/show/???)
 -->
 
 <!--
 ### Drawing
-- [Picture This<!--1991->](https://www.amazon.com/dp/1452135150)
-- [Understanding Comics<!--1993->](https://www.amazon.com/dp/006097625X)
-- [John Howe Fantasy Art Workshop<!--2007->](https://www.amazon.com/dp/1600610102)
-- [How to Draw Fantasy Art and RPG Maps<!--2015->](https://www.amazon.com/dp/1440340242)
-- [A Middle-earth Traveler<!--2018->](https://www.amazon.com/dp/1328557510)
-- [Drawing on the Dominant Eye<!--2020->](https://www.amazon.com/dp/0593329643): Drawing is about perception. Perception has five fundamental skills. These skills are essential for human development and problem solving. Identify and speak to the dominant eye of others. For hostile individuals, speak to the subdominant eye.
+- [Picture This<!--1991->](https://www.goodreads.com/book/show/???)
+- [Understanding Comics<!--1993->](https://www.goodreads.com/book/show/???)
+- [John Howe Fantasy Art Workshop<!--2007->](https://www.goodreads.com/book/show/???)
+- [How to Draw Fantasy Art and RPG Maps<!--2015->](https://www.goodreads.com/book/show/???)
+- [A Middle-earth Traveler<!--2018->](https://www.goodreads.com/book/show/???)
+- [Drawing on the Dominant Eye<!--2020->](https://www.goodreads.com/book/show/???): Drawing is about perception. Perception has five fundamental skills. These skills are essential for human development and problem solving. Identify and speak to the dominant eye of others. For hostile individuals, speak to the subdominant eye.
 -->
 
 <!--
@@ -166,76 +166,76 @@ Trees depend on fungal network for water and nutrients. Trees sleep: they die if
 
 ### Design
 - Architecture
-  - [A Pattern Language<!--1977-->](https://www.amazon.com/dp/0195019199): How to resolve design forces to create habitable spaces.
+  - [A Pattern Language<!--1977-->](https://www.goodreads.com/book/show/79766): How to resolve design forces to create habitable spaces.
 - Visual Design
-  - [The Visual Display of Quantitative Information<!--1983-->](https://www.amazon.com/dp/0961392142)
-  - [Envisioning Information<!--1990-->](http://www.amazon.com/dp/0961392118)
-  - [Visual Explanations<!--1997-->](http://www.amazon.com/dp/0961392126)
-  - [Beautiful Evidence<!--2006-->](https://www.amazon.com/dp/0961392177): Avoid PowerPoint.
+  - [The Visual Display of Quantitative Information<!--1983-->](https://www.goodreads.com/book/show/17744)
+  - [Envisioning Information<!--1990-->](https://www.goodreads.com/book/show/17745)
+  - [Visual Explanations<!--1997-->](https://www.goodreads.com/book/show/17746)
+  - [Beautiful Evidence<!--2006-->](https://www.goodreads.com/book/show/17743): Avoid PowerPoint.
 - Urban Design
-  - [Building the Cycling City<!--2018-->](https://www.amazon.com/dp/1610918797): First, maximize pedestrian safety; next, cyclist safety; last, driver safety.
+  - [Building the Cycling City<!--2018-->](https://www.goodreads.com/book/show/39858764): First, maximize pedestrian safety; next, cyclist safety; last, driver safety.
 - Application Design
-  - [The Design of Everyday Things<!--1988-->](https://www.amazon.com/dp/0465050654): Design to maximize ease of user acquiring the same mental model as the designer.
-  - [Don't Make Me Think<!--2000-->](https://www.amazon.com/dp/0321965515)
-  - [Thinking with Type<!--2004-->](https://www.amazon.com/dp/1568989695)
-  - [The Non-Designer's Design Book<!--2011-->](https://www.amazon.com/dp/0133966151)
-  - [Hello Web Design<!--2021-->](https://www.amazon.com/dp/1718501382)
+  - [The Design of Everyday Things<!--1988-->](https://www.goodreads.com/book/show/840): Design to maximize ease of user acquiring the same mental model as the designer.
+  - [Don't Make Me Think<!--2000-->](https://www.goodreads.com/book/show/18197267)
+  - [Thinking with Type<!--2004-->](https://www.goodreads.com/book/show/69736)
+  - [The Non-Designer's Design Book<!--2011-->](https://www.goodreads.com/book/show/41597)
+  - [Hello Web Design<!--2021-->](https://www.goodreads.com/book/show/36555814)
 <!--
-- [The 99% Invisible City<!--2020->](https://www.amazon.com/dp/0358126606)
-- [Theory of Fun for Game Design<!--2013->](https://www.amazon.com/dp/1449363210)
-- [The Art of Game Design<!--2019->](https://www.amazon.com/dp/1138632058)
-- [Grid Systems in Graphic Design](http://www.amazon.com/dp/3721201450)
-- [The Laws of Simplicity](http://www.amazon.com/dp/0262134721)
-- [The Timeless Way of Building](http://www.amazon.com/dp/0195024028)
+- [The 99% Invisible City<!--2020->](https://www.goodreads.com/book/show/???)
+- [Theory of Fun for Game Design<!--2013->](https://www.goodreads.com/book/show/???)
+- [The Art of Game Design<!--2019->](https://www.goodreads.com/book/show/???)
+- [Grid Systems in Graphic Design](https://www.goodreads.com/book/show/???)
+- [The Laws of Simplicity](https://www.goodreads.com/book/show/???)
+- [The Timeless Way of Building](https://www.goodreads.com/book/show/???)
 -->
 
 ### Health
 - Sleep well
-  - [**Why We Sleep<!--2017-->**](https://www.amazon.com/dp/1501144316): Sleep 7 hours. Turn down the lights. No computer in the bedroom. Set a 10pm alarm to turn off lights. Each night of bad sleep is permanent harm. **Nature has no defense against sleep deprivation.**
+  - [**Why We Sleep<!--2017-->**](https://www.goodreads.com/book/show/34466963): Sleep 7 hours. Turn down the lights. No computer in the bedroom. Set a 10pm alarm to turn off lights. Each night of bad sleep is permanent harm. **Nature has no defense against sleep deprivation.**
     - Has some [bad science](https://guzey.com/books/why-we-sleep/), but still a good read.
 - Eat well
-  - [French Women Don't Get Fat<!--2004-->](https://www.amazon.com/dp/1400042127): <details><summary>
+  - [French Women Don't Get Fat<!--2004-->](https://www.goodreads.com/book/show/106882): <details><summary>
 Eat only at the table, only sitting down. Never eat out of cartons. Use real plates and decent napkin. Eat slowly, chew properly. Do not watch television or read the paper. Eat three meals. Don't eat between meals. Drink water frequently. Eat fresh fruits. Prepare your own meals. Shun prepared and processed foods. Don't stock offenders at home.</summary> 
 Only eat meat 2 to 3 times a week. Take stairs. Use weights in later life.
   </details> 
 
-  - [In Defense of Food<!--2008-->](https://www.amazon.com/dp/1594201455): Eat food. Not too much. Mostly plants.
-  - [Why We Get Fat<!--2010-->](http://www.amazon.com/dp/0307272702): Body weight is not determined by calorie intake. It's determined by insulin levels. Insulin levels are determined by the amount of sugar and carbs consumed.
-  - [Your Food Is Fooling You<!--2012-->](https://www.amazon.com/dp/1596438312): Eat at mealtimes. Don't snack. Don't eat while doing something else, like watching TV.
-  - [**How Not to Die<!--2015-->**](https://www.amazon.com/dp/1250066115): <details><summary>
+  - [In Defense of Food<!--2008-->](https://www.goodreads.com/book/show/315425): Eat food. Not too much. Mostly plants.
+  - [Why We Get Fat<!--2010-->](https://www.goodreads.com/book/show/8727466): Body weight is not determined by calorie intake. It's determined by insulin levels. Insulin levels are determined by the amount of sugar and carbs consumed.
+  - [Your Food Is Fooling You<!--2012-->](https://www.goodreads.com/book/show/15793204): Eat at mealtimes. Don't snack. Don't eat while doing something else, like watching TV.
+  - [**How Not to Die<!--2015-->**](https://www.goodreads.com/book/show/25663961): <details><summary>
 **Eat whole, plant-based foods.** Minimize meats, dairy products, eggs, and refined and processed foods.</summary> 
 Unprocessed food: nothing bad added, nothing good removed. Don't add salt (during cooking or after). Five-to-One Rule: only eat "whole grain" products with carbohydrate-to-dietary-fiber ratio of 5 or less. <!-- Avoid eating out (fast-food or non-fast-food). Avoid eating processed food. Avoid aspartame. Avoid alcohol. Sweet potato > white potato > french fries. Avoid sugary drinks. Avoid processed meat: bacon, ham, hot dogs, sausage, lunch meats. Tomato juice (without salt) is good. Brown rice > white rice. Cocoa power > chocolate (sugar). Almonds are good. Almond butter (without salt) is good. Almond milk is not good. Oatmeal (without salt or sugar) is good. Whole-grain pasta > white pasta. Nine meal rotation. Hummus dips are good. Miso soup is good. Kimchi is bad. Vegetables > veggie-based meat substitutes (e.g. Beyond Chicken). Canned beans (unsalted) are good. Black bean brownies. Greens are the healthiest vegetable. Berries are the healthiest fruit. Red onion > white onion. Red cabbage > green cabbage. Never peel apples. Seek the darkest fruits and vegetables. Frozen berries are good. Frozen greens are good. Blending > juicing. Avoid olives (too much salt). Avoid olive oil. Dried fruit (no sugar, no sulfur) is good. Grapefruit suppresses enzymes that clear drugs from the body. Frozen broccoli and kale is not good. Alfalfa sprouts are bad. Eat sweet potatoes with the skin. Purple potatoes > white/yellow potatoes. Flaxseeds are good. Oatmeal > brown rice > cereal. Dutched (alkali-processed) cocoa tastes better. One-quarter teaspoon of turmeric per day. One tablespoon of flaxseeds per day. Ice cream: bananas, berries, cocoa powder, milk, vanilla, dates, almond butter. Oatmeal, canned cherries, cocoa powder, pumpkin seeds. Smoothie: water, frozen banana, frozen berries, spinach. Greens must be paired with a source of fat for proper absorption. Pumpkin pie smoothie: pumpkin puree, frozen cranberries, dates, pumpkin pie spice, turmeric, unsweetened soy milk. Smoothie: flaxseeds, frozen berries, banana or mango, dates, unsweetened soy milk, cocoa powder. -->
   </details> 
 
-  - [Fast Carbs, Slow Carbs<!--2020-->](http://www.amazon.com/dp/0062996975): Avoid processed foods, processed meat, bread, breakfast cereals, pop, juice, smoothies. Eat mostly plants. Carbs cause high blood sugar levels, which cause diabetes. Saturated fats cause high cholesterol blood levels, which cause cardiovascular disease.
+  - [Fast Carbs, Slow Carbs<!--2020-->](https://www.goodreads.com/book/show/51928073): Avoid processed foods, processed meat, bread, breakfast cereals, pop, juice, smoothies. Eat mostly plants. Carbs cause high blood sugar levels, which cause diabetes. Saturated fats cause high cholesterol blood levels, which cause cardiovascular disease.
 - Exercise
-  - [The Time-Saver's Workout<!--2019-->](https://www.amazon.com/dp/1510733302): <details><summary>
+  - [The Time-Saver's Workout<!--2019-->](https://www.goodreads.com/book/show/40036630): <details><summary>
 Three sets of ten reps (increase weight between sets). 30 seconds to 1 minute rest between sets. Machine workout: leg press, seated row, chest press. Free weight workout: military press, bench press, bent-over row, curls, squats; optional: deadlift, toe raises, bent-leg sit-ups.</summary> 
 Exercising when stressed will decrease your health. Some people (due to their genes) cannot benefit from exercise. Excessive exercise is an unhealthy addiction. If you're going to run, doing 5 to 10 minutes of high-intensity interval runs beats jogging for 3 hours. Most people do not have a genetic predisposition to build large muscles. Genetics is a large determiner of the best athletes. Conservation of Energy Phenomenon. <!-- Yoga is not useful. Stretching is not useful. Competitive sports are not healthy due to injury. Food supplements are not useful. --> 
   </details> 
 - Maintain proper posture
-  - [Becoming a Supple Leopard<!--2013-->](https://www.amazon.com/dp/1628600837): Pain is a symptom of misuse.
-  - [Deskbound<!--2015-->](http://www.amazon.com/dp/1628600586): Expensive chairs are a scam. The important thing is to not remain in one position for  long periods of time.
+  - [Becoming a Supple Leopard<!--2013-->](https://www.goodreads.com/book/show/13594266): Pain is a symptom of misuse.
+  - [Deskbound<!--2015-->](https://www.goodreads.com/book/show/22557522): Expensive chairs are a scam. The important thing is to not remain in one position for  long periods of time.
 <!--
-- [Anticancer](http://www.amazon.com/dp/1554682223)
-- [Food: What the Heck Should I Eat](http://www.amazon.com/dp/0316338869)
-- [Food Rules](http://www.amazon.com/dp/1594203083)
-- [Ready to Run](http://www.amazon.com/dp/1628600098)
-- [The End of Overeating<!--2009->](https://www.amazon.com/dp/0771095538): Eat at mealtimes. Don't snack. Don't eat while doing something else, like watching TV.
-- [The Omnivore's Dilemma<!--2006->](https://www.amazon.com/dp/1594200823): Prefer local. Prefer grass-fed beef. Prefer free-range chickens. Prefer organic. 
-- [The Protein Power Lifeplan](http://www.amazon.com/dp/0446678678)
-- [Wheat Belly](http://www.amazon.com/dp/1609614798)
-- [You Are Your Own Gym](http://www.amazon.com/dp/0345528581)
-- [Waistland<!--2007->](https://www.amazon.com/dp/0393062163):<details><summary>
+- [Anticancer](https://www.goodreads.com/book/show/???)
+- [Food: What the Heck Should I Eat](https://www.goodreads.com/book/show/???)
+- [Food Rules](https://www.goodreads.com/book/show/???)
+- [Ready to Run](https://www.goodreads.com/book/show/???)
+- [The End of Overeating<!--2009->](https://www.goodreads.com/book/show/???): Eat at mealtimes. Don't snack. Don't eat while doing something else, like watching TV.
+- [The Omnivore's Dilemma<!--2006->](https://www.goodreads.com/book/show/???): Prefer local. Prefer grass-fed beef. Prefer free-range chickens. Prefer organic. 
+- [The Protein Power Lifeplan](https://www.goodreads.com/book/show/???)
+- [Wheat Belly](https://www.goodreads.com/book/show/???)
+- [You Are Your Own Gym](https://www.goodreads.com/book/show/???)
+- [Waistland<!--2007->](https://www.goodreads.com/book/show/???):<details><summary>
 Children benefit more from less competitive physical activity. Anorexics benefit from exercise, since it helps them reframe weight gain. Exercise one hour every day. The cuckoo egg receives more attention because it is bigger.</summary> 
 We crave suburbs and lawns because they mimic the savannahs, but the suburbs are unhealthy because no one walks.
   </details> 
-- [The Omnivore's Dilemma<!--2015->](https://www.amazon.com/dp/1101993839): Prefer local. Prefer grass-fed beef. Prefer free-range chickens. Prefer organic. 
-- [Body by Science<!--2009->](https://www.amazon.com/dp/0071597174): <details><summary>
+- [The Omnivore's Dilemma<!--2015->](https://www.goodreads.com/book/show/???): Prefer local. Prefer grass-fed beef. Prefer free-range chickens. Prefer organic. 
+- [Body by Science<!--2009->](https://www.goodreads.com/book/show/???): <details><summary>
 One set to failure. Exercise in accord with muscle and joint function. Train once per week. No more than 90 seconds under load. Big-Five workout: seated row, chest press, pulldown, overhead press, leg press. Move slowly (5 seconds up, 5 seconds down per rep). Don't hold your breath.</summary> 
 A split routine should be invoked as soon as the the trainee witnesses a slowdown in recordable progress. Avoid injury by using slow movements and plateau every 3 months to allow tendons to catch up to muscle growth. Low intensity exercise does not increase health, strength or performance. Running decreases health because of wear-and-tear injuries. The principle source of improvement in human life expectancy at the turn of the twentieth century was not medical advances; it was technological advances to mitigate the dangers of contagion (sewers and subways). Obesity is due to food abundance. Drinking cold water burns calories. Digesting natural foods burns calories. Muscles burn calories. Too much exercise while dieting prevents muscle gain and fat loss. Stretching is not useful. Cross-training is not useful. 
   </details>
-- [The Barbell Prescription<!--2016->](https://www.amazon.com/dp/0982522770): Squat, deadlift, press, bench press. 
+- [The Barbell Prescription<!--2016->](https://www.goodreads.com/book/show/???): Squat, deadlift, press, bench press. 
 - [The Secrets of People Who Never Get Sick](): Caloric reduction. Cold showers. Friends. Lifting weights. Napping. Plant-based diet. Positive attitude. Running. Spirituality. Stresslessness. Stretching. 
 - [72 Reasons to Be Vegan]()
 - [How Not to Diet](): Preload with water. Preload with "negative calorie" foods. Enjoy undistracted meals. Follow the 20-minute rule. Don't eat after 7pm. Ensure 12 hours between the last meal of the day and the first meal of the following day. Exercise in the morning. How to lower stress: exercise, use mindfulness to address addictions, favor plant-based diet.
@@ -253,455 +253,456 @@ A split routine should be invoked as soon as the the trainee witnesses a slowdow
 
 ### Psychology
 - Understand healthy and unhealthy patterns in psychological development
-  - [The Road Less Traveled<!--1978-->](http://www.amazon.com/dp/0743243153): On infatuation, love, and the development of ego boundaries.
-  - [The Well-Played Game<!--1978-->](http://www.amazon.com/dp/0262019175): Fun is more important than winning. Modify games to maximize fun. Players can quit at any time without reason or consequence. Players are free to join at any time.
-  - [The Developing Mind<!--1999-->](https://www.amazon.com/dp/1462542751): The brain is principally a tool for social navigation. Consequently, the most influential stimulus in the development of a child is the quality of the emotional interaction the child has with adults.
-  - [When the Body Says No<!--2003-->](https://www.amazon.com/dp/1630262560): If you don't say "no", your body will do so in the form of illness.
-  - [In the Realm of Hungry Ghosts<!--2007-->](https://www.amazon.com/dp/B01MQZYGUV): <details><summary>
+  - [The Road Less Traveled<!--1978-->](https://www.goodreads.com/book/show/347852): On infatuation, love, and the development of ego boundaries.
+  - [The Well-Played Game<!--1978-->](https://www.goodreads.com/book/show/17242390): Fun is more important than winning. Modify games to maximize fun. Players can quit at any time without reason or consequence. Players are free to join at any time.
+  - [The Developing Mind<!--1999-->](https://www.goodreads.com/book/show/403028): The brain is principally a tool for social navigation. Consequently, the most influential stimulus in the development of a child is the quality of the emotional interaction the child has with adults.
+  - [When the Body Says No<!--2003-->](https://www.goodreads.com/book/show/450534): If you don't say "no", your body will do so in the form of illness.
+  - [In the Realm of Hungry Ghosts<!--2007-->](https://www.goodreads.com/book/show/617702): <details><summary>
 Lack of attunement in the first 3 years of life makes people vulnerable to addiction. Attunement happens when a child feels understood, accepted, mirrored. </summary> 
 Bare attention. Counter will: we naturally resist external and internal imposition. Shame destroys motivation. Functional differentiation is the ability to function depending on certain conditions in the environments. Basic differentiation is the ability to function independent of the environmental context.
   </details>
 
-  - [The Happiness Trap<!--2007-->](https://www.amazon.com/dp/1645471160): <details><summary>
+  - [The Happiness Trap<!--2007-->](https://www.goodreads.com/book/show/3250347): <details><summary>
 The good life is to live a rich and meaningful life. Treat everything as an experiment. Allow your mind to say whatever it wants, but don't buy into it. Three fundamentals to health and well-being: exercise, healthy eating, build strong relationships. Experiential avoidance. Acknowledge, connect, engage. </summary> 
 Notice and name. Thank the mind. Ten focused breaths. Focus on walking. Focus on your body. Focus on stretching. Live by your values.
   </details>
 
-  - [Far From the Tree<!--2012-->](https://www.amazon.com/dp/0743236718): This removed all fear I had of having children. This book shows that most people have a great capacity for meeting challenge. Challenge is something we work hard to avoid, but it can serve to give meaning to our lives.
-  - [Achieve Your Potential with Positive Psychology<!--2014-->](https://www.amazon.com/dp/144419092X): <details><summary>Reset buttons. Hedonic adaptation. Values: wisdom, courage, love, justice, temperance, transcendence. Practical wisdom is a foundational virtue. Zest, hope, and curiosity are important values. Developing pathways. Defensive pessimism. Learned optimism (permanent, personal, pervasive). Active and constructive responding.</summary> 
+  - [Far From the Tree<!--2012-->](https://www.goodreads.com/book/show/13547504): This removed all fear I had of having children. This book shows that most people have a great capacity for meeting challenge. Challenge is something we work hard to avoid, but it can serve to give meaning to our lives.
+  - [Achieve Your Potential with Positive Psychology<!--2014-->](https://www.goodreads.com/book/show/21329621): <details><summary>Reset buttons. Hedonic adaptation. Values: wisdom, courage, love, justice, temperance, transcendence. Practical wisdom is a foundational virtue. Zest, hope, and curiosity are important values. Developing pathways. Defensive pessimism. Learned optimism (permanent, personal, pervasive). Active and constructive responding.</summary> 
 CBT five-part model: situation, emotions, thoughts, body, behavior. Serenity prayer. Use meditation to cultivate calmness and non-reactivity. Four Horsemen: criticism, contempt, defensiveness, stonewalling. Psychological problems arise from imbalance of three emotional systems: drive system (pleasure, achievement), protective system (protection against danger), soothing system (soothing and contentment). Sternberg's balance theory of wisdom: interest in self vs others; long-term vs short-term interest; whether to adapt, shape, or select environments. Focus on what you can control. Focus on intentions, not outcomes. Change judgements to change emotions. Do not think of yourself as the center. Pay continual attention to your judgements and actions. Recognize upsetting thoughts as impressions. Consider yourself as part of the human race.   
   </details> 
 
-  - [On Mental Toughness<!--2018-->](http://www.amazon.com/dp/1633694364): <details><summary>Resilient people have certain traits. Tendency to orient towards the future and **focus on solutions**, rather than tendency to focus on the past and focus on problems. Physically strong. Always learning. Seek competition. Open to critique. Encourage debate.</summary>
+  - [On Mental Toughness<!--2018-->](https://www.goodreads.com/book/show/36133333): <details><summary>Resilient people have certain traits. Tendency to orient towards the future and **focus on solutions**, rather than tendency to focus on the past and focus on problems. Physically strong. Always learning. Seek competition. Open to critique. Encourage debate.</summary>
 Find meaning in adversity. React optimistically to failure. Collaborate with others to generate solutions. Walk the floor to remain in touch with people and have access to their perspectives. Maintain good habits. Have mentors and proteges. Rooted in their values. Motivated by a higher cause. Reflect deeply. Participative management.
   </details> 
 
-  - [Our Minds, Our Selves<!--2018-->](http://www.amazon.com/dp/069117508X): <details><summary>
+  - [Our Minds, Our Selves<!--2018-->](https://www.goodreads.com/book/show/36854818): <details><summary>
 Emotions motivate behavior (approach, withdraw). Uniformity of grammar reveals deep structure for language in the brain. We use mental models to filter memories by emotional impact and cultural relevance.</summary> 
 Google translation uses deep learning, not grammar. Deep learning is the emergence of ideas based on correlation. Human minds work the same way. Personality is dependent on pairings. Depression is a response of hopelessness to trauma or adversity. Great art elicits a new perspective and strong emotion. Great art is ambiguous. The emotional resonance in response to art is personal and idiosyncratic. Mirror neurons allow us to have empathy by allowing us to feel what others feel. We have a strong tendency towards Us vs Them dynamics. The only counter to this is shared projects. Class struggle is the latest manifestation of Us vs Them. Cooperation is the establishing of joint and group intention through conversation which enables building mental models of others. Rules for conversation: be brief, truthful, relevant, clear. Values are cultural. The modern world values independence, security, autonomy, happiness. Primitive cultures value being gentle, calm, quiet, anxiety (concern for others), avoidance of anger, acceptance of others. Play, games, and fiction is to be engaged in an imagined world. Empathy combined with fiction to create human rights: the sentiment that all people naturally merit equal and universal treatment. We all have the capacity to be cruel. Personal experiences with cruelty have the potential to transform and liberate us. Guardian Syndrome can lead to tyranny and dictatorship. Commercial Syndrome can lead to pervasive social inequality.
   </details> 
 
 - Avoid deception
-  - [Games Criminals Play<!--1981-->](https://www.amazon.com/dp/0960522603): In any interaction, the person with the strongest agenda and preparation will determine the outcome. Any time you feel like you can't talk to someone (because of embarrassment or fear), you should immediately talk to someone to gain perspective and insight.
-  - [Influence<!--1984-->](https://www.amazon.com/dp/0062937650): Defense from reciprocation: distinguish between favor and compliance trick. Defense from consistency: follow your gut; tell person the trick they are employing; ask yourself if you would do the same thing if you could go back in time.
-  - [Never Split the Difference<!--2016-->](https://www.amazon.com/dp/0062407805): Tone. Mirroring. Tactical empathy. Labelling (it seems, it sounds, it looks). Speak directly to the negative (I'm an asshole). Move to "no".
+  - [Games Criminals Play<!--1981-->](https://www.goodreads.com/book/show/156800): In any interaction, the person with the strongest agenda and preparation will determine the outcome. Any time you feel like you can't talk to someone (because of embarrassment or fear), you should immediately talk to someone to gain perspective and insight.
+  - [Influence<!--1984-->](https://www.goodreads.com/book/show/28815): Defense from reciprocation: distinguish between favor and compliance trick. Defense from consistency: follow your gut; tell person the trick they are employing; ask yourself if you would do the same thing if you could go back in time.
+  - [Never Split the Difference<!--2016-->](https://www.goodreads.com/book/show/123857637): Tone. Mirroring. Tactical empathy. Labelling (it seems, it sounds, it looks). Speak directly to the negative (I'm an asshole). Move to "no".
 - Avoid self-deception
-  - [Sperm Wars<!--1964-->](http://www.amazon.com/dp/1541675428): We are built for opportunistic infidelity, and opportunistic rape. Homosexuality receives hostility, since it confers reproductive advantage.
-  - [The Red Queen<!--1993-->](http://www.amazon.com/dp/0060556579): How to account for sex? Answer: parasites. The cost of the brain is tremendous. The only advantage is the red queen race of sexual selection: humor and foreplay. Brains are like peacock's feathers: arbitrary, perverse, and conferring no relative advantage.
-  - [The Moral Animal<!--1994-->](https://www.amazon.com/dp/0679763996): Humans are built for self-deception.
-  - [The Handicap Principle<!--1997-->](http://www.amazon.com/dp/0195100352): An explanation of waste in animal behavior. Altruism is a means of expressing social rank.
-  - [The Robot's Rebellion<!--2004-->](https://www.amazon.com/dp/0226771253): Cognitive dissonance arises from the conflict between the organism and the replicators (genes and memes). Reason is the organism's defense against replicators.
+  - [Sperm Wars<!--1964-->](https://www.goodreads.com/book/show/197073): We are built for opportunistic infidelity, and opportunistic rape. Homosexuality receives hostility, since it confers reproductive advantage.
+  - [The Red Queen<!--1993-->](https://www.goodreads.com/book/show/16176): How to account for sex? Answer: parasites. The cost of the brain is tremendous. The only advantage is the red queen race of sexual selection: humor and foreplay. Brains are like peacock's feathers: arbitrary, perverse, and conferring no relative advantage.
+  - [The Moral Animal<!--1994-->](https://www.goodreads.com/book/show/681941): Humans are built for self-deception.
+  - [The Handicap Principle<!--1997-->](https://www.goodreads.com/book/show/885547): An explanation of waste in animal behavior. Altruism is a means of expressing social rank.
+  - [The Robot's Rebellion<!--2004-->](https://www.goodreads.com/book/show/700096): Cognitive dissonance arises from the conflict between the organism and the replicators (genes and memes). Reason is the organism's defense against replicators.
 - Seek meaning, not happiness
-  - [Stumbling on Happiness<!--2006-->](http://www.amazon.com/dp/1400042666): On the futility of pursuing happiness.
-  - [The Happiness Hypothesis<!--2006-->](https://www.amazon.com/dp/0465028020): Cross-level coherence. Shame. Adversity is essential during teen years, detrimental any other time. Sense making.
+  - [Stumbling on Happiness<!--2006-->](https://www.goodreads.com/book/show/56627): On the futility of pursuing happiness.
+  - [The Happiness Hypothesis<!--2006-->](https://www.goodreads.com/book/show/96884): Cross-level coherence. Shame. Adversity is essential during teen years, detrimental any other time. Sense making.
 - Cultivate strong relationships
-  - [Mating in Captivity<!--2006-->](https://www.amazon.com/dp/0060753641): Affection/intimacy kill desire; flirt; maintain privacy/mystery; live apart. Lust is physiologically expensive; it dies once there are children. Parents invest their sensual energy into their children. Have dinner out, without kids, dress up, pay for babysitters. Engage in fantasy, assertiveness. Threat of infidelity feeds desire.
-  - [Give and Take<!--2013-->](https://www.amazon.com/dp/0670026557): <details><summary>
+  - [Mating in Captivity<!--2006-->](https://www.goodreads.com/book/show/27485): Affection/intimacy kill desire; flirt; maintain privacy/mystery; live apart. Lust is physiologically expensive; it dies once there are children. Parents invest their sensual energy into their children. Have dinner out, without kids, dress up, pay for babysitters. Engage in fantasy, assertiveness. Threat of infidelity feeds desire.
+  - [Give and Take<!--2013-->](https://www.goodreads.com/book/show/16158498): <details><summary>
 The happiest and unhappiest people are both Givers. The unhappy ones give to everyone. The happy ones do not give to Takers. The Golden Rule: give to everyone, but cutoff Takers once you identify them.</summary> 
 Givers see the best in people, and their expectations usually cause others to meet those expectations. Givers outperform others because they create networks of learning. **Givers outperform others because they have stronger motivation (purpose beyond themselves).** Cultivate activities outside of work, but related to the larger mission of work, to avoid burnout. One Taker will neutralize the presence of ten Givers. Givers are successful because the vast majority of people are Matchers. Matchers go out of their way to reward Givers and punish Takers. Matchers handicap themselves because they don't ask for help if they don't think they can reciprocate. Givers ask for help easily.
   </details> 
 
-  - [Stop the Fight<!--2015-->](https://www.amazon.com/dp/1615192808): How to avoid all arguments. "I" statements. No judgement. Benefit of doubt. Ask questions. Intent and impact. Time out. Say "ouch". Discuss while holding both key values. Establish spending budgets.
-  - [The State of Affairs<!--2017-->](https://www.amazon.com/dp/0062322583): <details><summary>
+  - [Stop the Fight<!--2015-->](https://www.goodreads.com/book/show/24944966): How to avoid all arguments. "I" statements. No judgement. Benefit of doubt. Ask questions. Intent and impact. Time out. Say "ouch". Discuss while holding both key values. Establish spending budgets.
+  - [The State of Affairs<!--2017-->](https://www.goodreads.com/book/show/34017010): <details><summary>
 Trying to be vigilant does not reduce risk, it increases the allure of transgression. Great relationships have great communication and the ability to maintain spark by playing with the edge of transgression (e.g. flirting).</summary> 
 Once upon a time people never expected love in their marriage, and they sought it elsewhere. Now, people expect it, are disappointed when they don't find it, and then seek it elsewhere. In the past, people believed marriages took work. Now, because of the development of individuality, consumerism and a sense of entitlement to personal happiness, people are more likely to have affairs. Consensual open relationships are just as vulnerable to infidelity, because they are equally prone to the temptations of transgression. Sufferers hang on to the past. Builders seek security and safety. Explorers meet ambiguity, uncertainty and challenge with playfulness, vulnerability and communication.
   </details> 
 
-  - [How to Not Die Alone<!--2021-->](https://www.amazon.com/dp/0349428298): Seek emotional stability, kindness, loyalty (someone with old friends), growth mindset, brings out the best in you, skills to fight well, ability to repair, ability to make hard decisions with you. Support response vs shift response. Deciding vs sliding. Define the relationship. Ditchers and hitchers.
+  - [How to Not Die Alone<!--2021-->](https://www.goodreads.com/book/show/54304221): Seek emotional stability, kindness, loyalty (someone with old friends), growth mindset, brings out the best in you, skills to fight well, ability to repair, ability to make hard decisions with you. Support response vs shift response. Deciding vs sliding. Define the relationship. Ditchers and hitchers.
 
 <!--
-- [A Whole New Mind](https://www.amazon.com/dp/1573223085)
-- [Flow](https://www.amazon.com/dp/0061339202)
+- [A Whole New Mind](https://www.goodreads.com/book/show/???)
+- [Flow](https://www.goodreads.com/book/show/???)
 -->
 
 <!--
 ### Psychology - Developmental
-- [Blink](http://www.amazon.com/dp/0316010669): Experts and non-experts make high-quality decisions in different ways. Non-experts will actually impair the quality of their decisions if they articulate their reasoning during decision-making.
-- [Crime and Human Nature](http://www.amazon.com/dp/0684852667): The thing that correlates highest with violent criminal behavior is poor parenting.
-- [Family Evaluation](http://www.amazon.com/dp/0393700569): Systems thinking applied to human behavior.
-- [Generation to Generation](http://www.amazon.com/dp/0898620597): The role of a leader in the context of systems thinking.
-- [Outliers](http://www.amazon.com/dp/0316017922): Mastery is ten thousand hours.
-- [Predictably Irrational](http://www.amazon.com/dp/006135323X)
-- [The 48 Laws of Power](http://www.amazon.com/dp/0140280197): What history teaches us about power in human relationships.
-- [The Eight Concepts of Bowen Theory](http://www.amazon.com/dp/097634551X)
-- [The Gifts of Imperfection](http://www.amazon.com/dp/159285849X)
+- [Blink](https://www.goodreads.com/book/show/???): Experts and non-experts make high-quality decisions in different ways. Non-experts will actually impair the quality of their decisions if they articulate their reasoning during decision-making.
+- [Crime and Human Nature](https://www.goodreads.com/book/show/???): The thing that correlates highest with violent criminal behavior is poor parenting.
+- [Family Evaluation](https://www.goodreads.com/book/show/???): Systems thinking applied to human behavior.
+- [Generation to Generation](https://www.goodreads.com/book/show/???): The role of a leader in the context of systems thinking.
+- [Outliers](https://www.goodreads.com/book/show/???): Mastery is ten thousand hours.
+- [Predictably Irrational](https://www.goodreads.com/book/show/???)
+- [The 48 Laws of Power](https://www.goodreads.com/book/show/???): What history teaches us about power in human relationships.
+- [The Eight Concepts of Bowen Theory](https://www.goodreads.com/book/show/???)
+- [The Gifts of Imperfection](https://www.goodreads.com/book/show/???)
 -->
 
 <!--
 ### Psychology - Mindfulness
-- [How You Stand, How You Move, How You Live](http://www.amazon.com/dp/1600940064): People have a great capacity to endure discomfort, but this capacity can diminish through avoidance.
-- [Mindfulness in Plain English](http://www.amazon.com/dp/0861713214): An introduction to the practice of meditation.
-- [Search Inside Yourself](http://www.amazon.com/dp/0062116932)
-- [The Art of Happiness](http://www.amazon.com/dp/B005H7UGFA)
-- [The Inner Game of Tennis](http://www.amazon.com/dp/0679778314): Conscious control will impede performance.
-- [The Mindful Brain](http://www.amazon.com/dp/039370470X)
-- [Waking Up](http://www.amazon.com/dp/1451636024): 5 minutes of daily meditation for 5 weeks results in measurable differences in brain behavior.
-- [Zen in the Art of Archery](http://www.amazon.com/dp/0375705090): On the value of experience, and the limits of what is knowable through intellect alone.
+- [How You Stand, How You Move, How You Live](https://www.goodreads.com/book/show/???): People have a great capacity to endure discomfort, but this capacity can diminish through avoidance.
+- [Mindfulness in Plain English](https://www.goodreads.com/book/show/???): An introduction to the practice of meditation.
+- [Search Inside Yourself](https://www.goodreads.com/book/show/???)
+- [The Art of Happiness](https://www.goodreads.com/book/show/???)
+- [The Inner Game of Tennis](https://www.goodreads.com/book/show/???): Conscious control will impede performance.
+- [The Mindful Brain](https://www.goodreads.com/book/show/???)
+- [Waking Up](https://www.goodreads.com/book/show/???): 5 minutes of daily meditation for 5 weeks results in measurable differences in brain behavior.
+- [Zen in the Art of Archery](https://www.goodreads.com/book/show/???): On the value of experience, and the limits of what is knowable through intellect alone.
 -->
 
 <!--
 ### Psychology - Miscellaneous
-- [How to Be an Assertive Woman](http://www.amazon.com/dp/B000VF265Q)
-- [Mental Traps](http://www.amazon.com/dp/0385662505): Stress and misery are not caused by what happens to us. They are caused by how we think about what happens to us.
-- [Switch](http://www.amazon.com/dp/0385528752)
-- [The Art of Seduction](http://www.amazon.com/dp/1861977697): People are starved for theater and play.
-- [The Upside of Irrationality](http://www.amazon.com/dp/0061995037): Ignoring someone's work is equally demotivating as destroying their work.
-- [The Way of the Superior Man](http://www.amazon.com/dp/1591792576)
-- [Willpower](http://www.amazon.com/dp/0143122231)
+- [How to Be an Assertive Woman](https://www.goodreads.com/book/show/???)
+- [Mental Traps](https://www.goodreads.com/book/show/???): Stress and misery are not caused by what happens to us. They are caused by how we think about what happens to us.
+- [Switch](https://www.goodreads.com/book/show/???)
+- [The Art of Seduction](https://www.goodreads.com/book/show/???): People are starved for theater and play.
+- [The Upside of Irrationality](https://www.goodreads.com/book/show/???): Ignoring someone's work is equally demotivating as destroying their work.
+- [The Way of the Superior Man](https://www.goodreads.com/book/show/???)
+- [Willpower](https://www.goodreads.com/book/show/???)
 -->
 
 ### Productivity
 - Create a wealth of attention
-  - [Supernormal Stimuli<!--2010-->](https://www.amazon.com/dp/039306848X): <details><summary>
+  - [Supernormal Stimuli<!--2010-->](https://www.goodreads.com/book/show/6905612): <details><summary>
 Make the ordinary seem strange. Agriculture, population density, territoriality, capitalism, consumerism. Television is addictive because we are hardwired to seek adventure, athletics and social interaction, and to avoid expending unnecessary physical energy.</summary> 
 Internet and television create attention deficit disorder and low frustration response. Hunter-gatherer woman's body and mind both mature at 18. Because of diet, a modern-day woman's body matures at 12, and her brain matures at 20. Threat perception, double minority, overrated threats. Technology creates distance, which reduces the ability to see surrender signaling and the impact of an attack. Pseudo-species are illusory. Prolonged childhood facilitates strong identity formation based on subgroup. Politicians use propaganda to create national identity and hostility towards outsiders, and moral envy to create conflict between subgroups.
   </details> 
 
-  - [Ten Arguments for Deleting Your Social Media Accounts Right Now<!--2018-->](http://www.amazon.com/dp/125019668X)
-  - [**Digital Minimalism<!--2019-->**](https://www.amazon.com/dp/0525536515): We are losing the capacity for solace. High quality leisure. **Renunciation** creates more well being than the benefits of what is being renounced. This is only true if the person renouncing has a clear picture of what they value, and how the act of renunciation is optimizing for what they value.
-  - [How to Do Nothing<!--2019-->](https://www.amazon.com/dp/1612197493): Reframe: see that others may have a bad day or urgent needs. 3D Render. Digital news is context free: lacking connection to time and place. Self-discipline has no hope against the algorithms of social media; equally likely to use mindfulness to win against a chess AI. Manifest dismantling. Do-nothing farming.
-  - [**Indistractable<!--2019-->**](https://www.amazon.com/dp/194883653X): <details><summary>
+  - [Ten Arguments for Deleting Your Social Media Accounts Right Now<!--2018-->](https://www.goodreads.com/book/show/37830765)
+  - [**Digital Minimalism<!--2019-->**](https://www.goodreads.com/book/show/40672036): We are losing the capacity for solace. High quality leisure. **Renunciation** creates more well being than the benefits of what is being renounced. This is only true if the person renouncing has a clear picture of what they value, and how the act of renunciation is optimizing for what they value.
+  - [How to Do Nothing<!--2019-->](https://www.goodreads.com/book/show/42771901): Reframe: see that others may have a bad day or urgent needs. 3D Render. Digital news is context free: lacking connection to time and place. Self-discipline has no hope against the algorithms of social media; equally likely to use mindfulness to win against a chess AI. Manifest dismantling. Do-nothing farming.
+  - [**Indistractable<!--2019-->**](https://www.goodreads.com/book/show/44595007): <details><summary>
 Motivation is a desire to escape discomfort. **Learn to deal with discomfort** rather than attempting to escape it with distraction. Your belief about whether your willpower is limited or not becomes reality.</summary> 
 Without visibility into how you spend your time, colleagues and managers are more likely to distract you with superfluous tasks. Prevent distraction with (effort, price, identity) pacts. People need autonomy, competence and relatedness. Teach children to **timebox** their schedule. Internet: quantity, speed of disseminating new content, ubiquity of access. Wired for distraction: boredom (bias towards action), negativity bias, rumination, hedonic adaptation. Resistance. Don't think about polar bear. Then think about polar bear. Craving, nicotine: 3-hour vs 10-hour flight. Reimagine the internal trigger: identify trigger preceding distraction; write down the trigger; explore your sensations (leaves on a stream); beware liminal moments (observe sensations for 10 minutes, be curious). Reimagine the task. Fun is being able to see the new in the familiar. Imaginary playground. Constraints. Variability. The cure of boredom is curiosity. Reimagine your temperament. Belief in powerlessness. Self-compassion. Teach children. Autonomy, competence, relatedness. Mayan parents support their child's goals. Unsupervised play. Focus on people and behavior. Family meeting. Work together to find solutions. Create times to be together as a family. Cultivate introspection. Is my behavior working for me? Am I proud of my behavior? Value-based schedule. Timeboxing. Failure is part of the learning process. Schedule play dates. Family dinners, cook together, conversation.
   </details>
 
-  - [A Hunter-Gatherer's Guide to the 21st Century<!--2021-->](https://www.amazon.com/dp/0593086880): <details><summary>
+  - [A Hunter-Gatherer's Guide to the 21st Century<!--2021-->](https://www.goodreads.com/book/show/56883406): <details><summary>
 The modern world is hyper-novel: we have created an environment where the pace of change outstrips our ability to adapt to it. Consciousness: thoughts packaged for communication. Culture: internalized habitual thoughts. When things are well, follow culture; when things are poor, challenge culture.</summary> 
 Long-standing cultural traits is adaptive evolution in service to the genes. The appendix is maladaptive in the modern world. Instincts can be overridden by culture and experience (e.g. smell of cheese). Pace of technological change means evolution cannot keep up (e.g. no detection of carbon monoxide). The modern world makes medical diagnosis difficult; consequently, doctors use drugs to treat symptoms. Reductionism, scientism, fake numeracy. Temper boom and bust with ritual feast and long periods of frugality. Do not optimize for a single value. Cannot optimize for both freedom and justice. Trade-offs in society: diminishing returns, unintended consequences, negative externalities, finite nature of resources. Obsession with growth. Regulation: hard to do well, costly, necessary, needs to be designed so it can't be gamed, a good example is safety in the air travel industry.
   </details> 
 
-  - [**Dopamine Nation<!--2021-->**](https://www.amazon.com/dp/152474672X): <details><summary>
+  - [**Dopamine Nation<!--2021-->**](https://www.goodreads.com/book/show/55723020): <details><summary>
 Hedonism, the pursuit of pleasure for its own sake, leads to anhedonia, which is the inability to enjoy pleasure of any kind. Those prone to gambling addiction receive more dopamine when they lose. Loss chasing. Methamphetamine inhibits learning. </summary> 
 With prolonged and repeated exposure to pleasurable stimuli, our capacity to tolerate pain decreases, and our threshold for experiencing pleasure increases. Our brains are well-adapted to environments of scarcity, not abundance. Dopamine fasting. Data. Objectives. Problems. Abstinence. Mindfulness. Insight. Next steps. Experiment. **Self-binding.** Delay discounting. Addicts think of a future 9 days long; non-addicts think of a future 5 years long. Frequent intense natural highs can become addictive and produce anhedonia (e.g. sky diving). Intense pain can also be addictive and produce anhedonia. Small amounts of pain can make life more pleasurable (e.g. **cold showers**). Radical honesty. Awareness. Denial. Recounting our experiences gives us mastery over them. Denial is a disconnect in the brain between rewards centers and the higher cortical brain regions that allow us to narrate the events of our lives, appreciate consequences, and plan for the future. Radical honesty strengthens the prefrontal cortex, which is responsible for future planning, emotional regulation, and delayed gratification. Disclosure porn. Drunkalogues. Empathy without accountability is a shortsighted attempt to relieve suffering. Truth-telling and lying are contagious. Plenty mindset vs the scarcity mindset. Destructive shame vs prosocial shame is determined by the reaction of others towards the shameful behavior. Do people react with judgement or support? Sacrifice and stigma in religious institutions are effective at eliminating free riders.
   </details> 
 
-  - [Four Thousand Weeks<!--2021-->](https://www.amazon.com/dp/0374159122): <details><summary>
+  - [Four Thousand Weeks<!--2021-->](https://www.goodreads.com/book/show/54785515): <details><summary>
 We make ourselves busy to numb ourselves to ourselves. Task oriented vs timeline oriented. Procrastination: we can't fail at what we don't start. Labor-saving devices don't save time, since standards rise to offset benefits. The Efficiency Trap: becoming more efficient increases demands that offsets any benefits.</summary> 
 Existential angst leads people to pack their lives with as much experience as possible. Convenience removes the benefits of friction: social ties in community; less likely to make frivolous purchases. Human existence is defined by its finitude. All decisions are radically limited: history constrains what decisions are possible; to decide anything is to give up the infinite alternatives. To avoid existential angst we seek distraction and busyness. Encountering death produces bright sadness, stubborn gladness, sober joy. Finite is depressing compared to infinite, but joyful compared to zero. The joy of missing out. Pay yourself first. Limit your work in progress. Resist the allure of middling priorities. Devoting our full attention to the experience of a task we judge unpleasant can neutralize the experience of suffering. Worrying is the activity of repetitiously contemplating and failing to find how to make the future more secure. Don't use people instrumentally. Don't use digital services (e.g. buy things online). Go for walks. Have hobbies that are embarrassing (pointless, no skill development, no achievements). All technological efficiencies frustrate us because they heighten the awareness that our time is limited. Societal impatience (e.g. email response time). Increasing impatience makes us inclined to interruption and unable to read. Workaholics and alcoholics are both attempting to exert a level of control over their emotions that can never be attained. When we finally admit to ourselves that we don't control time, we lose frustration, and we gain patience and the ability to appreciate and take on challenge. Reseting the tempo (watch art for 3 hours). If you're able to tolerate the discomfort of not knowing, the perfect solution will reveal itself. Three principles of patience: develop a taste for having problems; embrace radical incrementalism; originality lies on the far side of unoriginality. Time is only valuable when it's spent with other people. People think incorrectly that social independence produces freedom and happiness; social regulation is what actually produces happiness. Cosmic insignificance therapy. The end of hope can be motivational; it can give you the freedom to focus on a small number of things that matter.
   </details> 
 
 - Eliminate clutter
 
-  - [Getting Things Done<!--2001-->](http://www.amazon.com/dp/0143126563): The brain is a poor tool for holding to do lists.
-  - [The Life-Changing Magic of Tidying Up<!--2011-->](https://www.amazon.com/dp/1607747308): Minimalism plus optimizing for joy.
-  - [Spark Joy<!--2016-->](https://www.amazon.com/dp/1607749726): Optimize for joy. Most people have three categories: things you love, things you don't love, and things you have to keep. Marie Kondo refuses to accept the third category. This uncompromising attitude allows her to optimize for joy in creative and surprisingly effective ways.
-  - [The Bullet Journal Method<!--2018-->](http://www.amazon.com/dp/0525533338): <details><summary>
+  - [Getting Things Done<!--2001-->](https://www.goodreads.com/book/show/1633): The brain is a poor tool for holding to do lists.
+  - [The Life-Changing Magic of Tidying Up<!--2011-->](https://www.goodreads.com/book/show/22318578): Minimalism plus optimizing for joy.
+  - [Spark Joy<!--2016-->](https://www.goodreads.com/book/show/25899679): Optimize for joy. Most people have three categories: things you love, things you don't love, and things you have to keep. Marie Kondo refuses to accept the third category. This uncompromising attitude allows her to optimize for joy in creative and surprisingly effective ways.
+  - [The Bullet Journal Method<!--2018-->](https://www.goodreads.com/book/show/39071691): <details><summary>
 Minimize number of words. One line per item. Habit tracking. Prefer concrete over abstract.</summary> 
 Success and improvement is empty and addictive if not connected to meaning and purpose. Pleasure used to be rare; now, it's a commodity. Contentedness is a byproduct of personal industry. Meaning is found in passion. Passion is found in curiosity. Safely indulge curiosity, try things on for size, without wasting time. Prefer small changes. Use the structure and urgency of time boxing to create flow. Focus on process, not goals/outcomes/achievements. Express gratitude: dig deep each day to find something new to be thankful for. Challenge yourself: what to learn, why, how, baby steps. Understand the value of mundane chores. Face challenge: 5 whys, brainstorm options, pick option based on enthusiasm, breakdown option into baby steps. Wabi-sabi: celebrate imperfection.
   </details>
 
-  - [Love Your Home Again<!--2022-->](http://www.amazon.com/dp/1797216872)
+  - [Love Your Home Again<!--2022-->](https://www.goodreads.com/book/show/60420666)
 - Read well
-  - [**How to Read a Book<!--1940-->**](https://www.amazon.com/dp/0671212095): How to read non-fiction efficiently.
-  - [The Well-Educated Mind<!--2003-->](https://www.amazon.com/dp/039308096X): How to participate in the great human conversation. Keep a reading journal. Only write one sentence per chapter. Write a succinct and descriptive title for each book.
-  - [Reading Smart<!--2016-->](https://www.amazon.com/dp/1101882271): <details><summary>
+  - [**How to Read a Book<!--1940-->**](https://www.goodreads.com/book/show/567610): How to read non-fiction efficiently.
+  - [The Well-Educated Mind<!--2003-->](https://www.goodreads.com/book/show/86145): How to participate in the great human conversation. Keep a reading journal. Only write one sentence per chapter. Write a succinct and descriptive title for each book.
+  - [Reading Smart<!--2016-->](https://www.goodreads.com/book/show/28250978): <details><summary>
 Read first chapter.</summary> 
 Fact questions vs theme questions. Pre-read. Summarize each paragraph in the margins of the book. Keep a journal for new words. Mini-map: thesis, example of thesis, support thesis, attack thesis, different opinion of thesis. Plays: prologue, conflict, climax, epilogue. Natural sciences: highlight key words and ideas, translates technical terms into everyday language. Journalism: identify argument, facts, opinion. Poems: read aloud. Fiction: theme marking, images, characters. Humanities: translate technical terms into everyday language. Social sciences: trace theme, primary vs secondary facts.
   </details>
 - Be intentional about your habits
-  - [Eat That Frog<!--2001-->](https://www.amazon.com/dp/162656941X): <details><summary>
+  - [Eat That Frog<!--2001-->](https://www.goodreads.com/book/show/95887): <details><summary>
 Success is a daily habit. Use technology to eliminate distraction. Always work on your most important challenge as the first thing every day.</summary> 
 Once you start a task, **don't stop** until it's complete. Cost of task switching is extremely costly. Apply **self-discipline** to establish habits. **Character** and confidence are a byproduct of the daily application of intention and will.
   </details>
 
-  - [**The Miracle Morning<!--2012-->**](https://www.amazon.com/dp/097901977X): Keep a **metrics journal**. Develop self-awareness. Change your relationship with yourself to intentionally become the person you want to be.
-  - [The One Thing<!--2012-->](https://www.amazon.com/dp/1885167776): <details><summary>
+  - [**The Miracle Morning<!--2012-->**](https://www.goodreads.com/book/show/17166225): Keep a **metrics journal**. Develop self-awareness. Change your relationship with yourself to intentionally become the person you want to be.
+  - [The One Thing<!--2012-->](https://www.goodreads.com/book/show/16256798): <details><summary>
 Extraordinary results are directly determined by how narrow you can make your focus. Success is actually a short race--a sprint fueled by discipline just long enough for habit to kick in and take over.</summary> 
 **Accountable** people achieve results others only dream of. Highly successful people are clear about their role in the events of their life. The single most important difference between amateurs and elite performers is that future elite performers seek out teachers and coaches and engage in supervised **training**.
   </details>
 
-  - [**Better Than Before<!--2015-->**](https://www.amazon.com/dp/1444769014): **Know thyself.** Do only once or every day.
-  - [High Performance Habits<!--2017-->](https://www.amazon.com/dp/1401964117): <details><summary>
+  - [**Better Than Before<!--2015-->**](https://www.goodreads.com/book/show/22889767): **Know thyself.** Do only once or every day.
+  - [High Performance Habits<!--2017-->](https://www.goodreads.com/book/show/30227731): <details><summary>
 Envision the future four: self, social, skills, service. Have vision and consistently set clear intentions for who you want to be each day, how you want to interact with others, what skills you must develop to win in the future, and how you can make a difference and serve with excellence.</summary> 
 **Emotions and excellence are contagious**, so spend more time with the most positive and successful people in your peer group. Develop competence. Be congruent. Enjoy connecting. Be curious. High performers love to develop influence with others. They enjoy connecting with people and learning how they think, what challenges the face, and what they are trying to stand for in this world. They also like sharing those things with others. They've discovered that it is by connecting with others that they learn more about themselves and the world.
   </details>
 
-  - [Atomic Habits<!--2018-->](https://www.amazon.com/dp/0735211299): Identity and habits form a feedback loop. Point and call: make all habits conscious. Inventory and evaluate all habits. Habit stacking. One space, one use. Social norms. Fall in love with boredom.
-  - [Tiny Habits<!--2019-->](https://www.amazon.com/dp/0358362776): Steps in behavior design: clarify the aspiration; explore behavior options; **match** with specific behaviors; start tiny; find a good prompt; celebrate successes; troubleshoot, iterate, and expand.
+  - [Atomic Habits<!--2018-->](https://www.goodreads.com/book/show/40121378): Identity and habits form a feedback loop. Point and call: make all habits conscious. Inventory and evaluate all habits. Habit stacking. One space, one use. Social norms. Fall in love with boredom.
+  - [Tiny Habits<!--2019-->](https://www.goodreads.com/book/show/43261127): Steps in behavior design: clarify the aspiration; explore behavior options; **match** with specific behaviors; start tiny; find a good prompt; celebrate successes; troubleshoot, iterate, and expand.
 <!--
-- [Digital Barbarism<!--2009->](https://www.amazon.com/dp/0061733113)
-- [Margin](http://www.amazon.com/dp/1576836827): The amount of genuine leisure available in a society is generally in inverse proportion to the amount of labor-saving machinery it employs. -- E. F. Schumacher
-- [Mini Habits](https://www.amazon.com/dp/1494882272)
-- [The Life-Changing Manga of Tidying Up](https://www.amazon.com/dp/0399580530)
-- [The Miracle Equation](http://www.amazon.com/dp/0593150848)
-- [The Miracle Morning for Addiction Recovery](http://www.amazon.com/dp/B07DWBQSY3)
-- [You Are Not a Gadget](https://www.amazon.com/dp/0307389979)
+- [Digital Barbarism<!--2009->](https://www.goodreads.com/book/show/???)
+- [Margin](https://www.goodreads.com/book/show/???): The amount of genuine leisure available in a society is generally in inverse proportion to the amount of labor-saving machinery it employs. -- E. F. Schumacher
+- [Mini Habits](https://www.goodreads.com/book/show/???)
+- [The Life-Changing Manga of Tidying Up](https://www.goodreads.com/book/show/???)
+- [The Miracle Equation](https://www.goodreads.com/book/show/???)
+- [The Miracle Morning for Addiction Recovery](https://www.goodreads.com/book/show/???)
+- [You Are Not a Gadget](https://www.goodreads.com/book/show/???)
 -->
 
 ### Self-Help
-- [The Courage to Be Disliked<!--2013-->](https://www.amazon.com/dp/1501197274): <details><summary>
+- [The Courage to Be Disliked<!--2013-->](https://www.goodreads.com/book/show/43306206): <details><summary>
 All problems are interpersonal relationship problems. Separation of tasks: who will receive result of decision made. </summary> 
 Etiology vs teleology. Freedom is being disliked by other people. Listen to the voice of the larger community. Do not rebuke or praise. Horizontal relationships. Intervention vs assistance. Encouragement. Praise vs gratitude. We choose our problems and emotions to justify not taking on the challenge of changing our lifestyles. Inferiority complex. Superiority complex. Bragging of one's hardships. Two objectives: be self-reliant, live in harmony with society.
   </details>
-- [101 Essays That Will Change the Way You Think<!--2016-->](https://www.amazon.com/dp/1945796065): The way that **non-resistance** was intended to be practiced was by striking a fine balance between what you can and cannot control in your life. To put it metaphorically, it is to steer the ship along with the current, not against it. It does not mean to surrender all control or effort, it simply means to wield it more wisely.
-- [12 Rules for Life<!--2018-->](https://www.amazon.com/dp/0345816021): How to live well? Take on the maximum responsibility you can bear.
-- [Don't Trust Your Gut<!--2022-->](https://www.amazon.com/dp/0062880918): <details><summary>
+- [101 Essays That Will Change the Way You Think<!--2016-->](https://www.goodreads.com/book/show/32998876): The way that **non-resistance** was intended to be practiced was by striking a fine balance between what you can and cannot control in your life. To put it metaphorically, it is to steer the ship along with the current, not against it. It does not mean to surrender all control or effort, it simply means to wield it more wisely.
+- [12 Rules for Life<!--2018-->](https://www.goodreads.com/book/show/30257963): How to live well? Take on the maximum responsibility you can bear.
+- [Don't Trust Your Gut<!--2022-->](https://www.goodreads.com/book/show/58490565): <details><summary>
 What predicts romantic happiness? Whether people are happy with themselves before meeting their partner. Best partners: satisfaction with life, secure attachment style, conscientiousness, growth mindset. Happy couples are likely to be happy in the future. Unhappy couples are likely to be unhappy in the future.</summary> 
 The vast majority of decisions that parents make don't have an impact on children. There is only one decision that has a significant impact on children--neighborhood. Best neighborhoods: percent of residents who are college graduates, percent of two-parent households, percent of people who return their census forms. Having the right adult role models. Rich people own businesses; their businesses have a path to avoid ruthless price competition; their businesses have a path to avoid being dominated by a global behemoth. Successful entrepreneurs tend to come from experienced and exceptionally successful employees. The Da Vinci Effect: it's not what you produced; it's who you are. Picasso's rule: put more work out there to let luck find you. Springsteen's rule: travel widely. Don't pre-reject. Your appearance matters. The key to happiness: prefer energetic over passive activities. How to improve work: **work with friends**, listen to music, work from home. People tend to be happier when they are with romantic partners and friends. It's better to be alone than with people that we have weak ties with.
   </details>
-- [From Strength to Strength<!--2022-->](https://www.amazon.com/dp/059319148X): <details><summary>
+- [From Strength to Strength<!--2022-->](https://www.goodreads.com/book/show/58100575): <details><summary>
 Fluid intelligence vs crystalized intelligence. Success addiction. Lists give a dopamine hit and create attachment. The reverse bucket list: identify the things you crave, but do not contribute to well-being and happiness (money, power, pleasure, fame). Pay attention to smaller and smaller things. </summary> 
 Friendship hierarchy: friendship based on utility; based on pleasure; based on willing each other's well-being and a shared love for something good an virtuous that is outside either of you. Successful people are good at marginal thinking: making sure each hour is spent on its best use at the moment. The trouble is that this always marginalizes the things in life that don't have a clear payoff in the short run--like **relationships**. Think about what you want for other people. Honesty, compassion, faith. Invest in others to cultivate what you want for them. Four stages of life: learn; ambition; relinquish attachments, focus on the spiritual; bliss. Weakness can become a strength because it can become a source of human connection. Suffering lowers happiness, but has the potential to increase meaning. Use things. Love people. Worship the divine.
   </details>
 <!--
-- [Your Turn<!--2021->](https://www.amazon.com/dp/1250137772): How to be an adult. The difference between a child and an adult is that an adult holds himself accountable. How to mature = have to + learn + want; the problem is that helicopter parents eliminate the "have to". Flashlight: hand (intention), beam (attention), spotlight (awareness).
-- [Unfuck Yourself<!--2016->](https://www.amazon.com/dp/0062803832):  <details><summary>
+- [Your Turn<!--2021->](https://www.goodreads.com/book/show/???): How to be an adult. The difference between a child and an adult is that an adult holds himself accountable. How to mature = have to + learn + want; the problem is that helicopter parents eliminate the "have to". Flashlight: hand (intention), beam (attention), spotlight (awareness).
+- [Unfuck Yourself<!--2016->](https://www.goodreads.com/book/show/???):  <details><summary>
 How to eliminate negative self-talk and reframe struggle as opportunity. </summary> 
 I am willing. I am wired to win. I got this. I embrace the uncertainty. I am not my thoughts; I am what I do. I am relentless. I expect nothing and accept everything.
   </details>
-- [Love and Work<!--2022->](https://www.amazon.com/dp/1647821231): Focus on red threads: activities you love. Most empathic people say they know they are good listeners because people keep talking. Don't base your identity on a group, but on your personal peculiarities. Focus on what you love, not what you are good at, not on money, prestige, or titles. The best sales people love the close. Ignore the advice of others, but pay attention to the reactions of others. Lean into fear. Avoid comparing yourself to others. If you don't love at least 20% of your job, you will burn out.
-- [Happier at Home<!--2012->](https://www.amazon.com/dp/0307886786): Identify your personal principles. Stay true to yourself. Experiment.
-- [So Good They Can't Ignore You<!--2012->](https://www.amazon.com/dp/1455509124):<details><summary>
+- [Love and Work<!--2022->](https://www.goodreads.com/book/show/???): Focus on red threads: activities you love. Most empathic people say they know they are good listeners because people keep talking. Don't base your identity on a group, but on your personal peculiarities. Focus on what you love, not what you are good at, not on money, prestige, or titles. The best sales people love the close. Ignore the advice of others, but pay attention to the reactions of others. Lean into fear. Avoid comparing yourself to others. If you don't love at least 20% of your job, you will burn out.
+- [Happier at Home<!--2012->](https://www.goodreads.com/book/show/???): Identify your personal principles. Stay true to yourself. Experiment.
+- [So Good They Can't Ignore You<!--2012->](https://www.goodreads.com/book/show/???):<details><summary>
 Deliberate practice. Build rare and valuable skills. Don't acquire responsibility too quickly. People will try to keep you on a traditional path. Do what people are willing to pay you for. Focus on just beyond the current cutting edge. Place little bets, working one-month prototypes.</summary> 
 Projects are successful if they compel people to remark about them, and they are launched in a venue conducive to such remarking.
   </details> 
-- [Tools of Titans<!--2016->](https://www.amazon.com/dp/1328683788): <details><summary>
+- [Tools of Titans<!--2016->](https://www.goodreads.com/book/show/???): <details><summary>
 End showers with cold water. Calm is contagious. Practice going first. No, that doesn't work for me. Just note gone.</summary> 
 Seek a single reason for a potentially expensive action. Can you accomplish a 10-year plan in 6 months? Don't explain when saying "no". Double or triple threat: be in top 25% of two or three different skills. Copyright your faults. 1000 true fans. Don't seek patterns; seek inspiration in the unexpected. Think in 10x versus 10%. Domino foods: chickpeas, peanut butter, salted cashews, alcohol. Use pseudonyms for car pickup services. Shared privation. Develop people who are going to do the work. Pay attention to, and embrace, cliches. Mindfulness is the ability to perceive sensation, feelings, thoughts without grasping for what's pleasant and pushing away what's unpleasant. Fear Setting: imagine the worst; plan mitigations or workarounds; understand cost of status quo. Death Countdown Clock (number of days, 5-year projects). Perfectionism leads to procrastination which leads to paralysis. When people seem like they are mean, they're almost never mean; they're anxious. Start from scratch: what's valuable right now. We don't need in-person mentors; imagine what other people would do. It's better to be in an expanding world and not quite the right field than to be in a contracting world where people's worst behavior comes out. Three options: change, accept, leave. Truth is that which has predictive power. The Jar of Awesome. Learning the macro from the micro. Start with the end game. Remember the last three turns. To turn it on, learn to turn it off. The little things are the big things. "Just go around" for life. The importance of language on a rainy day. Deloading: create slack, as no one will give it to you. Do the opposite. Only subtract to solve problem. Hunt antelope, not field mice. There's never a good reason to be upset. Good.
   </details> 
-- [Successful Aging<!--2020->](https://www.amazon.com/dp/1524744182): <details><summary>
+- [Successful Aging<!--2020->](https://www.goodreads.com/book/show/???): <details><summary>
 COACH: Curiosity, Openness, Associations, Conscientiousness, Healthy.</summary> 
 Big Five dimensions of personality: extraversion, agreeableness, conscientiousness, emotional stability, openness. Avoid thinking of yourself as privileged or special. Personality is changeable. There are 10 different kinds of intelligences. People who excel at 1 or 2 intelligences tend to be deficient at the rest of the intelligences. Precursors to wisdom (empathy, emotion regulation, critical thinking) can be modeled and taught. Distraction is better than rumination for depression. Perseverative thought and an intense focus on yourself is bad for the brain. 
   </details> 
-- [Beyond Order<!--2021->](https://www.amazon.com/dp/0593084640): Play games so that others want to play with you. Nature is both provider and threat.
-- [The Four Agreements<!--1997->](http://www.amazon.com/dp/1878424319): Be impeccable with your word. Don't take anything personally. Don't make assumptions. Always do your best.
-- [The Way of the Superior Man<!--1997->](http://www.amazon.com/dp/1622038320)
-- [Braving the Wilderness<!--2017->](https://www.amazon.com/dp/0812995848): Acknowledge your pain, gain empathy. High lonesome: Civility and tolerance. Lack of tolerance for vulnerable, tough conversations is driving our self-sorting and disconnection. People are hard to hate close up, move in: Tell me more. Listen. Move conversations up a level. Talk about why someone feels their point is important. Dig into the real root of disagreement. Emotion behind answers hurts problem solving. Hold hands, with strangers: Collective moments of joy and pain. Joy: concerts, plays, sports. Pain: funerals. Common enemy intimacy, gossip, hate. Face-to-face contact. Strong back, soft front, wild heart: Foreboding joy vs gratitude.
-- [Everything Is F*cked<!--2019->](https://www.amazon.com/dp/0062888439): We are hardcoded for 7 happiness. You will never be happier than right now. Now is the happiest point of your life.
+- [Beyond Order<!--2021->](https://www.goodreads.com/book/show/???): Play games so that others want to play with you. Nature is both provider and threat.
+- [The Four Agreements<!--1997->](https://www.goodreads.com/book/show/???): Be impeccable with your word. Don't take anything personally. Don't make assumptions. Always do your best.
+- [The Way of the Superior Man<!--1997->](https://www.goodreads.com/book/show/???)
+- [Braving the Wilderness<!--2017->](https://www.goodreads.com/book/show/???): Acknowledge your pain, gain empathy. High lonesome: Civility and tolerance. Lack of tolerance for vulnerable, tough conversations is driving our self-sorting and disconnection. People are hard to hate close up, move in: Tell me more. Listen. Move conversations up a level. Talk about why someone feels their point is important. Dig into the real root of disagreement. Emotion behind answers hurts problem solving. Hold hands, with strangers: Collective moments of joy and pain. Joy: concerts, plays, sports. Pain: funerals. Common enemy intimacy, gossip, hate. Face-to-face contact. Strong back, soft front, wild heart: Foreboding joy vs gratitude.
+- [Everything Is F*cked<!--2019->](https://www.goodreads.com/book/show/???): We are hardcoded for 7 happiness. You will never be happier than right now. Now is the happiest point of your life.
 - [Congratulations, by the way]
-- [Limitless<!--2020->](https://www.amazon.com/dp/1401958230): Second-order thinking: longer chains of consequences across longer time periods. Exponential thinking: deep reframing of the problem, play 'what if' scenarios to generate creative alternatives, read, extrapolate.
+- [Limitless<!--2020->](https://www.goodreads.com/book/show/???): Second-order thinking: longer chains of consequences across longer time periods. Exponential thinking: deep reframing of the problem, play 'what if' scenarios to generate creative alternatives, read, extrapolate.
 -->
 
 ### Critical Thinking
-- [Human Nature After Darwin<!--1999-->](http://www.amazon.com/dp/0415212448): An introduction to critical thinking.
-- [Good Strategy Bad Strategy<!--2011-->](http://www.amazon.com/dp/0307886239): <details><summary>
+- [Human Nature After Darwin<!--1999-->](https://www.goodreads.com/book/show/1341360): An introduction to critical thinking.
+- [Good Strategy Bad Strategy<!--2011-->](https://www.goodreads.com/book/show/11721966): <details><summary>
 Strategy: a diagnosis, a guiding policy, and coherent action. Walmart redefined store to be a network. Walmart had a design of complementary policies that competitors could not benefit from if they did not understand and adopt the whole design.</summary> 
 US cold war strategy: use your relative advantages to impose out-of-proportion costs on the opposition and complicate their problems of competing with you. Bad strategy: fluff, failure to face the challenge, mistaking goals for strategy, bad strategic objectives. If you fail to identify and analyze the obstacles, you don't have a strategy. Instead, you have either a stretch goal, a budget, or a list of things you wish would happen. When a leader characterizes the challenge as underperformance, it sets the stage for bad strategy. Underperformance is a result. The true challenges are the reasons for the underperformance.
   </details>  
-- [Algorithms to Live By<!--2016-->](https://www.amazon.com/dp/1627790365): How to apply computer algorithms to solve human problems.
-- [Everybody Lies<!--2017-->](https://www.amazon.com/dp/0062390856)
-- [Super Thinking<!--2019-->](https://www.amazon.com/dp/0525533583): <details><summary>
+- [Algorithms to Live By<!--2016-->](https://www.goodreads.com/book/show/25666050): How to apply computer algorithms to solve human problems.
+- [Everybody Lies<!--2017-->](https://www.goodreads.com/book/show/28512671)
+- [Super Thinking<!--2019-->](https://www.goodreads.com/book/show/41181911): <details><summary>
 Consensus-Contrarian Matrix. Secret. Why now? Product/Market Fit. Resonant Frequency. Customer Development. OODA Loop. Pivot. Jobs To Be Done. Bright Spots. Idea Maze. Heat Seeking Missiles. Moat. Cargo Cult. Circle of Competence.</summary> 
 Hanlon's Razor: never attribute to malice what can be explained by carelessness. Goodhart's Law: when a measure becomes a target, it ceases to be a good measure. Gambler's Fallacy: streaks are more likely to end with next sample. Base Rate Fallacy: We tend to assign greater value to the specific information and often ignore the base rate information altogether. Directly Responsible Individual (DRI) defeats Bystander Effect. 
 </details>  
 
-- [What's Your Problem<!--2020-->](https://www.amazon.com/dp/1633697223): <details><summary>
+- [What's Your Problem<!--2020-->](https://www.goodreads.com/book/show/51949252): <details><summary>
 Examine bright spots (e.g. no serious topics after 10pm).</summary> 
 Have you already solved the problem at least once? (e.g. hotels got higher ratings if they handled problems well, include talented associates in long-term goal brainstorming) Are there positive outliers in our group? (e.g. teachers helped kids solve their parent's problems) Who else deals with this type of problem? (e.g. recruiting analysts from hospitality industry) Can we broadcast the problem widely? (e.g. 5 employees provide solutions for laminate glue)
 </details>  
 
-- [Framers<!--2021-->](https://www.amazon.com/dp/0593182596): <details><summary>
+- [Framers<!--2021-->](https://www.goodreads.com/book/show/55502856): <details><summary>
 Causality, counterfactuals, constraints. Metaphor. Visualization. Understanding intent and what others expect from us. People learn more effectively by explaining rather than describing. As parents, we need to share our reasoning, and invite our children to share their reasoning.</summary> 
 How to choose constraints: mutability, minimal change, consistency. How to reframe: repertoire, repurpose, reinvent. How to learn reframing: broadening the range of frames in our own repertoire, engaging in cognitive foraging, and practicing the clean-slate strategy. Dialectical education: every subject taught from at least two contrasting points of view. For framing to be successful, what is required is agility of mind. Camden police identity reframed from warrior to guardian. When reframing is necessary, participants must think alone before bringing ideas to the group. Three qualities Apple looks for in managers: area knowledge, command of details, willingness to debate. The only bad frame is one that denies other frames. Such frames are bad because they reduce frame plurality. That is why virtue signaling, identity politics, and cancel culture are bad. The Rise of the Creative Class: three elements of success: technology, talent, tolerance. Representative democracy diminishes frame pluralism.
   </details> 
 <!--
-- [Bad Arguments<!--2013->](http://www.amazon.com/dp/1615192255)
-- [Thinking in Bets](https://www.amazon.com/dp/0735216355): Make a decision as if you are betting all of your money on your choice. Don't take shortcuts based on your inborn biases and seek contrarian opinions and experienced counsel. Don't blame bad luck on bad outcomes; figure out how you could have made a better informed decision. Join groups with participants who have had similar experiences and expertise who can critique your choices and illuminate your blindspots.
-- [How to Decide](https://www.amazon.com/dp/0593418484)
-- [Why Smart People Make Big Money Mistakes and How to Correct Them](https://www.amazon.com/dp/1439163367)
-- [The Undoing Project](https://www.amazon.com/dp/0393354776)
-- [The Organized Mind](https://www.amazon.com/dp/060636823X)
-- [Thinking, Fast and Slow](https://www.amazon.com/dp/0374275637)
+- [Bad Arguments<!--2013->](https://www.goodreads.com/book/show/???)
+- [Thinking in Bets](https://www.goodreads.com/book/show/???): Make a decision as if you are betting all of your money on your choice. Don't take shortcuts based on your inborn biases and seek contrarian opinions and experienced counsel. Don't blame bad luck on bad outcomes; figure out how you could have made a better informed decision. Join groups with participants who have had similar experiences and expertise who can critique your choices and illuminate your blindspots.
+- [How to Decide](https://www.goodreads.com/book/show/???)
+- [Why Smart People Make Big Money Mistakes and How to Correct Them](https://www.goodreads.com/book/show/???)
+- [The Undoing Project](https://www.goodreads.com/book/show/???)
+- [The Organized Mind](https://www.goodreads.com/book/show/???)
+- [Thinking, Fast and Slow](https://www.goodreads.com/book/show/???)
 -->
 
 ### Communication
 - Understand the nature of language
-  - [Words in Context<!--1973-->](https://www.amazon.com/dp/477002780X): Boundaries in the semantic landscape are, for the most part, arbitrary.
+  - [Words in Context<!--1973-->](https://www.goodreads.com/book/show/277978): Boundaries in the semantic landscape are, for the most part, arbitrary.
 - Write well
-  - [The Elements of Style<!--1918-->](https://www.amazon.com/dp/0205313426): Writing style guide.
-  - [On Writing Well<!--1976-->](https://www.amazon.com/dp/0060891548): Write for yourself.
-  - [Manager's Guide To Business Writing<!--1998-->](https://www.amazon.com/dp/007177226X): <details><summary>Clear, economical, straightforward. Subject-verb-object order. Accentuate the positive. Active voice. Avoid noun and adjective stacks. Informal. Twelve-year old vocabulary. Concrete over abstract. Specific over general. That vs which. Who vs whom. You and I.</summary> 
+  - [The Elements of Style<!--1918-->](https://www.goodreads.com/book/show/33514): Writing style guide.
+  - [On Writing Well<!--1976-->](https://www.goodreads.com/book/show/53343): Write for yourself.
+  - [Manager's Guide To Business Writing<!--1998-->](https://www.goodreads.com/book/show/13029664): <details><summary>Clear, economical, straightforward. Subject-verb-object order. Accentuate the positive. Active voice. Avoid noun and adjective stacks. Informal. Twelve-year old vocabulary. Concrete over abstract. Specific over general. That vs which. Who vs whom. You and I.</summary> 
 Opening: context, purpose, organization. Closing: summarize, major points, importance, recommendations. Don't teach (claim you know what's right). Don't preach (claim you have moral authority). Don't reach (make claims without evidence). 
   </details>
 
-  - [10 Steps to Successful Business Writing<!--2008-->](https://www.amazon.com/dp/1947308300): Keep your writing concise, clear, and consistent.
-  - [Writing to Persuade<!--2019-->](https://www.amazon.com/dp/1631493051): Summarize other people's work as deliberate practice. Be concise. Use conversational tone. Speak to the moral values of your audience. Be concrete. Be personal. Share your personal narrative. Be curious; ask questions. Avoid jargon. Edit. Set the frame.
-  - [A Swim in a Pond in the Rain<!--2021-->](https://www.amazon.com/dp/1984856022): <details><summary>The craft of the short story. Lessons in how to write, read, and think.</summary> 
+  - [10 Steps to Successful Business Writing<!--2008-->](https://www.goodreads.com/book/show/36667397): Keep your writing concise, clear, and consistent.
+  - [Writing to Persuade<!--2019-->](https://www.goodreads.com/book/show/41817516): Summarize other people's work as deliberate practice. Be concise. Use conversational tone. Speak to the moral values of your audience. Be concrete. Be personal. Share your personal narrative. Be curious; ask questions. Avoid jargon. Edit. Set the frame.
+  - [A Swim in a Pond in the Rain<!--2021-->](https://www.goodreads.com/book/show/53487237): <details><summary>The craft of the short story. Lessons in how to write, read, and think.</summary> 
 What makes a piece of writing a story is that something happens within it that changes the character forever. The true beauty of a story is not in the apparent conclusion but in the alteration in the mind of the reader that has occurred along the way. Characters are present so that we can accurately assess events based on their reactions. Continuous incremental editing. Eliminate the extraneous. Pattern. Escalation. Specificity. Variation. Desire/problem/setback/improvement. Willingness to revise. Make causality.
   </details>
 
 - Speak well
-  - [Words That Work In Business<!--2010-->](https://www.amazon.com/dp/1934336157): A simple recipe for how to apply Non-Violent Communication.
+  - [Words That Work In Business<!--2010-->](https://www.goodreads.com/book/show/8720445): A simple recipe for how to apply Non-Violent Communication.
 - Present well
-  - [Made to Stick<!--2006-->](https://www.amazon.com/dp/1400064287): How to present ideas in a compelling manner.
+  - [Made to Stick<!--2006-->](https://www.goodreads.com/book/show/69242): How to present ideas in a compelling manner.
 <!--
-- [Crucial Conversations](http://www.amazon.com/dp/0071771328)
-- [How to Be Great at Your Job<!--2018->](https://www.amazon.com/dp/1452169136): Presentation structure: one-sentence overview, explain the structure, give them the headlines, present each topic, tell them what's next, the one-sentence conclusion. Presentation content: hero fact, find the number, set the context, make it surprising. Emails: subject, deadlines, bullet points, jump to conclusions, white space, the attachment trap.
-- [Illuminate](https://www.amazon.com/dp/1101980168): How to use narrative to align and motivate people in a shared challenge.
-- [Nonviolent Communication](http://www.amazon.com/dp/189200528X)
-- [Presentation Patterns<!--2012->](https://www.amazon.com/dp/0321820800)
-- [The Improv Handbook](http://www.amazon.com/dp/0826428584)
-- [True and False: Heresy and Common Sense for the Actor](http://www.amazon.com/dp/0679772642): Belief produces self-deception.
-- [Why Am I Afraid to Tell You Who I Am](http://www.amazon.com/dp/0883473232): Express "gut level" feelings and emotions as they are experienced.
-- [Writing Down the Bones](http://www.amazon.com/dp/0877733759)
+- [Crucial Conversations](https://www.goodreads.com/book/show/???)
+- [How to Be Great at Your Job<!--2018->](https://www.goodreads.com/book/show/???): Presentation structure: one-sentence overview, explain the structure, give them the headlines, present each topic, tell them what's next, the one-sentence conclusion. Presentation content: hero fact, find the number, set the context, make it surprising. Emails: subject, deadlines, bullet points, jump to conclusions, white space, the attachment trap.
+- [Illuminate](https://www.goodreads.com/book/show/???): How to use narrative to align and motivate people in a shared challenge.
+- [Nonviolent Communication](https://www.goodreads.com/book/show/???)
+- [Presentation Patterns<!--2012->](https://www.goodreads.com/book/show/???)
+- [The Improv Handbook](https://www.goodreads.com/book/show/???)
+- [True and False: Heresy and Common Sense for the Actor](https://www.goodreads.com/book/show/???): Belief produces self-deception.
+- [Why Am I Afraid to Tell You Who I Am](https://www.goodreads.com/book/show/???): Express "gut level" feelings and emotions as they are experienced.
+- [Writing Down the Bones](https://www.goodreads.com/book/show/???)
 -->
 
 ### Money
-- [The Psychology of Money<!--2021-->](https://www.amazon.com/dp/0857199099): For most investors, dollar-cost averaging into low-cost index funds will provide the highest odds of long-term success.
+- [The Psychology of Money<!--2021-->](https://www.goodreads.com/book/show/41881472): For most investors, dollar-cost averaging into low-cost index funds will provide the highest odds of long-term success.
 <!--
-- [The Wealthy Barber](http://www.amazon.com/dp/0761513116)
-- [Your Money or Your Life](http://www.amazon.com/dp/0143115766)
-- [The Index Card<!--2016->](https://www.amazon.com/dp/1591847680): The basics of personal finance.
-- [The Young Adult's Guide to Investing<!--2021->](https://www.amazon.com/dp/1631585371)
+- [The Wealthy Barber](https://www.goodreads.com/book/show/???)
+- [Your Money or Your Life](https://www.goodreads.com/book/show/???)
+- [The Index Card<!--2016->](https://www.goodreads.com/book/show/???): The basics of personal finance.
+- [The Young Adult's Guide to Investing<!--2021->](https://www.goodreads.com/book/show/???)
 -->
 
 <!--
 ### Agile
-- [Agile Adoption Patterns](http://www.amazon.com/dp/0321514521)
-- [Agile Estimating and Planning](http://www.amazon.com/dp/0131479415)
-- [Agile Management for Software Engineering](http://www.amazon.com/dp/0131424602)
-- [Agile Retrospectives](http://www.amazon.com/dp/0977616649)
-- [Agile Software Development](http://www.amazon.com/dp/0321482751)
-- [Questioning Extreme Programming](http://www.amazon.com/dp/0201844575)
+- [Agile Adoption Patterns](https://www.goodreads.com/book/show/???)
+- [Agile Estimating and Planning](https://www.goodreads.com/book/show/???)
+- [Agile Management for Software Engineering](https://www.goodreads.com/book/show/???)
+- [Agile Retrospectives](https://www.goodreads.com/book/show/???)
+- [Agile Software Development](https://www.goodreads.com/book/show/???)
+- [Questioning Extreme Programming](https://www.goodreads.com/book/show/???)
 -->
 
 ### Business
 - Build effective teams
-  - [Extreme Programming Explained<!--1999-->](http://www.amazon.com/dp/0321278658): Use test-driven development, pairing programming, refactoring, and simple design to build sustainable software.
-  - [The Five Dysfunctions of a Team<!--2002-->](https://www.amazon.com/dp/0787960756): Many teams never overcome "avoid conflict". Only teams that can engage in **catalytic conflict** have a hope of becoming strong teams.
-  - [**Extreme Ownership<!--2015-->**](https://www.amazon.com/dp/1250183863): Cover and move. Simple. Prioritize and execute. Decentralized command. Ask questions until you understand the 'why'. Propagate the 'why' to others. Place the **shared mission above personal agendas** (yours and others).
-  - [**Nine Lies About Work<!--2019-->**](https://www.amazon.com/dp/1633696308): Why corporate management is ineffective. How, instead, to cultivate great teams.
-  - [**A World Without Email<!--2021-->**](https://www.amazon.com/dp/0525536558): <details><summary>
+  - [Extreme Programming Explained<!--1999-->](https://www.goodreads.com/book/show/67833): Use test-driven development, pairing programming, refactoring, and simple design to build sustainable software.
+  - [The Five Dysfunctions of a Team<!--2002-->](https://www.goodreads.com/book/show/21343): Many teams never overcome "avoid conflict". Only teams that can engage in **catalytic conflict** have a hope of becoming strong teams.
+  - [**Extreme Ownership<!--2015-->**](https://www.goodreads.com/book/show/23848190): Cover and move. Simple. Prioritize and execute. Decentralized command. Ask questions until you understand the 'why'. Propagate the 'why' to others. Place the **shared mission above personal agendas** (yours and others).
+  - [**Nine Lies About Work<!--2019-->**](https://www.goodreads.com/book/show/40086702): Why corporate management is ineffective. How, instead, to cultivate great teams.
+  - [**A World Without Email<!--2021-->**](https://www.goodreads.com/book/show/54326146): <details><summary>
 Technological determinism. Collaborative pacing. Autonomy. Short message protocol: short reply or schedule meeting. Pair programming: accountability, no goofing. Budget attention: requests that exceed budget must confront other stakeholders. Explicitly contract deep-to-shallow ratios.</summary> 
 Tragedy of the commons. Allow everyone to improve system. Create seamless interface. Accumulate idiosyncratic credits by always delivering. Kanban. Deep thinking each day (1.5 hours for everyone, 3 hours for managers). **Work execution vs production process.** Use systems to manage projects. Instead of corporate management, build effective teams. "To Discuss" column (replace email with face-to-face). "Waiting to Hear Back" column (capture who and next action). Personal Kanban: WIP limit of 3. 30x Rule: spend 30x effort to train someone else as to do the task yourself. For all repeated tasks, schedule/structure/automate them. Office hours. Client portal. Weekly status meetings. Escalation protocols. Fire problem clients. Non personal emails. Status meeting protocol: replace weekly 1-on-1's with daily scrum. Productivity Puzzle: personal computers did not lead to increased productivity.  Computers led to reduced support staff and increased administrative work. Say "no" to the non-essential. Make time: escape digital addiction. Outsource what you don't do well. Take on more accountability for increased autonomy. Google Design Sprints: focused time without being plugged into the hyperactive hive mind. Peer review quota. Meeting budgets. Hire support staff. Make support requests transactional. Prefer systems that require in-person resolution. Invisible UI for submitting support requests. Put all support staff announcements in a weekly company newsletter. Simulate your own support staff: schedule, separate emails.
   </details> 
 - Be explicit about responsibility and delegation levels
-  - [The One Minute Manager<!--1981-->](https://www.amazon.com/dp/8172234996): A recipe for how to do explicit contracting.
-  - [The Responsibility Virus<!--1990-->](https://www.amazon.com/dp/0465044107): On the costs of avoiding uncomfortable conversations, and how to hold such conversations well.
+  - [The One Minute Manager<!--1981-->](https://www.goodreads.com/book/show/763362): A recipe for how to do explicit contracting.
+  - [The Responsibility Virus<!--1990-->](https://www.goodreads.com/book/show/255656): On the costs of avoiding uncomfortable conversations, and how to hold such conversations well.
 - Use data and short feedback cycles to drive innovation
-  - [Lean Startup<!--2011-->](http://www.amazon.com/dp/0307887898): Developing software is the most costly way to validate a business model. Be explicit about business model validation. Create short learning cycles for customer discovery. Use customer interviews, prototypes, concierge method, innovation accounting, MVP.
+  - [Lean Startup<!--2011-->](https://www.goodreads.com/book/show/10127019): Developing software is the most costly way to validate a business model. Be explicit about business model validation. Create short learning cycles for customer discovery. Use customer interviews, prototypes, concierge method, innovation accounting, MVP.
 - Exploit the power of simplicity
-  - [Rework<!--2010-->](https://www.amazon.com/dp/0307463745): Principles for business success from the founders of Basecamp. Say no by default. Let your customers outgrow you. Be at-home good. Marketing is not a department. Hire managers of one. Hire great writers. Test-drive employees. Don't scar on the first cut.
-  - [Remote<!--2013-->](https://www.amazon.com/dp/0804137501): <details><summary>
+  - [Rework<!--2010-->](https://www.goodreads.com/book/show/6732019): Principles for business success from the founders of Basecamp. Say no by default. Let your customers outgrow you. Be at-home good. Marketing is not a department. Hire managers of one. Hire great writers. Test-drive employees. Don't scar on the first cut.
+  - [Remote<!--2013-->](https://www.goodreads.com/book/show/17316682): <details><summary>
 Hire candidates for trial runs to determine skill. Equal pay for equal work. Everyone has access by default to everything they need. You can't control people's motivations with punishment or rewards. Instead, encourage people to work on stuff they like and care about, with people they like and care about.</summary> 
 No broken windows on personal communication patterns (sarcasm, passive aggressiveness). Meet with team to determine fit. Meet twice a year in-person for 5 days (industry conference, arts festival). Use colocation to start or finish project. Use routine to separate work from personal life. Use engagement and enthusiasm as a barometer to gauge if work and work environment are healthy. Everyone gets a company credit card (no expense reports).
   </details> 
 
-  - [It Doesn't Have to Be Crazy at Work<!--2018-->](https://www.amazon.com/dp/0062874780): <details><summary>
+  - [It Doesn't Have to Be Crazy at Work<!--2018-->](https://www.goodreads.com/book/show/38900866): <details><summary>
 No goals. Don't negotiate salary. No dreadlines: respect dates, cut scope. Disagree and commit. Narrow as you go. Do nothing by default. Escape collaborative pacing: 1-hour response time is enough. Do fewer things: processing checks vs credit cards. Team of three. Six-week projects, no interruptions.</summary> 
 Be profitable: otherwise you're burning money and people. Reject per-seat pricing: so you can say no to problem customers. Library rules. Ask "What will it take?"; decide if it's worth it. May-Sep: 4-day weeks. Launch and learn. No roadmaps. Two tokens: no big deal, end of the world. Don't chase growth, scale back.
   </details>
 - Understand your industry
-  - [Retail Therapy<!--2019-->](https://www.amazon.com/dp/1472965108): How e-commerce and Millennials are destroying the retail industry. Use stores to funnel customers to online. Use stores to create communities. Company must be virtuous. Retailers must create private labels. Brands must sell direct to consumers.
+  - [Retail Therapy<!--2019-->](https://www.goodreads.com/book/show/41080780): How e-commerce and Millennials are destroying the retail industry. Use stores to funnel customers to online. Use stores to create communities. Company must be virtuous. Retailers must create private labels. Brands must sell direct to consumers.
 <!--
-- [Zero to One<!--2014->](http://www.amazon.com/dp/0804139296): What a zero-to-one company does is lay claim to an uninhabited stretch of market space in order to create a monopoly. Businesses succeed better when they differentiate rather than compete. Every monopoly shares these four attributes: proprietary technology, network effects, economies of scale, and branding. Err on the side of starting too small. The perfect place to start is where there’s a small concentration of people served by few or no competitors. What valuable company is nobody building? Any good answer to this question must necessarily harbor a secret. It can be a secret of nature or secret of human nature. Designers at Apple start with a minimum viable product and iterate their way to success. They just do it before they go to market instead of after, so their products seem to spring fully formed from the brow of Tim Cook or Jony Ives.
-- [Artful Making](http://www.amazon.com/dp/0130086959): "Mistake", "failure", and "experiment" are not useful words to artists.
-- [B4B<!--2013->](http://www.amazon.com/dp/0986046205): Create pricing mechanism that ties customer's economic model to the service company's economic model. Use data to initiate and assess all projects.
-- [Beyond Legacy Code<!--2015->](https://www.amazon.com/dp/1680500791): A modern introduction to Extreme Programming. Answer What, Why and Who before How.
-- [Collaboration Explained](http://www.amazon.com/dp/0321268776)
-- [Commitment](http://www.amazon.com/dp/9082056909): [Read my review](http://jchunky.blogspot.com/2014/12/real-options.html).
-- [Drive](https://www.amazon.com/dp/1594488843): People are motivated by autonomy, mastery, purpose.
-- [Good to Great](http://www.amazon.com/dp/0066620996)
-- [Impact Mapping](http://www.amazon.com/dp/0955683645)
-- [Lean Enterprise](http://www.amazon.com/dp/1449368425)
-- [Lean UX<!--2012->](http://www.amazon.com/dp/1491953608): Use 'UX Debt' to overcome resistance to cleaning up broken journey maps. Have customers create their own journey maps. Use a 2-day Service Definition Workshop to contract between team and client. Use Experience Stories (current situation, friction, ideal experience) to ensure team doesn't lose sight of the main problem.
-- [Moneyball](http://www.amazon.com/dp/0393324818)
-- [Radical Candor<!--2017->](https://www.amazon.com/dp/1250235375): The role of a leader is to cultivate leadership in everyone. Leadership is the ability to work collaboratively to create effective learning feedback cycles.
-- [Radical Focus](http://www.amazon.com/dp/0996006028)
-- [Running Lean](http://www.amazon.com/dp/1449305172)
-- [Sprint](http://www.amazon.com/dp/150112174X)
-- [Strategic Selling](https://www.amazon.com/dp/044669519X): Identify Economic Buyer. Identify Win-Results. Identify Coach for sale. Can't sell to Even Keel or Overconfident. Only Growth or Problem. Don't bother talking about results that do not support people's wins. The most valuable thing you can give an economic buyer is knowledge to help him predict the future. For economic buyers, you sell the concept. Other buyers, you sell the product.
-- [The Adventures of Johnny Bunko](http://www.amazon.com/dp/1594482918): There is no plan. Think strengths, not weaknesses. It's not about you. Persistence trumps talent. Make excellent mistakes. Leave an imprint.
-- [The Art of Agile Development<!--2007->](http://www.amazon.com/dp/0596527675): Build self-managing software development teams.
-- [The Back of the Napkin](http://www.amazon.com/dp/1591841992)
-- [The Design of Business](http://www.amazon.com/dp/1422177807): The Knowledge Funnel. Abductive reasoning.
-- [The Effortless Experience](http://www.amazon.com/dp/1591845815)
-- [The Fifth Discipline](http://www.amazon.com/dp/0385517254): An introduction to systems thinking (i.e. how to manage middle-number systems effectively).
-- [The Innovator's Dilemma](http://www.amazon.com/dp/0062060244)
-- [The Lean Enterprise<!--2014->](http://www.amazon.com/dp/1118852176): Teach everyone in the company innovation and business validation fundamental skills. Decentralize innovation. Drive all feature development based on data and validation.
-- [The Opposable Mind](http://www.amazon.com/dp/1422139778): Distinguish between models and reality. Be explicit about models. Refine them based on data. Solicit the models of others.
-- [The Phoenix Project<!--2013->](https://www.amazon.com/dp/1942788290): Slack: time waiting = time busy / time idle. Bottle neck. Kanban. WIP. Identify business goals. One-button deploy. One-button build. Pull.
-- [The Skilled Facilitator<!--2002->](http://www.amazon.com/dp/1119064392): <details><summary>
+- [Zero to One<!--2014->](https://www.goodreads.com/book/show/???): What a zero-to-one company does is lay claim to an uninhabited stretch of market space in order to create a monopoly. Businesses succeed better when they differentiate rather than compete. Every monopoly shares these four attributes: proprietary technology, network effects, economies of scale, and branding. Err on the side of starting too small. The perfect place to start is where there’s a small concentration of people served by few or no competitors. What valuable company is nobody building? Any good answer to this question must necessarily harbor a secret. It can be a secret of nature or secret of human nature. Designers at Apple start with a minimum viable product and iterate their way to success. They just do it before they go to market instead of after, so their products seem to spring fully formed from the brow of Tim Cook or Jony Ives.
+- [Artful Making](https://www.goodreads.com/book/show/???): "Mistake", "failure", and "experiment" are not useful words to artists.
+- [B4B<!--2013->](https://www.goodreads.com/book/show/???): Create pricing mechanism that ties customer's economic model to the service company's economic model. Use data to initiate and assess all projects.
+- [Beyond Legacy Code<!--2015->](https://www.goodreads.com/book/show/???): A modern introduction to Extreme Programming. Answer What, Why and Who before How.
+- [Collaboration Explained](https://www.goodreads.com/book/show/???)
+- [Commitment](https://www.goodreads.com/book/show/???): [Read my review](http://jchunky.blogspot.com/2014/12/real-options.html).
+- [Drive](https://www.goodreads.com/book/show/???): People are motivated by autonomy, mastery, purpose.
+- [Good to Great](https://www.goodreads.com/book/show/???)
+- [Impact Mapping](https://www.goodreads.com/book/show/???)
+- [Lean Enterprise](https://www.goodreads.com/book/show/???)
+- [Lean UX<!--2012->](https://www.goodreads.com/book/show/???): Use 'UX Debt' to overcome resistance to cleaning up broken journey maps. Have customers create their own journey maps. Use a 2-day Service Definition Workshop to contract between team and client. Use Experience Stories (current situation, friction, ideal experience) to ensure team doesn't lose sight of the main problem.
+- [Moneyball](https://www.goodreads.com/book/show/???)
+- [Radical Candor<!--2017->](https://www.goodreads.com/book/show/???): The role of a leader is to cultivate leadership in everyone. Leadership is the ability to work collaboratively to create effective learning feedback cycles.
+- [Radical Focus](https://www.goodreads.com/book/show/???)
+- [Running Lean](https://www.goodreads.com/book/show/???)
+- [Sprint](https://www.goodreads.com/book/show/???)
+- [Strategic Selling](https://www.goodreads.com/book/show/???): Identify Economic Buyer. Identify Win-Results. Identify Coach for sale. Can't sell to Even Keel or Overconfident. Only Growth or Problem. Don't bother talking about results that do not support people's wins. The most valuable thing you can give an economic buyer is knowledge to help him predict the future. For economic buyers, you sell the concept. Other buyers, you sell the product.
+- [The Adventures of Johnny Bunko](https://www.goodreads.com/book/show/???): There is no plan. Think strengths, not weaknesses. It's not about you. Persistence trumps talent. Make excellent mistakes. Leave an imprint.
+- [The Art of Agile Development<!--2007->](https://www.goodreads.com/book/show/???): Build self-managing software development teams.
+- [The Back of the Napkin](https://www.goodreads.com/book/show/???)
+- [The Design of Business](https://www.goodreads.com/book/show/???): The Knowledge Funnel. Abductive reasoning.
+- [The Effortless Experience](https://www.goodreads.com/book/show/???)
+- [The Fifth Discipline](https://www.goodreads.com/book/show/???): An introduction to systems thinking (i.e. how to manage middle-number systems effectively).
+- [The Innovator's Dilemma](https://www.goodreads.com/book/show/???)
+- [The Lean Enterprise<!--2014->](https://www.goodreads.com/book/show/???): Teach everyone in the company innovation and business validation fundamental skills. Decentralize innovation. Drive all feature development based on data and validation.
+- [The Opposable Mind](https://www.goodreads.com/book/show/???): Distinguish between models and reality. Be explicit about models. Refine them based on data. Solicit the models of others.
+- [The Phoenix Project<!--2013->](https://www.goodreads.com/book/show/???): Slack: time waiting = time busy / time idle. Bottle neck. Kanban. WIP. Identify business goals. One-button deploy. One-button build. Pull.
+- [The Skilled Facilitator<!--2002->](https://www.goodreads.com/book/show/???): <details><summary>
 The best way to improve how people make decisions is to serve as a model. Publicly declare observations and reasoning, and solicit feedback. The only strategies that should be employed to influence others are those that can be publicly declared before using them, and they should be declared.</summary> 
 It is essential for creating an environment that does not avoid conflict to name people specifically and publicly when undesirable behavior is observed.
   </details>
-- [User Story Mapping<!--2012->](http://www.amazon.com/dp/1491904909): Visualize the work.
-- [Workplace Management](http://www.amazon.com/dp/0978638751)
+- [User Story Mapping<!--2012->](https://www.goodreads.com/book/show/???): Visualize the work.
+- [Workplace Management](https://www.goodreads.com/book/show/???)
 -->
 
 ### Parenting
 - Spend time outside every day
-  - [How to Raise a Wild Child<!--2015-->](https://www.amazon.com/dp/0544279328): This book made me appreciate the importance of getting outside every day with the kids.
-  - [Let Them Eat Dirt<!--2016-->](https://www.amazon.com/dp/1616206497): Exposure to bacteria and microbes are essential for healthy digestive and immune system development.
+  - [How to Raise a Wild Child<!--2015-->](https://www.goodreads.com/book/show/22749747): This book made me appreciate the importance of getting outside every day with the kids.
+  - [Let Them Eat Dirt<!--2016-->](https://www.goodreads.com/book/show/29467161): Exposure to bacteria and microbes are essential for healthy digestive and immune system development.
 - Read to your child every day
-  - [The Read-Aloud Handbook<!--1982-->](https://www.amazon.com/dp/0143133799): Read to your child every day.
-  - [Igniting a Passion for Reading<!--2009-->](https://www.amazon.com/dp/1571103856): How to have children fall in love with books, and how to have them develop in their ability to think and talk about books.
-  - [The Read-Aloud Family<!--2018-->](https://www.amazon.com/dp/0310350328): <details><summary>
+  - [The Read-Aloud Handbook<!--1982-->](https://www.goodreads.com/book/show/11089): Read to your child every day.
+  - [Igniting a Passion for Reading<!--2009-->](https://www.goodreads.com/book/show/6798354): How to have children fall in love with books, and how to have them develop in their ability to think and talk about books.
+  - [The Read-Aloud Family<!--2018-->](https://www.goodreads.com/book/show/36575805): <details><summary>
 Read for pleasure. Spend time with kids. Lighter books are fine. Let them fidget. No right answers. Focus on questions, not answers. Reading journals. Ten questions: desire, decisions, like, most, remind, fear, change, surprised, reminds of you, remember. Read slower. Repetition. Avoid beginning readers. </summary> 
 Reference stories, create memories. Stories give children practice in being brave. Read picture books even when the child is older. Age 8-12: read-aloud more, read different genres.
   </details>
 - Parent as servant leader
-  - [The Continuum Concept<!--1975-->](https://www.amazon.com/dp/0201050714): An account of how the Yequana South American Indians raise their children. The Yequana hold their children continuously for the first year. They don't protect their children, and they don't coerce or make decisions for their children. The impact of these behaviors on the children is remarkable.
-  - [NurtureShock<!--2009-->](https://www.amazon.com/dp/0446504122): Teen rebellion: arguing vs lying. Teaching discipline: plan, verbalize, comparisons, spot errors, play prompts.
-  - [No-Drama Discipline<!--2014-->](https://www.amazon.com/dp/0345548043):<details><summary>
+  - [The Continuum Concept<!--1975-->](https://www.goodreads.com/book/show/331046): An account of how the Yequana South American Indians raise their children. The Yequana hold their children continuously for the first year. They don't protect their children, and they don't coerce or make decisions for their children. The impact of these behaviors on the children is remarkable.
+  - [NurtureShock<!--2009-->](https://www.goodreads.com/book/show/6496815): Teen rebellion: arguing vs lying. Teaching discipline: plan, verbalize, comparisons, spot errors, play prompts.
+  - [No-Drama Discipline<!--2014-->](https://www.goodreads.com/book/show/40873423):<details><summary>
 First connect, then redirect. Three questions: why did my child act this way? what lesson do you want to teach? how can you best teach it?</summary> 
 Three mindsight outcomes: insight (help kids understand their own feelings and their responses to difficult situations), empathy (give kids practice reflecting on how their actions impact others), repair (ask kids what they can do to make things right).
   </details> 
 
-  - [What Great Parents Do<!--2016-->](https://www.amazon.com/dp/0399176691): A ton of tips and mental models to reframe parenting from controller to servant leader.
+  - [What Great Parents Do<!--2016-->](https://www.goodreads.com/book/show/26891488): A ton of tips and mental models to reframe parenting from controller to servant leader.
 - Cultivate a growth mindset
-  - [Mindset<!--2006-->](https://www.amazon.com/dp/1400062756): Growth mindset vs fixed mindset. The consequences of calling your child "smart".
-  - [Grit<!--2016-->](https://www.amazon.com/dp/1501111108): How to cultivate persistence and hard work.
-  - [Dedicated<!--2021-->](https://www.amazon.com/dp/1982140909):<details><summary>
+  - [Mindset<!--2006-->](https://www.goodreads.com/book/show/40745): Growth mindset vs fixed mindset. The consequences of calling your child "smart".
+  - [Grit<!--2016-->](https://www.goodreads.com/book/show/27213329): How to cultivate persistence and hard work.
+  - [Dedicated<!--2021-->](https://www.goodreads.com/book/show/55711620):<details><summary>
 Fears: regret, association, missing out. Long-haul heroes vs dragon slayers. Arcadians, utopians. People want novelty, flexibility, authenticity without paralysis, anomie, shallowness. Boomers vs stickers.</summary> 
 The taste gap. Novelty vs purpose. Threats to depth: boredom, distraction, uncertainty, temptation, mission creep, pain, exhaustion. Vows of poverty. Dull the highs and the lows. Purpose, friends, depth. Anomie is the lack of community, cultural norms, moral guidance, rules, and the accountability that comes with being part of a mission-driven community. Building virtue is the art of balancing extremes.
   </details> 
 
 <!--
-- [1-2-3 Magic](https://www.amazon.com/dp/0963386190): How to avoid throwing a tantrum yourself when your child is frustrating you. This book is less about discipline, and more about how you can allow your child to develop and take responsibility for their own behavior.
+- [1-2-3 Magic](https://www.goodreads.com/book/show/???): How to avoid throwing a tantrum yourself when your child is frustrating you. This book is less about discipline, and more about how you can allow your child to develop and take responsibility for their own behavior.
 - [Birth Story (Movie)](http://www.imdb.com/title/tt2395155): Origins of the modern midwifery movement in the United States.
-- [Bringing Up Bebe](https://www.amazon.com/dp/0143123580): How the French focus on socializing their children, and how the role of "Parent" does not dominate their identity the way it does for Americans.
-- [Hold On to Your Kids](https://www.amazon.com/dp/0375760288): How peer relationships take over parental relationships, and why this is a bad thing.
-- [How to Talk So Kids Will Listen](https://www.amazon.com/dp/0380811960): Ostensibly, a guide for parents on how to talk with their children. Really, it's about how to talk with human beings.
-- [Imagine If<!--2022->](https://www.amazon.com/dp/0143134167)
-- [Kids, Sex & Screens](https://www.amazon.com/dp/1592338526): How to cultivate strong boundaries in kids to protect them from online and offline threats and vulnerabilities.
-- [Little Rabbit's New Baby](http://www.amazon.com/dp/1561459151): A children's book to help the first child prepare for the arrival of the second child.
-- [Peaceful Parent, Happy Kids<!--2012->](https://www.amazon.com/dp/0399160280): No punishment, no yelling, rough housing, do over, explain reasoning.
-- [Reclaiming Conversation](http://www.amazon.com/dp/1594205558)
-- [Self-Reg](http://www.amazon.com/dp/1594206090)
+- [Bringing Up Bebe](https://www.goodreads.com/book/show/???): How the French focus on socializing their children, and how the role of "Parent" does not dominate their identity the way it does for Americans.
+- [Hold On to Your Kids](https://www.goodreads.com/book/show/???): How peer relationships take over parental relationships, and why this is a bad thing.
+- [How to Talk So Kids Will Listen](https://www.goodreads.com/book/show/???): Ostensibly, a guide for parents on how to talk with their children. Really, it's about how to talk with human beings.
+- [Imagine If<!--2022->](https://www.goodreads.com/book/show/???)
+- [Kids, Sex & Screens](https://www.goodreads.com/book/show/???): How to cultivate strong boundaries in kids to protect them from online and offline threats and vulnerabilities.
+- [Little Rabbit's New Baby](https://www.goodreads.com/book/show/???): A children's book to help the first child prepare for the arrival of the second child.
+- [Peaceful Parent, Happy Kids<!--2012->](https://www.goodreads.com/book/show/???): No punishment, no yelling, rough housing, do over, explain reasoning.
+- [Reclaiming Conversation](https://www.goodreads.com/book/show/???)
+- [Self-Reg](https://www.goodreads.com/book/show/???)
 - [Selfish Reasons to Have More Kids]: Twin studies show genetics matter much more than nurture, so parents spend too much time worrying about things they can’t control. Parenting effects can make a short term impact, but fade entirely later in life. Parents should consider their own happiness when making decisions about how they spend time with their children. Kids are safer now than they have ever been. If you focus on the pain of raising children in the first few years, you’ll have fewer than you’ll want later in life.
 
 Caplan's main point, as others have mentioned, is “don't sweat it”. To a large extent, you don't have that much say in how your kids turn out: in the unsolvable nature/nurture debate, he presents evidence that nature accounts for more than we like to think. So if you're holding off at one child because you want to devote all your resources to him/her, Caplan's message is: quit being a superparent. It's your genes that will make the kid.
-- [Sign With Your Baby](http://www.amazon.com/dp/0966836774): Babies can learn sign language before their vocal cords are ready for speech.
-- [Simplicity Parenting](http://www.amazon.com/dp/B002LLRDS8): Children need lots of unstructured time. When it comes to toys, books, and structured activities, less is more. Children benefit from ritual.
-- [Sleeping with Your Baby](http://www.amazon.com/dp/1930775342)
+- [Sign With Your Baby](https://www.goodreads.com/book/show/???): Babies can learn sign language before their vocal cords are ready for speech.
+- [Simplicity Parenting](https://www.goodreads.com/book/show/???): Children need lots of unstructured time. When it comes to toys, books, and structured activities, less is more. Children benefit from ritual.
+- [Sleeping with Your Baby](https://www.goodreads.com/book/show/???)
 - [The Business of Being Born (Movie)](http://www.imdb.com/title/tt0995061): Shows the escalation of intervention in the modern medical system in the United States.
-- [The New Basics](https://www.amazon.com/dp/0060535482)
-- [When Your Doctor is Wrong: Hepatitis B Vaccine and Autism](http://www.amazon.com/dp/1401029736)
+- [The New Basics](https://www.goodreads.com/book/show/???)
+- [When Your Doctor is Wrong: Hepatitis B Vaccine and Autism](https://www.goodreads.com/book/show/???)
 -->
 
 <!--
 ### Games
 - Role-Playing Games
-  - [Of Dice and Men<!--2013->](https://www.amazon.com/dp/1451640501)
-  - [Rise of the Dungeon Master<!--2017->](https://www.amazon.com/dp/1568585594)
-  - [Dungeons & Dragons Art & Arcana<!--2018->](https://www.amazon.com/dp/0399580948)
+  - [Of Dice and Men<!--2013->](https://www.goodreads.com/book/show/???)
+  - [Rise of the Dungeon Master<!--2017->](https://www.goodreads.com/book/show/???)
+  - [Dungeons & Dragons Art & Arcana<!--2018->](https://www.goodreads.com/book/show/???)
+  - [Slaying the Dragon<!--2022->](https://www.goodreads.com/book/show/???)
 - Video Games
-  - [Dungeon Hacks<!--2015->](https://www.amazon.com/dp/069250186X)
-  - [Blood, Sweat, and Pixels<!--2017->](https://www.amazon.com/dp/0062651234)
-  - [Stay Awhile and Listen<!--2017->](https://www.amazon.com/dp/0988409917)
+  - [Dungeon Hacks<!--2015->](https://www.goodreads.com/book/show/???)
+  - [Blood, Sweat, and Pixels<!--2017->](https://www.goodreads.com/book/show/???)
+  - [Stay Awhile and Listen<!--2017->](https://www.goodreads.com/book/show/???)
 - Board Games
-  - [Eurogames<!--2012->](https://www.amazon.com/dp/0786467975)
-  - [Your Move<!--2019->](https://www.amazon.com/dp/1999439546): <details><summary>
+  - [Eurogames<!--2012->](https://www.goodreads.com/book/show/???)
+  - [Your Move<!--2019->](https://www.goodreads.com/book/show/???): <details><summary>
 We're hard-wired to reject bad deals to avoid a reputation of being an easy mark. Rules: no cheating, try to win, don't be an ass. Unstable vs. stable equilibrium. Elitism is a negative force. Political correctness is a toxic reaction to online anonymity. Social justice does not inspire curiosity about other cultures.</summary> 
 In real life, people are selfless in the face of tragedy. Unstable equilibrium (Monopoly, retail, advertising, WW2, climate change); stable equilibrium (whale hunting, WW1). Social justice does not inspire curiosity about other cultures; stories of challenges faced, and overcome, do. Scattegories is politics. Scrabble is pedantry. Success is trying hard and forgiving yourself when you come up short. All games exist in an imaginary world; different genres ask different "what if" questions.
   </details> 
 -->
 <!--
-- [Dungeon Master's Guide 2 (4th Ed)](https://www.amazon.com/dp/078695244X)
-- [Designing Games](https://www.amazon.com/dp/1449337937)
-- [Hoyle's Rules of Games](https://www.amazon.com/dp/B01FODE2DI)
-- [Rules of Play](https://www.amazon.com/dp/0262240459)
-- [The Civilized Guide to Tabletop Gaming](https://www.amazon.com/dp/1440597960)
-- [Ultimate Book of Card Games](https://www.amazon.com/dp/0811866424)
+- [Dungeon Master's Guide 2 (4th Ed)](https://www.goodreads.com/book/show/???)
+- [Designing Games](https://www.goodreads.com/book/show/???)
+- [Hoyle's Rules of Games](https://www.goodreads.com/book/show/???)
+- [Rules of Play](https://www.goodreads.com/book/show/???)
+- [The Civilized Guide to Tabletop Gaming](https://www.goodreads.com/book/show/???)
+- [Ultimate Book of Card Games](https://www.goodreads.com/book/show/???)
 -->
 
 ### Fantasy
-- [Mistborn<!--2002-->](https://www.amazon.com/dp/076531178X)
-- [The Name of the Wind<!--2007-->](https://www.amazon.com/dp/1473223075)
-- [The Way of Kings<!--2010-->](https://www.amazon.com/dp/0765326353)
-- [The Emperor's Soul<!--2012-->](https://www.amazon.com/dp/1616960922)
-- [Uprooted<!--2015-->](https://www.amazon.com/dp/0804179034)
+- [Mistborn<!--2002-->](https://www.goodreads.com/book/show/???)
+- [The Name of the Wind<!--2007-->](https://www.goodreads.com/book/show/???)
+- [The Way of Kings<!--2010-->](https://www.goodreads.com/book/show/???)
+- [The Emperor's Soul<!--2012-->](https://www.goodreads.com/book/show/???)
+- [Uprooted<!--2015-->](https://www.goodreads.com/book/show/???)
 
 <!--
 ----6
@@ -709,26 +710,26 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
 - [Vicious<!--2013->]()
 - [A Darker Shade of Magic<!--2015->]()
 - [Six of Crows<!--2015->]()
-- [The House in the Cerulean Sea<!--2020->](https://www.amazon.com/dp/1250217288)
+- [The House in the Cerulean Sea<!--2020->](https://www.goodreads.com/book/show/???)
 ----5
-- [Carmilla<!--1872->](https://www.amazon.com/dp/0815633114)
-- [The Gormenghast Novels<!--1959->](http://www.amazon.com/dp/0879516283)
+- [Carmilla<!--1872->](https://www.goodreads.com/book/show/???)
+- [The Gormenghast Novels<!--1959->](https://www.goodreads.com/book/show/???)
 - [The Emperor's Blades<!--2014->]()
 - [Spinning Silver<!--2018->]()
 -->
 
 ### Science Fiction
 
-- [I, Robot<!--1950-->](https://www.amazon.com/dp/0008279551)
-- [Foundation<!--1951-->](https://www.amazon.com/dp/0593497481)
-- [Dune<!--1965-->](https://www.amazon.com/dp/044100590X)
-- [Ender's Game<!--1985-->](https://www.amazon.com/dp/0765394863)
-- [Stories of Your Life and Others<!--2002-->](https://www.amazon.com/dp/1101972122)
-- [Ready Player One<!--2011-->](https://www.amazon.com/dp/030788743X)
-- [Wool<!--2012-->](https://www.amazon.com/dp/0358447836)
-- [Red Rising<!--2014-->](https://www.amazon.com/dp/0345539788)
-- [All Systems Red<!--2017-->](https://www.amazon.com/dp/1250214718)
-- [Exhalation<!--2019-->](https://www.amazon.com/dp/1101947888)<!--Entropy. AI emergence as children being nurtured. Multiple dimensions as source of addiction. Self-deception in personal narratives. Evidence of both God and that we are not the center. Proof that we have no free will.-->
+- [I, Robot<!--1950-->](https://www.goodreads.com/book/show/41804)
+- [Foundation<!--1951-->](https://www.goodreads.com/book/show/29579)
+- [Dune<!--1965-->](https://www.goodreads.com/book/show/44767458)
+- [Ender's Game<!--1985-->](https://www.goodreads.com/book/show/375802)
+- [Stories of Your Life and Others<!--2002-->](https://www.goodreads.com/book/show/223380)
+- [Ready Player One<!--2011-->](https://www.goodreads.com/book/show/9969571)
+- [Wool<!--2012-->](https://www.goodreads.com/book/show/13453029)
+- [Red Rising<!--2014-->](https://www.goodreads.com/book/show/15839976)
+- [All Systems Red<!--2017-->](https://www.goodreads.com/book/show/32758901)
+- [Exhalation<!--2019-->](https://www.goodreads.com/book/show/41160292)<!--Entropy. AI emergence as children being nurtured. Multiple dimensions as source of addiction. Self-deception in personal narratives. Evidence of both God and that we are not the center. Proof that we have no free will.-->
 
 <!--
 ----6
@@ -736,19 +737,19 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
 - [The Dispossessed<!--1974->]()
 - [Neuromancer<!--1984->]()
 ----5
-- [More Than Human<!--1953->](http://www.amazon.com/dp/0375703713)
+- [More Than Human<!--1953->](https://www.goodreads.com/book/show/???)
 - [Diamond Age<!--1995->]()
 - [Stories of Your Life<!--2002->]()
-- [Anathem<!--2008->](http://www.amazon.com/dp/0061694940)
+- [Anathem<!--2008->](https://www.goodreads.com/book/show/???)
 - [One Word Kill<!--2019->]()
 -->
 <!--
 ### Literature
-- [Pride and Prejudice<!--1813->](https://www.amazon.com/dp/190962165X)
-- [Middlemarch<!--1871->](https://www.amazon.com/dp/0143123815)
-- [Lady Chatterley's Lover<!--1923->](https://www.amazon.com/dp/1515420116)
-- [The Little Prince<!--1943->](https://www.amazon.com/dp/0156012197)
-- [Jonathan Livingston Seagull<!--1970->](https://www.amazon.com/dp/0684846845)
+- [Pride and Prejudice<!--1813->](https://www.goodreads.com/book/show/???)
+- [Middlemarch<!--1871->](https://www.goodreads.com/book/show/???)
+- [Lady Chatterley's Lover<!--1923->](https://www.goodreads.com/book/show/???)
+- [The Little Prince<!--1943->](https://www.goodreads.com/book/show/???)
+- [Jonathan Livingston Seagull<!--1970->](https://www.goodreads.com/book/show/???)
 -->
 <!--
 ----7
@@ -781,38 +782,38 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
 <!--
 ### Graphic Novel
 - Biographies by Jim Ottaviani
-  - [Feynman<!--2011->](https://www.amazon.com/dp/1596432594)
-  - [Primates<!--2013->](https://www.amazon.com/dp/1596438657): When Flint or Fifi misbehave, or do something she doesn't want, she doesn't hit them. She gently stops them. And if that doesn't work, she still doesn't hit them - she distracts them instead. And touching. Always grooming and petting and touching.
-  - [The Imitation Game<!--2016->](https://www.amazon.com/dp/1419718932)
-  - [Hawking<!--2019->](https://www.amazon.com/dp/1626720258)
-  - [Astronauts<!--2020->](https://www.amazon.com/dp/1626728771)
-  - [Naturalist<!--2020->](https://www.amazon.com/dp/1610919580): <details><summary>Sociobiology. Genetic determinism. Humans inherit a propensity to acquire behavior and social structure, a propensity shared by enough people that we call it "human nature". The channels of our psychological development are nevertheless cut more deeply by the genes in certain directions. So, while cultures vary greatly, they converge toward these traits. </summary> 
+  - [Feynman<!--2011->](https://www.goodreads.com/book/show/???)
+  - [Primates<!--2013->](https://www.goodreads.com/book/show/???): When Flint or Fifi misbehave, or do something she doesn't want, she doesn't hit them. She gently stops them. And if that doesn't work, she still doesn't hit them - she distracts them instead. And touching. Always grooming and petting and touching.
+  - [The Imitation Game<!--2016->](https://www.goodreads.com/book/show/???)
+  - [Hawking<!--2019->](https://www.goodreads.com/book/show/???)
+  - [Astronauts<!--2020->](https://www.goodreads.com/book/show/???)
+  - [Naturalist<!--2020->](https://www.goodreads.com/book/show/???): <details><summary>Sociobiology. Genetic determinism. Humans inherit a propensity to acquire behavior and social structure, a propensity shared by enough people that we call it "human nature". The channels of our psychological development are nevertheless cut more deeply by the genes in certain directions. So, while cultures vary greatly, they converge toward these traits. </summary> 
 Genes could determine aggression, altruism, and other behaviors. Heredity interacts with environment to create a gravitational pull toward a fixed mean. Assumptions called into question: biology can play no contributory role in the social sciences; different cultures must be accorded moral equivalency, and deserve respect; the cultures of oppressed peoples are to be specially valued, because the histories of cultural conflict are written by the victors. Tribalism and gender differences might then be judged unavoidable, and class differences and war in some manner might seem "natural". Because people unquestionably vary in hereditary physical traits, they might also differ irreversibly in personal and emotional attributes. Biodiversity. Greatest problem of modern life: mass extinction due to loss of biodiversity. Biophilia: the "ideal" habitat most people pick if given a free choice: near a lake, ocean; on a hill, bluff, prominence; in a park-like environment; close to ground, with small or finely divided leaves; it happens that this archetype fits a tropical savanna of the kind prevailing in Africa, where humanity evolved for several millions of years.
   </details> 
 
 - Biography
   - [Fun Home<!--2007->]()
   - [Are You My Mother?<!--2013->]()
-  - [The Secret to Superhuman Strength<!--2021->](https://www.amazon.com/dp/0544387651)
-  - [March<!--2013->](https://www.amazon.com/dp/B07JJKYJ3T): John Lewis using non-violent sit-ins to protest racism.
-  - [Run<!--2021->](https://www.amazon.com/dp/141973069X): John Lewis after his time as an activist.
+  - [The Secret to Superhuman Strength<!--2021->](https://www.goodreads.com/book/show/???)
+  - [March<!--2013->](https://www.goodreads.com/book/show/???): John Lewis using non-violent sit-ins to protest racism.
+  - [Run<!--2021->](https://www.goodreads.com/book/show/???): John Lewis after his time as an activist.
   - [Smahtguy: the life and times of Barney Frank<!--2022->]()
   - [Verissimus<!--2022->]()
   ----
-  - [Belonging<!--2018->](https://www.amazon.com/dp/1476796629): A German woman realizes her family was ignoble during World War II.
-  - [The Best We Could Do<!--2018->](https://www.amazon.com/dp/1419718789): A family emigrates from Vietnam to the US.
-  - [Dear Scarlet<!--2019->](https://www.amazon.com/dp/1551527650): Postpartum depression.
-  - [Guts<!--2019->](https://www.amazon.com/dp/0545852501): Girl has a phobia of vomiting.
-  - [Cub<!--2020->](https://www.amazon.com/dp/1616209933): Girl in elementary school becomes an intern for a journalist and learns how to write.
-  - [Happiness Will Follow<!--2020->](https://www.amazon.com/dp/1684155452): Puerto Rican grows up in the US in poverty and physical abuse.
-  - [How I Survived Four Nights on the Ice<!--2020->](https://www.amazon.com/dp/1772272728): Snowmobile breaks down and man must use skills to survive until rescued.
-  - [How to Be Ace<!--2020->](https://www.amazon.com/dp/1787752151): An asexual woman's journey to self-acceptance.
-  - [Invisible Differences<!--2020->](https://www.amazon.com/dp/162010766X): Woman living in Paris discovers she has Asperger's syndrome.
-  - [When Stars Are Scattered<!--2020->](https://www.amazon.com/dp/0525553908): Two Somali boys live in, and escape from, a refugee camp.
-  - [Factory Summers<!--2021->](https://www.amazon.com/dp/177046459X): Artist describes his summers working at a paper mill.
-  - [My Begging Chart<!--2021->](https://www.amazon.com/dp/1770464581): Woman with depression and MS captures mundane and funny moments of life.
-  - [Parenthesis<!--2021->](https://www.amazon.com/dp/1603094814): Young woman with epileptic seizures recounts her period of illness and recovery.
-  - [Sylvie<!--2021->](https://www.amazon.com/dp/1536207632): Girl in France discovers her love of teaching and art.
+  - [Belonging<!--2018->](https://www.goodreads.com/book/show/???): A German woman realizes her family was ignoble during World War II.
+  - [The Best We Could Do<!--2018->](https://www.goodreads.com/book/show/???): A family emigrates from Vietnam to the US.
+  - [Dear Scarlet<!--2019->](https://www.goodreads.com/book/show/???): Postpartum depression.
+  - [Guts<!--2019->](https://www.goodreads.com/book/show/???): Girl has a phobia of vomiting.
+  - [Cub<!--2020->](https://www.goodreads.com/book/show/???): Girl in elementary school becomes an intern for a journalist and learns how to write.
+  - [Happiness Will Follow<!--2020->](https://www.goodreads.com/book/show/???): Puerto Rican grows up in the US in poverty and physical abuse.
+  - [How I Survived Four Nights on the Ice<!--2020->](https://www.goodreads.com/book/show/???): Snowmobile breaks down and man must use skills to survive until rescued.
+  - [How to Be Ace<!--2020->](https://www.goodreads.com/book/show/???): An asexual woman's journey to self-acceptance.
+  - [Invisible Differences<!--2020->](https://www.goodreads.com/book/show/???): Woman living in Paris discovers she has Asperger's syndrome.
+  - [When Stars Are Scattered<!--2020->](https://www.goodreads.com/book/show/???): Two Somali boys live in, and escape from, a refugee camp.
+  - [Factory Summers<!--2021->](https://www.goodreads.com/book/show/???): Artist describes his summers working at a paper mill.
+  - [My Begging Chart<!--2021->](https://www.goodreads.com/book/show/???): Woman with depression and MS captures mundane and funny moments of life.
+  - [Parenthesis<!--2021->](https://www.goodreads.com/book/show/???): Young woman with epileptic seizures recounts her period of illness and recovery.
+  - [Sylvie<!--2021->](https://www.goodreads.com/book/show/???): Girl in France discovers her love of teaching and art.
 -->
 
 <!--
@@ -820,13 +821,13 @@ Genes could determine aggression, altruism, and other behaviors. Heredity intera
 - [The History of Science Fiction]
 - [The Middle Ages]
 - [Two Heads]
-- [Open Borders<!--2019->](https://www.amazon.com/dp/1250316979): The science and ethics of immigration.
-- [Sapiens: A Graphic History<!--2020->](https://www.amazon.com/dp/0063055082)
-- [Introducing Logic<!--2001->](http://www.amazon.com/dp/1848310129): <details><summary>
+- [Open Borders<!--2019->](https://www.goodreads.com/book/show/???): The science and ethics of immigration.
+- [Sapiens: A Graphic History<!--2020->](https://www.goodreads.com/book/show/???)
+- [Introducing Logic<!--2001->](https://www.goodreads.com/book/show/???): <details><summary>
 Scientific method is not powerful because of deduction or induction; it's powerful because of disconfirmation. Fuzzy logic enables electronic keyboards and text search. Some paradoxes are created by mixing types (language vs metalanguage).</summary>
 Neural nets and the human brain are good for pattern recognition, but poor at math and symbolic manipulation. Language has innate grammar. The human brain is a logic engine for rational decision making.
   </details>  
-- [Capitalism<!--2019->](https://www.amazon.com/dp/1785785141): <details><summary>Knights Templar became the first bankers. Trade. Merchants. Colonialism. Stocks. Hobbes: primacy of the individual, and the Social Contract. Locke: private property. Smith: the invisible hand. Specialization of skills. Free trade. The slave trade. Industrialization. The Opium Wars.</summary> 
+- [Capitalism<!--2019->](https://www.goodreads.com/book/show/???): <details><summary>Knights Templar became the first bankers. Trade. Merchants. Colonialism. Stocks. Hobbes: primacy of the individual, and the Social Contract. Locke: private property. Smith: the invisible hand. Specialization of skills. Free trade. The slave trade. Industrialization. The Opium Wars.</summary> 
 Increases in productivity happen because labor got cheaper. Mill: use taxation to fund education, health to satisfy Utilitarianism. Slums. The Great Famine. Voting rights. Marx: history of class struggle. Liberal democratic politics always favors the individual with the most money. Marx predicts 1) dominance of capitalism, 2) technological advance due to capitalism, 3) demise of capitalism, since increasing profits is unsustainable. Three ways to increase profits: expand market, increase level of exploitation, improve technology. Britain and France were the imperial nations. USA, Germany, and Japan became non-imperialist capitalist nations. Production line. The Crash and the Great Depression. The New Deal. Keynes: money has to keep circulating. State capitalism: China, Singapore, South Korea, Germany. Friedman: Monetarism. Post-industrial society: dominated by consumers in hedonistic chase after instant gratification. Service economy. Information and knowledge society. Rise of intangible assets (e.g. software, databases, patents, movies, music, market research, brands): scalability, sunkenness, spillovers, synergies. Low paid jobs don't have a lot of routine. Middle income jobs are full of rote tasks. The Gig Economy. The Protestant ethics was a project of rationalizing social existence. Employees and customers became a means to profits. Constant push to make workers more productive, and extract more sales from customers. Goods have become completely disposable in an everlasting race in adoration on the new. Education is the only means to realize the totalitarian elements embedded in consumer culture. A side-effect of mass culture is the gradual disappearance of any "serious" art, art which can criticize and transform social reality. As things become increasingly commodified, the spectacle comes to permeate the whole culture. Debates of party politics and theories of so-called alternative lifestyles are in fact doing nothing but offering the same basic system--they are nothing but a commodity in a new spectacular wrapper. In modernity, people are not related to any location, history or value system. Whatever value life may have had has been completely taken over by mass culture that pervades all areas of life. The core values of capitalism: desire, egotism, greed. Capitalism fails to recognize the value of women's unpaid labor, rain forests, and the costs of pollution, depletion of fish stocks. Rawls: Veil of Ignorance. Difference Principle: greatest benefit to the least-advantaged. Inherited wealth is increasingly important.
   </details> 
 -->
@@ -840,9 +841,9 @@ Increases in productivity happen because labor got cheaper. Mill: use taxation t
 - [Save It for Later]: The rise of fascism in the US, and the need for protest and activism.
 - [Shortcomings]
 - [Solutions and Other Problems]: Women recognizes the meaninglessness of dance, music, movies.
-- [The Adventures of Johnny Bunko<!--2008->](https://www.amazon.com/dp/1594482918)
+- [The Adventures of Johnny Bunko<!--2008->](https://www.goodreads.com/book/show/???)
 - [The Book Tour]
-- [The Life-Changing Manga of Tidying Up<!--2017->](https://www.amazon.com/dp/0399580530)
+- [The Life-Changing Manga of Tidying Up<!--2017->](https://www.goodreads.com/book/show/???)
 - [The Loneliness of the Long-Distance Cartoonist]: Being a narcissistic overly-sensitive cartoonist.
 - [The Man Without Talent]
 - [The Swamp]
@@ -859,10 +860,10 @@ Increases in productivity happen because labor got cheaper. Mill: use taxation t
 
 <!--
 ### Children's Books for Adults
-- [At the Back of the North Wind<!--1864->](https://www.amazon.com/dp/0375413359)
-- [The Wonder Clock<!--1887->](https://www.amazon.com/dp/048621446X)
+- [At the Back of the North Wind<!--1864->](https://www.goodreads.com/book/show/???)
+- [The Wonder Clock<!--1887->](https://www.goodreads.com/book/show/???)
 - [A Wizard of Earthsea<!--1968->]()
-- [The Veil of Snows<!--1997->](https://www.amazon.com/dp/0670874914)
+- [The Veil of Snows<!--1997->](https://www.goodreads.com/book/show/???)
 - [MirrorMask<!--2008->]()
 - [Stonecutter<!--2009->]()
 - [East of the Sun, West of the Moon<!--2013->]()
@@ -875,26 +876,26 @@ Increases in productivity happen because labor got cheaper. Mill: use taxation t
 <!--
 ### Young Readers Edition
 ----6
-- [Shoe dog<!--2019->](https://www.amazon.com/dp/1534401199)
+- [Shoe dog<!--2019->](https://www.goodreads.com/book/show/???)
 ----5
-- [The disappearing spoon<!--2019->](https://www.amazon.com/dp/0316388270)
-- [Principles for Success<!--2019->](https://www.amazon.com/dp/1982147210): <details><summary>
+- [The disappearing spoon<!--2019->](https://www.goodreads.com/book/show/???)
+- [Principles for Success<!--2019->](https://www.goodreads.com/book/show/???): <details><summary>
 The things that we strive for are just the bait...the struggle to get them with people that we care about gives us the personal evolution and the meaningful relationships that are the real rewards. </summary>
 I no longer wanted to get to the other side of the jungle to reach the rewards. I instead wanted to stay in the jungle, struggling to be successful with people I cared about. With time, the success of the mission and the well-being of other people became more important than my own success. You will probably underestimate your needs and overestimate what you will end up with down the road. So calculate carefully and then double what you estimate.</details>
 -->
 
 <!--
 ### Encyclopedia
-- [Art for Young People: Claude Monet<!--1996->](https://www.amazon.com/dp/0806961589)
-- [Art for Young People: Pierre Auguste Renoir<!--1996->](https://www.amazon.com/dp/0806961627)
-- [Art for Young People: Vincent Van Gogh<!--1996->](https://www.amazon.com/dp/0806961562)
-- [Happy Retirement: The Psychology of Reinvention<!--2015->](https://www.amazon.com/dp/1465438114)
-- [Love: The Psychology of Attraction<!--2016->](https://www.amazon.com/dp/1465429891): Similarity in the 5 big personality traits. Similar cognitive complexity (social, tasks, intellectual). Similarity in warmth. Need to believe that partner cares what you think.
-- [Stress: The Psychology of Managing Pressure<!--2017->](https://www.amazon.com/dp/1465464301): Fear: our untaught instinctive reaction to a known threat. Worry: repetitive and recurring thoughts. Anxiety: unwarranted or excessive fear, especially about vague or unknown things. Stress: perceived inability to meet life's demands. Self-efficacy: persevering through failures, finding good role models, interpreting our feelings positively, social persuasion. Resilience, unexpected tactics: exaggerating how well you behave under stress, refusing to entertain negative thoughts, laughing it off. For situations you can change, do problem solving; for situations you can't change, do emotion-focused coping. Neuroticism is vulnerability to stress. Avoid perfectionism (expectations from others, expectations on others, expectations on self). Avoid comparisons. Three paths to happiness: pleasant life (pleasure), good life (build on strengths), meaningful life (serve others). To increase agency, use language that places focus on you and outcomes, rather than others. Embrace uncertainty. To achieve great things, you need two things: a plan, and not quite enough time. The four horsemen: criticism (polite complaints are okay, but not criticizing your partner as a person), contempt (superiority), defensiveness (destructive to not take your partner's feelings seriously), stonewalling (you don't exist as long as I'm mad at you). Instead of exerting control over children, let them know you understand their feelings, and then express your expectations. Excellence (high standard of work), engagement (enjoy the work), ethics (you're doing the right thing for the field of work and the team). Assertive (I win, you win), aggressive (I win, you lose), passive (I lose, you win), passive aggressive (I lose, you lose). Authenticity: let both our faults and our virtues be seen. Integrity: say what you think and work on problem solving. Types of frustration: discomfort intolerance: stress at coping with daily hassles (develop persistence); entitlement: stress at either being denied gratification or having to put up with injustice (acquire a more philosophical approach to life's unfairness, ACT); emotional intolerance: difficulty in coping with emotional distress (mindfulness practice); achievement: stress at feeling that you're prevented from reaching your goals (reduce perfectionism). Never complain. Complaining reinforces negative brain pathways and has a negative impact on others. Use humor. 
-- [Success: The Psychology of Achievement<!--2017->](https://www.amazon.com/dp/1465453601)
-- [The Arts: A Visual Encyclopedia<!--2017->](https://www.amazon.com/dp/1465462902)
-- [Philosophy: A Visual Encyclopedia<!--2020->](https://www.amazon.com/dp/074402000X)
-- [How Psychology Works (How Things Work)<!--2018->](https://www.amazon.com/dp/1465468617)
-- [How Philosophy Works (How Things Work)<!--2019->](https://www.amazon.com/dp/1465482229)
-- [StarTalk<!--2018->](https://www.amazon.com/dp/1426330871)
+- [Art for Young People: Claude Monet<!--1996->](https://www.goodreads.com/book/show/???)
+- [Art for Young People: Pierre Auguste Renoir<!--1996->](https://www.goodreads.com/book/show/???)
+- [Art for Young People: Vincent Van Gogh<!--1996->](https://www.goodreads.com/book/show/???)
+- [Happy Retirement: The Psychology of Reinvention<!--2015->](https://www.goodreads.com/book/show/???)
+- [Love: The Psychology of Attraction<!--2016->](https://www.goodreads.com/book/show/???): Similarity in the 5 big personality traits. Similar cognitive complexity (social, tasks, intellectual). Similarity in warmth. Need to believe that partner cares what you think.
+- [Stress: The Psychology of Managing Pressure<!--2017->](https://www.goodreads.com/book/show/???): Fear: our untaught instinctive reaction to a known threat. Worry: repetitive and recurring thoughts. Anxiety: unwarranted or excessive fear, especially about vague or unknown things. Stress: perceived inability to meet life's demands. Self-efficacy: persevering through failures, finding good role models, interpreting our feelings positively, social persuasion. Resilience, unexpected tactics: exaggerating how well you behave under stress, refusing to entertain negative thoughts, laughing it off. For situations you can change, do problem solving; for situations you can't change, do emotion-focused coping. Neuroticism is vulnerability to stress. Avoid perfectionism (expectations from others, expectations on others, expectations on self). Avoid comparisons. Three paths to happiness: pleasant life (pleasure), good life (build on strengths), meaningful life (serve others). To increase agency, use language that places focus on you and outcomes, rather than others. Embrace uncertainty. To achieve great things, you need two things: a plan, and not quite enough time. The four horsemen: criticism (polite complaints are okay, but not criticizing your partner as a person), contempt (superiority), defensiveness (destructive to not take your partner's feelings seriously), stonewalling (you don't exist as long as I'm mad at you). Instead of exerting control over children, let them know you understand their feelings, and then express your expectations. Excellence (high standard of work), engagement (enjoy the work), ethics (you're doing the right thing for the field of work and the team). Assertive (I win, you win), aggressive (I win, you lose), passive (I lose, you win), passive aggressive (I lose, you lose). Authenticity: let both our faults and our virtues be seen. Integrity: say what you think and work on problem solving. Types of frustration: discomfort intolerance: stress at coping with daily hassles (develop persistence); entitlement: stress at either being denied gratification or having to put up with injustice (acquire a more philosophical approach to life's unfairness, ACT); emotional intolerance: difficulty in coping with emotional distress (mindfulness practice); achievement: stress at feeling that you're prevented from reaching your goals (reduce perfectionism). Never complain. Complaining reinforces negative brain pathways and has a negative impact on others. Use humor. 
+- [Success: The Psychology of Achievement<!--2017->](https://www.goodreads.com/book/show/???)
+- [The Arts: A Visual Encyclopedia<!--2017->](https://www.goodreads.com/book/show/???)
+- [Philosophy: A Visual Encyclopedia<!--2020->](https://www.goodreads.com/book/show/???)
+- [How Psychology Works (How Things Work)<!--2018->](https://www.goodreads.com/book/show/???)
+- [How Philosophy Works (How Things Work)<!--2019->](https://www.goodreads.com/book/show/???)
+- [StarTalk<!--2018->](https://www.goodreads.com/book/show/???)
 -->
