@@ -698,11 +698,11 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
 -->
 
 ### Fantasy
-- [Mistborn<!--2002-->](https://www.goodreads.com/book/show/???)
-- [The Name of the Wind<!--2007-->](https://www.goodreads.com/book/show/???)
-- [The Way of Kings<!--2010-->](https://www.goodreads.com/book/show/???)
-- [The Emperor's Soul<!--2012-->](https://www.goodreads.com/book/show/???)
-- [Uprooted<!--2015-->](https://www.goodreads.com/book/show/???)
+- [Mistborn<!--2002-->](https://www.goodreads.com/book/show/68428)
+- [The Name of the Wind<!--2007-->](https://www.goodreads.com/book/show/186074)
+- [The Way of Kings<!--2010-->](https://www.goodreads.com/book/show/7235533)
+- [The Emperor's Soul<!--2012-->](https://www.goodreads.com/book/show/13578175)
+- [Uprooted<!--2015-->](https://www.goodreads.com/book/show/22544764)
 
 <!--
 ----6
