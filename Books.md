@@ -88,7 +88,7 @@ Consumerism takes the labor theory of value and says that what is valuable about
 The internet provides the best education for free, but very few people take advantage of it, and it will never be the dominant business model. Certification must be costly to facilitate rationing of positions in the status hierarchy.
   </details> 
 <!--
-- [MegaThreats<!--2022-->](https://www.goodreads.com/book/show/61030508)
+- [MegaThreats<!--2022->](https://www.goodreads.com/book/show/61030508)
 -->
 
 - The Fragile Millennials
