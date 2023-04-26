@@ -87,6 +87,9 @@ Consumerism takes the labor theory of value and says that what is valuable about
   - [The Case Against Education<!--2018-->](https://www.goodreads.com/book/show/36319077):  <details><summary>Education is driven by credential escalation, which is driven by escalating signaling of conscientiousness and conformity.</summary> 
 The internet provides the best education for free, but very few people take advantage of it, and it will never be the dominant business model. Certification must be costly to facilitate rationing of positions in the status hierarchy.
   </details> 
+<!--
+- [MegaThreats<!--2022-->](https://www.goodreads.com/book/show/61030508)
+-->
 
 - The Fragile Millennials
   - [iGen<!--2017-->](https://www.goodreads.com/book/show/33268384): Delay children getting smartphones as much as possible. Exercise. No porn. Insist children get a driver's license, and drive themselves. Restrict screen time. Don't restrict social interactions. Gap year. Encourage teens to work.
