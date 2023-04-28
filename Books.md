@@ -7,6 +7,13 @@ Big bang. Stars. Heavy metals. Planets. Life. Photosynthesis. Animals. Large org
   </details>
 - [Unstoppable Us<!--2022-->](https://www.goodreads.com/book/show/60690713)
 <!--
+Harari claims: story telling, and inculcate belief in others, flexible cooperation.
+Three advantages Harari doesn't mention:
+- Domesticated dogs.
+- Neanderthals had different should joints so they couldn't throw objects overhand.
+- We alone can both communicate in person and across distance and time. (Apes have thumbs but no larynx)
+-->
+<!--
 - [The Lessons of History](https://www.goodreads.com/book/show/???)
 -->
 
