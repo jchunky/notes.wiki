@@ -259,10 +259,12 @@ A split routine should be invoked as soon as the the trainee witnesses a slowdow
 
 ### Psychology
 - [Influence<!--1984-->](https://www.goodreads.com/book/show/28815): Defense from reciprocation: distinguish between favor and compliance trick. Defense from consistency: follow your gut; tell person the trick they are employing; ask yourself if you would do the same thing if you could go back in time.
+- [Mindset<!--2006-->](https://www.goodreads.com/book/show/40745): Growth mindset vs fixed mindset. The consequences of calling your child "smart".
 - [Give and Take<!--2013-->](https://www.goodreads.com/book/show/16158498): <details><summary>
 The happiest and unhappiest people are both Givers. The unhappy ones give to everyone. The happy ones do not give to Takers. The Golden Rule: give to everyone, but cutoff Takers once you identify them.</summary> 
 Givers see the best in people, and their expectations usually cause others to meet those expectations. Givers outperform others because they create networks of learning. **Givers outperform others because they have stronger motivation (purpose beyond themselves).** Cultivate activities outside of work, but related to the larger mission of work, to avoid burnout. One Taker will neutralize the presence of ten Givers. Givers are successful because the vast majority of people are Matchers. Matchers go out of their way to reward Givers and punish Takers. Matchers handicap themselves because they don't ask for help if they don't think they can reciprocate. Givers ask for help easily.
   </details> 
+- [Grit<!--2016-->](https://www.goodreads.com/book/show/27213329): How to cultivate persistence and hard work.
 - [Never Split the Difference<!--2016-->](https://www.goodreads.com/book/show/123857637): Tone. Mirroring. Tactical empathy. Labelling (it seems, it sounds, it looks). Speak directly to the negative (I'm an asshole). Move to "no".
 - [On Mental Toughness<!--2018-->](https://www.goodreads.com/book/show/36133333): <details><summary>Resilient people have certain traits. Tendency to orient towards the future and **focus on solutions**, rather than tendency to focus on the past and focus on problems. Physically strong. Always learning. Seek competition. Open to critique. Encourage debate.</summary>
 Find meaning in adversity. React optimistically to failure. Collaborate with others to generate solutions. Walk the floor to remain in touch with people and have access to their perspectives. Maintain good habits. Have mentors and proteges. Rooted in their values. Motivated by a higher cause. Reflect deeply. Participative management.
@@ -622,10 +624,8 @@ It is essential for creating an environment that does not avoid conflict to name
 - [Workplace Management](https://www.goodreads.com/book/show/???)
 -->
 
-### Parenting
-- [Mindset<!--2006-->](https://www.goodreads.com/book/show/40745): Growth mindset vs fixed mindset. The consequences of calling your child "smart".
-- [Grit<!--2016-->](https://www.goodreads.com/book/show/27213329): How to cultivate persistence and hard work.
 <!--
+### Parenting
 - Spend time outside every day
   - [How to Raise a Wild Child<!--2015->](https://www.goodreads.com/book/show/22749747): This book made me appreciate the importance of getting outside every day with the kids.
   - [Let Them Eat Dirt<!--2016->](https://www.goodreads.com/book/show/29467161): Exposure to bacteria and microbes are essential for healthy digestive and immune system development.
