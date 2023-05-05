@@ -5,15 +5,13 @@
 The drive toward systems of increasing complexity in history. </summary> 
 Big bang. Stars. Heavy metals. Planets. Life. Photosynthesis. Animals. Large organisms. Language. Culture. Fire. Domesticated animals. Farming. Politics. Accounting. Ships. Slavery. Merchants. Science. Fossil fuels. Steam engine. Industrialization. Capitalism. Electricity. War. Atomic bomb. Cold war. Nuclear power. Artificial fertilizer. Middle class. Democracy. Government. Nationalism. Consumerism. Internet. Global warming.
   </details>
-- [Unstoppable Us<!--2022-->](https://www.goodreads.com/book/show/60690713)
 <!--
+- [Unstoppable Us<!--2022->](https://www.goodreads.com/book/show/60690713)
 Harari claims: story telling, and inculcate belief in others, flexible cooperation.
 Three advantages Harari doesn't mention:
 - Domesticated dogs.
 - Neanderthals had different should joints so they couldn't throw objects overhand.
 - We alone can both communicate in person and across distance and time. (Apes have thumbs but no larynx)
--->
-<!--
 - [The Lessons of History](https://www.goodreads.com/book/show/???)
 -->
 
@@ -203,7 +201,9 @@ Trees depend on fungal network for water and nutrients. Trees sleep: they die if
 ### Health
 - Sleep well
   - [**Why We Sleep<!--2017-->**](https://www.goodreads.com/book/show/34466963): Sleep 7 hours. Turn down the lights. No computer in the bedroom. Set a 10pm alarm to turn off lights. Each night of bad sleep is permanent harm. **Nature has no defense against sleep deprivation.**
+<!--
     - Has some [bad science](https://guzey.com/books/why-we-sleep/), but still a good read.
+-->
 - Eat well
   - [French Women Don't Get Fat<!--2004-->](https://www.goodreads.com/book/show/106882): <details><summary>
 Eat only at the table, only sitting down. Never eat out of cartons. Use real plates and decent napkin. Eat slowly, chew properly. Do not watch television or read the paper. Eat three meals. Don't eat between meals. Drink water frequently. Eat fresh fruits. Prepare your own meals. Shun prepared and processed foods. Don't stock offenders at home.</summary> 
