@@ -5,13 +5,15 @@
 The drive toward systems of increasing complexity in history. </summary> 
 Big bang. Stars. Heavy metals. Planets. Life. Photosynthesis. Animals. Large organisms. Language. Culture. Fire. Domesticated animals. Farming. Politics. Accounting. Ships. Slavery. Merchants. Science. Fossil fuels. Steam engine. Industrialization. Capitalism. Electricity. War. Atomic bomb. Cold war. Nuclear power. Artificial fertilizer. Middle class. Democracy. Government. Nationalism. Consumerism. Internet. Global warming.
   </details>
+- [Unstoppable Us<!--2022-->](https://www.goodreads.com/book/show/60690713)
 <!--
-- [Unstoppable Us<!--2022->](https://www.goodreads.com/book/show/60690713)
 Harari claims: story telling, and inculcate belief in others, flexible cooperation.
 Three advantages Harari doesn't mention:
 - Domesticated dogs.
 - Neanderthals had different should joints so they couldn't throw objects overhand.
 - We alone can both communicate in person and across distance and time. (Apes have thumbs but no larynx)
+-->
+<!--
 - [The Lessons of History](https://www.goodreads.com/book/show/???)
 -->
 
@@ -99,10 +101,10 @@ The internet provides the best education for free, but very few people take adva
 - The Fragile Millennials
   - [iGen<!--2017-->](https://www.goodreads.com/book/show/33268384): Delay children getting smartphones as much as possible. Exercise. No porn. Insist children get a driver's license, and drive themselves. Restrict screen time. Don't restrict social interactions. Gap year. Encourage teens to work.
   - [The Coddling of the American Mind<!--2018-->](https://www.goodreads.com/book/show/36556202): The 3 Great Untruths: what doesn't kill you makes you weaker, always trust your feelings, and life is a battle between good people and evil people. Minimize screen time, maximize unsupervised outdoor play.
-<!--
 - Climate Change
-  - [We Are the Weather Makers<!--2007->](https://www.goodreads.com/book/show/6650817)
-  - [How to Change Everything<!--2021->](https://www.goodreads.com/book/show/54304052)
+  - [We Are the Weather Makers<!--2007-->](https://www.goodreads.com/book/show/6650817)
+  - [How to Change Everything<!--2021-->](https://www.goodreads.com/book/show/54304052)
+<!--
 - The Rise of Superheroes
   - [The Comic Book Film Adaptation<!--2016->](https://www.goodreads.com/book/show/???): In 2000, CGI enabled the first modern superhero movie: X-Men. 
   - [The Contemporary Superhero Film<!--2020->](https://www.goodreads.com/book/show/???): <details><summary>
@@ -136,21 +138,19 @@ Explained in this way, mindfulness meditation is the mirror image of Cognitive-B
 3. Causality and understanding why things happen is no longer as important as correlation and discovering the correct strategies or course of action based upon large bodies of data.
 -->
 
-<!--
 ### Math 
-- [Arithmetic<!--2017->](https://www.goodreads.com/book/show/34758216): The history of counting.
--->
+- [Arithmetic<!--2017-->](https://www.goodreads.com/book/show/34758216): The history of counting.
 
-<!--
 ### Science 
-- [How We Got To Now<!--2018->](https://www.goodreads.com/book/show/38255206): Glass, cold, sound, clean, time, light.
-- [On the Origin of Species<!--2018->](https://www.goodreads.com/book/show/38531411)
-- [The Disappearing Spoon<!--2018->](https://www.goodreads.com/book/show/35604658)
-- [The Hidden Life of Trees<!--2018->](https://www.goodreads.com/book/show/39345107): <details><summary>
+- [How We Got To Now<!--2018-->](https://www.goodreads.com/book/show/38255206): Glass, cold, sound, clean, time, light.
+- [On the Origin of Species<!--2018-->](https://www.goodreads.com/book/show/38531411)
+- [The Disappearing Spoon<!--2018-->](https://www.goodreads.com/book/show/35604658)
+- [The Hidden Life of Trees<!--2018-->](https://www.goodreads.com/book/show/39345107): <details><summary>
 Acacias use scents to warn nearby trees of leaf-eating giraffes. Trees can use scents to communicate warnings to other trees, and to invite predators to feed on pests that are attacking the tree. Trees share resources with other trees through the roots. Trees enable inland rainfall. Trees encourage algae growth near the coast line.</summary> 
 Trees depend on fungal network for water and nutrients. Trees sleep: they die if exposed to continuous light. Trees hibernate: store sugars for winter, remove chloroplasts from leaves, expel toxins into leaves before shedding. Deciduous trees shed leaves so they don't offer any purchase for snow and ice, so they are less vulnerable to breaking in winds. Trees depend on other trees and older trees for nutrients, protection, care when ill or attacked by pests. 
   </details> 
-- [Astrophysics for Young People in a Hurry<!--2019->](https://www.goodreads.com/book/show/40614255)
+- [Astrophysics for Young People in a Hurry<!--2019-->](https://www.goodreads.com/book/show/40614255)
+<!--
 - [Better](https://www.goodreads.com/book/show/???): Once birth became a professional service, natural child birth was replaced with cesarians, since they scale better.
 - [Cosmos](https://www.goodreads.com/book/show/???): War correlates with 2 things: the suppression of sexual behavior among adolescents and the absence of physical affection for the young.
 - [Science Matters](https://www.goodreads.com/book/show/???)
@@ -176,22 +176,22 @@ Trees depend on fungal network for water and nutrients. Trees sleep: they die if
 -->
 
 ### Design
-- [A Pattern Language<!--1977-->](https://www.goodreads.com/book/show/79766): How to resolve design forces to create habitable spaces.
-- [The Design of Everyday Things<!--1988-->](https://www.goodreads.com/book/show/840): Design to maximize ease of user acquiring the same mental model as the designer.
-- [Beautiful Evidence<!--2006-->](https://www.goodreads.com/book/show/17743): Avoid PowerPoint.
-- [Building the Cycling City<!--2018-->](https://www.goodreads.com/book/show/39858764): First, maximize pedestrian safety; next, cyclist safety; last, driver safety.
-<!--
 - Architecture
+  - [A Pattern Language<!--1977-->](https://www.goodreads.com/book/show/79766): How to resolve design forces to create habitable spaces.
 - Visual Design
-  - [The Visual Display of Quantitative Information<!--1983->](https://www.goodreads.com/book/show/17744)
-  - [Envisioning Information<!--1990->](https://www.goodreads.com/book/show/17745)
-  - [Visual Explanations<!--1997->](https://www.goodreads.com/book/show/17746)
+  - [The Visual Display of Quantitative Information<!--1983-->](https://www.goodreads.com/book/show/17744)
+  - [Envisioning Information<!--1990-->](https://www.goodreads.com/book/show/17745)
+  - [Visual Explanations<!--1997-->](https://www.goodreads.com/book/show/17746)
+  - [Beautiful Evidence<!--2006-->](https://www.goodreads.com/book/show/17743): Avoid PowerPoint.
 - Urban Design
+  - [Building the Cycling City<!--2018-->](https://www.goodreads.com/book/show/39858764): First, maximize pedestrian safety; next, cyclist safety; last, driver safety.
 - Application Design
-  - [Don't Make Me Think<!--2000->](https://www.goodreads.com/book/show/18197267)
-  - [Thinking with Type<!--2004->](https://www.goodreads.com/book/show/69736)
-  - [The Non-Designer's Design Book<!--2011->](https://www.goodreads.com/book/show/41597)
-  - [Hello Web Design<!--2021->](https://www.goodreads.com/book/show/36555814)
+  - [The Design of Everyday Things<!--1988-->](https://www.goodreads.com/book/show/840): Design to maximize ease of user acquiring the same mental model as the designer.
+  - [Don't Make Me Think<!--2000-->](https://www.goodreads.com/book/show/18197267)
+  - [Thinking with Type<!--2004-->](https://www.goodreads.com/book/show/69736)
+  - [The Non-Designer's Design Book<!--2011-->](https://www.goodreads.com/book/show/41597)
+  - [Hello Web Design<!--2021-->](https://www.goodreads.com/book/show/36555814)
+<!--
 - [The 99% Invisible City<!--2020->](https://www.goodreads.com/book/show/???)
 - [Theory of Fun for Game Design<!--2013->](https://www.goodreads.com/book/show/???)
 - [The Art of Game Design<!--2019->](https://www.goodreads.com/book/show/???)
@@ -203,9 +203,7 @@ Trees depend on fungal network for water and nutrients. Trees sleep: they die if
 ### Health
 - Sleep well
   - [**Why We Sleep<!--2017-->**](https://www.goodreads.com/book/show/34466963): Sleep 7 hours. Turn down the lights. No computer in the bedroom. Set a 10pm alarm to turn off lights. Each night of bad sleep is permanent harm. **Nature has no defense against sleep deprivation.**
-<!--
     - Has some [bad science](https://guzey.com/books/why-we-sleep/), but still a good read.
--->
 - Eat well
   - [French Women Don't Get Fat<!--2004-->](https://www.goodreads.com/book/show/106882): <details><summary>
 Eat only at the table, only sitting down. Never eat out of cartons. Use real plates and decent napkin. Eat slowly, chew properly. Do not watch television or read the paper. Eat three meals. Don't eat between meals. Drink water frequently. Eat fresh fruits. Prepare your own meals. Shun prepared and processed foods. Don't stock offenders at home.</summary> 
