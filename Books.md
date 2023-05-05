@@ -5,8 +5,8 @@
 The drive toward systems of increasing complexity in history. </summary> 
 Big bang. Stars. Heavy metals. Planets. Life. Photosynthesis. Animals. Large organisms. Language. Culture. Fire. Domesticated animals. Farming. Politics. Accounting. Ships. Slavery. Merchants. Science. Fossil fuels. Steam engine. Industrialization. Capitalism. Electricity. War. Atomic bomb. Cold war. Nuclear power. Artificial fertilizer. Middle class. Democracy. Government. Nationalism. Consumerism. Internet. Global warming.
   </details>
-- [Unstoppable Us<!--2022-->](https://www.goodreads.com/book/show/60690713)
 <!--
+- [Unstoppable Us<!--2022->](https://www.goodreads.com/book/show/60690713)
 Harari claims: story telling, and inculcate belief in others, flexible cooperation.
 Three advantages Harari doesn't mention:
 - Domesticated dogs.
