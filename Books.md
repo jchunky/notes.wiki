@@ -508,7 +508,7 @@ How to choose constraints: mutability, minimal change, consistency. How to refra
 - [Thinking, Fast and Slow](https://www.goodreads.com/book/show/???)
 -->
 
-### Communication
+### Writing
 - [A Swim in a Pond in the Rain<!--2021-->](https://www.goodreads.com/book/show/53487237): <details><summary>The craft of the short story. Lessons in how to write, read, and think.</summary> 
 What makes a piece of writing a story is that something happens within it that changes the character forever. The true beauty of a story is not in the apparent conclusion but in the alteration in the mind of the reader that has occurred along the way. Characters are present so that we can accurately assess events based on their reactions. Continuous incremental editing. Eliminate the extraneous. Pattern. Escalation. Specificity. Variation. Desire/problem/setback/improvement. Willingness to revise. Make causality.
   </details>
