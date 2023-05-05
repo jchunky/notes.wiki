@@ -76,15 +76,14 @@ Timing is often the biggest component of success; try different things until you
 - [Wintering<!--2020->](https://www.goodreads.com/book/show/???)
 -->
 
-<!--
 ### Culture
-- The Failures of Capitalism
-  - [Pound Foolish<!--2012->](https://www.goodreads.com/book/show/13542612): The idea of "personal finance" is a myth propagated by the personal finance industry.
-  - [Drug Dealer, MD<!--2016->](https://www.goodreads.com/book/show/33116317):<details><summary>
+- [Drug Dealer, MD<!--2016-->](https://www.goodreads.com/book/show/33116317):<details><summary>
 Recent phenomena: pain is dangerous, difference is psychopathology. Less able to tolerate pain.</summary> 
 Response to drug validates identity of addict. Mental illness is a means for institutions to exert control. Psychiatry becomes reductionist and moves from talk therapy to drug dispensation. Financial incentives. Millennials are the first generation to embrace better living through chemistry. Nothing was as rewarding as working. Maintaining income means perpetuating illness status. Professional patients. Social roles. Previously, patient role was to get better, and doctor role was to improve health of patient. Now, patient role is to earn income through illness, and doctor role is to maximize income of patient via diagnosis. Two changes: value of social security went up, and shift to emphasizing reported pain and distress. Victim narrative. Culture creates people who didn't exist before. Maiming for profit. Drug dealer pretending to be a doctor. Billing targets. Patient satisfaction surveys. Privacy laws. All addictive drugs work on the same brain reward pathway (marijuana, alcohol, opioids, heroin). Lies propagated by Big Pharma: opioids are effective for treating chronic pain, can't overdose on opioids, opioids aren't addictive. Neuroadaptation and the pleasure-pain balance. A hijacked brain takes over basic survival mechanisms to pursue addiction. Narcissistic injury and the primitive defense. Psychological defense mechanisms: passive aggression, projection, splitting, denial, wishful thinking, rationalization, humor. Insurance companies won't pay for addiction and mental illness. AA works. Building community works. Methadone works. 
   </details> 
-
+- [The Coddling of the American Mind<!--2018-->](https://www.goodreads.com/book/show/36556202): The 3 Great Untruths: what doesn't kill you makes you weaker, always trust your feelings, and life is a battle between good people and evil people. Minimize screen time, maximize unsupervised outdoor play.
+<!--
+- The Failures of Capitalism
   - [Bullshit Jobs<!--2018->](https://www.goodreads.com/book/show/34466958): <details><summary>
 The decline of life-cycle service and creation of a proletariat. The capitalists introduce Puritanism as a way to suppress the proletariat. The proletariat embrace the labor theory of value to combat Puritanism. Capitalists deal a killing stroke with the idea of consumerism.</summary> 
 Consumerism takes the labor theory of value and says that what is valuable about labor is the production. Moral envy permits capitalists to maintain their power through distraction. Spiritual violence of pointless work: aggression and deception. Bullshit jobs are on the rise. Modern day corporations are a form of feudalism that arose with financing and stock options. There is an inverse relation between social benefit and level of compensation. This relation is determined by class power and class loyalty. Supply has far outpaced demand in most industries, so now it is demand that is manufactured. My job is a combination of manufacturing demand and then exaggerating the usefulness of the products sold to fix it. We have come to believe that employers own the time of their employees. The modern rules of work: take orders, pretend to work, not paid to do things useful or important, paid to do things that are not useful or enjoyable, pretend to enjoy the work publicly. Bullshit jobs are on the rise: service economy, IT professionals, finance, insurance, real estate. Why do people accept bullshit jobs? What is causing the rise of bullshit jobs? Why is the rise of bullshit jobs not seen as a problem? However, previously, people thought what was valuable about labor was the social contribution that resulted. This opened the way for scientific management and viewing factory workers as extensions of machines. Most people's sense of dignity and self-worth is caught up in working for a living. Most people hate their jobs. Consumerism results in self-sacrifice of people in their work, and the pursuit of happiness outside of work. Capitalists control capital. The cultural elite have established even stronger holds over cultural enterprises than capitalists. Right-wing populists are able to attack the cultural elite to distract from the corruption of the capitalists. Instead of asking what kind of society produces the greatest wealth, ask what kind of society produces the best people. 'Value' is measurable; 'values' are unmeasurable. The mainstream Left largely controls the production of humans. The mainstream Right largely controls the production of things. The principal cause of bankruptcy in America is medical debt, and the principle force drawing young people into bullshit jobs is the need to pay student loans. Reduce working hours. Universal basic income. The distinction between power and domination (not open, cannot be reversed).
@@ -97,7 +96,6 @@ The internet provides the best education for free, but very few people take adva
 
 - The Fragile Millennials
   - [iGen<!--2017->](https://www.goodreads.com/book/show/33268384): Delay children getting smartphones as much as possible. Exercise. No porn. Insist children get a driver's license, and drive themselves. Restrict screen time. Don't restrict social interactions. Gap year. Encourage teens to work.
-  - [The Coddling of the American Mind<!--2018->](https://www.goodreads.com/book/show/36556202): The 3 Great Untruths: what doesn't kill you makes you weaker, always trust your feelings, and life is a battle between good people and evil people. Minimize screen time, maximize unsupervised outdoor play.
 - Climate Change
   - [We Are the Weather Makers<!--2007->](https://www.goodreads.com/book/show/6650817)
   - [How to Change Everything<!--2021->](https://www.goodreads.com/book/show/54304052)
@@ -258,6 +256,7 @@ A split routine should be invoked as soon as the the trainee witnesses a slowdow
 -->
 
 ### Psychology
+- [Games Criminals Play<!--1981-->](https://www.goodreads.com/book/show/156800): In any interaction, the person with the strongest agenda and preparation will determine the outcome. Any time you feel like you can't talk to someone (because of embarrassment or fear), you should immediately talk to someone to gain perspective and insight.
 - [Influence<!--1984-->](https://www.goodreads.com/book/show/28815): Defense from reciprocation: distinguish between favor and compliance trick. Defense from consistency: follow your gut; tell person the trick they are employing; ask yourself if you would do the same thing if you could go back in time.
 - [Mindset<!--2006-->](https://www.goodreads.com/book/show/40745): Growth mindset vs fixed mindset. The consequences of calling your child "smart".
 - [Give and Take<!--2013-->](https://www.goodreads.com/book/show/16158498): <details><summary>
@@ -301,7 +300,6 @@ Google translation uses deep learning, not grammar. Deep learning is the emergen
   </details> 
 
 - Avoid deception
-  - [Games Criminals Play<!--1981->](https://www.goodreads.com/book/show/156800): In any interaction, the person with the strongest agenda and preparation will determine the outcome. Any time you feel like you can't talk to someone (because of embarrassment or fear), you should immediately talk to someone to gain perspective and insight.
 - Avoid self-deception
   - [Sperm Wars<!--1964->](https://www.goodreads.com/book/show/197073): We are built for opportunistic infidelity, and opportunistic rape. Homosexuality receives hostility, since it confers reproductive advantage.
   - [The Red Queen<!--1993->](https://www.goodreads.com/book/show/16176): How to account for sex? Answer: parasites. The cost of the brain is tremendous. The only advantage is the red queen race of sexual selection: humor and foreplay. Brains are like peacock's feathers: arbitrary, perverse, and conferring no relative advantage.
@@ -541,6 +539,7 @@ Opening: context, purpose, organization. Closing: summarize, major points, impor
 -->
 
 ### Money
+- [Pound Foolish<!--2012-->](https://www.goodreads.com/book/show/13542612): The idea of "personal finance" is a myth propagated by the personal finance industry.
 - [The Psychology of Money<!--2021-->](https://www.goodreads.com/book/show/41881472): For most investors, dollar-cost averaging into low-cost index funds will provide the highest odds of long-term success.
 <!--
 - [The Wealthy Barber](https://www.goodreads.com/book/show/???)
