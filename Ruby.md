@@ -176,6 +176,7 @@
 - [Polly want a message](https://www.youtube.com/watch?v=XXi_FBrZQiU)
 - [Primitive Obsession](https://www.youtube.com/watch?v=LhX5COR8WXc)
   - [Code](https://github.com/jchunky/greatbook)
+- [Organizing Rails code](https://www.youtube.com/watch?v=qdOXtWxy33U)
 <!--
 - [Boundaries by Gary Bernhardt](https://www.destroyallsoftware.com/talks/boundaries)
 - [Component-based Architectures in Ruby and Rails by Stephan Hagemann](https://www.youtube.com/watch?v=-54SDanDC00)
