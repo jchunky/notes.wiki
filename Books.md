@@ -579,8 +579,8 @@ Tragedy of the commons. Allow everyone to improve system. Create seamless interf
   </details> 
 
   - [**The Future Is Analog<!--2022-->**](https://www.goodreads.com/book/show/60568520): <details><summary>
-Offices provide a mental barrier between work and personal life. Shared physical space is essential for design. Physical space supports people knowing each other and forming deep ties. Work commute offers time for reflection, preparation, and inspiration. With digital technology, the goal is to remove friction and increase speed, but the result is distraction and burnout.</summary> 
-Solitary work: writers, software developers. Shared attention and collective experience is the foundation of culture. Friendships can't be built online. 
+Offices provide a mental barrier between work and personal life. Physical space supports people knowing each other and forming deep ties. Work commute offers time for reflection, preparation, and inspiration. With digital technology, the goal is to remove friction and increase speed, but the result is distraction and burnout.</summary> 
+Solitary work: writers, software developers. Shared physical space is essential for design. Shared attention and collective experience is the foundation of culture. Friendships can't be built online. 
   </details> 
 
 - Be explicit about responsibility and delegation levels
