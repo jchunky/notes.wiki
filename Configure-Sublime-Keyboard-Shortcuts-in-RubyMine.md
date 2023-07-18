@@ -21,4 +21,6 @@ RubyMine -> File -> Manage IDE Settings -> Import Settings -> [rubymine_settings
 | Unselect Occurrence | ⇧ ⌃ G | ⇧ ⌘ D |
 | Select All Occurrences | ⌃ ⌘ G | ⌥ ⌘ D |
 | Add Carets to Ends of Selected Lines | ⇧ ⌥ G | ⇧ ⌥ D |
+| Split Right |  | ⌥ ⌘ 2 |
+| Unsplit All |  | ⌥ ⌘ 1 |
 
