@@ -669,7 +669,11 @@ Fears: regret, association, missing out. Long-haul heroes vs dragon slayers. Arc
 The taste gap. Novelty vs purpose. Threats to depth: boredom, distraction, uncertainty, temptation, mission creep, pain, exhaustion. Vows of poverty. Dull the highs and the lows. Purpose, friends, depth. Anomie is the lack of community, cultural norms, moral guidance, rules, and the accountability that comes with being part of a mission-driven community. Building virtue is the art of balancing extremes.
   </details> 
 
-  - [Digital Detox<!--2022-->](https://www.goodreads.com/book/show/58543355)
+  - [Digital Detox<!--2022-->](https://www.goodreads.com/book/show/58543355)<details><summary>
+No general purpose devices. Limit time. Limit content. Exceptions.</summary> 
+No general purpose devices: TV only, no tables, no phones. Limit time: no more than 1 hour per week, no more than 1 hour per weekend day, no screen time after dinner, no screen time before breakfast. Limit content: Netflix only, no internet, no YouTube, no games. Exceptions: audiobooks over Alexa are okay, e-reader is okay, family movie. 
+  </details> 
+
   - [**Good Inside<!--2022-->**](https://www.goodreads.com/book/show/59627738):<details><summary>
 It's the child's job to express strong emotions. It's the parent's job to validate, express empathy, and to enforce boundaries. Repair after tough moments. Apologize on the child's behalf. Tell the truth.</summary> 
 Most Generous Interpretation. Understanding vs convincing. Focus on internal world, not external behavior. Curious and accepting of another person's perspective. Two things are true. Feelings part of brain is fully developed, but self-regulation part isn't fully developed until the twenties. Boundaries are what we do, not what we tell children not to do. Validation. Empathy. Grounded vs reactive. Repair: say sorry, what happened, what you wish you had done differently, and what you will do going forward. Happiness vs resilience. Anxiety is the intolerance of discomfort. Name and tolerate a wide range of emotions in children. General goal or principle. Support, not solve. Tolerate, not escape. Tell the truth: confirm perceptions, honor the question, label what you don't know, focus on how instead of what. Breathe: belly breathe, long out breaths, label thoughts. Practice self-care.
