@@ -756,7 +756,9 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
 - [Foundation<!--1951-->](https://www.goodreads.com/book/show/29579)
 - [Dune<!--1965-->](https://www.goodreads.com/book/show/44767458)
 - [Ender's Game<!--1985-->](https://www.goodreads.com/book/show/375802)
+- [Diamond Age<!--1995-->](https://www.goodreads.com/book/show/827)
 - [Stories of Your Life and Others<!--2002-->](https://www.goodreads.com/book/show/223380)
+- [Anathem<!--2008-->](https://www.goodreads.com/book/show/2845024)
 - [Ready Player One<!--2011-->](https://www.goodreads.com/book/show/9969571)
 - [Wool<!--2012-->](https://www.goodreads.com/book/show/13453029)
 - [Red Rising<!--2014-->](https://www.goodreads.com/book/show/15839976)
@@ -771,9 +773,6 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
 - [Neuromancer<!--1984->]()
 ----5
 - [More Than Human<!--1953->](https://www.goodreads.com/book/show/???)
-- [Diamond Age<!--1995->]()
-- [Stories of Your Life<!--2002->]()
-- [Anathem<!--2008->](https://www.goodreads.com/book/show/???)
 - [One Word Kill<!--2019->]()
 -->
 <!--
