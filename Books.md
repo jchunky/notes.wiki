@@ -755,6 +755,7 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
 
 - [I, Robot<!--1950-->](https://www.goodreads.com/book/show/41804)
 - [Foundation<!--1951-->](https://www.goodreads.com/book/show/29579)
+- [More Than Human<!--1953-->](https://www.goodreads.com/book/show/541024)
 - [Dune<!--1965-->](https://www.goodreads.com/book/show/44767458)
 - [Ender's Game<!--1985-->](https://www.goodreads.com/book/show/375802)
 - [Diamond Age<!--1995-->](https://www.goodreads.com/book/show/827)
