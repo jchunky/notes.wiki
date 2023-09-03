@@ -768,13 +768,13 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
 - [All Systems Red<!--2017-->](https://www.goodreads.com/book/show/32758901)
 - [Exhalation<!--2019-->](https://www.goodreads.com/book/show/41160292)<!--Entropy. AI emergence as children being nurtured. Multiple dimensions as source of addiction. Self-deception in personal narratives. Evidence of both God and that we are not the center. Proof that we have no free will.-->
 - [Project Hail Mary<!--2021-->](https://www.goodreads.com/book/show/54493401)
-- [Sea of Tranquility<!--2022-->](https://www.goodreads.com/book/show/58446227)
 
 <!--
 ----6
 - [Stranger in a Strange Land<!--1961->]()
 - [The Dispossessed<!--1974->]()
 - [Neuromancer<!--1984->]()
+- [Sea of Tranquility<!--2022->](https://www.goodreads.com/book/show/58446227)
 ----5
 - [More Than Human<!--1953->](https://www.goodreads.com/book/show/???)
 - [One Word Kill<!--2019->]()
