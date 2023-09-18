@@ -737,6 +737,7 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
 - [The Way of Kings<!--2010-->](https://www.goodreads.com/book/show/7235533)
 - [The Emperor's Soul<!--2012-->](https://www.goodreads.com/book/show/13578175)
 - [Uprooted<!--2015-->](https://www.goodreads.com/book/show/22544764)
+- [The Poppy War<!--2018-->](https://www.goodreads.com/book/show/35068705)
 
 <!--
 ----6
