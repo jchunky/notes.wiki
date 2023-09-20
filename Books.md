@@ -737,7 +737,6 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
 - [The Way of Kings<!--2010-->](https://www.goodreads.com/book/show/7235533)
 - [The Emperor's Soul<!--2012-->](https://www.goodreads.com/book/show/13578175)
 - [Uprooted<!--2015-->](https://www.goodreads.com/book/show/22544764)
-- [The Poppy War<!--2018-->](https://www.goodreads.com/book/show/35068705)
 
 <!--
 ----6
@@ -745,6 +744,7 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
 - [Vicious<!--2013->]()
 - [A Darker Shade of Magic<!--2015->]()
 - [Six of Crows<!--2015->]()
+- [The Poppy War<!--2018->](https://www.goodreads.com/book/show/35068705)
 - [The House in the Cerulean Sea<!--2020->](https://www.goodreads.com/book/show/???)
 ----5
 - [Carmilla<!--1872->](https://www.goodreads.com/book/show/???)
