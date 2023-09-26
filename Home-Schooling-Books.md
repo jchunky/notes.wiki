@@ -62,10 +62,10 @@ Criteria: speed, readability, memory, understanding, translating, using. Technol
 </details>
 -->
 
+<!--
 ### Self-Discipline
 - [Way of the Warrior Kid](https://www.amazon.com/dp/B084Q1BR1R)
 
-<!--
 ### Non-Fiction
 - [Richard Scarry's Busy World](https://www.amazon.com/kindle-dbs/entity/author/B000AQ3290?_encoding=UTF8&node=2656020011&offset=0&pageSize=12&searchAlias=stripbooks&sort=author-sidecar-rank&page=1&langFilter=default#formatSelectorHeader) (age 3)
 - [How It Works](https://www.amazon.com/s?k=%22how+it+works%22+by+David+Macaulay) (age 6)
