@@ -44,7 +44,7 @@
 - [**Why Agile**](https://www.youtube.com/watch?v=y7oj27Vq57I)
 - [**Beyond Agile Programming**](https://www.youtube.com/watch?v=d4qldY0g_dI)
 - [**Building Models Quickly and Carefully**](https://www.youtube.com/watch?v=ty7sV6Zp790&t=40s)
-- [**Seven Years Later: What the Agile Manifesto Left Out**](https://www.youtube.com/watch?v=0U0cfejYMOI)
+- [**Seven Years Later: What the Agile Manifesto Left Out**](https://www.youtube.com/watch?v=0U0cfejYMOI&t=59s)
 - [**The Return of the Waterfall**](https://www.youtube.com/watch?v=w4IncnNVzMA)
 - [Agile is Dead](https://www.youtube.com/watch?v=a-BOSpxYJ9M)
 - [Broken Meetings](http://www.43folders.com/2010/10/06/broken-meetings)
