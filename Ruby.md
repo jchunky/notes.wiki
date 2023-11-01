@@ -174,7 +174,7 @@
   - [Code Smells](https://refactoring.guru/refactoring/smells)
 - [Go Ahead, Make a Mess](https://www.youtube.com/watch?v=mpA2F1In41w)
 - [Polly want a message](https://www.youtube.com/watch?v=XXi_FBrZQiU)
-- [Primitive Obsession](https://www.youtube.com/watch?v=LhX5COR8WXc)
+- [Primitive Obsession](https://www.youtube.com/watch?v=LhX5COR8WXc&t=38s)
   - [Code](https://github.com/jchunky/greatbook)
 - [Organizing Rails code](https://www.youtube.com/watch?v=qdOXtWxy33U)
 <!--
