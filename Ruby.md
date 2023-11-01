@@ -166,7 +166,7 @@
 - [Succession](https://www.youtube.com/watch?v=59YClXmkCVM)
   - [Code](https://exercism.org/tracks/ruby/exercises/food-chain)
 - [The Magic Tricks of Testing](http://www.youtube.com/watch?v=URSWYvyc42M)
-- [All the Little Things](http://www.databasically.com/2014/06/23/all-the-little-things/)
+- [All the Little Things](https://www.youtube.com/watch?v=8bZh5LMaSmE&t=43s)
   - [Code](https://github.com/jchunky/GildedRose-Refactoring-Kata)
 - [Nothing is Something](https://www.youtube.com/watch?v=29MAL8pJImQ)
   - [Code](https://exercism.org/tracks/ruby/exercises/house)
