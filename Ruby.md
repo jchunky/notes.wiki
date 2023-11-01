@@ -170,7 +170,7 @@
   - [Code](https://github.com/jchunky/GildedRose-Refactoring-Kata)
 - [Nothing is Something](https://www.youtube.com/watch?v=29MAL8pJImQ&t=12s)
   - [Code](https://exercism.org/tracks/ruby/exercises/house)
-- [Get a Whiff of This](https://www.youtube.com/watch?v=PJjHfa5yxlU)
+- [Get a Whiff of This](https://www.youtube.com/watch?v=PJjHfa5yxlU&t=80s)
   - [Code Smells](https://refactoring.guru/refactoring/smells)
 - [Go Ahead, Make a Mess](https://www.youtube.com/watch?v=mpA2F1In41w)
 - [Polly want a message](https://www.youtube.com/watch?v=XXi_FBrZQiU)
