@@ -172,7 +172,7 @@
   - [Code](https://exercism.org/tracks/ruby/exercises/house)
 - [Get a Whiff of This](https://www.youtube.com/watch?v=PJjHfa5yxlU&t=80s)
   - [Code Smells](https://refactoring.guru/refactoring/smells)
-- [Go Ahead, Make a Mess](https://www.youtube.com/watch?v=mpA2F1In41w)
+- [Go Ahead, Make a Mess](https://www.youtube.com/watch?v=mpA2F1In41w&t=18s)
 - [Polly want a message](https://www.youtube.com/watch?v=XXi_FBrZQiU)
 - [Primitive Obsession](https://www.youtube.com/watch?v=LhX5COR8WXc&t=38s)
   - [Code](https://github.com/jchunky/greatbook)
