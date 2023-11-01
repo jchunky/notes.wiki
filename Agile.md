@@ -47,7 +47,7 @@
 - [**Seven Years Later: What the Agile Manifesto Left Out**](https://www.youtube.com/watch?v=0U0cfejYMOI&t=59s)
 - [**The Return of the Waterfall**](https://www.youtube.com/watch?v=w4IncnNVzMA)
 - [Agile is Dead](https://www.youtube.com/watch?v=a-BOSpxYJ9M&t=76s)
-- [Broken Meetings](http://www.43folders.com/2010/10/06/broken-meetings)
+- [Broken Meetings](https://vimeo.com/15579561)
 - [Design Dead Core](http://www.youtube.com/watch?v=IyNPeTn8fpo&t=40m20s): Watch 40:20 to 45:06.
 - [How to Create a Culture of Self-Management](https://www.youtube.com/watch?v=ZwvqD8Dpk68)
 - [Modern Agile](https://www.youtube.com/watch?v=CKu8vjnlaCk)
