@@ -163,7 +163,7 @@
   - [Code](https://github.com/jchunky/exos/blob/master/xyz/namer.rb)
 - [Overkill](https://www.youtube.com/watch?v=qLpvc5r6Bb0&t=17s)
   - [Code](https://exercism.org/tracks/ruby/exercises/bob)
-- [Succession](https://www.youtube.com/watch?v=59YClXmkCVM&t=11s)
+- [Succession](https://www.youtube.com/watch?v=59YClXmkCVM&t=118s)
   - [Code](https://exercism.org/tracks/ruby/exercises/food-chain)
 - [The Magic Tricks of Testing](http://www.youtube.com/watch?v=URSWYvyc42M)
 - [All the Little Things](https://www.youtube.com/watch?v=8bZh5LMaSmE&t=43s)
