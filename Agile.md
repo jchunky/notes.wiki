@@ -42,17 +42,17 @@
 
 ### Videos
 - [**Why Agile**](https://www.youtube.com/watch?v=y7oj27Vq57I)
-- [**Beyond Agile Programming**](https://www.youtube.com/watch?v=d4qldY0g_dI)
 - [**Building Models Quickly and Carefully**](https://www.youtube.com/watch?v=ty7sV6Zp790&t=40s)
-- [**Seven Years Later: What the Agile Manifesto Left Out**](https://www.youtube.com/watch?v=0U0cfejYMOI&t=59s)
 - [**The Return of the Waterfall**](https://www.youtube.com/watch?v=w4IncnNVzMA)
-- [Agile is Dead](https://www.youtube.com/watch?v=a-BOSpxYJ9M&t=76s)
-- [Broken Meetings](https://vimeo.com/15579561)
 - [Design Dead Core](http://www.youtube.com/watch?v=IyNPeTn8fpo&t=40m20s): Watch 40:20 to 45:06.
-- [How to Create a Culture of Self-Management](https://www.youtube.com/watch?v=ZwvqD8Dpk68&t=342s)
-- [Modern Agile](https://www.youtube.com/watch?v=CKu8vjnlaCk&t=31s)
 - [SaaS Cautionary Tale](https://www.youtube.com/watch?v=3ew3CTAq4P4)
 <!--
+- [**Beyond Agile Programming**](https://www.youtube.com/watch?v=d4qldY0g_dI)
+- [**Seven Years Later: What the Agile Manifesto Left Out**](https://www.youtube.com/watch?v=0U0cfejYMOI&t=59s)
+- [Agile is Dead](https://www.youtube.com/watch?v=a-BOSpxYJ9M&t=76s)
+- [Broken Meetings](https://vimeo.com/15579561)
+- [How to Create a Culture of Self-Management](https://www.youtube.com/watch?v=ZwvqD8Dpk68&t=342s)
+- [Modern Agile](https://www.youtube.com/watch?v=CKu8vjnlaCk&t=31s)
 - [Digital Security, Company Culture, and the Value of Schooling](https://tim.blog/2018/06/19/the-tim-ferriss-show-transcripts-david-heinemeier-hansson)
 - [James Shore - Kanban, Lean, and Large-Scale](http://www.youtube.com/watch?v=5_lUo8u_FcI)
 - [Large Agile Software Development](http://www.se-radio.net/2011/01/episode-170-large-agile-software-development-with-bas-vodde/)
