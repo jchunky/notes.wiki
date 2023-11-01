@@ -161,7 +161,7 @@
 - [Computer Basics](https://www.youtube.com/playlist?list=PLWKjhJtqVAbmfoj2Th9fvxhHIeqFO7wOy)
 - [Therapeutic Refactoring](https://www.youtube.com/watch?v=J4dlF0kcThQ)
   - [Code](https://github.com/jchunky/exos/blob/master/xyz/namer.rb)
-- [Overkill](https://www.youtube.com/watch?v=qLpvc5r6Bb0)
+- [Overkill](https://www.youtube.com/watch?v=qLpvc5r6Bb0&t=17s)
   - [Code](https://exercism.org/tracks/ruby/exercises/bob)
 - [Succession](https://www.youtube.com/watch?v=59YClXmkCVM)
   - [Code](https://exercism.org/tracks/ruby/exercises/food-chain)
