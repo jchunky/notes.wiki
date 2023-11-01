@@ -50,7 +50,7 @@
 - [Broken Meetings](https://vimeo.com/15579561)
 - [Design Dead Core](http://www.youtube.com/watch?v=IyNPeTn8fpo&t=40m20s): Watch 40:20 to 45:06.
 - [How to Create a Culture of Self-Management](https://www.youtube.com/watch?v=ZwvqD8Dpk68&t=342s)
-- [Modern Agile](https://www.youtube.com/watch?v=CKu8vjnlaCk)
+- [Modern Agile](https://www.youtube.com/watch?v=CKu8vjnlaCk&t=31s)
 - [SaaS Cautionary Tale](https://www.youtube.com/watch?v=3ew3CTAq4P4)
 <!--
 - [Digital Security, Company Culture, and the Value of Schooling](https://tim.blog/2018/06/19/the-tim-ferriss-show-transcripts-david-heinemeier-hansson)
