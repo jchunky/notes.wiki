@@ -168,7 +168,7 @@
 - [The Magic Tricks of Testing](https://www.youtube.com/watch?v=URSWYvyc42M&t=96s)
 - [All the Little Things](https://www.youtube.com/watch?v=8bZh5LMaSmE&t=43s)
   - [Code](https://github.com/jchunky/GildedRose-Refactoring-Kata)
-- [Nothing is Something](https://www.youtube.com/watch?v=29MAL8pJImQ)
+- [Nothing is Something](https://www.youtube.com/watch?v=29MAL8pJImQ&t=12s)
   - [Code](https://exercism.org/tracks/ruby/exercises/house)
 - [Get a Whiff of This](https://www.youtube.com/watch?v=PJjHfa5yxlU)
   - [Code Smells](https://refactoring.guru/refactoring/smells)
