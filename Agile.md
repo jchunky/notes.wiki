@@ -49,7 +49,7 @@
 - [Agile is Dead](https://www.youtube.com/watch?v=a-BOSpxYJ9M&t=76s)
 - [Broken Meetings](https://vimeo.com/15579561)
 - [Design Dead Core](http://www.youtube.com/watch?v=IyNPeTn8fpo&t=40m20s): Watch 40:20 to 45:06.
-- [How to Create a Culture of Self-Management](https://www.youtube.com/watch?v=ZwvqD8Dpk68)
+- [How to Create a Culture of Self-Management](https://www.youtube.com/watch?v=ZwvqD8Dpk68&t=342s)
 - [Modern Agile](https://www.youtube.com/watch?v=CKu8vjnlaCk)
 - [SaaS Cautionary Tale](https://www.youtube.com/watch?v=3ew3CTAq4P4)
 <!--
