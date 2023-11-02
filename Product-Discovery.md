@@ -1,7 +1,7 @@
 ### Videos
 - [Best Practices in Hypothesis Testing (2015)](https://www.youtube.com/watch?v=FC0SJYnWV4k&t=5s)
 - [Introduction to Modern Product Discovery (2016)](https://www.youtube.com/watch?v=l7-5x0ra2tc&t=96s)
-- [Adopting Continuous Product Discovery Practices (2017)](https://www.youtube.com/watch?v=a2HidFrzYIA)
+- [Adopting Continuous Product Discovery Practices (2017)](https://www.youtube.com/watch?v=a2HidFrzYIA&t=5s)
 - [Becoming a Successful Continuous Discovery Team (2018)](https://www.youtube.com/watch?v=_BGlPaKhRSA)
 - [Justify Your Product Decisions and Get Stakeholder Buy-in (2019)](https://www.youtube.com/watch?v=t7MWiLvMXXQ)
 <!--
