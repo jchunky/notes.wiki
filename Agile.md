@@ -2,7 +2,7 @@
 - [**Hacker School Social Rules**](https://www.recurse.com/manual#sub-sec-social-rules)
 - [**How to Split a User Story**](https://www.humanizingwork.com/wp-content/uploads/2020/10/HW-Story-Splitting-Flowchart-Thumbnail.png)
 - [Four Laws Of Software Economics](https://www.mironov.com/4laws1/)
-- [Intention Driven Pairing](https://www.connected.io/post/delivering-better-products-through-intention-driven-pairing/)
+- [Intention Driven Pairing](https://www.slideshare.net/psobocinski/intention-driven-pairing-a-daily-workflow-for-effective-pairing)
 - [Introducing Example Mapping](https://cucumber.io/blog/2015/12/08/example-mapping-introduction)
 - [Lean Inception](https://martinfowler.com/articles/lean-inception/)
 - [Minimum Loveable Product](http://futureofwork.nobl.io/future-of-work/start-with-a-skateboard-how-spotify-builds-products)
