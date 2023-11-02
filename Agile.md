@@ -62,7 +62,7 @@
 -->
 
 ### Chelsea Troy
-- [A Framework for Addressing Technical Debt](https://www.youtube.com/watch?v=U35IY0zQJOw)
+- [A Framework for Addressing Technical Debt](https://www.youtube.com/watch?v=U35IY0zQJOw&t=110s)
 - [Quantifying Technical Debt](https://chelseatroy.com/2021/01/14/quantifying-technical-debt/)
 - [Avoiding Technical Debt](https://chelseatroy.com/2021/01/18/avoiding-technical-debt/)
 - [Reducing Technical Debt](https://chelseatroy.com/2021/01/21/reducing-technical-debt/)
