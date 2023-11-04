@@ -398,6 +398,7 @@ Existential angst leads people to pack their lives with as much experience as po
   </details> 
 
   - [Digital Detox<!--2022-->](https://www.goodreads.com/book/show/114186759)
+  - [**Stolen Focus<!--2022-->**](https://www.goodreads.com/book/show/57933306)
 - Eliminate clutter
 
   - [Getting Things Done<!--2001-->](https://www.goodreads.com/book/show/1633): The brain is a poor tool for holding to do lists.
