@@ -410,32 +410,31 @@ Success and improvement is empty and addictive if not connected to meaning and p
   - [Love Your Home Again<!--2022-->](https://www.goodreads.com/book/show/60420666)
 - Read well
   - [**How to Read a Book<!--1940-->**](https://www.goodreads.com/book/show/567610): How to read non-fiction efficiently.
-  - [The Well-Educated Mind<!--2003-->](https://www.goodreads.com/book/show/86145): How to participate in the great human conversation. Keep a reading journal. Only write one sentence per chapter. Write a succinct and descriptive title for each book.
-  - [Reading Smart<!--2016-->](https://www.goodreads.com/book/show/28250978): <details><summary>
+<!--
+  - [The Well-Educated Mind<!--2003->](https://www.goodreads.com/book/show/86145): How to participate in the great human conversation. Keep a reading journal. Only write one sentence per chapter. Write a succinct and descriptive title for each book.
+  - [Reading Smart<!--2016->](https://www.goodreads.com/book/show/28250978): <details><summary>
 Read first chapter.</summary> 
 Fact questions vs theme questions. Pre-read. Summarize each paragraph in the margins of the book. Keep a journal for new words. Mini-map: thesis, example of thesis, support thesis, attack thesis, different opinion of thesis. Plays: prologue, conflict, climax, epilogue. Natural sciences: highlight key words and ideas, translates technical terms into everyday language. Journalism: identify argument, facts, opinion. Poems: read aloud. Fiction: theme marking, images, characters. Humanities: translate technical terms into everyday language. Social sciences: trace theme, primary vs secondary facts.
   </details>
+-->
 - Be intentional about your habits
-  - [Eat That Frog<!--2001-->](https://www.goodreads.com/book/show/95887): <details><summary>
+  - [**The Miracle Morning<!--2012-->**](https://www.goodreads.com/book/show/17166225): Keep a **metrics journal**. Develop self-awareness. Change your relationship with yourself to intentionally become the person you want to be.
+  - [**Better Than Before<!--2015-->**](https://www.goodreads.com/book/show/22889767): **Know thyself.** Do only once or every day.
+  - [Atomic Habits<!--2018-->](https://www.goodreads.com/book/show/40121378): Identity and habits form a feedback loop. Point and call: make all habits conscious. Inventory and evaluate all habits. Habit stacking. One space, one use. Social norms. Fall in love with boredom.
+<!--
+  - [Eat That Frog<!--2001->](https://www.goodreads.com/book/show/95887): <details><summary>
 Success is a daily habit. Use technology to eliminate distraction. Always work on your most important challenge as the first thing every day.</summary> 
 Once you start a task, **don't stop** until it's complete. Cost of task switching is extremely costly. Apply **self-discipline** to establish habits. **Character** and confidence are a byproduct of the daily application of intention and will.
   </details>
-
-  - [**The Miracle Morning<!--2012-->**](https://www.goodreads.com/book/show/17166225): Keep a **metrics journal**. Develop self-awareness. Change your relationship with yourself to intentionally become the person you want to be.
-  - [The One Thing<!--2012-->](https://www.goodreads.com/book/show/16256798): <details><summary>
+  - [The One Thing<!--2012->](https://www.goodreads.com/book/show/16256798): <details><summary>
 Extraordinary results are directly determined by how narrow you can make your focus. Success is actually a short race--a sprint fueled by discipline just long enough for habit to kick in and take over.</summary> 
 **Accountable** people achieve results others only dream of. Highly successful people are clear about their role in the events of their life. The single most important difference between amateurs and elite performers is that future elite performers seek out teachers and coaches and engage in supervised **training**.
   </details>
-
-  - [**Better Than Before<!--2015-->**](https://www.goodreads.com/book/show/22889767): **Know thyself.** Do only once or every day.
-  - [High Performance Habits<!--2017-->](https://www.goodreads.com/book/show/30227731): <details><summary>
+  - [High Performance Habits<!--2017->](https://www.goodreads.com/book/show/30227731): <details><summary>
 Envision the future four: self, social, skills, service. Have vision and consistently set clear intentions for who you want to be each day, how you want to interact with others, what skills you must develop to win in the future, and how you can make a difference and serve with excellence.</summary> 
 **Emotions and excellence are contagious**, so spend more time with the most positive and successful people in your peer group. Develop competence. Be congruent. Enjoy connecting. Be curious. High performers love to develop influence with others. They enjoy connecting with people and learning how they think, what challenges the face, and what they are trying to stand for in this world. They also like sharing those things with others. They've discovered that it is by connecting with others that they learn more about themselves and the world.
   </details>
-
-  - [Atomic Habits<!--2018-->](https://www.goodreads.com/book/show/40121378): Identity and habits form a feedback loop. Point and call: make all habits conscious. Inventory and evaluate all habits. Habit stacking. One space, one use. Social norms. Fall in love with boredom.
-  - [Tiny Habits<!--2019-->](https://www.goodreads.com/book/show/43261127): Steps in behavior design: clarify the aspiration; explore behavior options; **match** with specific behaviors; start tiny; find a good prompt; celebrate successes; troubleshoot, iterate, and expand.
-<!--
+  - [Tiny Habits<!--2019->](https://www.goodreads.com/book/show/43261127): Steps in behavior design: clarify the aspiration; explore behavior options; **match** with specific behaviors; start tiny; find a good prompt; celebrate successes; troubleshoot, iterate, and expand.
 - [Digital Barbarism<!--2009->](https://www.goodreads.com/book/show/???)
 - [Margin](https://www.goodreads.com/book/show/???): The amount of genuine leisure available in a society is generally in inverse proportion to the amount of labor-saving machinery it employs. -- E. F. Schumacher
 - [Mini Habits](https://www.goodreads.com/book/show/???)
