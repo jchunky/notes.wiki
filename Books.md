@@ -100,8 +100,8 @@ The internet provides the best education for free, but very few people take adva
 <!--
   - [iGen<!--2017->](https://www.goodreads.com/book/show/33268384): Delay children getting smartphones as much as possible. Exercise. No 
 - Climate Change
-  - [We Are the Weather Makers<!--2007-->](https://www.goodreads.com/book/show/6650817)
-  - [How to Change Everything<!--2021-->](https://www.goodreads.com/book/show/54304052)
+  - [We Are the Weather Makers<!--2007->](https://www.goodreads.com/book/show/6650817)
+  - [How to Change Everything<!--2021->](https://www.goodreads.com/book/show/54304052)
 porn. Insist children get a driver's license, and drive themselves. Restrict screen time. Don't restrict social interactions. Gap year. Encourage teens to work.
 - The Rise of Superheroes
   - [The Comic Book Film Adaptation<!--2016->](https://www.goodreads.com/book/show/???): In 2000, CGI enabled the first modern superhero movie: X-Men. 
