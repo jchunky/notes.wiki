@@ -205,20 +205,20 @@ Trees depend on fungal network for water and nutrients. Trees sleep: they die if
     - Has some [bad science](https://guzey.com/books/why-we-sleep/), but still a good read.
 -->
 - Eat well
-  - [French Women Don't Get Fat<!--2004-->](https://www.goodreads.com/book/show/106882): <details><summary>
-Eat only at the table, only sitting down. Never eat out of cartons. Use real plates and decent napkin. Eat slowly, chew properly. Do not watch television or read the paper. Eat three meals. Don't eat between meals. Drink water frequently. Eat fresh fruits. Prepare your own meals. Shun prepared and processed foods. Don't stock offenders at home.</summary> 
-Only eat meat 2 to 3 times a week. Take stairs. Use weights in later life.
-  </details> 
-
   - [In Defense of Food<!--2008-->](https://www.goodreads.com/book/show/315425): Eat food. Not too much. Mostly plants.
-  - [Why We Get Fat<!--2010-->](https://www.goodreads.com/book/show/8727466): Body weight is not determined by calorie intake. It's determined by insulin levels. Insulin levels are determined by the amount of sugar and carbs consumed.
-  - [Your Food Is Fooling You<!--2012-->](https://www.goodreads.com/book/show/15793204): Eat at mealtimes. Don't snack. Don't eat while doing something else, like watching TV.
   - [**How Not to Die<!--2015-->**](https://www.goodreads.com/book/show/25663961): <details><summary>
 **Eat whole, plant-based foods.** Minimize meats, dairy products, eggs, and refined and processed foods.</summary> 
 Unprocessed food: nothing bad added, nothing good removed. Don't add salt (during cooking or after). Five-to-One Rule: only eat "whole grain" products with carbohydrate-to-dietary-fiber ratio of 5 or less. <!-- Avoid eating out (fast-food or non-fast-food). Avoid eating processed food. Avoid aspartame. Avoid alcohol. Sweet potato > white potato > french fries. Avoid sugary drinks. Avoid processed meat: bacon, ham, hot dogs, sausage, lunch meats. Tomato juice (without salt) is good. Brown rice > white rice. Cocoa power > chocolate (sugar). Almonds are good. Almond butter (without salt) is good. Almond milk is not good. Oatmeal (without salt or sugar) is good. Whole-grain pasta > white pasta. Nine meal rotation. Hummus dips are good. Miso soup is good. Kimchi is bad. Vegetables > veggie-based meat substitutes (e.g. Beyond Chicken). Canned beans (unsalted) are good. Black bean brownies. Greens are the healthiest vegetable. Berries are the healthiest fruit. Red onion > white onion. Red cabbage > green cabbage. Never peel apples. Seek the darkest fruits and vegetables. Frozen berries are good. Frozen greens are good. Blending > juicing. Avoid olives (too much salt). Avoid olive oil. Dried fruit (no sugar, no sulfur) is good. Grapefruit suppresses enzymes that clear drugs from the body. Frozen broccoli and kale is not good. Alfalfa sprouts are bad. Eat sweet potatoes with the skin. Purple potatoes > white/yellow potatoes. Flaxseeds are good. Oatmeal > brown rice > cereal. Dutched (alkali-processed) cocoa tastes better. One-quarter teaspoon of turmeric per day. One tablespoon of flaxseeds per day. Ice cream: bananas, berries, cocoa powder, milk, vanilla, dates, almond butter. Oatmeal, canned cherries, cocoa powder, pumpkin seeds. Smoothie: water, frozen banana, frozen berries, spinach. Greens must be paired with a source of fat for proper absorption. Pumpkin pie smoothie: pumpkin puree, frozen cranberries, dates, pumpkin pie spice, turmeric, unsweetened soy milk. Smoothie: flaxseeds, frozen berries, banana or mango, dates, unsweetened soy milk, cocoa powder. -->
   </details> 
-
-  - [Fast Carbs, Slow Carbs<!--2020-->](https://www.goodreads.com/book/show/51928073): Avoid processed foods, processed meat, bread, breakfast cereals, pop, juice, smoothies. Eat mostly plants. Carbs cause high blood sugar levels, which cause diabetes. Saturated fats cause high cholesterol blood levels, which cause cardiovascular disease.
+<!--
+  - [French Women Don't Get Fat<!--2004-->](https://www.goodreads.com/book/show/106882): <details><summary>
+Eat only at the table, only sitting down. Never eat out of cartons. Use real plates and decent napkin. Eat slowly, chew properly. Do not watch television or read the paper. Eat three meals. Don't eat between meals. Drink water frequently. Eat fresh fruits. Prepare your own meals. Shun prepared and processed foods. Don't stock offenders at home.</summary> 
+Only eat meat 2 to 3 times a week. Take stairs. Use weights in later life.
+  </details> 
+  - [Why We Get Fat<!--2010->](https://www.goodreads.com/book/show/8727466): Body weight is not determined by calorie intake. It's determined by insulin levels. Insulin levels are determined by the amount of sugar and carbs consumed.
+  - [Your Food Is Fooling You<!--2012->](https://www.goodreads.com/book/show/15793204): Eat at mealtimes. Don't snack. Don't eat while doing something else, like watching TV.
+  - [Fast Carbs, Slow Carbs<!--2020->](https://www.goodreads.com/book/show/51928073): Avoid processed foods, processed meat, bread, breakfast cereals, pop, juice, smoothies. Eat mostly plants. Carbs cause high blood sugar levels, which cause diabetes. Saturated fats cause high cholesterol blood levels, which cause cardiovascular disease.
+-->
 - Exercise
   - [The Time-Saver's Workout<!--2019-->](https://www.goodreads.com/book/show/40036630): <details><summary>
 Three sets of ten reps (increase weight between sets). 30 seconds to 1 minute rest between sets. Machine workout: leg press, seated row, chest press. Free weight workout: military press, bench press, bent-over row, curls, squats; optional: deadlift, toe raises, bent-leg sit-ups.</summary> 
