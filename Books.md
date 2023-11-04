@@ -139,16 +139,16 @@ Explained in this way, mindfulness meditation is the mirror image of Cognitive-B
 ### Math 
 - [Arithmetic<!--2017-->](https://www.goodreads.com/book/show/34758216): The history of counting.
 
+<!--
 ### Science 
-- [How We Got To Now<!--2018-->](https://www.goodreads.com/book/show/38255206): Glass, cold, sound, clean, time, light.
-- [On the Origin of Species<!--2018-->](https://www.goodreads.com/book/show/38531411)
-- [The Disappearing Spoon<!--2018-->](https://www.goodreads.com/book/show/35604658)
-- [The Hidden Life of Trees<!--2018-->](https://www.goodreads.com/book/show/39345107): <details><summary>
+- [How We Got To Now<!--2018->](https://www.goodreads.com/book/show/38255206): Glass, cold, sound, clean, time, light.
+- [On the Origin of Species<!--2018->](https://www.goodreads.com/book/show/38531411)
+- [The Disappearing Spoon<!--2018->](https://www.goodreads.com/book/show/35604658)
+- [The Hidden Life of Trees<!--2018->](https://www.goodreads.com/book/show/39345107): <details><summary>
 Acacias use scents to warn nearby trees of leaf-eating giraffes. Trees can use scents to communicate warnings to other trees, and to invite predators to feed on pests that are attacking the tree. Trees share resources with other trees through the roots. Trees enable inland rainfall. Trees encourage algae growth near the coast line.</summary> 
 Trees depend on fungal network for water and nutrients. Trees sleep: they die if exposed to continuous light. Trees hibernate: store sugars for winter, remove chloroplasts from leaves, expel toxins into leaves before shedding. Deciduous trees shed leaves so they don't offer any purchase for snow and ice, so they are less vulnerable to breaking in winds. Trees depend on other trees and older trees for nutrients, protection, care when ill or attacked by pests. 
   </details> 
-- [Astrophysics for Young People in a Hurry<!--2019-->](https://www.goodreads.com/book/show/40614255)
-<!--
+- [Astrophysics for Young People in a Hurry<!--2019->](https://www.goodreads.com/book/show/40614255)
 - [Better](https://www.goodreads.com/book/show/???): Once birth became a professional service, natural child birth was replaced with cesarians, since they scale better.
 - [Cosmos](https://www.goodreads.com/book/show/???): War correlates with 2 things: the suppression of sexual behavior among adolescents and the absence of physical affection for the young.
 - [Science Matters](https://www.goodreads.com/book/show/???)
