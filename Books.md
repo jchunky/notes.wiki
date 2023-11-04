@@ -186,10 +186,10 @@ Trees depend on fungal network for water and nutrients. Trees sleep: they die if
 - Application Design
   - [The Design of Everyday Things<!--1988-->](https://www.goodreads.com/book/show/840): Design to maximize ease of user acquiring the same mental model as the designer.
   - [Don't Make Me Think<!--2000-->](https://www.goodreads.com/book/show/18197267)
-  - [Thinking with Type<!--2004-->](https://www.goodreads.com/book/show/69736)
-  - [The Non-Designer's Design Book<!--2011-->](https://www.goodreads.com/book/show/41597)
-  - [Hello Web Design<!--2021-->](https://www.goodreads.com/book/show/36555814)
 <!--
+  - [Thinking with Type<!--2004->](https://www.goodreads.com/book/show/69736)
+  - [The Non-Designer's Design Book<!--2011->](https://www.goodreads.com/book/show/41597)
+  - [Hello Web Design<!--2021->](https://www.goodreads.com/book/show/36555814)
 - [The 99% Invisible City<!--2020->](https://www.goodreads.com/book/show/???)
 - [Theory of Fun for Game Design<!--2013->](https://www.goodreads.com/book/show/???)
 - [The Art of Game Design<!--2019->](https://www.goodreads.com/book/show/???)
