@@ -271,17 +271,11 @@ A split routine should be invoked as soon as the the trainee witnesses a slowdow
 ### Psychology
 - Understand healthy and unhealthy patterns in psychological development
   - [The Road Less Traveled<!--1978-->](https://www.goodreads.com/book/show/347852): On infatuation, love, and the development of ego boundaries.
-  - [The Well-Played Game<!--1978-->](https://www.goodreads.com/book/show/17242390): Fun is more important than winning. Modify games to maximize fun. Players can quit at any time without reason or consequence. Players are free to join at any time.
   - [The Developing Mind<!--1999-->](https://www.goodreads.com/book/show/403028): The brain is principally a tool for social navigation. Consequently, the most influential stimulus in the development of a child is the quality of the emotional interaction the child has with adults.
   - [When the Body Says No<!--2003-->](https://www.goodreads.com/book/show/450534): If you don't say "no", your body will do so in the form of illness.
   - [In the Realm of Hungry Ghosts<!--2007-->](https://www.goodreads.com/book/show/617702): <details><summary>
 Lack of attunement in the first 3 years of life makes people vulnerable to addiction. Attunement happens when a child feels understood, accepted, mirrored. </summary> 
 Bare attention. Counter will: we naturally resist external and internal imposition. Shame destroys motivation. Functional differentiation is the ability to function depending on certain conditions in the environments. Basic differentiation is the ability to function independent of the environmental context.
-  </details>
-
-  - [The Happiness Trap<!--2007-->](https://www.goodreads.com/book/show/3250347): <details><summary>
-The good life is to live a rich and meaningful life. Treat everything as an experiment. Allow your mind to say whatever it wants, but don't buy into it. Three fundamentals to health and well-being: exercise, healthy eating, build strong relationships. Experiential avoidance. Acknowledge, connect, engage. </summary> 
-Notice and name. Thank the mind. Ten focused breaths. Focus on walking. Focus on your body. Focus on stretching. Live by your values.
   </details>
 
   - [Far From the Tree<!--2012-->](https://www.goodreads.com/book/show/13547504): This removed all fear I had of having children. This book shows that most people have a great capacity for meeting challenge. Challenge is something we work hard to avoid, but it can serve to give meaning to our lives.
@@ -295,11 +289,17 @@ CBT five-part model: situation, emotions, thoughts, body, behavior. Serenity pra
 Find meaning in adversity. React optimistically to failure. Collaborate with others to generate solutions. Walk the floor to remain in touch with people and have access to their perspectives. Maintain good habits. Have mentors and proteges. Rooted in their values. Motivated by a higher cause. Reflect deeply. Participative management.
   </details> 
 
-  - [Our Minds, Our Selves<!--2018-->](https://www.goodreads.com/book/show/36854818): <details><summary>
+<!--
+  - [The Well-Played Game<!--1978->](https://www.goodreads.com/book/show/17242390): Fun is more important than winning. Modify games to maximize fun. Players can quit at any time without reason or consequence. Players are free to join at any time.
+  - [The Happiness Trap<!--2007->](https://www.goodreads.com/book/show/3250347): <details><summary>
+The good life is to live a rich and meaningful life. Treat everything as an experiment. Allow your mind to say whatever it wants, but don't buy into it. Three fundamentals to health and well-being: exercise, healthy eating, build strong relationships. Experiential avoidance. Acknowledge, connect, engage. </summary> 
+Notice and name. Thank the mind. Ten focused breaths. Focus on walking. Focus on your body. Focus on stretching. Live by your values.
+  </details>
+  - [Our Minds, Our Selves<!--2018->](https://www.goodreads.com/book/show/36854818): <details><summary>
 Emotions motivate behavior (approach, withdraw). Uniformity of grammar reveals deep structure for language in the brain. We use mental models to filter memories by emotional impact and cultural relevance.</summary> 
 Google translation uses deep learning, not grammar. Deep learning is the emergence of ideas based on correlation. Human minds work the same way. Personality is dependent on pairings. Depression is a response of hopelessness to trauma or adversity. Great art elicits a new perspective and strong emotion. Great art is ambiguous. The emotional resonance in response to art is personal and idiosyncratic. Mirror neurons allow us to have empathy by allowing us to feel what others feel. We have a strong tendency towards Us vs Them dynamics. The only counter to this is shared projects. Class struggle is the latest manifestation of Us vs Them. Cooperation is the establishing of joint and group intention through conversation which enables building mental models of others. Rules for conversation: be brief, truthful, relevant, clear. Values are cultural. The modern world values independence, security, autonomy, happiness. Primitive cultures value being gentle, calm, quiet, anxiety (concern for others), avoidance of anger, acceptance of others. Play, games, and fiction is to be engaged in an imagined world. Empathy combined with fiction to create human rights: the sentiment that all people naturally merit equal and universal treatment. We all have the capacity to be cruel. Personal experiences with cruelty have the potential to transform and liberate us. Guardian Syndrome can lead to tyranny and dictatorship. Commercial Syndrome can lead to pervasive social inequality.
   </details> 
-
+-->
 - Avoid deception
   - [Games Criminals Play<!--1981-->](https://www.goodreads.com/book/show/156800): In any interaction, the person with the strongest agenda and preparation will determine the outcome. Any time you feel like you can't talk to someone (because of embarrassment or fear), you should immediately talk to someone to gain perspective and insight.
   - [Influence<!--1984-->](https://www.goodreads.com/book/show/28815): Defense from reciprocation: distinguish between favor and compliance trick. Defense from consistency: follow your gut; tell person the trick they are employing; ask yourself if you would do the same thing if you could go back in time.
