@@ -314,25 +314,24 @@ Google translation uses deep learning, not grammar. Deep learning is the emergen
   - [Stumbling on Happiness<!--2006-->](https://www.goodreads.com/book/show/56627): On the futility of pursuing happiness.
   - [The Happiness Hypothesis<!--2006-->](https://www.goodreads.com/book/show/96884): Cross-level coherence. Shame. Adversity is essential during teen years, detrimental any other time. Sense making.
 - Cultivate strong relationships
-  - [Mating in Captivity<!--2006-->](https://www.goodreads.com/book/show/27485): Affection/intimacy kill desire; flirt; maintain privacy/mystery; live apart. Lust is physiologically expensive; it dies once there are children. Parents invest their sensual energy into their children. Have dinner out, without kids, dress up, pay for babysitters. Engage in fantasy, assertiveness. Threat of infidelity feeds desire.
   - [Give and Take<!--2013-->](https://www.goodreads.com/book/show/16158498): <details><summary>
 The happiest and unhappiest people are both Givers. The unhappy ones give to everyone. The happy ones do not give to Takers. The Golden Rule: give to everyone, but cutoff Takers once you identify them.</summary> 
 Givers see the best in people, and their expectations usually cause others to meet those expectations. Givers outperform others because they create networks of learning. **Givers outperform others because they have stronger motivation (purpose beyond themselves).** Cultivate activities outside of work, but related to the larger mission of work, to avoid burnout. One Taker will neutralize the presence of ten Givers. Givers are successful because the vast majority of people are Matchers. Matchers go out of their way to reward Givers and punish Takers. Matchers handicap themselves because they don't ask for help if they don't think they can reciprocate. Givers ask for help easily.
   </details> 
 
   - [Stop the Fight<!--2015-->](https://www.goodreads.com/book/show/24944966): How to avoid all arguments. "I" statements. No judgement. Benefit of doubt. Ask questions. Intent and impact. Time out. Say "ouch". Discuss while holding both key values. Establish spending budgets.
-  - [The State of Affairs<!--2017-->](https://www.goodreads.com/book/show/34017010): <details><summary>
+<!--
+  - [Mating in Captivity<!--2006->](https://www.goodreads.com/book/show/27485): Affection/intimacy kill desire; flirt; maintain privacy/mystery; live apart. Lust is physiologically expensive; it dies once there are children. Parents invest their sensual energy into their children. Have dinner out, without kids, dress up, pay for babysitters. Engage in fantasy, assertiveness. Threat of infidelity feeds desire.
+  - [The State of Affairs<!--2017->](https://www.goodreads.com/book/show/34017010): <details><summary>
 Trying to be vigilant does not reduce risk, it increases the allure of transgression. Great relationships have great communication and the ability to maintain spark by playing with the edge of transgression (e.g. flirting).</summary> 
 Once upon a time people never expected love in their marriage, and they sought it elsewhere. Now, people expect it, are disappointed when they don't find it, and then seek it elsewhere. In the past, people believed marriages took work. Now, because of the development of individuality, consumerism and a sense of entitlement to personal happiness, people are more likely to have affairs. Consensual open relationships are just as vulnerable to infidelity, because they are equally prone to the temptations of transgression. Sufferers hang on to the past. Builders seek security and safety. Explorers meet ambiguity, uncertainty and challenge with playfulness, vulnerability and communication.
   </details> 
 
-  - [How to Not Die Alone<!--2021-->](https://www.goodreads.com/book/show/54304221): Seek emotional stability, kindness, loyalty (someone with old friends), growth mindset, brings out the best in you, skills to fight well, ability to repair, ability to make hard decisions with you. Support response vs shift response. Deciding vs sliding. Define the relationship. Ditchers and hitchers.
-  - [8 Rules of Love<!--2023-->](https://www.goodreads.com/book/show/62634115): <details><summary>
+  - [How to Not Die Alone<!--2021->](https://www.goodreads.com/book/show/54304221): Seek emotional stability, kindness, loyalty (someone with old friends), growth mindset, brings out the best in you, skills to fight well, ability to repair, ability to make hard decisions with you. Support response vs shift response. Deciding vs sliding. Define the relationship. Ditchers and hitchers.
+  - [8 Rules of Love<!--2023->](https://www.goodreads.com/book/show/62634115): <details><summary>
 How you handle your differences is more important that finding your similarities. Don't criticize, judge, or abuse. Help others to achieve their goals, not your own. Every time one of you loses, you both lose. Every time the problem loses, you both win. Seek out shared adventures.</summary> 
 3 date rule: personality, values, goals. Help, but don't control. Abuse: criticism, threats, comparison with others, comparison with past, blame, ridicule, telling people what to do, controlling others, being set off by anything with an out-of-proportion reaction, use words to diminish other's importance, force others. Remember your own personality, values, and goals. Don't lose the thread of your own story. Approach battle with humility. Seek to do what is right. 3 kinds of arguments: ignorance (pointless), passion and impulsivity (power and winning), goodness (productive). I'm right and you're wrong. You're right and so am I. These are both win-win scenarios. Nurturing intimacy: entertainment, experiences and experiments (adventure, challenge), education.
   </details> 
-
-<!--
 - [A Whole New Mind](https://www.goodreads.com/book/show/???)
 - [Flow](https://www.goodreads.com/book/show/???)
 -->
