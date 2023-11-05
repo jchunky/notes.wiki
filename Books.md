@@ -86,7 +86,7 @@ Response to drug validates identity of addict. Mental illness is a means for ins
 
   - [**Stolen Focus<!--2022-->**](https://www.goodreads.com/book/show/57933306):<details><summary>
 Decreasing attention is due to rise of information. Surveillance capitalism. Cruel optimism. Charge for social media. Four-day work week. The right to disconnect.</summary> 
-Flow state. The medium is the message. Mind-wandering. Endless scroll. Recommendations. Style transfer. Abuse produces hypervigilance, which reduces attention.
+Flow state. The medium is the message. Mind-wandering. Magicians can control a person's behavior without their awareness. Endless scroll. Recommendations. Style transfer. Abuse produces hypervigilance, which reduces attention.
   </details> 
 
 <!--
