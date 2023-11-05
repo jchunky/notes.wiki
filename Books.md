@@ -498,23 +498,23 @@ Big Five dimensions of personality: extraversion, agreeableness, conscientiousne
 Strategy: a diagnosis, a guiding policy, and coherent action. Walmart redefined store to be a network. Walmart had a design of complementary policies that competitors could not benefit from if they did not understand and adopt the whole design.</summary> 
 US cold war strategy: use your relative advantages to impose out-of-proportion costs on the opposition and complicate their problems of competing with you. Bad strategy: fluff, failure to face the challenge, mistaking goals for strategy, bad strategic objectives. If you fail to identify and analyze the obstacles, you don't have a strategy. Instead, you have either a stretch goal, a budget, or a list of things you wish would happen. When a leader characterizes the challenge as underperformance, it sets the stage for bad strategy. Underperformance is a result. The true challenges are the reasons for the underperformance.
   </details>  
-- [Algorithms to Live By<!--2016-->](https://www.goodreads.com/book/show/25666050): How to apply computer algorithms to solve human problems.
-- [Everybody Lies<!--2017-->](https://www.goodreads.com/book/show/28512671)
-- [Super Thinking<!--2019-->](https://www.goodreads.com/book/show/41181911): <details><summary>
+<!--
+- [Algorithms to Live By<!--2016->](https://www.goodreads.com/book/show/25666050): How to apply computer algorithms to solve human problems.
+- [Everybody Lies<!--2017->](https://www.goodreads.com/book/show/28512671)
+- [Super Thinking<!--2019->](https://www.goodreads.com/book/show/41181911): <details><summary>
 Consensus-Contrarian Matrix. Secret. Why now? Product/Market Fit. Resonant Frequency. Customer Development. OODA Loop. Pivot. Jobs To Be Done. Bright Spots. Idea Maze. Heat Seeking Missiles. Moat. Cargo Cult. Circle of Competence.</summary> 
 Hanlon's Razor: never attribute to malice what can be explained by carelessness. Goodhart's Law: when a measure becomes a target, it ceases to be a good measure. Gambler's Fallacy: streaks are more likely to end with next sample. Base Rate Fallacy: We tend to assign greater value to the specific information and often ignore the base rate information altogether. Directly Responsible Individual (DRI) defeats Bystander Effect. 
 </details>  
 
-- [What's Your Problem<!--2020-->](https://www.goodreads.com/book/show/51949252): <details><summary>
+- [What's Your Problem<!--2020->](https://www.goodreads.com/book/show/51949252): <details><summary>
 Examine bright spots (e.g. no serious topics after 10pm).</summary> 
 Have you already solved the problem at least once? (e.g. hotels got higher ratings if they handled problems well, include talented associates in long-term goal brainstorming) Are there positive outliers in our group? (e.g. teachers helped kids solve their parent's problems) Who else deals with this type of problem? (e.g. recruiting analysts from hospitality industry) Can we broadcast the problem widely? (e.g. 5 employees provide solutions for laminate glue)
 </details>  
 
-- [Framers<!--2021-->](https://www.goodreads.com/book/show/55502856): <details><summary>
+- [Framers<!--2021->](https://www.goodreads.com/book/show/55502856): <details><summary>
 Causality, counterfactuals, constraints. Metaphor. Visualization. Understanding intent and what others expect from us. People learn more effectively by explaining rather than describing. As parents, we need to share our reasoning, and invite our children to share their reasoning.</summary> 
 How to choose constraints: mutability, minimal change, consistency. How to reframe: repertoire, repurpose, reinvent. How to learn reframing: broadening the range of frames in our own repertoire, engaging in cognitive foraging, and practicing the clean-slate strategy. Dialectical education: every subject taught from at least two contrasting points of view. For framing to be successful, what is required is agility of mind. Camden police identity reframed from warrior to guardian. When reframing is necessary, participants must think alone before bringing ideas to the group. Three qualities Apple looks for in managers: area knowledge, command of details, willingness to debate. The only bad frame is one that denies other frames. Such frames are bad because they reduce frame plurality. That is why virtue signaling, identity politics, and cancel culture are bad. The Rise of the Creative Class: three elements of success: technology, talent, tolerance. Representative democracy diminishes frame pluralism.
   </details> 
-<!--
 - [Bad Arguments<!--2013->](https://www.goodreads.com/book/show/???)
 - [Thinking in Bets](https://www.goodreads.com/book/show/???): Make a decision as if you are betting all of your money on your choice. Don't take shortcuts based on your inborn biases and seek contrarian opinions and experienced counsel. Don't blame bad luck on bad outcomes; figure out how you could have made a better informed decision. Join groups with participants who have had similar experiences and expertise who can critique your choices and illuminate your blindspots.
 - [How to Decide](https://www.goodreads.com/book/show/???)
