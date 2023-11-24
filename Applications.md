@@ -44,6 +44,7 @@
   - [Enable mnemonics](https://stackoverflow.com/questions/44542792/how-to-access-mnemonics-in-intellij-2017-on-mac/44543906#44543906): For enabling keyboard shortcuts in dialog prompts during refactoring.
   - [entr](#developer-setup): Use to run tests.
   - [File Watcher](https://www.jetbrains.com/help/ruby/using-file-watchers.html): Create [a File Watcher to format Ruby on save](https://drive.google.com/file/d/1wymnwG_ZO5nj32Rhkh_vMN3JdQWSltW2/view?usp=sharing) using [a script which calls RuboCop](https://github.com/jchunky/dotfiles/blob/main/.bin/format_ruby). A script is necessary to ensure that 'bundle exec' is used to call RuboCop. You can make the File Watcher global across projects.
+  - [Markdown plugin for IntelliJ not showing preview](https://stackoverflow.com/a/74535497)
   - [Prettier RubyMine plugin](https://www.jetbrains.com/help/ruby/prettier.html): Format JavaScript on save.
 - [Sublime Text](http://www.sublimetext.com/): My preferred text editor.
 
