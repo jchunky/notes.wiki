@@ -739,6 +739,7 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
 - [The Way of Kings<!--2010-->](https://www.goodreads.com/book/show/7235533)
 - [The Emperor's Soul<!--2012-->](https://www.goodreads.com/book/show/13578175)
 - [Uprooted<!--2015-->](https://www.goodreads.com/book/show/22544764)
+- [Fairy Tale<!--2022-->](https://www.goodreads.com/book/show/60177373)
 
 <!--
 ----6
@@ -757,10 +758,6 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
 
 ### Science Fiction
 
-- [I, Robot<!--1950-->](https://www.goodreads.com/book/show/41804)
-- [Foundation<!--1951-->](https://www.goodreads.com/book/show/29579)
-- [More Than Human<!--1953-->](https://www.goodreads.com/book/show/541024)
-- [Dune<!--1965-->](https://www.goodreads.com/book/show/44767458)
 - [Ender's Game<!--1985-->](https://www.goodreads.com/book/show/375802)
 - [Diamond Age<!--1995-->](https://www.goodreads.com/book/show/827)
 - [Stories of Your Life and Others<!--2002-->](https://www.goodreads.com/book/show/223380)
@@ -778,6 +775,9 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
 
 <!--
 ----6
+- [I, Robot<!--1950->](https://www.goodreads.com/book/show/41804)
+- [Foundation<!--1951->](https://www.goodreads.com/book/show/29579)
+- [Dune<!--1965->](https://www.goodreads.com/book/show/44767458)
 - [Stranger in a Strange Land<!--1961->]()
 - [The Dispossessed<!--1974->]()
 - [Neuromancer<!--1984->]()
