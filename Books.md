@@ -763,6 +763,7 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
 - [Stories of Your Life and Others<!--2002-->](https://www.goodreads.com/book/show/223380)
 - [The Three-Body Problem<!--2006-->](https://www.goodreads.com/book/show/20518872)
 - [Anathem<!--2008-->](https://www.goodreads.com/book/show/2845024)
+- [Leviathan Wakes<!--2011-->](https://www.goodreads.com/book/show/8855321)
 - [Ready Player One<!--2011-->](https://www.goodreads.com/book/show/9969571)
 - [Wool<!--2012-->](https://www.goodreads.com/book/show/13453029)
 - [Red Rising<!--2014-->](https://www.goodreads.com/book/show/15839976)
