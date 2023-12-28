@@ -773,7 +773,7 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
 <!--
 - [Stories of Your Life and Others<!--2002->](https://www.goodreads.com/book/show/223380)
 - [All Systems Red<!--2017->](https://www.goodreads.com/book/show/32758901)
-- [Exhalation<!--2019->](https://www.goodreads.com/book/show/41160292)<!--Entropy. AI emergence as children being nurtured. Multiple dimensions as source of addiction. Self-deception in personal narratives. Evidence of both God and that we are not the center. Proof that we have no free will.-->
+- [Exhalation<!--2019->](https://www.goodreads.com/book/show/41160292)<!--Entropy. AI emergence as children being nurtured. Multiple dimensions as source of addiction. Self-deception in personal narratives. Evidence of both God and that we are not the center. Proof that we have no free will.->
 - [Elder Race<!--2021->](https://www.goodreads.com/book/show/50663055)
 ----6
 - [I, Robot<!--1950->](https://www.goodreads.com/book/show/41804)
