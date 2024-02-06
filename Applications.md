@@ -76,9 +76,9 @@
 ### Products
 - [Massager](https://www.amazon.com/dp/B0B9FBD31Z): Relieve tight muscles.
 - [PowerBlocks](https://www.ontariofitnessstores.com/ofit-adjustable-dumbbells.html): Strengthen your muscles.
-- [SimpleTax](https://www.wealthsimple.com/en-ca/tax): Do taxes with ease.
 - [T25](https://www.beachbodyondemand.com/programs/focus-t25): Strengthen your heart.
 - [Wealthsimple](https://www.wealthsimple.com): Max out your RRSPs and RESPs with automated monthly deposits.
+- [Wealthsimple Tax](https://www.wealthsimple.com/en-ca/tax): Do taxes with ease.
 
 ### Mac Configuration
 - Disable extraneous macOS keyboard shortcuts (eliminate conflicts with RubyMine).
