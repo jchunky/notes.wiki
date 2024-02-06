@@ -71,8 +71,14 @@
   - [Microsoft IE VMs](https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/): Test VMs of IE.
 - [Viscosity](https://www.sparklabs.com/viscosity/): A better Tunnelblick.
 - [VOX](http://coppertino.com/vox/mac): Music player.
-- [Wealthsimple](https://www.wealthsimple.com): Max out your RRSPs and RESPs with automated monthly deposits.
 -->
+
+### Products
+- [Massager](https://www.amazon.com/dp/B0B9FBD31Z): Relieve tight muscles.
+- [PowerBlocks](https://www.ontariofitnessstores.com/ofit-adjustable-dumbbells.html): Strengthen your muscles.
+- [SimpleTax](https://www.wealthsimple.com/en-ca/tax): Do taxes with ease.
+- [T25](https://www.beachbodyondemand.com/programs/focus-t25): Strengthen your heart.
+- [Wealthsimple](https://www.wealthsimple.com): Max out your RRSPs and RESPs with automated monthly deposits.
 
 ### Mac Configuration
 - Disable extraneous macOS keyboard shortcuts (eliminate conflicts with RubyMine).
