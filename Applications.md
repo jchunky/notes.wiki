@@ -171,6 +171,7 @@
 -->
 
 ### Products
+- [GoodInside](https://www.goodinside.com/workshops/): Parenting workshops.
 - [Massager](https://www.amazon.com/dp/B0B9FBD31Z): Relieve tight muscles.
 - [PowerBlocks](https://www.ontariofitnessstores.com/ofit-adjustable-dumbbells.html): Strengthen your muscles.
 - [T25](https://www.beachbodyondemand.com/programs/focus-t25): Strengthen your heart.
