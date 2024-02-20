@@ -177,6 +177,7 @@
 - [Primitive Obsession](https://www.youtube.com/watch?v=LhX5COR8WXc&t=38s)
   - [Code](https://github.com/jchunky/greatbook)
 - [Organizing Rails code](https://www.youtube.com/watch?v=qdOXtWxy33U&t=186s)
+- [Introduction to Developing with AI Assistants](https://www.epicweb.dev/tutorials/ai-assistants/real-world-examples/introduction-to-developing-with-ai-assistants)
 <!--
 - [Boundaries by Gary Bernhardt](https://www.destroyallsoftware.com/talks/boundaries)
 - [Component-based Architectures in Ruby and Rails by Stephan Hagemann](https://www.youtube.com/watch?v=-54SDanDC00)
