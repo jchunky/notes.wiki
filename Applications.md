@@ -110,6 +110,9 @@
 - [entr](https://github.com/eradman/entr): A utility for running arbitrary commands when files change.
   - [Run JavaScript tests](https://github.com/jchunky/dotfiles/blob/main/.bin/.seed_js/run)
   - [Run Ruby tests](https://github.com/jchunky/dotfiles/blob/main/.bin/.seed_ruby/run)
+- Git configuration
+  - [Git Tips and Tricks](https://blog.gitbutler.com/git-tips-and-tricks/)
+  - [Popular git config options](https://jvns.ca/blog/2024/02/16/popular-git-config-options/)
 - [Homebrew](https://brew.sh/): Package Manager for macOS.
   - [brew bundle](https://github.com/Homebrew/homebrew-bundle): Bundler for Homebrew.
   - [brew rmtree](https://github.com/beeftornado/homebrew-rmtree): Remove a formula and its unused dependencies.
