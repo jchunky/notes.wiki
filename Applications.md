@@ -111,7 +111,6 @@
   - [Run JavaScript tests](https://github.com/jchunky/dotfiles/blob/main/.bin/.seed_js/run)
   - [Run Ruby tests](https://github.com/jchunky/dotfiles/blob/main/.bin/.seed_ruby/run)
 - Git configuration
-  - [Git Tips and Tricks](https://blog.gitbutler.com/git-tips-and-tricks/)
   - [Popular git config options](https://jvns.ca/blog/2024/02/16/popular-git-config-options/)
   - [Working with stacked branches in Git is easier with --update-refs](https://andrewlock.net/working-with-stacked-branches-in-git-is-easier-with-update-refs/)
 - [Homebrew](https://brew.sh/): Package Manager for macOS.
@@ -120,9 +119,7 @@
 - [stow](https://www.gnu.org/software/stow/)
   - [Using GNU stow to manage your dotfiles](http://brandon.invergo.net/news/2012-05-26-using-gnu-stow-to-manage-your-dotfiles.html)
   - [Managing dotfiles with GNU stow](https://alexpearce.me/2016/02/managing-dotfiles-with-stow/)
-<!--
-  - [Using stow to manage .gitignore](https://github.com/dghubble/dotfiles/blob/master/git/.stow-local-ignore)
--->
+  - [Using stow to manage .gitignore](https://github.com/daviesjamie/dotfiles/blob/main/git/.stow-local-ignore)
 - [tldr](https://tldr.sh/): Simplified man pages.
 - zsh
   - `plugins=(bundler chruby git history ruby sublime timer)`
@@ -140,6 +137,7 @@
   echo "gem: --no-document" >> ~/.gemrc
   ```
 <!--
+- [Git Tips and Tricks](https://blog.gitbutler.com/git-tips-and-tricks/)
 - [fzf](https://github.com/junegunn/fzf#key-bindings-for-command-line): 
   - <Control+T> - Select file
   - <Control+R> - Select command from history
