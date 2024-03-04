@@ -18,8 +18,8 @@
 -->
 
 ### Gems
+- [object_oculus](https://github.com/jchunky/object_oculus)
 - [rubocop](https://github.com/rubocop-hq/rubocop)
-- [whats_up](https://github.com/brymck/whats_up)
 <!--
 - [guard](https://github.com/guard/guard)
 - [reek](https://github.com/troessner/reek)
