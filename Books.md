@@ -764,13 +764,13 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
 - [Ready Player One<!--2011-->](https://www.goodreads.com/book/show/9969571)
 - [Wool<!--2012-->](https://www.goodreads.com/book/show/13453029)
 - [Children of Time<!--2015-->](https://www.goodreads.com/book/show/25499718)
+- [We Are Legion (We Are Bob)<!--2016-->](https://www.goodreads.com/book/show/32109569)
 - [All Systems Red<!--2017-->](https://www.goodreads.com/book/show/32758901)
 - [Project Hail Mary<!--2021-->](https://www.goodreads.com/book/show/54493401)
 
 <!--
 - [Red Rising<!--2014->](https://www.goodreads.com/book/show/15839976)
 - [Stories of Your Life and Others<!--2002->](https://www.goodreads.com/book/show/223380)
-- [We Are Legion (We Are Bob)<!--2016->](https://www.goodreads.com/book/show/32109569)
 - [Exhalation<!--2019->](https://www.goodreads.com/book/show/41160292)
 - [Elder Race<!--2021->](https://www.goodreads.com/book/show/50663055)
 - [Diamond Age<!--1995->](https://www.goodreads.com/book/show/827)
