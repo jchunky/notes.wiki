@@ -111,6 +111,7 @@
   - [Run JavaScript tests](https://github.com/jchunky/dotfiles/blob/main/.bin/.seed_js/run)
   - [Run Ruby tests](https://github.com/jchunky/dotfiles/blob/main/.bin/.seed_ruby/run)
 - Git configuration
+  - [Git Tips and Tricks](https://blog.gitbutler.com/git-tips-and-tricks/)
   - [Popular git config options](https://jvns.ca/blog/2024/02/16/popular-git-config-options/)
   - [Working with stacked branches in Git is easier with --update-refs](https://andrewlock.net/working-with-stacked-branches-in-git-is-easier-with-update-refs/)
 - [Homebrew](https://brew.sh/): Package Manager for macOS.
