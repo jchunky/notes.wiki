@@ -43,10 +43,10 @@
 ### Videos
 - [**Why Agile**](https://www.youtube.com/watch?v=y7oj27Vq57I)
 - [**Building Models Quickly and Carefully**](https://www.youtube.com/watch?v=ty7sV6Zp790&t=40s)
-- [The Return of the Waterfall](https://www.youtube.com/watch?v=w4IncnNVzMA)
 - [Design Dead Core](http://www.youtube.com/watch?v=IyNPeTn8fpo&t=40m20s): Watch 40:20 to 45:06.
 - [Design in Practice](https://www.youtube.com/watch?v=c5QF2HjHLSE)
 - [SaaS Cautionary Tale](https://www.youtube.com/watch?v=3ew3CTAq4P4)
+- [The Return of the Waterfall](https://www.youtube.com/watch?v=w4IncnNVzMA)
 <!--
 - [**Beyond Agile Programming**](https://www.youtube.com/watch?v=d4qldY0g_dI)
 - [**Seven Years Later: What the Agile Manifesto Left Out**](https://www.youtube.com/watch?v=0U0cfejYMOI&t=59s)
