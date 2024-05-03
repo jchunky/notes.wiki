@@ -1,9 +1,11 @@
+<!--
 ### Books
-- [Async JavaScript<!--2012-->](https://www.amazon.com/dp/1937785270)
-- [Pure React<!--2017-->](https://www.purereact.com/)
-- [Refactoring JavaScript<!--2017-->](https://www.amazon.com/dp/1491964928)
-- [Rediscovering JavaScript<!--2018-->](https://www.amazon.com/dp/1680505467)
-- [Learning React<!--2020-->](https://www.amazon.com/dp/1492051721)
+- [Async JavaScript<!--2012->](https://www.amazon.com/dp/1937785270)
+- [Pure React<!--2017->](https://www.purereact.com/)
+- [Refactoring JavaScript<!--2017->](https://www.amazon.com/dp/1491964928)
+- [Rediscovering JavaScript<!--2018->](https://www.amazon.com/dp/1680505467)
+- [Learning React<!--2020->](https://www.amazon.com/dp/1492051721)
+-->
 <!--
 - [JavaScript: The Good Parts<!--2008->](http://www.amazon.com/dp/0596517742)
 - [Secrets of the JavaScript Ninja<!--2008->](https://www.amazon.com/dp/193398869X)
@@ -12,11 +14,11 @@
 
 ### Practice
 - [Codecademy](http://www.codecademy.com)
+- [Epic React](https://epicreact.dev/)
 - [Exercism](http://exercism.io/)
 - [Free Code Camp](https://www.freecodecamp.com)
 - [Javascript Katas](https://jskatas.org/)
 <!--
-- [Epic React](https://epicreact.dev/)
 - [Exercism Mentor Notes](https://github.com/exercism/website-copy/tree/master/tracks)
 - [Functional Programming in Javascript](http://reactivex.io/learnrx/)
   - [Functional Programming in Javascript (lectures)](https://www.youtube.com/watch?v=LB4lhFJBBq0)
