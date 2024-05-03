@@ -214,8 +214,6 @@
 - [Metaprogramming Ruby 2<!--2014-->](https://pragprog.com/titles/ppmetr2/metaprogramming-ruby-2/)
 - [Effective Testing with RSpec 3<!--2017-->](https://www.amazon.com/dp/1680501984)
   - [RSpec Cheat Sheet](https://kapeli.com/cheat_sheets/RSpec_Expectations.docset/Contents/Resources/Documents/index)
-- [Design Patterns in Ruby<!--2007-->](https://www.amazon.com/dp/0321490452)
-  - [Reference](https://github.com/davidgf/design-patterns-in-ruby)
 - [Refactoring: Ruby Edition<!--2009-->](https://www.amazon.com/dp/0321984137)
   - [Code](https://github.com/chap/Refactoring-Ruby-Edition/blob/88a5e906e58477b89ec5fdd41c45e9300c73beed/chapter_1.rb)
 - [Refactoring in Ruby<!--2009-->](https://www.informit.com/store/refactoring-in-ruby-9780132651400)
@@ -224,6 +222,8 @@
 - [Practical Object-Oriented Design in Ruby<!--2012-->](https://www.amazon.com/dp/0134456475): The goal of design is to reduce the cost of change. Interrogate. Cohesion. Depend on things that change less often. Hook methods. Shallow hierarchies. Let objects speak for themselves. No Services. Inheritance is evil; prefer composition. Use 'instance_double', not 'double'.
   - [Code](https://github.com/skmetz/poodr2)
 <!--
+- [Design Patterns in Ruby<!--2007->](https://www.amazon.com/dp/0321490452)
+  - [Reference](https://github.com/davidgf/design-patterns-in-ruby)
 - [The Well-Grounded Rubyist<!--2019->](https://www.amazon.com/dp/1617295213)
 - [Ruby on Rails Tutorial<!--2020->](https://www.amazon.com/dp/0136702651)
 - [**Rails AntiPatterns<!--2010->**](http://www.amazon.com/dp/0321604814)
