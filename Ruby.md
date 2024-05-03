@@ -233,19 +233,20 @@
 -->
 
 ### Design Books
-- [xUnit Test Patterns<!--2003-->](https://www.amazon.com/dp/0131495054)
-- [Head First Design Patterns<!--2004-->](https://www.amazon.com/dp/149207800X)
-- [Clean Code<!--2007-->](http://www.amazon.com/dp/0132350882)
-- [The Clean Coder<!--2011-->](http://www.amazon.com/dp/0137081073)
-- [Clean Architecture<!--2017-->](http://www.amazon.com/dp/0134494164)
 - [Refactoring<!--2018-->](https://www.amazon.com/dp/0134757599)
   - [Code](https://github.com/jchunky/Theatrical-Players-Refactoring-Kata)
 - [A Common-Sense Guide to Data Structures and Algorithms<!--2020-->](https://www.amazon.com/dp/1680507222)
-- [Code That Fits in Your Head<!--2021-->](https://www.amazon.com/dp/0137464401)
 - [Five Lines of Code<!--2021-->](https://www.amazon.com/dp/161729831X)
   - [Code](https://github.com/jchunky/five-lines)
 - [Introduction to Algorithms<!--2022-->](https://www.amazon.com/dp/026204630X)
+
 <!--
+- [Code That Fits in Your Head<!--2021->](https://www.amazon.com/dp/0137464401)
+- [xUnit Test Patterns<!--2003->](https://www.amazon.com/dp/0131495054)
+- [Head First Design Patterns<!--2004->](https://www.amazon.com/dp/149207800X)
+- [Clean Code<!--2007->](http://www.amazon.com/dp/0132350882)
+- [The Clean Coder<!--2011->](http://www.amazon.com/dp/0137081073)
+- [Clean Architecture<!--2017->](http://www.amazon.com/dp/0134494164)
 - [Structure and Interpretation of Computer Programs<!--1984->](http://mitpress.mit.edu/sicp/full-text/book/book.html)
 - [**Refactoring<!--1999->**](https://www.amazon.com/dp/0134757599)
   - [Code](https://github.com/jchunky/Theatrical-Players-Refactoring-Kata)
