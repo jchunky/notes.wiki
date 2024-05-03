@@ -209,13 +209,11 @@
 
 ### Ruby Books
 - [Head First Ruby<!--2015-->](https://www.amazon.com/dp/1449372651)
-- [The Well-Grounded Rubyist<!--2019-->](https://www.amazon.com/dp/1617295213)
 - [99 Bottles of OOP<!--2016-->](https://www.sandimetz.com/99bottles)
   - [Code](https://exercism.org/tracks/ruby/exercises/beer-song)
 - [Metaprogramming Ruby 2<!--2014-->](https://pragprog.com/titles/ppmetr2/metaprogramming-ruby-2/)
 - [Effective Testing with RSpec 3<!--2017-->](https://www.amazon.com/dp/1680501984)
   - [RSpec Cheat Sheet](https://kapeli.com/cheat_sheets/RSpec_Expectations.docset/Contents/Resources/Documents/index)
-- [Ruby on Rails Tutorial<!--2020-->](https://www.amazon.com/dp/0136702651)
 - [Design Patterns in Ruby<!--2007-->](https://www.amazon.com/dp/0321490452)
   - [Reference](https://github.com/davidgf/design-patterns-in-ruby)
 - [Refactoring: Ruby Edition<!--2009-->](https://www.amazon.com/dp/0321984137)
@@ -226,6 +224,8 @@
 - [Practical Object-Oriented Design in Ruby<!--2012-->](https://www.amazon.com/dp/0134456475): The goal of design is to reduce the cost of change. Interrogate. Cohesion. Depend on things that change less often. Hook methods. Shallow hierarchies. Let objects speak for themselves. No Services. Inheritance is evil; prefer composition. Use 'instance_double', not 'double'.
   - [Code](https://github.com/skmetz/poodr2)
 <!--
+- [The Well-Grounded Rubyist<!--2019->](https://www.amazon.com/dp/1617295213)
+- [Ruby on Rails Tutorial<!--2020->](https://www.amazon.com/dp/0136702651)
 - [**Rails AntiPatterns<!--2010->**](http://www.amazon.com/dp/0321604814)
 - [Eloquent Ruby<!--2011->](https://www.amazon.com/dp/0321584104)
 - [**Rails 5 Test Prescriptions<!--2017->**](https://www.amazon.com/dp/1680502506)
