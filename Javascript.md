@@ -24,9 +24,11 @@
   - [Functional Programming in Javascript (lectures)](https://www.youtube.com/watch?v=LB4lhFJBBq0)
 -->
 
+<!--
 ### Tools
 - [Lodash](https://lodash.com/)
 - [Prettier](https://prettier.io/)
+-->
 
 <!--
 ### Reference
