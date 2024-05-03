@@ -163,24 +163,17 @@
   - [How to Code](https://www.youtube.com/watch?v=GU5j6sfPMeg)
   - [Computer Basics](https://www.youtube.com/playlist?list=PLWKjhJtqVAbmfoj2Th9fvxhHIeqFO7wOy)
 - Refactoring  
-  - [Therapeutic Refactoring](https://www.youtube.com/watch?v=J4dlF0kcThQ)
-    - [Code](https://github.com/jchunky/exos/blob/master/xyz/namer.rb)
-  - [Overkill](https://www.youtube.com/watch?v=qLpvc5r6Bb0&t=17s)
-    - [Code](https://exercism.org/tracks/ruby/exercises/bob)
-  - [Succession](https://www.youtube.com/watch?v=59YClXmkCVM&t=118s)
-    - [Code](https://exercism.org/tracks/ruby/exercises/food-chain)
+  - [Therapeutic Refactoring](https://www.youtube.com/watch?v=J4dlF0kcThQ) ([Code](https://github.com/jchunky/exos/blob/master/xyz/namer.rb))
+  - [Overkill](https://www.youtube.com/watch?v=qLpvc5r6Bb0&t=17s) ([Code](https://exercism.org/tracks/ruby/exercises/bob))
+  - [Succession](https://www.youtube.com/watch?v=59YClXmkCVM&t=118s) ([Code](https://exercism.org/tracks/ruby/exercises/food-chain))
   - [The Magic Tricks of Testing](https://www.youtube.com/watch?v=URSWYvyc42M&t=96s)
-  - [All the Little Things](https://www.youtube.com/watch?v=8bZh5LMaSmE&t=43s)
-    - [Code](https://github.com/jchunky/GildedRose-Refactoring-Kata)
-  - [Nothing is Something](https://www.youtube.com/watch?v=29MAL8pJImQ&t=12s)
-    - [Code](https://exercism.org/tracks/ruby/exercises/house)
-  - [Get a Whiff of This](https://www.youtube.com/watch?v=PJjHfa5yxlU&t=80s)
-    - [Code Smells](https://refactoring.guru/refactoring/smells)
+  - [All the Little Things](https://www.youtube.com/watch?v=8bZh5LMaSmE&t=43s) ([Code](https://github.com/jchunky/GildedRose-Refactoring-Kata))
+  - [Nothing is Something](https://www.youtube.com/watch?v=29MAL8pJImQ&t=12s) ([Code](https://exercism.org/tracks/ruby/exercises/house))
+  - [Get a Whiff of This](https://www.youtube.com/watch?v=PJjHfa5yxlU&t=80s) ([Code Smells](https://refactoring.guru/refactoring/smells))
   - [Go Ahead, Make a Mess](https://www.youtube.com/watch?v=mpA2F1In41w&t=18s)
   - [Polly want a message](https://www.youtube.com/watch?v=XXi_FBrZQiU)
 - Rails
-  - [Primitive Obsession](https://www.youtube.com/watch?v=LhX5COR8WXc&t=38s)
-    - [Code](https://github.com/jchunky/greatbook)
+  - [Primitive Obsession](https://www.youtube.com/watch?v=LhX5COR8WXc&t=38s) ([Code](https://github.com/jchunky/greatbook))
   - [Organizing Rails code](https://www.youtube.com/watch?v=qdOXtWxy33U&t=186s)
   - [Rails 7 Demo Featuring Live Events Using Redis](https://www.youtube.com/watch?v=mpWFrUwAN88)
   - [Using Importmaps in Rails 7 to use JS with no transpilation/node](https://www.youtube.com/watch?v=k73LKxim6tw)
@@ -215,18 +208,15 @@
 
 ### Ruby Books
 - [Head First Ruby<!--2015-->](https://www.amazon.com/dp/1449372651)
-- [99 Bottles of OOP<!--2016-->](https://www.sandimetz.com/99bottles)
-  - [Code](https://exercism.org/tracks/ruby/exercises/beer-song)
+- [99 Bottles of OOP<!--2016-->](https://www.sandimetz.com/99bottles) ([Code](https://exercism.org/tracks/ruby/exercises/beer-song))
 - [Metaprogramming Ruby 2<!--2014-->](https://pragprog.com/titles/ppmetr2/metaprogramming-ruby-2/)
-- [Effective Testing with RSpec 3<!--2017-->](https://www.amazon.com/dp/1680501984)
-  - [RSpec Cheat Sheet](https://kapeli.com/cheat_sheets/RSpec_Expectations.docset/Contents/Resources/Documents/index)
-- [Refactoring: Ruby Edition<!--2009-->](https://www.amazon.com/dp/0321984137)
-  - [Code](https://github.com/chap/Refactoring-Ruby-Edition/blob/88a5e906e58477b89ec5fdd41c45e9300c73beed/chapter_1.rb)
-- [Refactoring in Ruby<!--2009-->](https://www.informit.com/store/refactoring-in-ruby-9780132651400)
-  - [Code](https://github.com/jchunky/rrwb-code)
+- [Effective Testing with RSpec 3<!--2017-->](https://www.amazon.com/dp/1680501984) ([Cheat Sheet](https://kapeli.com/cheat_sheets/RSpec_Expectations.docset/Contents/Resources/Documents/index))
+- [Refactoring: Ruby Edition<!--2009-->](https://www.amazon.com/dp/0321984137) ([Code](https://github.com/chap/Refactoring-Ruby-Edition/blob/88a5e906e58477b89ec5fdd41c45e9300c73beed/chapter_1.rb))
+- [Refactoring in Ruby<!--2009-->](https://www.informit.com/store/refactoring-in-ruby-9780132651400) ([Code](https://github.com/jchunky/rrwb-code))
+<!--
   - [Reference](https://docs.google.com/spreadsheets/d/1LaZZSj-O5Pq94RWJP_26BQaaHoVeaxLoAsGpQNcC9kU/edit?usp=sharing)
-- [Practical Object-Oriented Design in Ruby<!--2012-->](https://www.amazon.com/dp/0134456475): The goal of design is to reduce the cost of change. Interrogate. Cohesion. Depend on things that change less often. Hook methods. Shallow hierarchies. Let objects speak for themselves. No Services. Inheritance is evil; prefer composition. Use 'instance_double', not 'double'.
-  - [Code](https://github.com/skmetz/poodr2)
+-->
+- [Practical Object-Oriented Design in Ruby<!--2012-->](https://www.amazon.com/dp/0134456475) ([Code](https://github.com/skmetz/poodr2)): The goal of design is to reduce the cost of change. Interrogate. Cohesion. Depend on things that change less often. Hook methods. Shallow hierarchies. Let objects speak for themselves. No Services. Inheritance is evil; prefer composition. Use 'instance_double', not 'double'.
 <!--
 - [Design Patterns in Ruby<!--2007->](https://www.amazon.com/dp/0321490452)
   - [Reference](https://github.com/davidgf/design-patterns-in-ruby)
@@ -239,11 +229,9 @@
 -->
 
 ### Design Books
-- [Refactoring<!--2018-->](https://www.amazon.com/dp/0134757599)
-  - [Code](https://github.com/jchunky/Theatrical-Players-Refactoring-Kata)
+- [Refactoring<!--2018-->](https://www.amazon.com/dp/0134757599) ([Code](https://github.com/jchunky/Theatrical-Players-Refactoring-Kata))
 - [A Common-Sense Guide to Data Structures and Algorithms<!--2020-->](https://www.amazon.com/dp/1680507222)
-- [Five Lines of Code<!--2021-->](https://www.amazon.com/dp/161729831X)
-  - [Code](https://github.com/jchunky/five-lines)
+- [Five Lines of Code<!--2021-->](https://www.amazon.com/dp/161729831X) ([Code](https://github.com/jchunky/five-lines))
 - [Introduction to Algorithms<!--2022-->](https://www.amazon.com/dp/026204630X)
 
 <!--
