@@ -61,6 +61,8 @@
   - [Strong Migrations](https://github.com/ankane/strong_migrations)
   - [The Exhaustive Guide to Rails Time Zones](http://danilenko.org/2012/7/6/rails_timezones/)
   - [Using Models in Your Migrations](https://guides.rubyonrails.org/v3.2/migrations.html#using-models-in-your-migrations)
+  - [Rails 7 Demo Featuring Live Events Using Redis](https://www.youtube.com/watch?v=mpWFrUwAN88)
+  - [Using Importmaps in Rails 7 to use JS with no transpilation/node](https://www.youtube.com/watch?v=k73LKxim6tw)
 - RSpec
   - [Better Specs](https://www.betterspecs.org/)
   - [RSpec Cheat Sheet](https://kapeli.com/cheat_sheets/RSpec_Expectations.docset/Contents/Resources/Documents/index)
@@ -180,8 +182,6 @@
   - [Code](https://github.com/jchunky/greatbook)
 - [Organizing Rails code](https://www.youtube.com/watch?v=qdOXtWxy33U&t=186s)
 - [Introduction to Developing with AI Assistants](https://www.epicweb.dev/tutorials/ai-assistants/real-world-examples/introduction-to-developing-with-ai-assistants)
-- [Rails 7 Demo Featuring Live Events Using Redis](https://www.youtube.com/watch?v=mpWFrUwAN88)
-- [Using Importmaps in Rails 7 to use JS with no transpilation/node](https://www.youtube.com/watch?v=k73LKxim6tw)
 <!--
 - [Boundaries by Gary Bernhardt](https://www.destroyallsoftware.com/talks/boundaries)
 - [Component-based Architectures in Ruby and Rails by Stephan Hagemann](https://www.youtube.com/watch?v=-54SDanDC00)
