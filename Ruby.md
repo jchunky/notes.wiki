@@ -229,10 +229,14 @@
 -->
 
 ### Design Books
-- [Refactoring<!--2018-->](https://www.amazon.com/dp/0134757599) ([Code](https://github.com/jchunky/Theatrical-Players-Refactoring-Kata))
-- [A Common-Sense Guide to Data Structures and Algorithms<!--2020-->](https://www.amazon.com/dp/1680507222)
-- [Five Lines of Code<!--2021-->](https://www.amazon.com/dp/161729831X) ([Code](https://github.com/jchunky/five-lines))
-- [Introduction to Algorithms<!--2022-->](https://www.amazon.com/dp/026204630X)
+- Refactoring
+  - [Refactoring<!--2018-->](https://www.amazon.com/dp/0134757599) ([Code](https://github.com/jchunky/Theatrical-Players-Refactoring-Kata))
+  - [Five Lines of Code<!--2021-->](https://www.amazon.com/dp/161729831X) ([Code](https://github.com/jchunky/five-lines))
+- Algorithms
+  - [A Common-Sense Guide to Data Structures and Algorithms<!--2020-->](https://www.amazon.com/dp/1680507222)
+  - [Introduction to Algorithms<!--2022-->](https://www.amazon.com/dp/026204630X)
+- SQL
+  - [SQL Antipatterns<!--2022-->](https://www.amazon.com/dp/1680508989)
 
 <!--
 - [Code That Fits in Your Head<!--2021->](https://www.amazon.com/dp/0137464401)
