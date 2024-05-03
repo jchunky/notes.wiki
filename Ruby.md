@@ -61,10 +61,6 @@
   - [Strong Migrations](https://github.com/ankane/strong_migrations)
   - [The Exhaustive Guide to Rails Time Zones](http://danilenko.org/2012/7/6/rails_timezones/)
   - [Using Models in Your Migrations](https://guides.rubyonrails.org/v3.2/migrations.html#using-models-in-your-migrations)
-- [Refactoring Guru](https://refactoring.guru/)
-  - [Code Smells](https://refactoring.guru/refactoring/smells)
-  - [Refactorings](https://refactoring.guru/refactoring/techniques)
-  - [Design Patterns](https://refactoring.guru/design-patterns/ruby)
 - RSpec
   - [Better Specs](https://www.betterspecs.org/)
   - [RSpec Cheat Sheet](https://kapeli.com/cheat_sheets/RSpec_Expectations.docset/Contents/Resources/Documents/index)
@@ -79,6 +75,10 @@
   - [The magic behind 'map(&:to_s)'](https://www.reddit.com/r/learnprogramming/comments/2eh35a/piece_of_trivia_about_your_favorite_programming/cjzjkcf/)
   - [The Ruby Style Guide](https://rubystyle.guide/)
 <!--
+- [Refactoring Guru](https://refactoring.guru/)
+  - [Code Smells](https://refactoring.guru/refactoring/smells)
+  - [Refactorings](https://refactoring.guru/refactoring/techniques)
+  - [Design Patterns](https://refactoring.guru/design-patterns/ruby)
 - [Ruby Notes for Professionals](https://books.goalkicker.com/RubyBook/)
 - [Ruby on Rails Notes for Professionals](https://books.goalkicker.com/RubyOnRailsBook/)-->
 - [Kent Beck's Four Hats](http://moleseyhill.com/blog/2009/05/18/kent-becks-four-hats/)
