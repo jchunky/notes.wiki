@@ -80,7 +80,7 @@
   - [Refactorings](https://refactoring.guru/refactoring/techniques)
   - [Design Patterns](https://refactoring.guru/design-patterns/ruby)
 - [Ruby Notes for Professionals](https://books.goalkicker.com/RubyBook/)
-- [Ruby on Rails Notes for Professionals](https://books.goalkicker.com/RubyOnRailsBook/)-->
+- [Ruby on Rails Notes for Professionals](https://books.goalkicker.com/RubyOnRailsBook/)
 - [Kent Beck's Four Hats](http://moleseyhill.com/blog/2009/05/18/kent-becks-four-hats/)
 - [How to use ActiveSupport::Dependencies.autoload_paths](https://gist.github.com/jugyo/2624955)
 - [Retr-O-Mat](http://www.plans-for-retrospectives.com): Generate random retrospective format.
