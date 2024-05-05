@@ -57,16 +57,6 @@
 - Commit Messages
   - [Semantic Commit Messages](https://gist.github.com/joshbuchea/6f47e86d2510bce28f8e7f42ae84c716)
   - [The seven rules of a great Git commit message](https://chris.beams.io/posts/git-commit/#seven-rules)
-- Rails
-  - [Strong Migrations](https://github.com/ankane/strong_migrations)
-  - [The Exhaustive Guide to Rails Time Zones](http://danilenko.org/2012/7/6/rails_timezones/)
-  - [Using Models in Your Migrations](https://guides.rubyonrails.org/v3.2/migrations.html#using-models-in-your-migrations)
-- RSpec
-  - [Better Specs](https://www.betterspecs.org/)
-  - [RSpec Cheat Sheet](https://kapeli.com/cheat_sheets/RSpec_Expectations.docset/Contents/Resources/Documents/index)
-  - ['subject' and 'let' variables](https://0xacab.org/help/development/testing_guide/best_practices.md#subject-and-let-variables)
-  - [What's the difference between RSpec's subject and let?](https://stackoverflow.com/questions/38437162/whats-the-difference-between-rspecs-subject-and-let-when-should-they-be-used/38459039#38459039)
-  - [Write Detailed RSpec Example Descriptions](https://www.tomdalling.com/blog/mentoring/write-detailed-rspec-example-descriptions/)
 - Ruby
   - [4 Simple Memoization Patterns in Ruby](http://www.justinweiss.com/articles/4-simple-memoization-patterns-in-ruby-and-one-gem/)
   - [Approximating “Prettier for Ruby” with RuboCop](https://flexport.engineering/approximating-prettier-for-ruby-with-rubocop-8b863bd64dc6)
@@ -74,6 +64,16 @@
   - [Stop including Enumerable, return Enumerator instead](http://blog.arkency.com/2014/01/ruby-to-enum-for-enumerator/)
   - [The magic behind 'map(&:to_s)'](https://www.reddit.com/r/learnprogramming/comments/2eh35a/piece_of_trivia_about_your_favorite_programming/cjzjkcf/)
   - [The Ruby Style Guide](https://rubystyle.guide/)
+- RSpec
+  - [Better Specs](https://www.betterspecs.org/)
+  - [RSpec Cheat Sheet](https://kapeli.com/cheat_sheets/RSpec_Expectations.docset/Contents/Resources/Documents/index)
+  - ['subject' and 'let' variables](https://0xacab.org/help/development/testing_guide/best_practices.md#subject-and-let-variables)
+  - [What's the difference between RSpec's subject and let?](https://stackoverflow.com/questions/38437162/whats-the-difference-between-rspecs-subject-and-let-when-should-they-be-used/38459039#38459039)
+  - [Write Detailed RSpec Example Descriptions](https://www.tomdalling.com/blog/mentoring/write-detailed-rspec-example-descriptions/)
+- Rails
+  - [Strong Migrations](https://github.com/ankane/strong_migrations)
+  - [The Exhaustive Guide to Rails Time Zones](http://danilenko.org/2012/7/6/rails_timezones/)
+  - [Using Models in Your Migrations](https://guides.rubyonrails.org/v3.2/migrations.html#using-models-in-your-migrations)
 <!--
 - [Refactoring Guru](https://refactoring.guru/)
   - [Code Smells](https://refactoring.guru/refactoring/smells)
