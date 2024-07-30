@@ -39,6 +39,7 @@
   - Turn off mark indicators: iTerm2 -> Preferences -> Profiles -> Terminal -> Shell Integration -> Show mark indicators -> off. 
   - [[Configure RubyMine Keyboard Shortcuts in iTerm2]]
 - [RubyMine](https://www.jetbrains.com/ruby/): Ruby IDE.
+  - [AltN8](https://plugins.jetbrains.com/plugin/1475-altn8): Jump from source to test file.
   - [CamelCase](https://plugins.jetbrains.com/plugin/7160-camelcase): Switch easily between SNAKE_CASE, PascalCase, camelCase, snake_case. 
     - Configure plugin: Preferences -> Editor -> Camel Case
   - [[Configure Sublime Keyboard Shortcuts in RubyMine]]
