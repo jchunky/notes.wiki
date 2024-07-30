@@ -50,6 +50,7 @@
   - [File Watcher](https://www.jetbrains.com/help/ruby/using-file-watchers.html): Create [a File Watcher to format Ruby on save](https://drive.google.com/file/d/1lUMMNu5V4F9Vy81TdK7Lu3pkDs9vVZaY/view?usp=drive_link) using [a script which calls RuboCop](https://github.com/jchunky/dotfiles/blob/main/.bin/format_ruby). A script is necessary to ensure that 'bundle exec' is used to call RuboCop. You can make the File Watcher global across projects.
   - [Markdown plugin for IntelliJ not showing preview](https://stackoverflow.com/a/74535497)
   - [Prettier RubyMine plugin](https://www.jetbrains.com/help/ruby/prettier.html): Format JavaScript on save.
+  - [Using chruby with RubyMine](https://youtrack.jetbrains.com/issue/RUBY-29419/chruby-doesnt-integrate-with-RubyMine-2021.3.2-on-Monterey-12.1-with-Apple-M1-and-Homebrew-3.3.x#focus=Comments-27-6256395.0-0)
 - [Sublime Text](http://www.sublimetext.com/): My preferred text editor.
 
 <!--
