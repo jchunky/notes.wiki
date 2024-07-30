@@ -36,6 +36,7 @@
   - How to see invisible text in iTerm2: iTerm2 -> Preferences -> Profiles -> Colors -> Minimum contrast -> Move slider about a third of the way.
   - Open new tabs in iTerm in the current directory: iTerm2 -> Preferences -> Profiles -> General -> Working Directory -> Reuse previous session's directory.
   - Turn off command highlighting: iTerm2 -> Preferences -> General -> Selection -> Clicking on a command selects it to restrict Find and Filter -> off. 
+  - Turn off mark indicators: iTerm2 -> Preferences -> Profiles -> Terminal -> Shell Integration -> Show mark indicators -> off. 
   - [[Configure RubyMine Keyboard Shortcuts in iTerm2]]
 - [RubyMine](https://www.jetbrains.com/ruby/): Ruby IDE.
   - [CamelCase](https://plugins.jetbrains.com/plugin/7160-camelcase): Switch easily between SNAKE_CASE, PascalCase, camelCase, snake_case. 
