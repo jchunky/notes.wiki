@@ -44,6 +44,7 @@
   - [AltN8](https://plugins.jetbrains.com/plugin/1475-altn8): Jump from source to test file.
   - [CamelCase](https://plugins.jetbrains.com/plugin/7160-camelcase): Switch easily between SNAKE_CASE, PascalCase, camelCase, snake_case. 
     - Configure plugin: Preferences -> Editor -> Camel Case
+    - You'll need to unbind the default key mapping for <Shift+Option+U> for the CamelCase key binding to be active.
   - [[Configure Sublime Keyboard Shortcuts in RubyMine]]
   - Disable extraneous RubyMine plugins
   - [Enable mnemonics](https://stackoverflow.com/questions/44542792/how-to-access-mnemonics-in-intellij-2017-on-mac/44543906#44543906): For enabling keyboard shortcuts in dialog prompts during refactoring.
