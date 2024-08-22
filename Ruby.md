@@ -232,6 +232,7 @@
 - Refactoring
   - [Refactoring<!--2018-->](https://www.amazon.com/dp/0134757599) ([Code](https://github.com/jchunky/Theatrical-Players-Refactoring-Kata))
   - [Five Lines of Code<!--2021-->](https://www.amazon.com/dp/161729831X) ([Code](https://github.com/jchunky/five-lines))
+  - [Tidy First?<!--2023-->](https://www.goodreads.com/book/show/171691901)
 - Algorithms
   - [A Common-Sense Guide to Data Structures and Algorithms<!--2020-->](https://www.amazon.com/dp/1680507222)
   - [Introduction to Algorithms<!--2022-->](https://www.amazon.com/dp/026204630X)
