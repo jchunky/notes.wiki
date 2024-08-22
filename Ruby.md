@@ -207,11 +207,11 @@
 -->
 
 ### Ruby Books
-- [Head First Ruby<!--2015-->](https://www.amazon.com/dp/1449372651)
+- [Head First Ruby<!--2015-->](https://www.goodreads.com/book/show/23466394)
 - [99 Bottles of OOP<!--2016-->](https://www.sandimetz.com/99bottles) ([Code](https://exercism.org/tracks/ruby/exercises/beer-song))
 - [Metaprogramming Ruby 2<!--2014-->](https://pragprog.com/titles/ppmetr2/metaprogramming-ruby-2/)
-- [Effective Testing with RSpec 3<!--2017-->](https://www.amazon.com/dp/1680501984) ([Cheat Sheet](https://kapeli.com/cheat_sheets/RSpec_Expectations.docset/Contents/Resources/Documents/index))
-- [Refactoring: Ruby Edition<!--2009-->](https://www.amazon.com/dp/0321984137) ([Code](https://github.com/chap/Refactoring-Ruby-Edition/blob/88a5e906e58477b89ec5fdd41c45e9300c73beed/chapter_1.rb))
+- [Effective Testing with RSpec 3<!--2017-->](https://www.goodreads.com/book/show/31338775) ([Cheat Sheet](https://kapeli.com/cheat_sheets/RSpec_Expectations.docset/Contents/Resources/Documents/index))
+- [Refactoring: Ruby Edition<!--2009-->](https://www.goodreads.com/book/show/11560939) ([Code](https://github.com/chap/Refactoring-Ruby-Edition/blob/88a5e906e58477b89ec5fdd41c45e9300c73beed/chapter_1.rb))
 - [Refactoring in Ruby<!--2009-->](https://www.informit.com/store/refactoring-in-ruby-9780132651400) ([Code](https://github.com/jchunky/rrwb-code))
 <!--
   - [Reference](https://docs.google.com/spreadsheets/d/1LaZZSj-O5Pq94RWJP_26BQaaHoVeaxLoAsGpQNcC9kU/edit?usp=sharing)
@@ -230,14 +230,14 @@
 
 ### Design Books
 - Refactoring
-  - [Refactoring<!--2018-->](https://www.amazon.com/dp/0134757599) ([Code](https://github.com/jchunky/Theatrical-Players-Refactoring-Kata))
-  - [Five Lines of Code<!--2021-->](https://www.amazon.com/dp/161729831X) ([Code](https://github.com/jchunky/five-lines))
+  - [Refactoring<!--2018-->](https://www.goodreads.com/book/show/35135772) ([Code](https://github.com/jchunky/Theatrical-Players-Refactoring-Kata))
+  - [Five Lines of Code<!--2021-->](https://www.goodreads.com/book/show/55892270) ([Code](https://github.com/jchunky/five-lines))
   - [Tidy First?<!--2023-->](https://www.goodreads.com/book/show/171691901)
 - Algorithms
-  - [A Common-Sense Guide to Data Structures and Algorithms<!--2020-->](https://www.amazon.com/dp/1680507222)
-  - [Introduction to Algorithms<!--2022-->](https://www.amazon.com/dp/026204630X)
+  - [A Common-Sense Guide to Data Structures and Algorithms<!--2020-->](https://www.goodreads.com/book/show/55669070)
+  - [Introduction to Algorithms<!--2022-->](https://www.goodreads.com/book/show/58064696)
 - SQL
-  - [SQL Antipatterns<!--2022-->](https://www.amazon.com/dp/1680508989)
+  - [SQL Antipatterns<!--2022-->](https://www.goodreads.com/book/show/7959038)
 
 <!--
 - [Code That Fits in Your Head<!--2021->](https://www.amazon.com/dp/0137464401)
