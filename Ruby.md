@@ -216,7 +216,7 @@
 <!--
   - [Reference](https://docs.google.com/spreadsheets/d/1LaZZSj-O5Pq94RWJP_26BQaaHoVeaxLoAsGpQNcC9kU/edit?usp=sharing)
 -->
-- [Practical Object-Oriented Design in Ruby<!--2012-->](https://www.amazon.com/dp/0134456475) ([Code](https://github.com/skmetz/poodr2)): The goal of design is to reduce the cost of change. Interrogate. Cohesion. Depend on things that change less often. Hook methods. Shallow hierarchies. Let objects speak for themselves. No Services. Inheritance is evil; prefer composition. Use 'instance_double', not 'double'.
+- [Practical Object-Oriented Design in Ruby<!--2012-->](https://www.goodreads.com/book/show/30461123) ([Code](https://github.com/skmetz/poodr2)): The goal of design is to reduce the cost of change. Interrogate. Cohesion. Depend on things that change less often. Hook methods. Shallow hierarchies. Let objects speak for themselves. No Services. Inheritance is evil; prefer composition. Use 'instance_double', not 'double'.
 <!--
 - [Design Patterns in Ruby<!--2007->](https://www.amazon.com/dp/0321490452)
   - [Reference](https://github.com/davidgf/design-patterns-in-ruby)
