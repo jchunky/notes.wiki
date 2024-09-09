@@ -11,6 +11,7 @@
 * [[Books]]
 * [[Home Schooling Books]]
 * [[Security]]
+* [[Videos]]
 
 ### Archived
 * [[Programming]]
