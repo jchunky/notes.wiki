@@ -3,11 +3,11 @@
   - [Why We Won't Raise Our Kids in Suburbia](https://www.youtube.com/watch?v=ul_xzyCDT98)
 - Diet
   - [Fork Over Knives](https://www.youtube.com/watch?v=mZGs0XsS_lI)
-- The Elimination of Political Will
-  - [HyperNormalisation](https://www.youtube.com/watch?v=to72IJzQT5k)
-- The Failures of Capitalism
+- Failures of Capitalism
   - [Consuming Kids](https://www.youtube.com/watch?v=tMaRsR7orTk)
   - [Planned Obsolescence](https://www.youtube.com/watch?v=wzJI8gfpu5Y)
+- The Elimination of Political Will
+  - [HyperNormalisation](https://www.youtube.com/watch?v=to72IJzQT5k)
 
 <!--
 - [Bruce Lee by Dan Inosanto](https://www.youtube.com/watch?v=PpFSwQztptQ)
