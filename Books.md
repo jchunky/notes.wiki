@@ -740,10 +740,10 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
 - [Mistborn<!--2002-->](https://www.goodreads.com/book/show/68428)
 - [The Name of the Wind<!--2007-->](https://www.goodreads.com/book/show/186074)
 - [The Way of Kings<!--2010-->](https://www.goodreads.com/book/show/7235533)
+- [The Emperor's Soul<!--2012-->](https://www.goodreads.com/book/show/13578175)
+- [Uprooted<!--2015-->](https://www.goodreads.com/book/show/22544764)
 
 <!--
-- [Uprooted<!--2015->](https://www.goodreads.com/book/show/22544764)
-- [The Emperor's Soul<!--2012->](https://www.goodreads.com/book/show/13578175)
 ----6
 - [The Lies of Locke Lamora<!--2006->]()
 - [Vicious<!--2013->]()
@@ -762,20 +762,20 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
 ### Science Fiction
 
 - [Ender's Game<!--1985-->](https://www.goodreads.com/book/show/375802)
+- [Stories of Your Life and Others<!--2002-->](https://www.goodreads.com/book/show/223380)
 - [The Three-Body Problem<!--2006-->](https://www.goodreads.com/book/show/20518872)
-- [Leviathan Wakes<!--2011-->](https://www.goodreads.com/book/show/8855321)
 - [Ready Player One<!--2011-->](https://www.goodreads.com/book/show/9969571)
 - [Wool<!--2012-->](https://www.goodreads.com/book/show/13453029)
 - [Children of Time<!--2015-->](https://www.goodreads.com/book/show/25499718)
 - [We Are Legion (We Are Bob)<!--2016-->](https://www.goodreads.com/book/show/32109569)
 - [All Systems Red<!--2017-->](https://www.goodreads.com/book/show/32758901)
+- [Exhalation<!--2019-->](https://www.goodreads.com/book/show/41160292)
+- [Elder Race<!--2021-->](https://www.goodreads.com/book/show/50663055)
 - [Project Hail Mary<!--2021-->](https://www.goodreads.com/book/show/54493401)
 
 <!--
+- [Leviathan Wakes<!--2011->](https://www.goodreads.com/book/show/8855321)
 - [Red Rising<!--2014->](https://www.goodreads.com/book/show/15839976)
-- [Stories of Your Life and Others<!--2002->](https://www.goodreads.com/book/show/223380)
-- [Exhalation<!--2019->](https://www.goodreads.com/book/show/41160292)
-- [Elder Race<!--2021->](https://www.goodreads.com/book/show/50663055)
 - [Diamond Age<!--1995->](https://www.goodreads.com/book/show/827)
 - [Anathem<!--2008->](https://www.goodreads.com/book/show/2845024)
 - [To Sleep in a Sea of Stars<!--2020->](https://www.goodreads.com/book/show/48829708)
