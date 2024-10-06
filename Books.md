@@ -736,60 +736,6 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
 - [Ultimate Book of Card Games](https://www.goodreads.com/book/show/???)
 -->
 
-### Fantasy
-- [Mistborn<!--2002-->](https://www.goodreads.com/book/show/68428)
-- [The Name of the Wind<!--2007-->](https://www.goodreads.com/book/show/186074)
-- [The Way of Kings<!--2010-->](https://www.goodreads.com/book/show/7235533)
-- [The Emperor's Soul<!--2012-->](https://www.goodreads.com/book/show/13578175)
-- [Uprooted<!--2015-->](https://www.goodreads.com/book/show/22544764)
-
-<!--
-----6
-- [The Lies of Locke Lamora<!--2006->]()
-- [Vicious<!--2013->]()
-- [A Darker Shade of Magic<!--2015->]()
-- [Six of Crows<!--2015->]()
-- [The Poppy War<!--2018->](https://www.goodreads.com/book/show/35068705)
-- [The House in the Cerulean Sea<!--2020->](https://www.goodreads.com/book/show/???)
-- [Fairy Tale<!--2022->](https://www.goodreads.com/book/show/60177373)
-----5
-- [Carmilla<!--1872->](https://www.goodreads.com/book/show/???)
-- [The Gormenghast Novels<!--1959->](https://www.goodreads.com/book/show/???)
-- [The Emperor's Blades<!--2014->]()
-- [Spinning Silver<!--2018->]()
--->
-
-### Science Fiction
-- [Ender's Game<!--1985-->](https://www.goodreads.com/book/show/375802)
-- [Diamond Age<!--1995-->](https://www.goodreads.com/book/show/827)
-- [Stories of Your Life and Others<!--2002-->](https://www.goodreads.com/book/show/223380)
-- [The Three-Body Problem<!--2006-->](https://www.goodreads.com/book/show/20518872)
-- [Anathem<!--2008-->](https://www.goodreads.com/book/show/2845024)
-- [Ready Player One<!--2011-->](https://www.goodreads.com/book/show/9969571)
-- [Wool<!--2012-->](https://www.goodreads.com/book/show/13453029)
-- [Children of Time<!--2015-->](https://www.goodreads.com/book/show/25499718)
-- [We Are Legion (We Are Bob)<!--2016-->](https://www.goodreads.com/book/show/32109569)
-- [All Systems Red<!--2017-->](https://www.goodreads.com/book/show/32758901)
-- [Exhalation<!--2019-->](https://www.goodreads.com/book/show/41160292)
-- [Elder Race<!--2021-->](https://www.goodreads.com/book/show/50663055)
-- [Project Hail Mary<!--2021-->](https://www.goodreads.com/book/show/54493401)
-
-<!--
-- [Leviathan Wakes<!--2011->](https://www.goodreads.com/book/show/8855321)
-- [Red Rising<!--2014->](https://www.goodreads.com/book/show/15839976)
-- [To Sleep in a Sea of Stars<!--2020->](https://www.goodreads.com/book/show/48829708)
-----6
-- [I, Robot<!--1950->](https://www.goodreads.com/book/show/41804)
-- [Foundation<!--1951->](https://www.goodreads.com/book/show/29579)
-- [Dune<!--1965->](https://www.goodreads.com/book/show/44767458)
-- [Stranger in a Strange Land<!--1961->]()
-- [The Dispossessed<!--1974->]()
-- [Neuromancer<!--1984->]()
-- [Sea of Tranquility<!--2022->](https://www.goodreads.com/book/show/58446227)
-----5
-- [More Than Human<!--1953->](https://www.goodreads.com/book/show/???)
-- [One Word Kill<!--2019->]()
--->
 <!--
 ### Literature
 - [Pride and Prejudice<!--1813->](https://www.goodreads.com/book/show/???)
@@ -945,4 +891,59 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 - [How Psychology Works (How Things Work)<!--2018->](https://www.goodreads.com/book/show/???)
 - [How Philosophy Works (How Things Work)<!--2019->](https://www.goodreads.com/book/show/???)
 - [StarTalk<!--2018->](https://www.goodreads.com/book/show/???)
+-->
+
+### Fantasy
+- [Mistborn<!--2002-->](https://www.goodreads.com/book/show/68428)
+- [The Name of the Wind<!--2007-->](https://www.goodreads.com/book/show/186074)
+- [The Way of Kings<!--2010-->](https://www.goodreads.com/book/show/7235533)
+- [The Emperor's Soul<!--2012-->](https://www.goodreads.com/book/show/13578175)
+- [Uprooted<!--2015-->](https://www.goodreads.com/book/show/22544764)
+
+<!--
+----6
+- [The Lies of Locke Lamora<!--2006->]()
+- [Vicious<!--2013->]()
+- [A Darker Shade of Magic<!--2015->]()
+- [Six of Crows<!--2015->]()
+- [The Poppy War<!--2018->](https://www.goodreads.com/book/show/35068705)
+- [The House in the Cerulean Sea<!--2020->](https://www.goodreads.com/book/show/???)
+- [Fairy Tale<!--2022->](https://www.goodreads.com/book/show/60177373)
+----5
+- [Carmilla<!--1872->](https://www.goodreads.com/book/show/???)
+- [The Gormenghast Novels<!--1959->](https://www.goodreads.com/book/show/???)
+- [The Emperor's Blades<!--2014->]()
+- [Spinning Silver<!--2018->]()
+-->
+
+### Science Fiction
+- [Ender's Game<!--1985-->](https://www.goodreads.com/book/show/375802)
+- [Diamond Age<!--1995-->](https://www.goodreads.com/book/show/827)
+- [Stories of Your Life and Others<!--2002-->](https://www.goodreads.com/book/show/223380)
+- [Ready Player One<!--2011-->](https://www.goodreads.com/book/show/9969571)
+- [Wool<!--2012-->](https://www.goodreads.com/book/show/13453029)
+- [Children of Time<!--2015-->](https://www.goodreads.com/book/show/25499718)
+- [We Are Legion (We Are Bob)<!--2016-->](https://www.goodreads.com/book/show/32109569)
+- [All Systems Red<!--2017-->](https://www.goodreads.com/book/show/32758901)
+- [Exhalation<!--2019-->](https://www.goodreads.com/book/show/41160292)
+- [Elder Race<!--2021-->](https://www.goodreads.com/book/show/50663055)
+- [Project Hail Mary<!--2021-->](https://www.goodreads.com/book/show/54493401)
+
+<!--
+- [The Three-Body Problem<!--2006->](https://www.goodreads.com/book/show/20518872)
+- [Anathem<!--2008->](https://www.goodreads.com/book/show/2845024)
+- [Leviathan Wakes<!--2011->](https://www.goodreads.com/book/show/8855321)
+- [Red Rising<!--2014->](https://www.goodreads.com/book/show/15839976)
+- [To Sleep in a Sea of Stars<!--2020->](https://www.goodreads.com/book/show/48829708)
+----6
+- [I, Robot<!--1950->](https://www.goodreads.com/book/show/41804)
+- [Foundation<!--1951->](https://www.goodreads.com/book/show/29579)
+- [Dune<!--1965->](https://www.goodreads.com/book/show/44767458)
+- [Stranger in a Strange Land<!--1961->]()
+- [The Dispossessed<!--1974->]()
+- [Neuromancer<!--1984->]()
+- [Sea of Tranquility<!--2022->](https://www.goodreads.com/book/show/58446227)
+----5
+- [More Than Human<!--1953->](https://www.goodreads.com/book/show/???)
+- [One Word Kill<!--2019->]()
 -->
