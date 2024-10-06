@@ -233,6 +233,7 @@
 
 ### Design Books
 - Refactoring
+  - [Working Effectively with Legacy Code<!--2004-->](http://www.amazon.com/dp/0131177052)
   - [Refactoring<!--2018-->](https://www.goodreads.com/book/show/35135772) ([Code](https://github.com/jchunky/Theatrical-Players-Refactoring-Kata))
   - [Five Lines of Code<!--2021-->](https://www.goodreads.com/book/show/55892270) ([Code](https://github.com/jchunky/five-lines))
   - [Tidy First?<!--2023-->](https://www.goodreads.com/book/show/171691901)
@@ -242,6 +243,7 @@
 - SQL
   - [SQL Antipatterns<!--2022-->](https://www.goodreads.com/book/show/7959038)
 - Modeling
+  - [Domain-Driven Design<!--2003-->](http://www.amazon.com/dp/0321125215)
   - [Creating Software with Modern Diagramming Techniques<!--2023-->](https://www.goodreads.com/book/show/123451306)
 
 <!--
@@ -257,10 +259,8 @@
 - [**The Pragmatic Programmer<!--1999->**](http://www.amazon.com/dp/0135957052)
 - [**Streamlined Object Modeling<!--2001->**](http://www.amazon.com/dp/0130668397)
 - [**Test Driven Development<!--2002->**](http://www.amazon.com/dp/0321146530)
-- [Domain-Driven Design<!--2003->](http://www.amazon.com/dp/0321125215)
 - [Hackers and Painters<!--2004->](http://www.amazon.com/dp/1449389554)
 - [Refactoring to Patterns<!--2004->](http://www.amazon.com/dp/0321213351)
-- [**Working Effectively with Legacy Code<!--2004->**](http://www.amazon.com/dp/0131177052)
 - [**Implementation Patterns<!--2006->**](http://www.amazon.com/dp/0321413091)
 - [Implementing Lean Software Development<!--2006->](http://www.amazon.com/dp/0321437381)
 - [Release It<!--2007->](http://www.amazon.com/dp/0978739213)
