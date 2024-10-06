@@ -179,6 +179,9 @@
   - [Using Importmaps in Rails 7 to use JS with no transpilation/node](https://www.youtube.com/watch?v=k73LKxim6tw)
 - AI  
   - [Introduction to Developing with AI Assistants](https://www.epicweb.dev/tutorials/ai-assistants/real-world-examples/introduction-to-developing-with-ai-assistants)
+-Modeling
+  - [Modeling on the Right Side of the Brain by Nicholas Henry](https://www.youtube.com/watch?v=ABIvpz50cKU)
+  
 <!--
 - [Boundaries by Gary Bernhardt](https://www.destroyallsoftware.com/talks/boundaries)
 - [Component-based Architectures in Ruby and Rails by Stephan Hagemann](https://www.youtube.com/watch?v=-54SDanDC00)
@@ -186,7 +189,6 @@
 - [Feature Branching is Evil](https://www.youtube.com/watch?v=h4DM-Wa0aDQ)
 - [Functional Principles for OO Development by Jessica Kerr](http://www.youtube.com/watch?v=tq5SQ4W3gRI)
 - [Inventing on Principle by Bret Victor](https://www.youtube.com/watch?v=PUv66718DII)
-- [Modeling on the Right Side of the Brain by Nicholas Henry](https://www.youtube.com/watch?v=ABIvpz50cKU)
 - [Outside-In by Avdi Grimm](http://everydayrails.com/2014/01/15/outside-in-example-ruby-tapas.html)
 - [Refactoring from Good to Great by Ben Orenstein](https://www.youtube.com/watch?v=DC-pQPq0acs)
 - [Rules by Sandi Metz](http://www.youtube.com/watch?v=npOGOmkxuio)
