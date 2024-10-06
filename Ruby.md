@@ -241,7 +241,7 @@
   - [Introduction to Algorithms<!--2022-->](https://www.goodreads.com/book/show/58064696)
 - SQL
   - [SQL Antipatterns<!--2022-->](https://www.goodreads.com/book/show/7959038)
-- Visualization
+- Modeling
   - [Creating Software with Modern Diagramming Techniques<!--2023-->](https://www.goodreads.com/book/show/123451306)
 
 <!--
