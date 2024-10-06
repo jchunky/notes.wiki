@@ -920,7 +920,6 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 - [Ender's Game<!--1985-->](https://www.goodreads.com/book/show/375802)
 - [Diamond Age<!--1995-->](https://www.goodreads.com/book/show/827)
 - [Stories of Your Life and Others<!--2002-->](https://www.goodreads.com/book/show/223380)
-- [Anathem<!--2008-->](https://www.goodreads.com/book/show/2845024)
 - [Ready Player One<!--2011-->](https://www.goodreads.com/book/show/9969571)
 - [Wool<!--2012-->](https://www.goodreads.com/book/show/13453029)
 - [Children of Time<!--2015-->](https://www.goodreads.com/book/show/25499718)
@@ -932,6 +931,7 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 
 <!--
 - [The Three-Body Problem<!--2006->](https://www.goodreads.com/book/show/20518872)
+- [Anathem<!--2008->](https://www.goodreads.com/book/show/2845024)
 - [Leviathan Wakes<!--2011->](https://www.goodreads.com/book/show/8855321)
 - [Red Rising<!--2014->](https://www.goodreads.com/book/show/15839976)
 - [To Sleep in a Sea of Stars<!--2020->](https://www.goodreads.com/book/show/48829708)
