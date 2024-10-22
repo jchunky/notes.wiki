@@ -210,7 +210,7 @@
 -->
 
 ### Ruby Books
-- [Programming Ruby 3.3<!--2024-->](https://www.goodreads.com/book/show/212065055)
+- [Programming Ruby<!--2024-->](https://www.goodreads.com/book/show/212065055)
 - [99 Bottles of OOP<!--2016-->](https://www.sandimetz.com/99bottles) ([Code](https://exercism.org/tracks/ruby/exercises/beer-song))
 - [Metaprogramming Ruby 2<!--2014-->](https://pragprog.com/titles/ppmetr2/metaprogramming-ruby-2/)
 - [Effective Testing with RSpec 3<!--2017-->](https://www.goodreads.com/book/show/31338775) ([Cheat Sheet](https://kapeli.com/cheat_sheets/RSpec_Expectations.docset/Contents/Resources/Documents/index))
@@ -238,6 +238,7 @@
   - [Refactoring<!--2018-->](https://www.goodreads.com/book/show/35135772) ([Code](https://github.com/jchunky/Theatrical-Players-Refactoring-Kata))
   - [Five Lines of Code<!--2021-->](https://www.goodreads.com/book/show/55892270) ([Code](https://github.com/jchunky/five-lines))
   - [Tidy First?<!--2023-->](https://www.goodreads.com/book/show/171691901)
+  - [Your Code as a Crime Scene<!--2024-->](https://www.goodreads.com/book/show/205481833)
 - Algorithms
   - [A Common-Sense Guide to Data Structures and Algorithms<!--2020-->](https://www.goodreads.com/book/show/55669070)
   - [Introduction to Algorithms<!--2022-->](https://www.goodreads.com/book/show/58064696)
