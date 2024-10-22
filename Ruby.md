@@ -210,7 +210,7 @@
 -->
 
 ### Ruby Books
-- [Programming Ruby<!--2024-->](https://www.goodreads.com/book/show/212065055)
+- [Programming Ruby 3.3<!--2024-->](https://www.goodreads.com/book/show/212065055)
 - [99 Bottles of OOP<!--2016-->](https://www.sandimetz.com/99bottles) ([Code](https://exercism.org/tracks/ruby/exercises/beer-song))
 - [Metaprogramming Ruby 2<!--2014-->](https://pragprog.com/titles/ppmetr2/metaprogramming-ruby-2/)
 - [Effective Testing with RSpec 3<!--2017-->](https://www.goodreads.com/book/show/31338775) ([Cheat Sheet](https://kapeli.com/cheat_sheets/RSpec_Expectations.docset/Contents/Resources/Documents/index))
