@@ -65,6 +65,7 @@
   - [The magic behind 'map(&:to_s)'](https://www.reddit.com/r/learnprogramming/comments/2eh35a/piece_of_trivia_about_your_favorite_programming/cjzjkcf/)
   - [The Ruby Style Guide](https://rubystyle.guide/)
 - RSpec
+  - [Avoid most of the pain with test factories with the principle of minimal defaults](https://radanskoric.com/articles/test-factories-principal-of-minimal-defaults)
   - [Better Specs](https://www.betterspecs.org/)
   - [RSpec Cheat Sheet](https://kapeli.com/cheat_sheets/RSpec_Expectations.docset/Contents/Resources/Documents/index)
   - ['subject' and 'let' variables](https://0xacab.org/help/development/testing_guide/best_practices.md#subject-and-let-variables)
