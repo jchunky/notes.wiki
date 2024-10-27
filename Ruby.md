@@ -26,7 +26,6 @@
   - [Code Smells](https://github.com/troessner/reek/blob/master/docs/Code-Smells.md)
 -->
 
-<!--
 ### Katas
 - [English Number](https://github.com/jchunky/english_number_kata)
 - [Exos](https://github.com/jchunky/exos)
@@ -38,7 +37,6 @@
 - [Tennis](https://github.com/jchunky/Tennis-Refactoring-Kata)
 - [Trivia](https://github.com/jchunky/trivia)
 - [Yatzy](https://github.com/jchunky/Yatzy-Refactoring-Kata)
--->
 <!--
 - [Alphanumeric Sort](https://github.com/jchunky/alphanumeric-sort)
 - [Bowling Game](https://github.com/jchunky/bowling_game_kata)
