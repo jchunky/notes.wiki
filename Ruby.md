@@ -35,6 +35,7 @@
 - [Refactoring a Test](https://github.com/jchunky/refactoring_a_test)
 - [Supermarket Receipt](https://github.com/jchunky/SupermarketReceipt-Refactoring-Kata)
 - [Tennis](https://github.com/jchunky/Tennis-Refactoring-Kata)
+- [Theatrical Players](https://github.com/jchunky/Theatrical-Players-Refactoring-Kata)
 - [Trivia](https://github.com/jchunky/trivia)
 - [Yatzy](https://github.com/jchunky/Yatzy-Refactoring-Kata)
 <!--
@@ -47,7 +48,6 @@
 - [Fp4rd](https://github.com/jchunky/fp4rd)
 - [Racing Car](https://github.com/jchunky/Racing-Car-Katas)
 - [Statement](https://github.com/jchunky/statement_kata)
-- [Theatrical Players](https://github.com/jchunky/Theatrical-Players-Refactoring-Kata)
 - [Top Gear](https://github.com/jchunky/TopGearKata)
 -->
 
