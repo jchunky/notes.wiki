@@ -73,6 +73,7 @@
   - [Strong Migrations](https://github.com/ankane/strong_migrations)
   - [The Exhaustive Guide to Rails Time Zones](http://danilenko.org/2012/7/6/rails_timezones/)
   - [Using Models in Your Migrations](https://guides.rubyonrails.org/v3.2/migrations.html#using-models-in-your-migrations)
+  - [POROs That Make Your Rails App Soar-os](https://html-preview.github.io/?url=https://github.com/Skipants/skipants.github.io/blob/master/presentations/poros.html)
 <!--
 - [Refactoring Guru](https://refactoring.guru/)
   - [Code Smells](https://refactoring.guru/refactoring/smells)
