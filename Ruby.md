@@ -70,10 +70,10 @@
   - [What's the difference between RSpec's subject and let?](https://stackoverflow.com/questions/38437162/whats-the-difference-between-rspecs-subject-and-let-when-should-they-be-used/38459039#38459039)
   - [Write Detailed RSpec Example Descriptions](https://www.tomdalling.com/blog/mentoring/write-detailed-rspec-example-descriptions/)
 - Rails
+  - [POROs That Make Your Rails App Soar-os](https://html-preview.github.io/?url=https://github.com/Skipants/skipants.github.io/blob/master/presentations/poros.html)
   - [Strong Migrations](https://github.com/ankane/strong_migrations)
   - [The Exhaustive Guide to Rails Time Zones](http://danilenko.org/2012/7/6/rails_timezones/)
   - [Using Models in Your Migrations](https://guides.rubyonrails.org/v3.2/migrations.html#using-models-in-your-migrations)
-  - [POROs That Make Your Rails App Soar-os](https://html-preview.github.io/?url=https://github.com/Skipants/skipants.github.io/blob/master/presentations/poros.html)
 <!--
 - [Refactoring Guru](https://refactoring.guru/)
   - [Code Smells](https://refactoring.guru/refactoring/smells)
