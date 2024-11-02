@@ -456,6 +456,7 @@ Envision the future four: self, social, skills, service. Have vision and consist
 -->
 
 ### Self-Help
+- [Affluenza<!--2007-->](https://www.goodreads.com/book/show/48830): Have positive volition (not 'think positive'). Replace virus motives (with intrinsic ones). Be beautiful (not attractive). Be authentic (not sincere). Be vivacious (not hyperactive). Be playful (not game-playing).
 - [12 Rules for Life<!--2018-->](https://www.goodreads.com/book/show/30257963): How to live well? Take on the maximum responsibility you can bear.
 - [From Strength to Strength<!--2022-->](https://www.goodreads.com/book/show/58100575): <details><summary>
 Fluid intelligence vs crystalized intelligence. Success addiction. Lists give a dopamine hit and create attachment. The reverse bucket list: identify the things you crave, but do not contribute to well-being and happiness (money, power, pleasure, fame). Pay attention to smaller and smaller things. </summary> 
