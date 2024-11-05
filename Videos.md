@@ -1,3 +1,5 @@
+- Child Development
+  - [New Zealand's School Without Rules](https://www.youtube.com/watch?v=r1Y0cuufVGI)
 - City Planning
   - [Strong Towns](https://www.youtube.com/watch?v=ORzNZUeUHAM&list=PLJp5q-R0lZ0_FCUbeVWK6OGLN69ehUTVa&index=6)
   - [Why We Won't Raise Our Kids in Suburbia](https://www.youtube.com/watch?v=ul_xzyCDT98)
