@@ -27,6 +27,7 @@
 -->
 
 ### Katas
+- [99 Bottles](https://github.com/jchunky/99bottles_ruby)
 - [English Number](https://github.com/jchunky/english_number_kata)
 - [Exos](https://github.com/jchunky/exos)
 - [Gilded Rose](https://github.com/jchunky/GildedRose-Refactoring-Kata)
