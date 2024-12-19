@@ -6,7 +6,7 @@
 - [Tampermonkey](https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?pli=1): Apply custom Javascript to any website.
 - [uBlock Origin Lite](https://chromewebstore.google.com/detail/ublock-origin-lite/ddkjiahejlhfcafbddmgiahcphecmpfh?hl=en): Ad blocker.
 - [Video Speed Controller](https://chrome.google.com/webstore/detail/video-speed-controller/nffaoalbilbmmfgbnbgppjihopabppdk): Change default playback speed on YouTube.
-- [YouTube No Buffer](https://chromewebstore.google.com/detail/youtube-no-buffer-stop-au/afgfpcfjdgakemlmlgadojdfnejkpegd/reviews?hl=en): Disable auto-play on YouTube.
+- [YouTube No Buffer](https://chromewebstore.google.com/detail/youtube-no-buffer-stop-au/afgfpcfjdgakemlmlgadojdfnejkpegd/reviews?hl=en): Disable autoplay on YouTube.
 <!--
 - [Bookmark Favicon Changer](https://chrome.google.com/webstore/detail/bookmark-favicon-changer/acmfnomgphggonodopogfbmkneepfgnh/)
 - [Chrome Theme Creator](https://www.themebeta.com/chrome-theme-creator-online.html)
