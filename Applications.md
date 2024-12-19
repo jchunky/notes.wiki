@@ -2,6 +2,7 @@
 - [Animation Policy](https://chrome.google.com/webstore/detail/animation-policy/ncigbofjfbodhkaffojakplpmnleeoee?hl=en): Disable animated GIFs.
 - [Disable HTML5 Autoplay](https://chrome.google.com/webstore/detail/disable-html5-autoplay/efdhoaajjjgckpbkoglidkeendpkolai?hl=en)
 - [Open Slack in Browser, not App](https://chrome.google.com/webstore/detail/open-slack-in-browser-not/jkgehijlkoolgcjifalbiicaomkngakb?hl=en)
+- [ProdYouTivity](https://chromewebstore.google.com/detail/enhance-youtube-remove-sh/hghkdlpffihcggpbdkjlbaknjnclkiae): Remove distractions from YouTube.
 - [Stylus](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne): Apply custom CSS to any website.<!--Use this [instead of Stylish.](https://news.ycombinator.com/item?id=17447816)-->
 - [Tampermonkey](https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?pli=1): Apply custom Javascript to any website.
 - [uBlock Origin Lite](https://chromewebstore.google.com/detail/ublock-origin-lite/ddkjiahejlhfcafbddmgiahcphecmpfh?hl=en): Ad blocker.
