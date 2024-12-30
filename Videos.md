@@ -4,7 +4,7 @@
   - [Strong Towns](https://www.youtube.com/watch?v=ORzNZUeUHAM&list=PLJp5q-R0lZ0_FCUbeVWK6OGLN69ehUTVa&index=6)
   - [Why We Won't Raise Our Kids in Suburbia](https://www.youtube.com/watch?v=ul_xzyCDT98)
 - Diet
-  - [Fork Over Knives](https://www.youtube.com/watch?v=mZGs0XsS_lI)
+  - [Forks Over Knives](https://www.youtube.com/watch?v=mZGs0XsS_lI)
 - Failures of Capitalism
   - [Consuming Kids](https://www.youtube.com/watch?v=tMaRsR7orTk)
   - [The Corporation](https://www.youtube.com/watch?v=6v8e7dUwq_Q)
