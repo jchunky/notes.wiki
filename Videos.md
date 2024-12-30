@@ -10,6 +10,7 @@
   - [The Corporation](https://www.youtube.com/watch?v=6v8e7dUwq_Q)
   - [The Great Hack](https://www.netflix.com/ca/title/80117542)
   - [The Light Bulb Conspiracy](https://www.youtube.com/watch?v=wzJI8gfpu5Y)
+  - [The Story of Stuff](https://www.youtube.com/watch?v=9GorqroigqM)
 - The Elimination of Political Will
   - [HyperNormalisation](https://www.youtube.com/watch?v=to72IJzQT5k)
 
