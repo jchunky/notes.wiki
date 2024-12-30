@@ -23,7 +23,6 @@
 - [Feynman's Messenger Lectures](https://www.feynmanlectures.caltech.edu/messenger.html)
 - [Israel / Palestine And Trauma](https://www.facebook.com/watch/?v=913760595856291)
 - [Productivity Game](https://www.youtube.com/channel/UC02x9yG9ZFF_VZp1VnMoptg/videos)
-- [The Great Hack](https://www.youtube.com/watch?v=N_Xc2rZrFCY)
 - [The Pleasure of Finding Things Out](https://www.youtube.com/watch?v=7XA_NVn7XnE&list=PLS8LbL7GIZiAHmR64oluOWzz1igsXU6GG)
 - [The Social Dilemma](https://en.wikipedia.org/wiki/The_Social_Dilemma)
 -->
