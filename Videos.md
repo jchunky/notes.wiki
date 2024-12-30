@@ -4,16 +4,16 @@
   - [Strong Towns](https://www.youtube.com/watch?v=ORzNZUeUHAM&list=PLJp5q-R0lZ0_FCUbeVWK6OGLN69ehUTVa&index=6)
   - [Why We Won't Raise Our Kids in Suburbia](https://www.youtube.com/watch?v=ul_xzyCDT98)
 - Diet
-  - [Forks Over Knives](https://www.youtube.com/watch?v=mZGs0XsS_lI)
+  - [Forks Over Knives<!--2011-->](https://www.youtube.com/watch?v=mZGs0XsS_lI)
 - Failures of Capitalism
-  - [Consuming Kids](https://www.youtube.com/watch?v=tMaRsR7orTk)
-  - [The Century of the Self](https://www.youtube.com/playlist?list=PLktPdpPFKHfoXRfTPOwyR8SG8EHLWOSj6)
-  - [The Corporation](https://www.youtube.com/watch?v=6v8e7dUwq_Q)
-  - [The Great Hack](https://www.netflix.com/ca/title/80117542)
-  - [The Light Bulb Conspiracy](https://www.youtube.com/watch?v=wzJI8gfpu5Y)
-  - [The Story of Stuff](https://www.youtube.com/watch?v=9GorqroigqM)
+  - [The Century of the Self<!--2002-->](https://www.youtube.com/playlist?list=PLktPdpPFKHfoXRfTPOwyR8SG8EHLWOSj6)
+  - [The Corporation<!--2003-->](https://www.youtube.com/watch?v=6v8e7dUwq_Q)
+  - [The Story of Stuff<!--2007-->](https://www.youtube.com/watch?v=9GorqroigqM)
+  - [Consuming Kids<!--2008-->](https://www.youtube.com/watch?v=tMaRsR7orTk)
+  - [The Light Bulb Conspiracy<!--2010-->](https://www.youtube.com/watch?v=wzJI8gfpu5Y)
+  - [The Great Hack<!--2019-->](https://www.netflix.com/ca/title/80117542)
 - The Elimination of Political Will
-  - [HyperNormalisation](https://www.youtube.com/watch?v=to72IJzQT5k)
+  - [HyperNormalisation<!--2016-->](https://www.youtube.com/watch?v=to72IJzQT5k)
 
 <!--
 - [Bruce Lee by Dan Inosanto](https://www.youtube.com/watch?v=PpFSwQztptQ)
