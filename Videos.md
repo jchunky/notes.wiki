@@ -7,6 +7,7 @@
   - [Forks Over Knives](https://www.youtube.com/watch?v=mZGs0XsS_lI)
 - Failures of Capitalism
   - [Consuming Kids](https://www.youtube.com/watch?v=tMaRsR7orTk)
+  - [The Century of the Self](https://www.youtube.com/watch?v=eJ3RzGoQC4s)
   - [The Corporation](https://www.youtube.com/watch?v=6v8e7dUwq_Q)
   - [The Great Hack](https://www.netflix.com/ca/title/80117542)
   - [The Light Bulb Conspiracy](https://www.youtube.com/watch?v=wzJI8gfpu5Y)
