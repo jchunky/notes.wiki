@@ -9,6 +9,7 @@
   - [Consuming Kids](https://www.youtube.com/watch?v=tMaRsR7orTk)
   - [Ethos](https://www.youtube.com/watch?v=JjOJfPLvJ6s)
   - [The Corporation](https://www.youtube.com/watch?v=6v8e7dUwq_Q)
+  - [The Great Hack](https://www.netflix.com/ca/title/80117542)
   - [The Light Bulb Conspiracy](https://www.youtube.com/watch?v=wzJI8gfpu5Y)
 - The Elimination of Political Will
   - [HyperNormalisation](https://www.youtube.com/watch?v=to72IJzQT5k)
