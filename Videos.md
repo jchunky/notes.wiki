@@ -9,6 +9,7 @@
   - [Consuming Kids](https://www.youtube.com/watch?v=tMaRsR7orTk)
   - [Planned Obsolescence](https://www.youtube.com/watch?v=wzJI8gfpu5Y)
 - The Elimination of Political Will
+  - [Ethos](https://www.youtube.com/watch?v=JjOJfPLvJ6s)
   - [HyperNormalisation](https://www.youtube.com/watch?v=to72IJzQT5k)
 
 <!--
