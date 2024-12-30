@@ -7,7 +7,6 @@
   - [Fork Over Knives](https://www.youtube.com/watch?v=mZGs0XsS_lI)
 - Failures of Capitalism
   - [Consuming Kids](https://www.youtube.com/watch?v=tMaRsR7orTk)
-  - [Ethos](https://www.youtube.com/watch?v=JjOJfPLvJ6s)
   - [The Corporation](https://www.youtube.com/watch?v=6v8e7dUwq_Q)
   - [The Great Hack](https://www.netflix.com/ca/title/80117542)
   - [The Light Bulb Conspiracy](https://www.youtube.com/watch?v=wzJI8gfpu5Y)
@@ -18,6 +17,7 @@
 - [Bruce Lee by Dan Inosanto](https://www.youtube.com/watch?v=PpFSwQztptQ)
 - [Bruce Lee Interview](https://www.youtube.com/watch?v=uk1lzkH-e4U)
 - [DUST](https://www.youtube.com/c/watchdust/videos)
+- [Ethos](https://www.youtube.com/watch?v=JjOJfPLvJ6s)
 - [Feynman's Messenger Lectures](https://www.feynmanlectures.caltech.edu/messenger.html)
 - [Israel / Palestine And Trauma](https://www.facebook.com/watch/?v=913760595856291)
 - [Productivity Game](https://www.youtube.com/channel/UC02x9yG9ZFF_VZp1VnMoptg/videos)
