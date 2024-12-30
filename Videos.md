@@ -12,10 +12,9 @@
   - [Consuming Kids<!--2008-->](https://www.youtube.com/watch?v=tMaRsR7orTk)
   - [The Light Bulb Conspiracy<!--2010-->](https://www.youtube.com/watch?v=wzJI8gfpu5Y)
   - [The Great Hack<!--2019-->](https://www.netflix.com/ca/title/80117542)
-- The Elimination of Political Will
-  - [HyperNormalisation<!--2016-->](https://www.youtube.com/watch?v=to72IJzQT5k)
 
 <!--
+- [HyperNormalisation<!--2016->](https://www.youtube.com/watch?v=to72IJzQT5k)
 - [Bruce Lee by Dan Inosanto](https://www.youtube.com/watch?v=PpFSwQztptQ)
 - [Bruce Lee Interview](https://www.youtube.com/watch?v=uk1lzkH-e4U)
 - [DUST](https://www.youtube.com/c/watchdust/videos)
