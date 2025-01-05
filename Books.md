@@ -218,6 +218,7 @@ Trees depend on fungal network for water and nutrients. Trees sleep: they die if
     - Has some [bad science](https://guzey.com/books/why-we-sleep/), but still a good read.
 -->
 - Eat well
+  - [**The China Study<!--2004-->**](https://www.goodreads.com/book/show/178788): Eat fruits and vegetables. Minimize refined carbohydrates, vegetable oils, fish. Avoid meat, poultry, dairy, eggs.
   - [**In Defense of Food<!--2008-->**](https://www.goodreads.com/book/show/315425): Eat food. Not too much. Mostly plants.
   - [**How Not to Die<!--2015-->**](https://www.goodreads.com/book/show/25663961): <details><summary>
 **Eat whole, plant-based foods.** Minimize meats, dairy products, eggs, and refined and processed foods.</summary> 
