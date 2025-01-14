@@ -14,7 +14,7 @@
   - [The Great Hack<!--2019-->](https://www.netflix.com/ca/title/80117542)
 - The Loss of Attention
   - [The Battle for Your Time](https://www.youtube.com/watch?v=4TMPXK9tw5U)
-  - [Schools vs Screens](https://macleans.ca/society/schools-vs-screens/)
+  - [Schools vs Screens](https://macleans.ca/society/schools-vs-screens/) (article)
 
 <!--
 - [HyperNormalisation<!--2016->](https://www.youtube.com/watch?v=to72IJzQT5k)
