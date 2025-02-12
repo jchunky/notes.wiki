@@ -21,6 +21,8 @@
 - The Loss of Attention
   - [The Battle for Your Time](https://www.youtube.com/watch?v=4TMPXK9tw5U)
   - [Schools vs Screens](https://macleans.ca/society/schools-vs-screens/) (article)
+- AI
+  - [China’s AI industry is taking on the US tech giants](https://www.afr.com/technology/china-s-ai-industry-is-taking-on-america-s-20250127-p5l7gd) (article)
 
 <!--
 - [HyperNormalisation<!--2016->](https://www.youtube.com/watch?v=to72IJzQT5k)
