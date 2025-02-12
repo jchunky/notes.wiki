@@ -15,6 +15,8 @@
   - [Your Lifestyle has Already Been Designed](https://www.raptitude.com/2010/07/your-lifestyle-has-already-been-designed/) (article)
   - [Review Drift](https://schwitzsplinters.blogspot.com/2021/06/review-drift.html) (article)
   - [Everything Must Be Paid for Twice](https://www.raptitude.com/2022/01/everything-must-be-paid-for-twice/) (article)
+- History
+  - [The history of our world in 18 minutes](https://www.youtube.com/watch?v=yqc9zX04DXs)
 - Porn
   - [The great porn experiment](https://www.youtube.com/watch?v=wSF82AwSDiU)
   - [Why I stopped watching porn](https://www.youtube.com/watch?v=gRJ_QfP2mhU)
