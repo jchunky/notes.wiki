@@ -21,6 +21,7 @@ Three advantages Harari doesn't mention:
 Assess the ethical value of all habits. Change your motivation to align with ethical value. Work continuously to close the gap between behavior and ethical value. True freedom is liberation from error and passion.</summary> 
 Think deeply, make pictures, name things, strip away until only the essential is left and identified. The Stoics held that virtue was knowledge. Wisdom is knowledge of good and bad; courage is knowledge of what to fear and what not to fear; moderation is knowledge of what to pursue and what to avoid; justice is knowledge of what to give or what not to give others.
   </details>
+- [A Guide to the Good Life<!--2008-->](https://www.goodreads.com/book/show/5617966): An introduction to Stoic thinking.
 - [The Stoic Challenge<!--2019-->](https://www.goodreads.com/book/show/43726564): The stoic reframes all setbacks as tests from the stoic gods. The point of reframing is not to suffer setbacks while remaining calm. The point is to experience setbacks without suffering.
 - [The Socratic Method<!---2021-->](https://www.goodreads.com/book/show/57185177): Tools for improving how you think.
 - [How to Be Perfect<!--2022-->](https://www.goodreads.com/book/show/58484901): <details><summary>
@@ -31,7 +32,6 @@ Avoid needless cruelty. Utilitarianism. Hedonism. Integrity. Deontology: followi
 <!--
 - [The Grasshopper](https://www.amazon.com/dp/???): There are no conceptual truths. Only empirical tests can reveal truth. Concepts don't have sharp edges. There is no supreme good. Overcoming challenge is a good. Love of challenge is a good.
 - [Games: Agency As Art](https://www.amazon.com/dp/???): Achievement play vs striving play. Aesthetic harmony. Practical goals. Constraints, rules, goals, environment, obstacles. Games provide aesthetic harmony with clear shared goals. Games provide a moral challenge if we expect clear easily measured goals in real life.
-- [A Guide to the Good Life<!--2008->](https://www.goodreads.com/book/show/???): An introduction to Stoic thinking.
 - [How to Think Like a Roman Emperor<!--2019->](https://www.goodreads.com/book/show/???): So what. What next. Decatastrophizing language.  Always be polite. Honesty is valuable only if it benefits the listener. Imagine your role models always present with you. Write down the principles of your role models. 
 - [Ego Is the Enemy](https://www.goodreads.com/book/show/???)
 - [Godel, Escher, Bach](https://www.goodreads.com/book/show/???)
@@ -202,9 +202,9 @@ Trees depend on fungal network for water and nutrients. Trees sleep: they die if
   - [**The Design of Everyday Things<!--1988-->**](https://www.goodreads.com/book/show/840): Design to maximize ease of user acquiring the same mental model as the designer.
   - [**Don't Make Me Think<!--2000-->**](https://www.goodreads.com/book/show/18197267)
 <!--
-  - [Thinking with Type<!--2004->](https://www.goodreads.com/book/show/69736)
-  - [The Non-Designer's Design Book<!--2011->](https://www.goodreads.com/book/show/41597)
-  - [Hello Web Design<!--2021->](https://www.goodreads.com/book/show/36555814)
+- [Thinking with Type<!--2004->](https://www.goodreads.com/book/show/69736)
+- [The Non-Designer's Design Book<!--2011->](https://www.goodreads.com/book/show/41597)
+- [Hello Web Design<!--2021->](https://www.goodreads.com/book/show/36555814)
 - [The 99% Invisible City<!--2020->](https://www.goodreads.com/book/show/???)
 - [Theory of Fun for Game Design<!--2013->](https://www.goodreads.com/book/show/???)
 - [The Art of Game Design<!--2019->](https://www.goodreads.com/book/show/???)
