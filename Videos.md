@@ -12,6 +12,12 @@
   - [Consuming Kids<!--2008-->](https://www.youtube.com/watch?v=tMaRsR7orTk)
   - [The Light Bulb Conspiracy<!--2010-->](https://www.youtube.com/watch?v=wzJI8gfpu5Y)
   - [The Great Hack<!--2019-->](https://www.netflix.com/ca/title/80117542)
+  - [Your Lifestyle has Already Been Designed](https://www.raptitude.com/2010/07/your-lifestyle-has-already-been-designed/) (article)
+  - [Everything Must Be Paid for Twice](https://www.raptitude.com/2022/01/everything-must-be-paid-for-twice/)
+- Porn
+  - [The great porn experiment](https://www.youtube.com/watch?v=wSF82AwSDiU)
+  - [Why I stopped watching porn](https://www.youtube.com/watch?v=gRJ_QfP2mhU)
+  - [Let's Talk Porn](https://www.youtube.com/watch?v=DBTb71UzPmY)
 - The Loss of Attention
   - [The Battle for Your Time](https://www.youtube.com/watch?v=4TMPXK9tw5U)
   - [Schools vs Screens](https://macleans.ca/society/schools-vs-screens/) (article)
