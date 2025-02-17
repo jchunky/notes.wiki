@@ -17,6 +17,7 @@
   - [Everything Must Be Paid for Twice](https://www.raptitude.com/2022/01/everything-must-be-paid-for-twice/) (article)
 - History
   - [The history of our world in 18 minutes](https://www.youtube.com/watch?v=yqc9zX04DXs)
+  - [AlphaGo](https://www.youtube.com/watch?v=WXuK6gekU1Y)
 - Porn
   - [The great porn experiment](https://www.youtube.com/watch?v=wSF82AwSDiU)
   - [Why I stopped watching porn](https://www.youtube.com/watch?v=gRJ_QfP2mhU)
