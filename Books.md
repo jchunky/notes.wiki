@@ -748,42 +748,6 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
 -->
 
 <!--
-### Literature
-- [Pride and Prejudice<!--1813->](https://www.goodreads.com/book/show/???)
-- [Middlemarch<!--1871->](https://www.goodreads.com/book/show/???)
-- [Lady Chatterley's Lover<!--1923->](https://www.goodreads.com/book/show/???)
-- [The Little Prince<!--1943->](https://www.goodreads.com/book/show/???)
-- [Jonathan Livingston Seagull<!--1970->](https://www.goodreads.com/book/show/???)
--->
-<!--
-----7
-- [The Alchemist<!--1988->]()
-- [The Giver<!--1993->]()
-- [Memoirs of a Geisha<!--1997->]()
-- [The Life of Pi<!--2001->]()
-- [The Curious Incident of the Dog in the Night-Time<!--2003->]()
-- [The Kite Runner<!--2003->]()
-- [The Time Traveler's Wife<!--2003->]()
-----6
-- [A Clockwork Orange<!--1962->]()
-- [One Hundred Years of Solitude<!--1967->]()
-- [Midnight's Children<!--1981->]()
-- [Alias Grace<!--1996->]()
-- [The Shadow of the Wind<!--2001->]()
-- [The Night Circus<!--2011->]()
-----5
-- [In the Skin of a Lion<!--1985->]()
-- [Possession<!--1990->]()
-- [A Suitable Boy<!--1993->]()
-- [Instant Karma<!--2020->]()
--->
-<!--
-- Short Story
-- [Sleep No More]
-- [The Mistletoe Murder]
--->
-
-<!--
 ### Graphic Novel
 - Biographies by Jim Ottaviani
   - [Feynman<!--2011->](https://www.goodreads.com/book/show/???)
@@ -904,26 +868,57 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 - [StarTalk<!--2018->](https://www.goodreads.com/book/show/???)
 -->
 
+### Literature
+- [Pride and Prejudice<!--1813-->](https://www.goodreads.com/book/show/1885)
+- [Middlemarch<!--1871-->](https://www.goodreads.com/book/show/19089)
+- [Carmilla<!--1872-->](https://www.goodreads.com/book/show/48037)
+- [Lady Chatterley's Lover<!--1923-->](https://www.goodreads.com/book/show/32049)
+- [The Little Prince<!--1943-->](https://www.goodreads.com/book/show/157993)
+- [The Gormenghast Novels<!--1959-->](https://www.goodreads.com/book/show/39058)
+- [A Clockwork Orange<!--1962-->](https://www.goodreads.com/book/show/41817486)
+- [Jonathan Livingston Seagull<!--1970-->](https://www.goodreads.com/book/show/71728)
+- [In the Skin of a Lion<!--1985-->](https://www.goodreads.com/book/show/5946)
+- [Possession<!--1990-->](https://www.goodreads.com/book/show/130614263)
+- [A Suitable Boy<!--1993-->](https://www.goodreads.com/book/show/50365)
+- [The Giver<!--1993->](https://www.goodreads.com/book/show/3636)
+- [Alias Grace<!--1996-->](https://www.goodreads.com/book/show/72579)
+- [The Curious Incident of the Dog in the Night-Time<!--2003-->](https://www.goodreads.com/book/show/1618)
+- [The Night Circus<!--2011->](https://www.goodreads.com/book/show/9361589)
+- [The House in the Cerulean Sea<!--2020-->](https://www.goodreads.com/book/show/45047384)
+- [Sea of Tranquility<!--2022-->](https://www.goodreads.com/book/show/58446227)
+
+<!--
+- [The Alchemist<!--1988->]()
+- [Memoirs of a Geisha<!--1997->]()
+- [The Life of Pi<!--2001->]()
+- [The Kite Runner<!--2003->]()
+- [The Time Traveler's Wife<!--2003->]()
+- [One Hundred Years of Solitude<!--1967->]()
+- [Midnight's Children<!--1981->]()
+- [The Shadow of the Wind<!--2001->]()
+- [Instant Karma<!--2020->]()
+-->
+<!--
+- Short Story
+- [Sleep No More]
+- [The Mistletoe Murder]
+-->
+
 ### Fantasy
 - [Mistborn<!--2002-->](https://www.goodreads.com/book/show/68428)
 - [The Name of the Wind<!--2007-->](https://www.goodreads.com/book/show/186074)
 - [The Way of Kings<!--2010-->](https://www.goodreads.com/book/show/7235533)
 - [The Emperor's Soul<!--2012-->](https://www.goodreads.com/book/show/13578175)
+- [The Emperor's Blades<!--2014-->](https://www.goodreads.com/book/show/17910124)
 - [Uprooted<!--2015-->](https://www.goodreads.com/book/show/22544764)
 
 <!--
-----6
 - [The Lies of Locke Lamora<!--2006->]()
 - [Vicious<!--2013->]()
 - [A Darker Shade of Magic<!--2015->]()
 - [Six of Crows<!--2015->]()
 - [The Poppy War<!--2018->](https://www.goodreads.com/book/show/35068705)
-- [The House in the Cerulean Sea<!--2020->](https://www.goodreads.com/book/show/???)
 - [Fairy Tale<!--2022->](https://www.goodreads.com/book/show/60177373)
-----5
-- [Carmilla<!--1872->](https://www.goodreads.com/book/show/???)
-- [The Gormenghast Novels<!--1959->](https://www.goodreads.com/book/show/???)
-- [The Emperor's Blades<!--2014->]()
 - [Spinning Silver<!--2018->]()
 -->
 
@@ -948,7 +943,6 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 - [To Sleep in a Sea of Stars<!--2020-->](https://www.goodreads.com/book/show/48829708)
 - [Elder Race<!--2021-->](https://www.goodreads.com/book/show/50663055)
 - [Project Hail Mary<!--2021-->](https://www.goodreads.com/book/show/54493401)
-- [Sea of Tranquility<!--2022-->](https://www.goodreads.com/book/show/58446227)
 
 <!--
 - [Stranger in a Strange Land<!--1961->]()
