@@ -880,7 +880,7 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 - [In the Skin of a Lion<!--1985-->](https://www.goodreads.com/book/show/5946)
 - [Possession<!--1990-->](https://www.goodreads.com/book/show/130614263)
 - [A Suitable Boy<!--1993-->](https://www.goodreads.com/book/show/50365)
-- [The Giver<!--1993->](https://www.goodreads.com/book/show/3636)
+- [The Giver<!--1993-->](https://www.goodreads.com/book/show/3636)
 - [Alias Grace<!--1996-->](https://www.goodreads.com/book/show/72579)
 - [The Curious Incident of the Dog in the Night-Time<!--2003-->](https://www.goodreads.com/book/show/1618)
 - [The Night Circus<!--2011-->](https://www.goodreads.com/book/show/9361589)
