@@ -887,6 +887,7 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 - [The Giver<!--1993-->](https://www.goodreads.com/book/show/3636)
 - [The Wind-Up Bird Chronicle<!--1994-->](https://www.goodreads.com/book/show/11275)
 - [Alias Grace<!--1996-->](https://www.goodreads.com/book/show/72579)
+- [The Life of Pi<!--2001-->](https://www.goodreads.com/book/show/33120273)
 - [The Curious Incident of the Dog in the Night-Time<!--2003-->](https://www.goodreads.com/book/show/1618)
 - [Days at the Morisaki Bookshop<!--2010-->](https://www.goodreads.com/book/show/62047992)
 - [Foster<!--2010-->](https://www.goodreads.com/book/show/8143909)
@@ -905,7 +906,6 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 <!--
 - [The Alchemist<!--1988->]()
 - [Memoirs of a Geisha<!--1997->]()
-- [The Life of Pi<!--2001->]()
 - [The Kite Runner<!--2003->]()
 - [The Time Traveler's Wife<!--2003->]()
 - [One Hundred Years of Solitude<!--1967->]()
