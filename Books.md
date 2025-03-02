@@ -88,8 +88,7 @@ Emotional distress is mental illness in the form of depression, anxiety, substan
   </details> 
 
   - [The Shallows<!--2010-->](https://www.goodreads.com/book/show/9778945):<details><summary>
-The internet degrades our reason, memory, perception and emotions, even as it makes us feel like we're more intelligent.
-</summary> 
+The internet degrades our reason, memory, perception and emotions, even as it makes us feel like we're more intelligent.</summary> 
 Quiet breaks vs distraction: calculator, links, video, sound, animation, illustration. Plasticity: internet shapes the brain in 5 hours. Hippocampus: short-term memory, long-term memory (focus, repetition, intellectual or emotional engagement). Google search algorithm, web pages, eye tracking, skimming, Taylorism. Smartphones: supernormal stimulus (pleasurable, novel or unexpected, personally relevant, emotionally engaging), proximity, misattribution and delusions of intelligence, loss of empathy and compassion.
   </details> 
 
