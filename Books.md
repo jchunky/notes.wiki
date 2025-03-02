@@ -91,6 +91,7 @@ Emotional distress is mental illness in the form of depression, anxiety, substan
 </summary> 
 Quiet breaks vs distraction: calculator, links, video, sound, animation, illustration. Plasticity: internet shapes the brain in 5 hours. Hippocampus: short-term memory, long-term memory (focus, repetition, intellectual or emotional engagement). Google search algorithm, web pages, eye tracking, skimming, Taylorism. Smartphones: supernormal stimulus (pleasurable, novel or unexpected, personally relevant, emotionally engaging), proximity, misattribution and delusions of intelligence, loss of empathy and compassion.
   </details> 
+
   - [Pound Foolish<!--2012-->](https://www.goodreads.com/book/show/13542612): The idea of "personal finance" is a myth propagated by the personal finance industry.
   - [Drug Dealer, MD<!--2016-->](https://www.goodreads.com/book/show/33116317):<details><summary>
 Recent phenomena: pain is dangerous, difference is psychopathology. Less able to tolerate pain.</summary> 
