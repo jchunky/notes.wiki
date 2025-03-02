@@ -431,7 +431,7 @@ Success and improvement is empty and addictive if not connected to meaning and p
 - Read well
   - [How to Read a Book<!--1940-->](https://www.goodreads.com/book/show/567610): How to read non-fiction efficiently.
   - [The Child That Books Built<!--2002-->](https://www.goodreads.com/book/show/1258388)
-  - [The Pleasures of Reading in an Age of Distraction<!--2011-->](https://www.goodreads.com/book/show/9859899): The great digital skinner box. Read at whim. Enjoy trash without shame. Dislike great classics without shame. But invest in works that you dislike now, but may enjoy later. Some types of reading demand slow rumination and benefit from rereading.
+  - [The Pleasures of Reading in an Age of Distraction<!--2011-->](https://www.goodreads.com/book/show/9859899): Read at whim. Enjoy trash without shame. Dislike great classics without shame. Some types of reading demand slow rumination and benefit from rereading. Invest in great works that you dislike now, but may enjoy later. The great digital skinner box.
   - [You Are What You Read<!--2021-->](https://www.goodreads.com/book/show/55836295)
 <!--
   - [The Well-Educated Mind<!--2003->](https://www.goodreads.com/book/show/86145): How to participate in the great human conversation. Keep a reading journal. Only write one sentence per chapter. Write a succinct and descriptive title for each book.
