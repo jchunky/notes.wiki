@@ -1,6 +1,5 @@
 ### Chrome Extensions
 - [Animation Policy](https://chrome.google.com/webstore/detail/animation-policy/ncigbofjfbodhkaffojakplpmnleeoee?hl=en): Disable animated GIFs.
-- [Iridium for YouTube](https://chromewebstore.google.com/detail/iridium-for-youtube/gbjmgndncjkjfcnpfhgidhbgokofegbl): Block ads and disable autoplay.
 - [Open Slack in Browser, not App](https://chrome.google.com/webstore/detail/open-slack-in-browser-not/jkgehijlkoolgcjifalbiicaomkngakb?hl=en)
 - [Stylus](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne): Apply custom CSS to any website.<!--Use this [instead of Stylish.](https://news.ycombinator.com/item?id=17447816)-->
 - [Tampermonkey](https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?pli=1): Apply custom Javascript to any website.
@@ -8,6 +7,7 @@
 - [Unhook](https://chromewebstore.google.com/detail/unhook-remove-youtube-rec/khncfooichmfjbepaaaebmommgaepoid): Remove distractions from YouTube.
 - [Video Speed Controller](https://chrome.google.com/webstore/detail/video-speed-controller/nffaoalbilbmmfgbnbgppjihopabppdk): Change default playback speed on YouTube.
 <!--
+- [Iridium for YouTube](https://chromewebstore.google.com/detail/iridium-for-youtube/gbjmgndncjkjfcnpfhgidhbgokofegbl): Block ads and disable autoplay.
 - [Bookmark Favicon Changer](https://chrome.google.com/webstore/detail/bookmark-favicon-changer/acmfnomgphggonodopogfbmkneepfgnh/)
 - [Chrome Theme Creator](https://www.themebeta.com/chrome-theme-creator-online.html)
 - [Disable HTML5 Autoplay](https://chrome.google.com/webstore/detail/disable-html5-autoplay/efdhoaajjjgckpbkoglidkeendpkolai?hl=en)
