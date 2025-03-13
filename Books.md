@@ -950,6 +950,7 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 - [I, Robot<!--1950-->](https://www.goodreads.com/book/show/41804)
 - [Foundation<!--1951-->](https://www.goodreads.com/book/show/29579)
 - [More Than Human<!--1953-->](https://www.goodreads.com/book/show/541024)
+- [The Stars My Destination<!--1956-->](https://www.goodreads.com/book/show/333867)
 - [Dune<!--1965-->](https://www.goodreads.com/book/show/44767458)
 - [Neuromancer<!--1984-->](https://www.goodreads.com/book/show/22328)
 - [Ender's Game<!--1985-->](https://www.goodreads.com/book/show/375802)
