@@ -19,7 +19,7 @@
     ```
 5. Add this lines to your shell config (e.g. ~/.zshrc):
     ```
-    alias mkpr='gh pr create -f'
-    alias vwpr='mkpr; gh pr view --web'
+    alias mkpr='vwpr'
+    alias vwpr='gh pr view --web > /dev/null 2>&1 || gh pr create -f --body ""'
 
     ```
