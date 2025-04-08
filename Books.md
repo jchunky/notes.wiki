@@ -333,7 +333,7 @@ Google translation uses deep learning, not grammar. Deep learning is the emergen
   - [The Robot's Rebellion<!--2004-->](https://www.goodreads.com/book/show/700096): Cognitive dissonance arises from the conflict between the organism and the replicators (genes and memes). Reason is the organism's defense against replicators.
   - [The Scout Mindset<!--2021-->](https://www.goodreads.com/book/show/42041926): <details><summary>
 Noticing bias: actually imagine counterfactual worlds. An accurate picture of your odds helps you choose between goals. Motivation without self-deception: identify those things worth pursing even when failure is likely.</summary> 
-Focus on facts, not opinions. Thought experiments: double standard test, outsider test, conformity test, selective skeptic test, status quo bias test. How sure are you: the equivalent bet test. Coping with reality: make a plan; notice silver linings; focus on a different goal; things could be worse. Accepting variance gives you equanimity.
+Focus on facts, not opinions. Thought experiments: double standard test, outsider test, conformity test, selective skeptic test, status quo bias test. How sure are you: the equivalent bet test. Coping with reality: make a plan; notice silver linings; focus on a different goal; things could be worse. Accepting variance gives you equanimity. Admit when you're wrong. See current belief as temporary, uncertain and constantly under assessment and improving. Lean in to confusion. Admit uncertainty. Hold your identity lightly.
   </details> 
 
 - Seek meaning, not happiness
