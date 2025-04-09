@@ -51,6 +51,7 @@
   - [Prettier RubyMine plugin](https://www.jetbrains.com/help/ruby/prettier.html): Format JavaScript on save.
   - [Using chruby with RubyMine](https://youtrack.jetbrains.com/issue/RUBY-29419/chruby-doesnt-integrate-with-RubyMine-2021.3.2-on-Monterey-12.1-with-Apple-M1-and-Homebrew-3.3.x#focus=Comments-27-6256395.0-0)
 - [Sourcetree](https://www.sourcetreeapp.com/): Git client.
+- [Sublime Text](http://www.sublimetext.com/): My preferred text editor.
 - [iTerm2](http://iterm2.com/): Replaces Terminal on my Mac.
   - How to see invisible text in iTerm2: iTerm2 -> Preferences -> Profiles -> Colors -> Minimum contrast -> Move slider about a third of the way.
   - Open new tabs in iTerm in the current directory: iTerm2 -> Preferences -> Profiles -> General -> Working Directory -> Reuse previous session's directory.
@@ -76,7 +77,6 @@
 - [Postgres.app](http://postgresapp.com/): Simple Mac Postgres server.
 - [Scroll Reverser](https://pilotmoon.com/scrollreverser/): Quickly toggle scroll direction.
 - [Spectacle](https://www.spectacleapp.com/): Move and resize windows with keyboard shortcuts.
-- [Sublime Text](http://www.sublimetext.com/): My preferred text editor.
 - [UMLGraph](https://www.spinellis.gr/umlgraph/): Declarative drawing of UML diagrams.
   - [Ant build file for UMLGraph](http://gist.github.com/326158)
   - UMLGraph recognizes [X-Windows Colors](http://cubit.sandia.gov/help-version8.1/Appendix/X-Windows_Colors.html).
