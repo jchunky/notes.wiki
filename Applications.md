@@ -28,7 +28,6 @@
   - [How to Disable Chrome Bookmarks Side Panel](https://www.howtogeek.com/794197/)
   - [How to Disable Chrome Reading List](https://www.howtogeek.com/719439/)
 -->
-- [Cursor](https://www.cursor.com/): My preferred text editor and code IDE.
 - [GitX](https://github.com/gitx/gitx/releases)
 - Gmail
   - [Gmail Search Operators](https://support.google.com/mail/answer/7190?hl=en): In particular, `{}` braces for "OR", and `has:nouserlabels` are very useful for custom filters.
@@ -38,6 +37,19 @@
 - [pgAdmin](https://www.pgadmin.org/): SQL client.
 - [PlantUML](https://plantuml.com/): Declarative drawing of UML diagrams.
 - [Rectangle](https://github.com/rxhanson/Rectangle): Move and resize windows with keyboard shortcuts.
+- [RubyMine](https://www.jetbrains.com/ruby/): Ruby IDE.
+  - [AltN8](https://plugins.jetbrains.com/plugin/1475-altn8): Jump from source to test file.
+  - [CamelCase](https://plugins.jetbrains.com/plugin/7160-camelcase): Switch easily between SNAKE_CASE, PascalCase, camelCase, snake_case. 
+    - Configure plugin: Preferences -> Editor -> Camel Case
+    - You'll need to unbind the default key mapping for <Shift+Option+U> for the CamelCase key binding to be active.
+  - [[Configure Sublime Keyboard Shortcuts in RubyMine]]
+  - Disable extraneous RubyMine plugins
+  - [Enable mnemonics](https://stackoverflow.com/questions/44542792/how-to-access-mnemonics-in-intellij-2017-on-mac/44543906#44543906): For enabling keyboard shortcuts in dialog prompts during refactoring.
+  - [entr](#developer-setup): Use to run tests.
+  - [File Watcher](https://www.jetbrains.com/help/ruby/using-file-watchers.html): Create [a File Watcher to format Ruby on save](https://drive.google.com/file/d/1lUMMNu5V4F9Vy81TdK7Lu3pkDs9vVZaY/view?usp=drive_link) using [a script which calls RuboCop](https://github.com/jchunky/dotfiles/blob/main/.bin/format_ruby). A script is necessary to ensure that 'bundle exec' is used to call RuboCop. You can make the File Watcher global across projects.
+  - [Markdown plugin for IntelliJ not showing preview](https://stackoverflow.com/a/74535497)
+  - [Prettier RubyMine plugin](https://www.jetbrains.com/help/ruby/prettier.html): Format JavaScript on save.
+  - [Using chruby with RubyMine](https://youtrack.jetbrains.com/issue/RUBY-29419/chruby-doesnt-integrate-with-RubyMine-2021.3.2-on-Monterey-12.1-with-Apple-M1-and-Homebrew-3.3.x#focus=Comments-27-6256395.0-0)
 - [Sourcetree](https://www.sourcetreeapp.com/): Git client.
 - [iTerm2](http://iterm2.com/): Replaces Terminal on my Mac.
   - How to see invisible text in iTerm2: iTerm2 -> Preferences -> Profiles -> Colors -> Minimum contrast -> Move slider about a third of the way.
@@ -52,6 +64,7 @@
 - [BitBar](https://github.com/matryer/bitbar): Put the output from any script or program in your macOS Menu Bar.
 - [BuiltWith](https://builtwith.com/)
 - [ClipConverter.cc](http://www.clipconverter.cc): Convert YouTube video to MP3.
+- [Cursor](https://www.cursor.com/): My preferred text editor and code IDE.
 - [Disk Inventory X](http://www.derlien.com/): Disk usage utility.
 - [Focus T25](https://www.beachbodyondemand.com/programs/focus-t25): Exercise 25 minutes a day.
 - [Gimp](http://www.gimp.org/): Image editor.
@@ -61,19 +74,6 @@
 - [NetSpot](http://www.netspotapp.com/): Detect signal strength to optimize placement of network range extenders.
 - [PosteRazor](http://posterazor.sourceforge.net/): Posterize an image (i.e. convert an image into a multi-page PDF).
 - [Postgres.app](http://postgresapp.com/): Simple Mac Postgres server.
-- [RubyMine](https://www.jetbrains.com/ruby/): Ruby IDE.
-  - [AltN8](https://plugins.jetbrains.com/plugin/1475-altn8): Jump from source to test file.
-  - [CamelCase](https://plugins.jetbrains.com/plugin/7160-camelcase): Switch easily between SNAKE_CASE, PascalCase, camelCase, snake_case. 
-    - Configure plugin: Preferences -> Editor -> Camel Case
-    - You'll need to unbind the default key mapping for <Shift+Option+U> for the CamelCase key binding to be active.
-  - [[Configure Sublime Keyboard Shortcuts in RubyMine]]
-  - Disable extraneous RubyMine plugins
-  - [Enable mnemonics](https://stackoverflow.com/questions/44542792/how-to-access-mnemonics-in-intellij-2017-on-mac/44543906#44543906): For enabling keyboard shortcuts in dialog prompts during refactoring.
-  - [entr](#developer-setup): Use to run tests.
-  - [File Watcher](https://www.jetbrains.com/help/ruby/using-file-watchers.html): Create [a File Watcher to format Ruby on save](https://drive.google.com/file/d/1lUMMNu5V4F9Vy81TdK7Lu3pkDs9vVZaY/view?usp=drive_link) using [a script which calls RuboCop](https://github.com/jchunky/dotfiles/blob/main/.bin/format_ruby). A script is necessary to ensure that 'bundle exec' is used to call RuboCop. You can make the File Watcher global across projects.
-  - [Markdown plugin for IntelliJ not showing preview](https://stackoverflow.com/a/74535497)
-  - [Prettier RubyMine plugin](https://www.jetbrains.com/help/ruby/prettier.html): Format JavaScript on save.
-  - [Using chruby with RubyMine](https://youtrack.jetbrains.com/issue/RUBY-29419/chruby-doesnt-integrate-with-RubyMine-2021.3.2-on-Monterey-12.1-with-Apple-M1-and-Homebrew-3.3.x#focus=Comments-27-6256395.0-0)
 - [Scroll Reverser](https://pilotmoon.com/scrollreverser/): Quickly toggle scroll direction.
 - [Spectacle](https://www.spectacleapp.com/): Move and resize windows with keyboard shortcuts.
 - [Sublime Text](http://www.sublimetext.com/): My preferred text editor.
