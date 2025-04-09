@@ -37,6 +37,15 @@
 - [pgAdmin](https://www.pgadmin.org/): SQL client.
 - [PlantUML](https://plantuml.com/): Declarative drawing of UML diagrams.
 - [Rectangle](https://github.com/rxhanson/Rectangle): Move and resize windows with keyboard shortcuts.
+- [Sourcetree](https://www.sourcetreeapp.com/): Git client.
+- [Sublime Text](http://www.sublimetext.com/): My preferred text editor.
+- [iTerm2](http://iterm2.com/): Replaces Terminal on my Mac.
+  - How to see invisible text in iTerm2: iTerm2 -> Preferences -> Profiles -> Colors -> Minimum contrast -> Move slider about a third of the way.
+  - Open new tabs in iTerm in the current directory: iTerm2 -> Preferences -> Profiles -> General -> Working Directory -> Reuse previous session's directory.
+  - Turn off command highlighting: iTerm2 -> Preferences -> General -> Selection -> Clicking on a command selects it to restrict Find and Filter -> off. 
+  - Turn off mark indicators: iTerm2 -> Preferences -> Profiles -> Terminal -> Shell Integration -> Show mark indicators -> off. 
+  - [[Configure RubyMine Keyboard Shortcuts in iTerm2]]
+  - [Supercharge your workflow with profiles and arrangements](https://medium.com/free-code-camp/supercharge-your-workflow-with-profiles-and-arrangements-99099da313b5)
 - [RubyMine](https://www.jetbrains.com/ruby/): Ruby IDE.
   - [AltN8](https://plugins.jetbrains.com/plugin/1475-altn8): Jump from source to test file.
   - [CamelCase](https://plugins.jetbrains.com/plugin/7160-camelcase): Switch easily between SNAKE_CASE, PascalCase, camelCase, snake_case. 
@@ -50,15 +59,6 @@
   - [Markdown plugin for IntelliJ not showing preview](https://stackoverflow.com/a/74535497)
   - [Prettier RubyMine plugin](https://www.jetbrains.com/help/ruby/prettier.html): Format JavaScript on save.
   - [Using chruby with RubyMine](https://youtrack.jetbrains.com/issue/RUBY-29419/chruby-doesnt-integrate-with-RubyMine-2021.3.2-on-Monterey-12.1-with-Apple-M1-and-Homebrew-3.3.x#focus=Comments-27-6256395.0-0)
-- [Sourcetree](https://www.sourcetreeapp.com/): Git client.
-- [Sublime Text](http://www.sublimetext.com/): My preferred text editor.
-- [iTerm2](http://iterm2.com/): Replaces Terminal on my Mac.
-  - How to see invisible text in iTerm2: iTerm2 -> Preferences -> Profiles -> Colors -> Minimum contrast -> Move slider about a third of the way.
-  - Open new tabs in iTerm in the current directory: iTerm2 -> Preferences -> Profiles -> General -> Working Directory -> Reuse previous session's directory.
-  - Turn off command highlighting: iTerm2 -> Preferences -> General -> Selection -> Clicking on a command selects it to restrict Find and Filter -> off. 
-  - Turn off mark indicators: iTerm2 -> Preferences -> Profiles -> Terminal -> Shell Integration -> Show mark indicators -> off. 
-  - [[Configure RubyMine Keyboard Shortcuts in iTerm2]]
-  - [Supercharge your workflow with profiles and arrangements](https://medium.com/free-code-camp/supercharge-your-workflow-with-profiles-and-arrangements-99099da313b5)
 
 <!--
 - [Anonymouse](http://anonymouse.org/anonwww.html): Surf anonymously. Good for checking domain name registration.
