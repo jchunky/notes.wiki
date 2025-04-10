@@ -109,6 +109,7 @@ Decreasing attention is due to rise of information. Surveillance capitalism. Cru
 Flow state. The medium is the message. Mind-wandering. Magicians can control a person's behavior without their awareness. Endless scroll. Recommendations. Style transfer. Abuse produces hypervigilance, which reduces attention.
   </details> 
 
+  - [The Trading Game<!--2024-->](https://www.goodreads.com/book/show/188543465)
 <!--
   - [Bullshit Jobs<!--2018->](https://www.goodreads.com/book/show/34466958): <details><summary>
 The decline of life-cycle service and creation of a proletariat. The capitalists introduce Puritanism as a way to suppress the proletariat. The proletariat embrace the labor theory of value to combat Puritanism. Capitalists deal a killing stroke with the idea of consumerism.</summary> 
