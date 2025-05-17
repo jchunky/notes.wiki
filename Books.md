@@ -442,10 +442,10 @@ Success and improvement is empty and addictive if not connected to meaning and p
 -->
 - Read well
   - [How to Read a Book<!--1940-->](https://www.goodreads.com/book/show/567610): How to read non-fiction efficiently.
-  - [The Child That Books Built<!--2002-->](https://www.goodreads.com/book/show/1258388)
   - [The Pleasures of Reading in an Age of Distraction<!--2011-->](https://www.goodreads.com/book/show/9859899): Read at whim. Enjoy trash without shame. Dislike great classics without shame. Some types of reading demand slow rumination and benefit from rereading. Invest in great works that you dislike now, but may enjoy later. The great digital skinner box.
   - [You Are What You Read<!--2021-->](https://www.goodreads.com/book/show/55836295)
 <!--
+  - [The Child That Books Built<!--2002->](https://www.goodreads.com/book/show/1258388)
   - [The Well-Educated Mind<!--2003->](https://www.goodreads.com/book/show/86145): How to participate in the great human conversation. Keep a reading journal. Only write one sentence per chapter. Write a succinct and descriptive title for each book.
   - [Reading Smart<!--2016->](https://www.goodreads.com/book/show/28250978): <details><summary>
 Read first chapter.</summary> 
@@ -619,11 +619,12 @@ What makes a piece of writing a story is that something happens within it that c
 Technological determinism. Collaborative pacing. Autonomy. Short message protocol: short reply or schedule meeting. Pair programming: accountability, no goofing. Budget attention: requests that exceed budget must confront other stakeholders. Explicitly contract deep-to-shallow ratios.</summary> 
 Tragedy of the commons. Allow everyone to improve system. Create seamless interface. Accumulate idiosyncratic credits by always delivering. Kanban. Deep thinking each day (1.5 hours for everyone, 3 hours for managers). **Work execution vs production process.** Use systems to manage projects. Instead of corporate management, build effective teams. "To Discuss" column (replace email with face-to-face). "Waiting to Hear Back" column (capture who and next action). Personal Kanban: WIP limit of 3. 30x Rule: spend 30x effort to train someone else as to do the task yourself. For all repeated tasks, schedule/structure/automate them. Office hours. Client portal. Weekly status meetings. Escalation protocols. Fire problem clients. Non personal emails. Status meeting protocol: replace weekly 1-on-1's with daily scrum. Productivity Puzzle: personal computers did not lead to increased productivity.  Computers led to reduced support staff and increased administrative work. Say "no" to the non-essential. Make time: escape digital addiction. Outsource what you don't do well. Take on more accountability for increased autonomy. Google Design Sprints: focused time without being plugged into the hyperactive hive mind. Peer review quota. Meeting budgets. Hire support staff. Make support requests transactional. Prefer systems that require in-person resolution. Invisible UI for submitting support requests. Put all support staff announcements in a weekly company newsletter. Simulate your own support staff: schedule, separate emails.
   </details> 
-
-  - [The Future Is Analog<!--2022-->](https://www.goodreads.com/book/show/60568520): <details><summary>
+<!--
+  - [The Future Is Analog<!--2022->](https://www.goodreads.com/book/show/60568520): <details><summary>
 Offices provide a mental barrier between work and personal life. Physical space supports people knowing each other and forming deep ties. Work commute offers time for reflection, preparation, and inspiration. With digital technology, the goal is to remove friction and increase speed, but the result is distraction and burnout.</summary> 
 Solitary work: writers, software developers. Shared physical space is essential for design. Shared attention and collective experience is the foundation of culture. Friendships can't be built online. The future of work is craft.
   </details> 
+-->
 
 - Be explicit about responsibility and delegation levels
   - [The One Minute Manager<!--1981-->](https://www.goodreads.com/book/show/763362): A recipe for how to do explicit contracting.
