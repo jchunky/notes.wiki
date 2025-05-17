@@ -692,26 +692,18 @@ Reference stories, create memories. Stories give children practice in being brav
   </details>
 - Parent as servant leader
   - [The Continuum Concept<!--1975-->](https://www.goodreads.com/book/show/331046): An account of how the Yequana South American Indians raise their children. The Yequana hold their children continuously for the first year. They don't protect their children, and they don't coerce or make decisions for their children. The impact of these behaviors on the children is remarkable.
-  - [NurtureShock<!--2009-->](https://www.goodreads.com/book/show/6496815): Teen rebellion: arguing vs lying. Teaching discipline: plan, verbalize, comparisons, spot errors, play prompts.
-  - [No-Drama Discipline<!--2014-->](https://www.goodreads.com/book/show/40873423):<details><summary>
+<!--
+  - [NurtureShock<!--2009->](https://www.goodreads.com/book/show/6496815): Teen rebellion: arguing vs lying. Teaching discipline: plan, verbalize, comparisons, spot errors, play prompts.
+  - [No-Drama Discipline<!--2014->](https://www.goodreads.com/book/show/40873423):<details><summary>
 First connect, then redirect. Three questions: why did my child act this way? what lesson do you want to teach? how can you best teach it?</summary> 
 Three mindsight outcomes: insight (help kids understand their own feelings and their responses to difficult situations), empathy (give kids practice reflecting on how their actions impact others), repair (ask kids what they can do to make things right).
   </details> 
 
-  - [What Great Parents Do<!--2016-->](https://www.goodreads.com/book/show/26891488): A ton of tips and mental models to reframe parenting from controller to servant leader.
+  - [What Great Parents Do<!--2016->](https://www.goodreads.com/book/show/26891488): A ton of tips and mental models to reframe parenting from controller to servant leader.
+-->
 - Cultivate a growth mindset
   - [**Mindset<!--2006-->**](https://www.goodreads.com/book/show/40745): Growth mindset vs fixed mindset. The consequences of calling your child "smart".
   - [**Grit<!--2016-->**](https://www.goodreads.com/book/show/27213329): How to cultivate persistence and hard work.
-  - [Dedicated<!--2021-->](https://www.goodreads.com/book/show/55711620):<details><summary>
-Fears: regret, association, missing out. Long-haul heroes vs dragon slayers. Arcadians, utopians. People want novelty, flexibility, authenticity without paralysis, anomie, shallowness. Boomers vs stickers.</summary> 
-The taste gap. Novelty vs purpose. Threats to depth: boredom, distraction, uncertainty, temptation, mission creep, pain, exhaustion. Vows of poverty. Dull the highs and the lows. Purpose, friends, depth. Anomie is the lack of community, cultural norms, moral guidance, rules, and the accountability that comes with being part of a mission-driven community. Building virtue is the art of balancing extremes.
-  </details> 
-
-  - [Digital Detox<!--2022-->](https://www.goodreads.com/book/show/58543355)<details><summary>
-No general purpose devices. Limit time. Limit content. Exceptions.</summary> 
-No general purpose devices: TV only, no tables, no phones. Limit time: no more than 1 hour per week, no more than 1 hour per weekend day, no screen time after dinner, no screen time before breakfast. Limit content: Netflix only, no internet, no YouTube, no games. Exceptions: audiobooks over Alexa are okay, e-reader is okay, family movie. 
-  </details> 
-
   - [Good Inside<!--2022-->](https://www.goodreads.com/book/show/59627738):<details><summary>
 It's the child's job to express strong emotions. It's the parent's job to validate, express empathy, and to enforce boundaries. Repair after tough moments. Apologize on the child's behalf. Tell the truth.</summary> 
 Most Generous Interpretation. Understanding vs convincing. Focus on internal world, not external behavior. Curious and accepting of another person's perspective. Two things are true. Feelings part of brain is fully developed, but self-regulation part isn't fully developed until the twenties. Boundaries are what we do, not what we tell children not to do. Validation. Empathy. Grounded vs reactive. Repair: say sorry, what happened, what you wish you had done differently, and what you will do going forward. Happiness vs resilience. Anxiety is the intolerance of discomfort. Name and tolerate a wide range of emotions in children. General goal or principle. Support, not solve. Tolerate, not escape. Tell the truth: confirm perceptions, honor the question, label what you don't know, focus on how instead of what. Breathe: belly breathe, long out breaths, label thoughts. Practice self-care.
@@ -721,6 +713,16 @@ Most Generous Interpretation. Understanding vs convincing. Focus on internal wor
 - [1-2-3 Magic](https://www.goodreads.com/book/show/???): How to avoid throwing a tantrum yourself when your child is frustrating you. This book is less about discipline, and more about how you can allow your child to develop and take responsibility for their own behavior.
 - [Birth Story (Movie)](http://www.imdb.com/title/tt2395155): Origins of the modern midwifery movement in the United States.
 - [Bringing Up Bebe](https://www.goodreads.com/book/show/???): How the French focus on socializing their children, and how the role of "Parent" does not dominate their identity the way it does for Americans.
+  - [Dedicated<!--2021->](https://www.goodreads.com/book/show/55711620):<details><summary>
+Fears: regret, association, missing out. Long-haul heroes vs dragon slayers. Arcadians, utopians. People want novelty, flexibility, authenticity without paralysis, anomie, shallowness. Boomers vs stickers.</summary> 
+The taste gap. Novelty vs purpose. Threats to depth: boredom, distraction, uncertainty, temptation, mission creep, pain, exhaustion. Vows of poverty. Dull the highs and the lows. Purpose, friends, depth. Anomie is the lack of community, cultural norms, moral guidance, rules, and the accountability that comes with being part of a mission-driven community. Building virtue is the art of balancing extremes.
+  </details> 
+
+  - [Digital Detox<!--2022->](https://www.goodreads.com/book/show/58543355)<details><summary>
+No general purpose devices. Limit time. Limit content. Exceptions.</summary> 
+No general purpose devices: TV only, no tables, no phones. Limit time: no more than 1 hour per week, no more than 1 hour per weekend day, no screen time after dinner, no screen time before breakfast. Limit content: Netflix only, no internet, no YouTube, no games. Exceptions: audiobooks over Alexa are okay, e-reader is okay, family movie. 
+  </details> 
+
 - [Hold On to Your Kids](https://www.goodreads.com/book/show/???): How peer relationships take over parental relationships, and why this is a bad thing.
 - [How to Talk So Kids Will Listen](https://www.goodreads.com/book/show/???): Ostensibly, a guide for parents on how to talk with their children. Really, it's about how to talk with human beings.
 - [Imagine If<!--2022->](https://www.goodreads.com/book/show/???)
