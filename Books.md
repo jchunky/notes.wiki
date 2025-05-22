@@ -972,6 +972,7 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 - [The Player of Games<!--1988-->](https://www.goodreads.com/book/show/11316767)
 - [Diamond Age<!--1995-->](https://www.goodreads.com/book/show/1056946)
 - [Stories of Your Life and Others<!--2002-->](https://www.goodreads.com/book/show/18626849)
+- [Old Man's War<!--2005-->](https://www.goodreads.com/book/show/36510196)
 - [The Three-Body Problem<!--2006-->](https://www.goodreads.com/book/show/20518872)
 - [Anathem<!--2008-->](https://www.goodreads.com/book/show/2845024)
 - [Ready Player One<!--2011-->](https://www.goodreads.com/book/show/20603758)
