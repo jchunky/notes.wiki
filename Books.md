@@ -484,12 +484,11 @@ Envision the future four: self, social, skills, service. Have vision and consist
 - [Contented Dementia<!--2088-->](https://www.goodreads.com/book/show/3963069): Don’t ask questions. Learn from them as the experts on their disability. Always agree with everything they say, never interrupting them.
 - [12 Rules for Life<!--2018-->](https://www.goodreads.com/book/show/30257963): How to live well? Take on the maximum responsibility you can bear.
 - [From Strength to Strength<!--2022-->](https://www.goodreads.com/book/show/58100575): <details><summary>
-Fluid intelligence vs crystalized intelligence. Success addiction. Lists give a dopamine hit and create attachment. The reverse bucket list: identify the things you crave, but do not contribute to well-being and happiness (money, power, pleasure, fame). Pay attention to smaller and smaller things. </summary> 
+Fluid intelligence vs crystalized intelligence. Success addiction. Lists give a dopamine hit and create attachment. The reverse bucket list: identify the things you crave, but do not contribute to well-being and happiness (money, power, pleasure, fame). Pay attention to smaller and smaller things.</summary> 
 Friendship hierarchy: friendship based on utility; based on pleasure; based on willing each other's well-being and a shared love for something good an virtuous that is outside either of you. Successful people are good at marginal thinking: making sure each hour is spent on its best use at the moment. The trouble is that this always marginalizes the things in life that don't have a clear payoff in the short run--like **relationships**. Think about what you want for other people. Honesty, compassion, faith. Invest in others to cultivate what you want for them. Four stages of life: learn; ambition; relinquish attachments, focus on the spiritual; bliss. Weakness can become a strength because it can become a source of human connection. Suffering lowers happiness, but has the potential to increase meaning. Use things. Love people. Worship the divine.
   </details>
-
-- [Let Them<!--2024-->](https://www.goodreads.com/book/show/216351768):  <details><summary>
-Let them. Let me. Frame of reference. We're all eight year olds. Emotions are contagious. Let emotions rise and fall. Confront difficult situations, ride the emotional wave. Upward comparison, downward comparison. Jealousy as motivation. </summary> 
+- [Let Them<!--2024-->](https://www.goodreads.com/book/show/216351768): <details><summary>
+Let them. Let me. Frame of reference. We're all eight year olds. Emotions are contagious. Let emotions rise and fall. Confront difficult situations, ride the emotional wave. Upward comparison, downward comparison. Jealousy as motivation.</summary> 
 You are not responsible for the emotional, financial, and physical support of other adults. Enabling is when you justify or support someone's problematic behaviors because you think you're helping them. Don't rescue people. Don't allow them to avoid consequences. Don't give them money without conditions. Create an environment that makes change and getting better easier.
   </details>
 <!--
