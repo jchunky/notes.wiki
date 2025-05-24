@@ -489,7 +489,7 @@ Friendship hierarchy: friendship based on utility; based on pleasure; based on w
   </details>
 - [Let Them<!--2024-->](https://www.goodreads.com/book/show/216351768): <details><summary>
 Let them. Let me. Frame of reference. We're all eight year olds. Emotions are contagious. Let emotions rise and fall. Confront difficult situations, ride the emotional wave. Upward comparison, downward comparison. Jealousy as motivation.</summary> 
-You are not responsible for the emotional, financial, and physical support of other adults. Enabling is when you justify or support someone's problematic behaviors because you think you're helping them. Don't rescue people. Don't allow them to avoid consequences. Don't give them money without conditions. Create an environment that makes change and getting better easier.
+You are not responsible for the emotional, financial, and physical support of other adults. Enabling is when you justify or support someone's problematic behaviors because you think you're helping them. Don't rescue people. Don't allow them to avoid consequences. Don't give them money without conditions. Create an environment that makes change and getting better easier. Start with what you value and what you want. Weigh regret vs resentment.
   </details>
 <!--
 - [Don't Trust Your Gut<!--2022->](https://www.goodreads.com/book/show/58490565): <details><summary>
