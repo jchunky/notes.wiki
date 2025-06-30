@@ -229,10 +229,10 @@ Trees depend on fungal network for water and nutrients. Trees sleep: they die if
 ### Health
 - Sleep well
   - [Why We Sleep<!--2017-->](https://www.goodreads.com/book/show/34466963): Sleep 7 hours. Turn down the lights. No computer in the bedroom. Set a 10pm alarm to turn off lights. Each night of bad sleep is permanent harm. **Nature has no defense against sleep deprivation.**
-  - [The Ageless Brain<!--2025-->](https://www.goodreads.com/book/show/212070084)
-<!--
-    - Has some [bad science](https://guzey.com/books/why-we-sleep/), but still a good read.
--->
+  - [The Ageless Brain<!--2025-->](https://www.goodreads.com/book/show/212070084): <details><summary>
+The brain and body will make tradeoffs between short-term gain and long-term consequences. Avoid sugar. Plant-rich diet. Exercise. Take on new challenges. Noise and movies cause stress. Sleep from 10pm to 6am every day. Read. Neurology and psychiatry are the same field: therapy is just neuroplasticity.</summary> 
+Diet: no grains or dairy; no simple carbohydrates; high in fibre; high in avocados, nuts, seeds; wild-caught fish (no tuna), pastured chicken, pastured eggs, grass-fed beef; brussels sprouts, cabbage; organic leafy greens; fermented vegetables; fast for 3 hours before bed, and 12 hours between dinner and breakfast.
+  </details> 
 - Eat well
   - [The China Study<!--2004-->](https://www.goodreads.com/book/show/178788): Eat fruits and vegetables. Minimize refined carbohydrates, vegetable oils, fish. Avoid meat, poultry, dairy, eggs.
   - [**In Defense of Food<!--2008-->**](https://www.goodreads.com/book/show/315425): Eat food. Not too much. Mostly plants.
