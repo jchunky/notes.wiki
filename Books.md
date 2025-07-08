@@ -931,6 +931,7 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 - [Small Things Like These<!--2021-->](https://www.goodreads.com/book/show/58662236)
 - [Sea of Tranquility<!--2022-->](https://www.goodreads.com/book/show/58446227)
 - [The School for Good Mothers<!--2022-->](https://www.goodreads.com/book/show/57846320)
+- [Rose/House<!--2023-->](https://www.goodreads.com/book/show/52263339)
 - [Whalefall<!--2023-->](https://www.goodreads.com/book/show/62919162)
 
 <!--
