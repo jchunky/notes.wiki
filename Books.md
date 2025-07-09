@@ -69,6 +69,7 @@ Timing is often the biggest component of success; try different things until you
 - [Can't Hurt Me<!--2018-->](https://www.goodreads.com/book/show/41721428): All negative experience callouses the mind. You choose whether it creates bitterness or resilience.
 - [Educated<!--2018-->](https://www.goodreads.com/book/show/35133922)
 - [Between Two Kingdoms<!--2021-->](https://www.goodreads.com/book/show/50743767)
+- [The Message<!--2023-->](https://www.goodreads.com/book/show/210943364)
 <!--
 - [Words of the Dragon<!--1997->](https://www.goodreads.com/book/show/???)
 - [Eat Me<!--2008->](https://www.goodreads.com/book/show/???): Work 'with' people, not 'for' people. Only work with people you love. Create a system that forces confrontation and filters out relationships that lack mutual love.
