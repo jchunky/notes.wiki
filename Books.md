@@ -102,6 +102,9 @@ Response to drug validates identity of addict. Mental illness is a means for ins
   - [The Trading Game<!--2024-->](https://www.goodreads.com/book/show/188543465)
   - [The Certainty Illusion<!--2025-->](https://www.goodreads.com/book/show/213045545): hype, predatory journals, fake news, health halos, fake reviews.
 
+- The Fragile Millennials
+  - [The Coddling of the American Mind<!--2018-->](https://www.goodreads.com/book/show/36556202): The 3 Great Untruths: what doesn't kill you makes you weaker, always trust your feelings, and life is a battle between good people and evil people. Minimize screen time, maximize unsupervised outdoor play.
+
 - The Loss of Attention
   - [Irresistible <!--2017-->](https://www.goodreads.com/book/show/30962055)<details><summary>
 Addiction is rooted in the systems created by evolution in humans to seek out mates, raise children, and to seek the comfort of friends when distressed. This results in a capacity to persist in the face of negative outcomes, and to be motivated to seek behaviors that mitigate distress, even if those behaviors are unpleasant, or have long-term negative consequences.</summary> 
@@ -114,9 +117,6 @@ Flow state. The medium is the message. Mind-wandering. Magicians can control a p
   </details> 
 
   - [The Anxious Generation<!--2024-->](https://www.goodreads.com/book/show/171681821): No smartphones before high school. No social media before 16. Phone-free schools. Far more unsupervised play and childhood independence.
-
-- The Fragile Millennials
-  - [The Coddling of the American Mind<!--2018-->](https://www.goodreads.com/book/show/36556202): The 3 Great Untruths: what doesn't kill you makes you weaker, always trust your feelings, and life is a battle between good people and evil people. Minimize screen time, maximize unsupervised outdoor play.
 
 <!--
   - [Saving Talk Therapy<!--2018->](https://www.goodreads.com/book/show/33198915)
