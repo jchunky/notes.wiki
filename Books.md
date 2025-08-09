@@ -21,7 +21,7 @@ Three advantages Harari doesn't mention:
 Assess the ethical value of all habits. Change your motivation to align with ethical value. Work continuously to close the gap between behavior and ethical value. True freedom is liberation from error and passion.</summary> 
 Think deeply, make pictures, name things, strip away until only the essential is left and identified. The Stoics held that virtue was knowledge. Wisdom is knowledge of good and bad; courage is knowledge of what to fear and what not to fear; moderation is knowledge of what to pursue and what to avoid; justice is knowledge of what to give or what not to give others.
   </details>
-- [Finite and Infinite Games<!--1986-->](https://www.goodreads.com/book/show/189989)
+- [Finite and Infinite Games<!--1986-->](https://www.goodreads.com/book/show/189989): Evil is not the acquisition of power, but the expression of power.
 - [A Guide to the Good Life<!--2008-->](https://www.goodreads.com/book/show/5617966): An introduction to Stoic thinking.
 - [The Stoic Challenge<!--2019-->](https://www.goodreads.com/book/show/43726564): The stoic reframes all setbacks as tests from the stoic gods. The point of reframing is not to suffer setbacks while remaining calm. The point is to experience setbacks without suffering.
 - [The Socratic Method<!---2021-->](https://www.goodreads.com/book/show/57185177): Tools for improving how you think.
