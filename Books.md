@@ -15,7 +15,7 @@ Three advantages Harari doesn't mention:
 - [The Lessons of History](https://www.goodreads.com/book/show/???)
 -->
 
-### Philosophy <!--7th century bc-->
+### Philosophy 
 - [Tao Te Ching<!--600-->](https://www.goodreads.com/book/show/41150280): Taoism seeks harmony by freeing the individual from the caustic effects of judgmental thinking, desire, and greed.
 - [**Meditations<!--180-->**](https://www.goodreads.com/book/show/10429637): <details><summary>
 Assess the ethical value of all habits. Change your motivation to align with ethical value. Work continuously to close the gap between behavior and ethical value. True freedom is liberation from error and passion.</summary> 
