@@ -116,7 +116,7 @@ Decreasing attention is due to rise of information. Surveillance capitalism. Cru
 Flow state. The medium is the message. Mind-wandering. Magicians can control a person's behavior without their awareness. Endless scroll. Recommendations. Style transfer. Abuse produces hypervigilance, which reduces attention.
   </details> 
 
-  - [The Anxious Generation<!--2024-->](https://www.goodreads.com/book/show/171681821): No smartphones before high school. No social media before 16. Phone-free schools. Far more unsupervised play and childhood independence.
+  - [**The Anxious Generation<!--2024-->**](https://www.goodreads.com/book/show/171681821): No smartphones before high school. No social media before 16. Phone-free schools. Far more unsupervised play and childhood independence.
 
 <!--
   - [Saving Talk Therapy<!--2018->](https://www.goodreads.com/book/show/33198915)
