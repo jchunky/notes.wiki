@@ -987,6 +987,7 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 - [Wool<!--2012-->](https://www.goodreads.com/book/show/18626815)
 - [Red Rising<!--2014-->](https://www.goodreads.com/book/show/15839976)
 - [Children of Time<!--2015-->](https://www.goodreads.com/book/show/25499718)
+- [Dark Matter<!--2016-->](https://www.goodreads.com/book/show/27833670)
 - [We Are Legion (We Are Bob)<!--2016-->](https://www.goodreads.com/book/show/35014337)
 - [All Systems Red<!--2017-->](https://www.goodreads.com/book/show/32758901)
 - [Exhalation<!--2019-->](https://www.goodreads.com/book/show/41160292)
