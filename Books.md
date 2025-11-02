@@ -494,6 +494,7 @@ Friendship hierarchy: friendship based on utility; based on pleasure; based on w
 Let them. Let me. Frame of reference. We're all eight year olds. Emotions are contagious. Let emotions rise and fall. Confront difficult situations, ride the emotional wave. Upward comparison, downward comparison. Jealousy as motivation.</summary> 
 You are not responsible for the emotional, financial, and physical support of other adults. Enabling is when you justify or support someone's problematic behaviors because you think you're helping them. Don't rescue people. Don't allow them to avoid consequences. Don't give them money without conditions. Create an environment that makes change and getting better easier. Start with what you value and what you want. Weigh regret vs resentment.
   </details>
+- [Meditations for Mortals<!--2024-->](https://www.goodreads.com/book/show/205363955): Befriend your rats. Other people's negative emotions are ultimately a problem that belongs to them. Start from sanity.
 <!--
 - [Don't Trust Your Gut<!--2022->](https://www.goodreads.com/book/show/58490565): <details><summary>
 What predicts romantic happiness? Whether people are happy with themselves before meeting their partner. Best partners: satisfaction with life, secure attachment style, conscientiousness, growth mindset. Happy couples are likely to be happy in the future. Unhappy couples are likely to be unhappy in the future.</summary> 
