@@ -754,28 +754,35 @@ Caplan's main point, as others have mentioned, is “don't sweat it”. To a lar
 <!--
 ### Games
 - Role-Playing Games
-  - [Of Dice and Men<!--2013->](https://www.goodreads.com/book/show/???)
-  - [Rise of the Dungeon Master<!--2017->](https://www.goodreads.com/book/show/???)
-  - [Dungeons & Dragons Art & Arcana<!--2018->](https://www.goodreads.com/book/show/???)
-  - [Slaying the Dragon<!--2022->](https://www.goodreads.com/book/show/???)
+  - [Of Dice and Men<!--2013->](https://www.goodreads.com/book/show/15803047)
+  - [Rise of the Dungeon Master<!--2017->](https://www.goodreads.com/book/show/31934542)
+  - [Dungeons & Dragons Art & Arcana<!--2018->](https://www.goodreads.com/book/show/37880631)
+  - [Slaying the Dragon<!--2022->](https://www.goodreads.com/book/show/58724805)
+  - [Monsters, Aliens, and Holes in the Ground<!--2023->](https://www.goodreads.com/book/show/139210025)
 - Video Games
-  - [Dungeon Hacks<!--2015->](https://www.goodreads.com/book/show/???)
-  - [Blood, Sweat, and Pixels<!--2017->](https://www.goodreads.com/book/show/???)
-  - [Stay Awhile and Listen<!--2017->](https://www.goodreads.com/book/show/???)
+  - [Dungeon Hacks<!--2015->](https://www.goodreads.com/book/show/25945138)
+  - [Blood, Sweat, and Pixels<!--2017->](https://www.goodreads.com/book/show/34376766)
+  - [Stay Awhile and Listen<!--2017->](https://www.goodreads.com/book/show/18743934)
 - Board Games
-  - [Eurogames<!--2012->](https://www.goodreads.com/book/show/???)
-  - [Your Move<!--2019->](https://www.goodreads.com/book/show/???): <details><summary>
+  - [The Well-Played Game<!--1978->](https://www.goodreads.com/book/show/17242390)
+  - [A Theory of Fun for Game Design<!--2004->](https://www.goodreads.com/book/show/18182)
+  - [Eurogames<!--2012->](https://www.goodreads.com/book/show/13277536)
+  - [GameTek<!--2019->](https://www.goodreads.com/book/show/41092567)
+  - [Your Move<!--2019->](https://www.goodreads.com/book/show/49601421): <details><summary>
 We're hard-wired to reject bad deals to avoid a reputation of being an easy mark. Rules: no cheating, try to win, don't be an ass. Unstable vs. stable equilibrium. Elitism is a negative force. Political correctness is a toxic reaction to online anonymity. Social justice does not inspire curiosity about other cultures.</summary> 
 In real life, people are selfless in the face of tragedy. Unstable equilibrium (Monopoly, retail, advertising, WW2, climate change); stable equilibrium (whale hunting, WW1). Social justice does not inspire curiosity about other cultures; stories of challenges faced, and overcome, do. Scattegories is politics. Scrabble is pedantry. Success is trying hard and forgiving yourself when you come up short. All games exist in an imaginary world; different genres ask different "what if" questions.
   </details> 
+  - [The Beauty of Games<!--2023->](https://www.goodreads.com/book/show/75668597)
 -->
 <!--
-- [Dungeon Master's Guide 2 (4th Ed)](https://www.goodreads.com/book/show/???)
-- [Designing Games](https://www.goodreads.com/book/show/???)
-- [Hoyle's Rules of Games](https://www.goodreads.com/book/show/???)
-- [Rules of Play](https://www.goodreads.com/book/show/???)
-- [The Civilized Guide to Tabletop Gaming](https://www.goodreads.com/book/show/???)
-- [Ultimate Book of Card Games](https://www.goodreads.com/book/show/???)
+- [Hoyle's Rules of Games<!--1946->](https://www.goodreads.com/book/show/1254640)
+- [Ultimate Book of Card Games<!--2009->](https://www.goodreads.com/book/show/18948098)
+-->
+<!--
+- [Rules of Play<!--2003->](https://www.goodreads.com/book/show/176698)
+- [Dungeon Master's Guide 2 (4th Ed)<!--2009->](https://www.goodreads.com/book/show/6215435)
+- [Designing Games<!--2013->](https://www.goodreads.com/book/show/16144499)
+- [The Civilized Guide to Tabletop Gaming<!--2016->](https://www.goodreads.com/book/show/29526360)
 -->
 
 <!--
