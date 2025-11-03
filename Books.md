@@ -840,6 +840,18 @@ Increases in productivity happen because labor got cheaper. Mill: use taxation t
 
 <!--
 ### Graphic Novel - Miscellaneous
+- [Acting class]
+- [Alabaster]
+- [Aster of Pan]
+- [Demon]
+- [Essex County]
+- [Gon]
+- [Sabrina]
+- [The Vision]
+- [Thieves & Kings]
+- [TMNT]
+- [Why don't you love me?]
+----
 - [Beowulf]
 - [Killing and Dying]
 - [No Longer Human]
