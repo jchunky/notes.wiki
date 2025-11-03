@@ -847,6 +847,7 @@ Increases in productivity happen because labor got cheaper. Mill: use taxation t
 - [Demon]
 - [Essex County]
 - [Gon]
+- [Heavy Metal]
 - [Ronin]
 - [Sabrina]
 - [The dark knight returns]
