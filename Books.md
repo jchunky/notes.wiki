@@ -843,6 +843,7 @@ Increases in productivity happen because labor got cheaper. Mill: use taxation t
 - [Acting class]
 - [Alabaster]
 - [Aster of Pan]
+- [Battling Boy]
 - [Conan]
 - [Demon]
 - [Essex County]
