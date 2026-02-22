@@ -27,18 +27,8 @@
 -->
 
 ### Katas
-- [99 Bottles](https://github.com/jchunky/99bottles_ruby)
-- [English Number](https://github.com/jchunky/english_number_kata)
-- [Exos](https://github.com/jchunky/exos)
-- [Gilded Rose](https://github.com/jchunky/GildedRose-Refactoring-Kata)
-- [Medicine Clash](https://github.com/jchunky/KataMedicineClash)
-- [Parrot](https://github.com/jchunky/Parrot-Refactoring-Kata)
+- [Refactoring Guide](https://github.com/jchunky/refactoring_guide)
 - [Refactoring a Test](https://github.com/jchunky/refactoring_a_test)
-- [Supermarket Receipt](https://github.com/jchunky/SupermarketReceipt-Refactoring-Kata)
-- [Tennis](https://github.com/jchunky/Tennis-Refactoring-Kata)
-- [Theatrical Players](https://github.com/jchunky/Theatrical-Players-Refactoring-Kata)
-- [Trivia](https://github.com/jchunky/trivia)
-- [Yatzy](https://github.com/jchunky/Yatzy-Refactoring-Kata)
 <!--
 - [Alphanumeric Sort](https://github.com/jchunky/alphanumeric-sort)
 - [Bowling Game](https://github.com/jchunky/bowling_game_kata)
