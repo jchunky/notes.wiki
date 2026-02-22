@@ -960,6 +960,7 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 - [Sea of Tranquility<!--2022-->](https://www.goodreads.com/book/show/58446227)
 - [The School for Good Mothers<!--2022-->](https://www.goodreads.com/book/show/57846320)
 - [Audition<!--2023-->](https://www.goodreads.com/book/show/168410451)
+- [Camp Zero<!--2023-->](https://www.goodreads.com/book/show/61273342)
 - [Rose/House<!--2023-->](https://www.goodreads.com/book/show/52263339)
 - [Whalefall<!--2023-->](https://www.goodreads.com/book/show/62919162)
 
