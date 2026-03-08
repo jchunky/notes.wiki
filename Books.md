@@ -1024,6 +1024,7 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 - [To Sleep in a Sea of Stars<!--2020-->](https://www.goodreads.com/book/show/48829708)
 - [Elder Race<!--2021-->](https://www.goodreads.com/book/show/50663055)
 - [Project Hail Mary<!--2021-->](https://www.goodreads.com/book/show/54493401)
+- [Shroud<!--2025-->](https://www.goodreads.com/book/show/210384823)
 
 <!--
 - [Stranger in a Strange Land<!--1961->]()
