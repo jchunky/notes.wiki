@@ -39,7 +39,7 @@
 - [Rectangle](https://github.com/rxhanson/Rectangle): Move and resize windows with keyboard shortcuts.
 - [Sourcetree](https://www.sourcetreeapp.com/): Git client.
 - [Sublime Text](http://www.sublimetext.com/): My preferred text editor.
-- [Zoom Hider](https://github.com/FuzzyIdeas/ZoomHider): Hide zoom bar and disable Zoom from capturing <Escape> key.
+- [ZoomHider](https://github.com/FuzzyIdeas/ZoomHider): Hide zoom bar and disable Zoom from capturing the [escape] key.
 - [iTerm2](http://iterm2.com/): Replaces Terminal on my Mac.
   - How to see invisible text in iTerm2: iTerm2 -> Preferences -> Profiles -> Colors -> Minimum contrast -> Move slider about a third of the way.
   - Open new tabs in iTerm in the current directory: iTerm2 -> Preferences -> Profiles -> General -> Working Directory -> Reuse previous session's directory.
