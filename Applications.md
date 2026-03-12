@@ -21,13 +21,6 @@
 
 ### Apps
 - [Alfred](http://www.alfredapp.com/): A better Spotlight.
-- Chrome
-  - [Bypass Medium Paywall with Incognito Mode](https://news.ycombinator.com/item?id=27263183)
-<!--
-  - [How to Disable Chrome Bookmarks Side Panel](https://www.howtogeek.com/794197/)
-  - [How to Disable Chrome Reading List](https://www.howtogeek.com/719439/)
--->
-- [GitX](https://github.com/gitx/gitx/releases)
 - Gmail
   - [Gmail Search Operators](https://support.google.com/mail/answer/7190?hl=en): In particular, `{}` braces for "OR", and `has:nouserlabels` are very useful for custom filters.
 - [Hub](https://hub.github.com/)
@@ -66,11 +59,16 @@
 - [Bartender](http://www.macbartender.com/): Menu bar item control.
 - [BitBar](https://github.com/matryer/bitbar): Put the output from any script or program in your macOS Menu Bar.
 - [BuiltWith](https://builtwith.com/)
+- Chrome
+  - [Bypass Medium Paywall with Incognito Mode](https://news.ycombinator.com/item?id=27263183)
+  - [How to Disable Chrome Bookmarks Side Panel](https://www.howtogeek.com/794197/)
+  - [How to Disable Chrome Reading List](https://www.howtogeek.com/719439/)
 - [ClipConverter.cc](http://www.clipconverter.cc): Convert YouTube video to MP3.
 - [Cursor](https://www.cursor.com/): My preferred text editor and code IDE.
 - [Disk Inventory X](http://www.derlien.com/): Disk usage utility.
 - [Focus T25](https://www.beachbodyondemand.com/programs/focus-t25): Exercise 25 minutes a day.
 - [Gimp](http://www.gimp.org/): Image editor.
+- [GitX](https://github.com/gitx/gitx/releases)
 - [iFixit](http://www.ifixit.com/Info/ID-your-Mac/608): Mac parts and repair manuals.
 - [jsFiddle](http://jsfiddle.net/): Quickly publish and test snippets of JavaScript.
 - [Karabiner-Elements](https://karabiner-elements.pqrs.org/): Keyboard customizer for Mac.
