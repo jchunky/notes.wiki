@@ -134,9 +134,12 @@
   - [Using stow to manage .gitignore](https://github.com/daviesjamie/dotfiles/blob/main/git/.stow-local-ignore)
 - [tldr](https://tldr.sh/): Simplified man pages.
 - zsh
-  - `plugins=(bundler chruby git history ruby sublime timer)`
   - [zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions)
+  - [zsh-syntax-highlighting](https://github.com/zsh-users/zsh-syntax-highlighting)
   - [zsh-you-should-use](https://github.com/MichaelAquilina/zsh-you-should-use)
+<!--
+  - `plugins=(bundler chruby git history ruby sublime timer)`
+-->
 - Miscellaneous:
   ```
   # Gitignore .DS_Store files
