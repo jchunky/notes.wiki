@@ -21,7 +21,6 @@
 
 ### Apps
 - [Alfred](http://www.alfredapp.com/): A better Spotlight.
-- [Ice](https://github.com/jordanbaird/Ice): Menu bar item control.
 - Chrome
   - [Bypass Medium Paywall with Incognito Mode](https://news.ycombinator.com/item?id=27263183)
 <!--
@@ -33,6 +32,7 @@
   - [Gmail Search Operators](https://support.google.com/mail/answer/7190?hl=en): In particular, `{}` braces for "OR", and `has:nouserlabels` are very useful for custom filters.
 - [Hub](https://hub.github.com/)
   - [[Create alias for making pull requests]]
+- [Ice](https://github.com/jordanbaird/Ice): Menu bar item control.
 - [KeepingYouAwake](https://github.com/newmarcel/KeepingYouAwake#keepingyouawake): Keep Mac awake.
 - [pgAdmin](https://www.pgadmin.org/): SQL client.
 - [PlantUML](https://plantuml.com/): Declarative drawing of UML diagrams.
