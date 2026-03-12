@@ -26,13 +26,6 @@
 - [Hub](https://hub.github.com/)
   - [[Create alias for making pull requests]]
 - [Ice](https://github.com/jordanbaird/Ice): Menu bar item control.
-- [KeepingYouAwake](https://github.com/newmarcel/KeepingYouAwake#keepingyouawake): Keep Mac awake.
-- [pgAdmin](https://www.pgadmin.org/): SQL client.
-- [PlantUML](https://plantuml.com/): Declarative drawing of UML diagrams.
-- [Rectangle](https://github.com/rxhanson/Rectangle): Move and resize windows with keyboard shortcuts.
-- [Sourcetree](https://www.sourcetreeapp.com/): Git client.
-- [Sublime Text](http://www.sublimetext.com/): My preferred text editor.
-- [ZoomHider](https://github.com/FuzzyIdeas/ZoomHider): Hide zoom bar and disable Zoom from capturing the [escape] key.
 - [iTerm2](http://iterm2.com/): Replaces Terminal on my Mac.
   - How to see invisible text in iTerm2: iTerm2 -> Preferences -> Profiles -> Colors -> Minimum contrast -> Move slider about a third of the way.
   - Open new tabs in iTerm in the current directory: iTerm2 -> Preferences -> Profiles -> General -> Working Directory -> Reuse previous session's directory.
@@ -40,6 +33,8 @@
   - Turn off mark indicators: iTerm2 -> Preferences -> Profiles -> Terminal -> Shell Integration -> Show mark indicators -> off. 
   - [[Configure RubyMine Keyboard Shortcuts in iTerm2]]
   - [Supercharge your workflow with profiles and arrangements](https://medium.com/free-code-camp/supercharge-your-workflow-with-profiles-and-arrangements-99099da313b5)
+- [KeepingYouAwake](https://github.com/newmarcel/KeepingYouAwake#keepingyouawake): Keep Mac awake.
+- [Rectangle](https://github.com/rxhanson/Rectangle): Move and resize windows with keyboard shortcuts.
 - [RubyMine](https://www.jetbrains.com/ruby/): Ruby IDE.
   - [AltN8](https://plugins.jetbrains.com/plugin/1475-altn8): Jump from source to test file.
   - [CamelCase](https://plugins.jetbrains.com/plugin/7160-camelcase): Switch easily between SNAKE_CASE, PascalCase, camelCase, snake_case. 
@@ -55,6 +50,9 @@
 <!--
   - [Using chruby with RubyMine](https://youtrack.jetbrains.com/issue/RUBY-29419/chruby-doesnt-integrate-with-RubyMine-2021.3.2-on-Monterey-12.1-with-Apple-M1-and-Homebrew-3.3.x#focus=Comments-27-6256395.0-0)
 -->
+- [Sourcetree](https://www.sourcetreeapp.com/): Git client.
+- [Sublime Text](http://www.sublimetext.com/): My preferred text editor.
+- [ZoomHider](https://github.com/FuzzyIdeas/ZoomHider): Hide zoom bar and disable Zoom from capturing the [escape] key.
 
 <!--
 - [Anonymouse](http://anonymouse.org/anonwww.html): Surf anonymously. Good for checking domain name registration.
@@ -75,6 +73,8 @@
 - [jsFiddle](http://jsfiddle.net/): Quickly publish and test snippets of JavaScript.
 - [Karabiner-Elements](https://karabiner-elements.pqrs.org/): Keyboard customizer for Mac.
 - [NetSpot](http://www.netspotapp.com/): Detect signal strength to optimize placement of network range extenders.
+- [pgAdmin](https://www.pgadmin.org/): SQL client.
+- [PlantUML](https://plantuml.com/): Declarative drawing of UML diagrams.
 - [PosteRazor](http://posterazor.sourceforge.net/): Posterize an image (i.e. convert an image into a multi-page PDF).
 - [Postgres.app](http://postgresapp.com/): Simple Mac Postgres server.
 - [Scroll Reverser](https://pilotmoon.com/scrollreverser/): Quickly toggle scroll direction.
