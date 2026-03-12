@@ -21,7 +21,7 @@
 
 ### Apps
 - [Alfred](http://www.alfredapp.com/): A better Spotlight.
-- [Bartender](http://www.macbartender.com/): Menu bar item control.
+- [Ice](https://github.com/jordanbaird/Ice): Menu bar item control.
 - Chrome
   - [Bypass Medium Paywall with Incognito Mode](https://news.ycombinator.com/item?id=27263183)
 <!--
@@ -63,6 +63,7 @@
 
 <!--
 - [Anonymouse](http://anonymouse.org/anonwww.html): Surf anonymously. Good for checking domain name registration.
+- [Bartender](http://www.macbartender.com/): Menu bar item control.
 - [BitBar](https://github.com/matryer/bitbar): Put the output from any script or program in your macOS Menu Bar.
 - [BuiltWith](https://builtwith.com/)
 - [ClipConverter.cc](http://www.clipconverter.cc): Convert YouTube video to MP3.
