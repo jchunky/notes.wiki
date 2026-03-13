@@ -251,7 +251,7 @@ With prolonged and repeated exposure to pleasurable stimuli, our capacity to tol
 ### Biography 
 - [The Autobiography of Benjamin Franklin<!--1791-->](https://www.goodreads.com/book/show/52309): <details><summary>Franklin's virtues: 1. Temperance: Eat not to dulness. Drink not to elevation. 2. Silence: Speak not but what may benefit others or your self. Avoiding trifling conversation. 3. Order: Let all your things have their places. Let each part of your business have its time. </summary>4. Resolution: Resolve to perform what you ought. Perform without fail what you resolve. 5. Frugality: Make no expense but to do good to others or yourself (i.e. waste nothing). 6. Industry: Lose no time. Be always employed in something useful. Cut off all unnecessary actions. 7. Sincerity: Use no hurtful deceit. Think innocently and justly; and, if you speak; speak accordingly. 8. Justice: Wrong none, by doing injuries or omitting the benefits that are your duty. 9. Moderation: Avoid extremes. Forbear resenting injuries so much as you think they deserve. 10. Cleanliness: Tolerate no uncleanness in body, clothes or habitation. 11. Tranquility: Be not disturbed at trifles, or at accidents common or unavoidable. 12. Chastity: Rarely use venery but for health or offspring; never to dulness, weakness, or the injury of your own or another's peace or reputation. 13. Humility: Imitate Jesus and Socrates.
   </details>
-- [**Surely You're Joking, Mr. Feynman<!--1985-->**](https://www.goodreads.com/book/show/35167685)
+- [Surely You're Joking, Mr. Feynman<!--1985-->](https://www.goodreads.com/book/show/35167685)
 - [Educated<!--2018-->](https://www.goodreads.com/book/show/35133922)
 - [Between Two Kingdoms<!--2021-->](https://www.goodreads.com/book/show/50743767)
 <!--
@@ -275,6 +275,64 @@ Timing is often the biggest component of success; try different things until you
 - [Make Life Beautiful<!--2020->](https://www.goodreads.com/book/show/???)
 - [Untamed<!--2020->](https://www.goodreads.com/book/show/???)
 - [Wintering<!--2020->](https://www.goodreads.com/book/show/???)
+-->
+### Parenting
+- [The Read-Aloud Handbook<!--1982-->](https://www.goodreads.com/book/show/11089): Read to your child every day.
+- [Mindset<!--2006-->](https://www.goodreads.com/book/show/40745): Growth mindset vs fixed mindset. The consequences of calling your child "smart".
+- [How to Raise a Wild Child<!--2015-->](https://www.goodreads.com/book/show/22749747): This book made me appreciate the importance of getting outside every day with the kids.
+- [Grit<!--2016-->](https://www.goodreads.com/book/show/27213329): How to cultivate persistence and hard work.
+- [Good Inside<!--2022-->](https://www.goodreads.com/book/show/59627738):<details><summary>
+It's the child's job to express strong emotions. It's the parent's job to validate, express empathy, and to enforce boundaries. Repair after tough moments. Apologize on the child's behalf. Tell the truth.</summary> 
+Most Generous Interpretation. Understanding vs convincing. Focus on internal world, not external behavior. Curious and accepting of another person's perspective. Two things are true. Feelings part of brain is fully developed, but self-regulation part isn't fully developed until the twenties. Boundaries are what we do, not what we tell children not to do. Validation. Empathy. Grounded vs reactive. Repair: say sorry, what happened, what you wish you had done differently, and what you will do going forward. Happiness vs resilience. Anxiety is the intolerance of discomfort. Name and tolerate a wide range of emotions in children. General goal or principle. Support, not solve. Tolerate, not escape. Tell the truth: confirm perceptions, honor the question, label what you don't know, focus on how instead of what. Breathe: belly breathe, long out breaths, label thoughts. Practice self-care.
+  </details> 
+<!--
+- Spend time outside every day
+  - [Let Them Eat Dirt<!--2016->](https://www.goodreads.com/book/show/29467161): Exposure to bacteria and microbes are essential for healthy digestive and immune system development.
+- Read to your child every day
+  - [Igniting a Passion for Reading<!--2009->](https://www.goodreads.com/book/show/6798354): How to have children fall in love with books, and how to have them develop in their ability to think and talk about books.
+  - [The Read-Aloud Family<!--2018->](https://www.goodreads.com/book/show/36575805): <details><summary>
+Read for pleasure. Spend time with kids. Lighter books are fine. Let them fidget. No right answers. Focus on questions, not answers. Reading journals. Ten questions: desire, decisions, like, most, remind, fear, change, surprised, reminds of you, remember. Read slower. Repetition. Avoid beginning readers. </summary> 
+Reference stories, create memories. Stories give children practice in being brave. Read picture books even when the child is older. Age 8-12: read-aloud more, read different genres.
+  </details>
+- Parent as servant leader
+  - [The Continuum Concept<!--1975->](https://www.goodreads.com/book/show/331046): An account of how the Yequana South American Indians raise their children. The Yequana hold their children continuously for the first year. They don't protect their children, and they don't coerce or make decisions for their children. The impact of these behaviors on the children is remarkable.
+  - [NurtureShock<!--2009->](https://www.goodreads.com/book/show/6496815): Teen rebellion: arguing vs lying. Teaching discipline: plan, verbalize, comparisons, spot errors, play prompts.
+  - [No-Drama Discipline<!--2014->](https://www.goodreads.com/book/show/40873423):<details><summary>
+First connect, then redirect. Three questions: why did my child act this way? what lesson do you want to teach? how can you best teach it?</summary> 
+Three mindsight outcomes: insight (help kids understand their own feelings and their responses to difficult situations), empathy (give kids practice reflecting on how their actions impact others), repair (ask kids what they can do to make things right).
+  </details> 
+
+  - [What Great Parents Do<!--2016->](https://www.goodreads.com/book/show/26891488): A ton of tips and mental models to reframe parenting from controller to servant leader.
+- [1-2-3 Magic](https://www.goodreads.com/book/show/???): How to avoid throwing a tantrum yourself when your child is frustrating you. This book is less about discipline, and more about how you can allow your child to develop and take responsibility for their own behavior.
+- [Birth Story (Movie)](http://www.imdb.com/title/tt2395155): Origins of the modern midwifery movement in the United States.
+- [Bringing Up Bebe](https://www.goodreads.com/book/show/???): How the French focus on socializing their children, and how the role of "Parent" does not dominate their identity the way it does for Americans.
+  - [Dedicated<!--2021->](https://www.goodreads.com/book/show/55711620):<details><summary>
+Fears: regret, association, missing out. Long-haul heroes vs dragon slayers. Arcadians, utopians. People want novelty, flexibility, authenticity without paralysis, anomie, shallowness. Boomers vs stickers.</summary> 
+The taste gap. Novelty vs purpose. Threats to depth: boredom, distraction, uncertainty, temptation, mission creep, pain, exhaustion. Vows of poverty. Dull the highs and the lows. Purpose, friends, depth. Anomie is the lack of community, cultural norms, moral guidance, rules, and the accountability that comes with being part of a mission-driven community. Building virtue is the art of balancing extremes.
+  </details> 
+
+  - [Digital Detox<!--2022->](https://www.goodreads.com/book/show/58543355)<details><summary>
+No general purpose devices. Limit time. Limit content. Exceptions.</summary> 
+No general purpose devices: TV only, no tables, no phones. Limit time: no more than 1 hour per week, no more than 1 hour per weekend day, no screen time after dinner, no screen time before breakfast. Limit content: Netflix only, no internet, no YouTube, no games. Exceptions: audiobooks over Alexa are okay, e-reader is okay, family movie. 
+  </details> 
+
+- [Hold On to Your Kids](https://www.goodreads.com/book/show/???): How peer relationships take over parental relationships, and why this is a bad thing.
+- [How to Talk So Kids Will Listen](https://www.goodreads.com/book/show/???): Ostensibly, a guide for parents on how to talk with their children. Really, it's about how to talk with human beings.
+- [Imagine If<!--2022->](https://www.goodreads.com/book/show/???)
+- [Kids, Sex & Screens](https://www.goodreads.com/book/show/???): How to cultivate strong boundaries in kids to protect them from online and offline threats and vulnerabilities.
+- [Little Rabbit's New Baby](https://www.goodreads.com/book/show/???): A children's book to help the first child prepare for the arrival of the second child.
+- [Peaceful Parent, Happy Kids<!--2012->](https://www.goodreads.com/book/show/???): No punishment, no yelling, rough housing, do over, explain reasoning.
+- [Reclaiming Conversation](https://www.goodreads.com/book/show/???)
+- [Self-Reg](https://www.goodreads.com/book/show/???)
+- [Selfish Reasons to Have More Kids]: Twin studies show genetics matter much more than nurture, so parents spend too much time worrying about things they can’t control. Parenting effects can make a short term impact, but fade entirely later in life. Parents should consider their own happiness when making decisions about how they spend time with their children. Kids are safer now than they have ever been. If you focus on the pain of raising children in the first few years, you’ll have fewer than you’ll want later in life.
+
+Caplan's main point, as others have mentioned, is “don't sweat it”. To a large extent, you don't have that much say in how your kids turn out: in the unsolvable nature/nurture debate, he presents evidence that nature accounts for more than we like to think. So if you're holding off at one child because you want to devote all your resources to him/her, Caplan's message is: quit being a superparent. It's your genes that will make the kid.
+- [Sign With Your Baby](https://www.goodreads.com/book/show/???): Babies can learn sign language before their vocal cords are ready for speech.
+- [Simplicity Parenting](https://www.goodreads.com/book/show/???): Children need lots of unstructured time. When it comes to toys, books, and structured activities, less is more. Children benefit from ritual.
+- [Sleeping with Your Baby](https://www.goodreads.com/book/show/???)
+- [The Business of Being Born (Movie)](http://www.imdb.com/title/tt0995061): Shows the escalation of intervention in the modern medical system in the United States.
+- [The New Basics](https://www.goodreads.com/book/show/???)
+- [When Your Doctor is Wrong: Hepatitis B Vaccine and Autism](https://www.goodreads.com/book/show/???)
 -->
 <!--
 ### Culture
@@ -804,65 +862,6 @@ It is essential for creating an environment that does not avoid conflict to name
   </details>
 - [User Story Mapping<!--2012->](https://www.goodreads.com/book/show/???): Visualize the work.
 - [Workplace Management](https://www.goodreads.com/book/show/???)
--->
-
-### Parenting
-- [The Read-Aloud Handbook<!--1982-->](https://www.goodreads.com/book/show/11089): Read to your child every day.
-- [**Mindset<!--2006-->**](https://www.goodreads.com/book/show/40745): Growth mindset vs fixed mindset. The consequences of calling your child "smart".
-- [How to Raise a Wild Child<!--2015-->](https://www.goodreads.com/book/show/22749747): This book made me appreciate the importance of getting outside every day with the kids.
-- [**Grit<!--2016-->**](https://www.goodreads.com/book/show/27213329): How to cultivate persistence and hard work.
-- [Good Inside<!--2022-->](https://www.goodreads.com/book/show/59627738):<details><summary>
-It's the child's job to express strong emotions. It's the parent's job to validate, express empathy, and to enforce boundaries. Repair after tough moments. Apologize on the child's behalf. Tell the truth.</summary> 
-Most Generous Interpretation. Understanding vs convincing. Focus on internal world, not external behavior. Curious and accepting of another person's perspective. Two things are true. Feelings part of brain is fully developed, but self-regulation part isn't fully developed until the twenties. Boundaries are what we do, not what we tell children not to do. Validation. Empathy. Grounded vs reactive. Repair: say sorry, what happened, what you wish you had done differently, and what you will do going forward. Happiness vs resilience. Anxiety is the intolerance of discomfort. Name and tolerate a wide range of emotions in children. General goal or principle. Support, not solve. Tolerate, not escape. Tell the truth: confirm perceptions, honor the question, label what you don't know, focus on how instead of what. Breathe: belly breathe, long out breaths, label thoughts. Practice self-care.
-  </details> 
-<!--
-- Spend time outside every day
-  - [Let Them Eat Dirt<!--2016->](https://www.goodreads.com/book/show/29467161): Exposure to bacteria and microbes are essential for healthy digestive and immune system development.
-- Read to your child every day
-  - [Igniting a Passion for Reading<!--2009->](https://www.goodreads.com/book/show/6798354): How to have children fall in love with books, and how to have them develop in their ability to think and talk about books.
-  - [The Read-Aloud Family<!--2018->](https://www.goodreads.com/book/show/36575805): <details><summary>
-Read for pleasure. Spend time with kids. Lighter books are fine. Let them fidget. No right answers. Focus on questions, not answers. Reading journals. Ten questions: desire, decisions, like, most, remind, fear, change, surprised, reminds of you, remember. Read slower. Repetition. Avoid beginning readers. </summary> 
-Reference stories, create memories. Stories give children practice in being brave. Read picture books even when the child is older. Age 8-12: read-aloud more, read different genres.
-  </details>
-- Parent as servant leader
-  - [The Continuum Concept<!--1975->](https://www.goodreads.com/book/show/331046): An account of how the Yequana South American Indians raise their children. The Yequana hold their children continuously for the first year. They don't protect their children, and they don't coerce or make decisions for their children. The impact of these behaviors on the children is remarkable.
-  - [NurtureShock<!--2009->](https://www.goodreads.com/book/show/6496815): Teen rebellion: arguing vs lying. Teaching discipline: plan, verbalize, comparisons, spot errors, play prompts.
-  - [No-Drama Discipline<!--2014->](https://www.goodreads.com/book/show/40873423):<details><summary>
-First connect, then redirect. Three questions: why did my child act this way? what lesson do you want to teach? how can you best teach it?</summary> 
-Three mindsight outcomes: insight (help kids understand their own feelings and their responses to difficult situations), empathy (give kids practice reflecting on how their actions impact others), repair (ask kids what they can do to make things right).
-  </details> 
-
-  - [What Great Parents Do<!--2016->](https://www.goodreads.com/book/show/26891488): A ton of tips and mental models to reframe parenting from controller to servant leader.
-- [1-2-3 Magic](https://www.goodreads.com/book/show/???): How to avoid throwing a tantrum yourself when your child is frustrating you. This book is less about discipline, and more about how you can allow your child to develop and take responsibility for their own behavior.
-- [Birth Story (Movie)](http://www.imdb.com/title/tt2395155): Origins of the modern midwifery movement in the United States.
-- [Bringing Up Bebe](https://www.goodreads.com/book/show/???): How the French focus on socializing their children, and how the role of "Parent" does not dominate their identity the way it does for Americans.
-  - [Dedicated<!--2021->](https://www.goodreads.com/book/show/55711620):<details><summary>
-Fears: regret, association, missing out. Long-haul heroes vs dragon slayers. Arcadians, utopians. People want novelty, flexibility, authenticity without paralysis, anomie, shallowness. Boomers vs stickers.</summary> 
-The taste gap. Novelty vs purpose. Threats to depth: boredom, distraction, uncertainty, temptation, mission creep, pain, exhaustion. Vows of poverty. Dull the highs and the lows. Purpose, friends, depth. Anomie is the lack of community, cultural norms, moral guidance, rules, and the accountability that comes with being part of a mission-driven community. Building virtue is the art of balancing extremes.
-  </details> 
-
-  - [Digital Detox<!--2022->](https://www.goodreads.com/book/show/58543355)<details><summary>
-No general purpose devices. Limit time. Limit content. Exceptions.</summary> 
-No general purpose devices: TV only, no tables, no phones. Limit time: no more than 1 hour per week, no more than 1 hour per weekend day, no screen time after dinner, no screen time before breakfast. Limit content: Netflix only, no internet, no YouTube, no games. Exceptions: audiobooks over Alexa are okay, e-reader is okay, family movie. 
-  </details> 
-
-- [Hold On to Your Kids](https://www.goodreads.com/book/show/???): How peer relationships take over parental relationships, and why this is a bad thing.
-- [How to Talk So Kids Will Listen](https://www.goodreads.com/book/show/???): Ostensibly, a guide for parents on how to talk with their children. Really, it's about how to talk with human beings.
-- [Imagine If<!--2022->](https://www.goodreads.com/book/show/???)
-- [Kids, Sex & Screens](https://www.goodreads.com/book/show/???): How to cultivate strong boundaries in kids to protect them from online and offline threats and vulnerabilities.
-- [Little Rabbit's New Baby](https://www.goodreads.com/book/show/???): A children's book to help the first child prepare for the arrival of the second child.
-- [Peaceful Parent, Happy Kids<!--2012->](https://www.goodreads.com/book/show/???): No punishment, no yelling, rough housing, do over, explain reasoning.
-- [Reclaiming Conversation](https://www.goodreads.com/book/show/???)
-- [Self-Reg](https://www.goodreads.com/book/show/???)
-- [Selfish Reasons to Have More Kids]: Twin studies show genetics matter much more than nurture, so parents spend too much time worrying about things they can’t control. Parenting effects can make a short term impact, but fade entirely later in life. Parents should consider their own happiness when making decisions about how they spend time with their children. Kids are safer now than they have ever been. If you focus on the pain of raising children in the first few years, you’ll have fewer than you’ll want later in life.
-
-Caplan's main point, as others have mentioned, is “don't sweat it”. To a large extent, you don't have that much say in how your kids turn out: in the unsolvable nature/nurture debate, he presents evidence that nature accounts for more than we like to think. So if you're holding off at one child because you want to devote all your resources to him/her, Caplan's message is: quit being a superparent. It's your genes that will make the kid.
-- [Sign With Your Baby](https://www.goodreads.com/book/show/???): Babies can learn sign language before their vocal cords are ready for speech.
-- [Simplicity Parenting](https://www.goodreads.com/book/show/???): Children need lots of unstructured time. When it comes to toys, books, and structured activities, less is more. Children benefit from ritual.
-- [Sleeping with Your Baby](https://www.goodreads.com/book/show/???)
-- [The Business of Being Born (Movie)](http://www.imdb.com/title/tt0995061): Shows the escalation of intervention in the modern medical system in the United States.
-- [The New Basics](https://www.goodreads.com/book/show/???)
-- [When Your Doctor is Wrong: Hepatitis B Vaccine and Autism](https://www.goodreads.com/book/show/???)
 -->
 
 <!--
