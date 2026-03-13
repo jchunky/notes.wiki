@@ -43,9 +43,11 @@
 -->
 
 ### Reference
+<!--
 - Commit Messages
   - [Semantic Commit Messages](https://gist.github.com/joshbuchea/6f47e86d2510bce28f8e7f42ae84c716)
   - [The seven rules of a great Git commit message](https://chris.beams.io/posts/git-commit/#seven-rules)
+-->
 - Ruby
   - [4 Simple Memoization Patterns in Ruby](http://www.justinweiss.com/articles/4-simple-memoization-patterns-in-ruby-and-one-gem/)
   - [Approximating “Prettier for Ruby” with RuboCop](https://flexport.engineering/approximating-prettier-for-ruby-with-rubocop-8b863bd64dc6)
