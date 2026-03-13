@@ -152,6 +152,7 @@
 -->
 
 ### Videos
+<!--
 - Basics
   - [How to Code](https://www.youtube.com/watch?v=GU5j6sfPMeg)
   - [Computer Basics](https://www.youtube.com/playlist?list=PLWKjhJtqVAbmfoj2Th9fvxhHIeqFO7wOy)
@@ -170,8 +171,11 @@
   - [Organizing Rails code](https://www.youtube.com/watch?v=qdOXtWxy33U&t=186s)
   - [Rails 7 Demo Featuring Live Events Using Redis](https://www.youtube.com/watch?v=mpWFrUwAN88)
   - [Using Importmaps in Rails 7 to use JS with no transpilation/node](https://www.youtube.com/watch?v=k73LKxim6tw)
+-->
+<!--
 - AI  
   - [Introduction to Developing with AI Assistants](https://www.epicweb.dev/tutorials/ai-assistants/real-world-examples/introduction-to-developing-with-ai-assistants)
+-->
 - Modeling
   - [Building Models Quickly and Carefully](https://www.youtube.com/watch?v=ty7sV6Zp790&t=40s)
   - [Modeling on the Right Side of the Brain by Nicholas Henry](https://www.youtube.com/watch?v=ABIvpz50cKU)
@@ -202,17 +206,17 @@
   - [Smells to Refactorings](https://www.industriallogic.com/img/blog/2005/09/smellstorefactorings.pdf)
 -->
 
-### Ruby Books
-- [Programming Ruby 3.3<!--2024-->](https://www.goodreads.com/book/show/212065055)
-- [99 Bottles of OOP<!--2016-->](https://www.sandimetz.com/99bottles) ([Code](https://exercism.org/tracks/ruby/exercises/beer-song))
-- [Metaprogramming Ruby 2<!--2014-->](https://pragprog.com/titles/ppmetr2/metaprogramming-ruby-2/)
-- [Effective Testing with RSpec 3<!--2017-->](https://www.goodreads.com/book/show/31338775) ([Cheat Sheet](https://kapeli.com/cheat_sheets/RSpec_Expectations.docset/Contents/Resources/Documents/index))
-- [Refactoring: Ruby Edition<!--2009-->](https://www.goodreads.com/book/show/11560939) ([Code](https://github.com/chap/Refactoring-Ruby-Edition/blob/88a5e906e58477b89ec5fdd41c45e9300c73beed/chapter_1.rb))
-- [Refactoring in Ruby<!--2009-->](https://www.informit.com/store/refactoring-in-ruby-9780132651400) ([Code](https://github.com/jchunky/rrwb-code))
 <!--
+### Ruby Books
+- [Programming Ruby 3.3<!--2024->](https://www.goodreads.com/book/show/212065055)
+- [99 Bottles of OOP<!--2016->](https://www.sandimetz.com/99bottles) ([Code](https://exercism.org/tracks/ruby/exercises/beer-song))
+- [Metaprogramming Ruby 2<!--2014->](https://pragprog.com/titles/ppmetr2/metaprogramming-ruby-2/)
+- [Effective Testing with RSpec 3<!--2017->](https://www.goodreads.com/book/show/31338775) ([Cheat Sheet](https://kapeli.com/cheat_sheets/RSpec_Expectations.docset/Contents/Resources/Documents/index))
+- [Refactoring: Ruby Edition<!--2009->](https://www.goodreads.com/book/show/11560939) ([Code](https://github.com/chap/Refactoring-Ruby-Edition/blob/88a5e906e58477b89ec5fdd41c45e9300c73beed/chapter_1.rb))
+- [Refactoring in Ruby<!--2009->](https://www.informit.com/store/refactoring-in-ruby-9780132651400) ([Code](https://github.com/jchunky/rrwb-code))
   - [Reference](https://docs.google.com/spreadsheets/d/1LaZZSj-O5Pq94RWJP_26BQaaHoVeaxLoAsGpQNcC9kU/edit?usp=sharing)
+- [Practical Object-Oriented Design in Ruby<!--2012->](https://www.goodreads.com/book/show/30461123) ([Code](https://github.com/skmetz/poodr2)): The goal of design is to reduce the cost of change. Interrogate. Cohesion. Depend on things that change less often. Hook methods. Shallow hierarchies. Let objects speak for themselves. No Services. Inheritance is evil; prefer composition. Use 'instance_double', not 'double'.
 -->
-- [Practical Object-Oriented Design in Ruby<!--2012-->](https://www.goodreads.com/book/show/30461123) ([Code](https://github.com/skmetz/poodr2)): The goal of design is to reduce the cost of change. Interrogate. Cohesion. Depend on things that change less often. Hook methods. Shallow hierarchies. Let objects speak for themselves. No Services. Inheritance is evil; prefer composition. Use 'instance_double', not 'double'.
 <!--
 - [Head First Ruby<!--2015->](https://www.goodreads.com/book/show/23466394)
 - [Design Patterns in Ruby<!--2007->](https://www.amazon.com/dp/0321490452)
@@ -224,23 +228,23 @@
 - [**Rails 5 Test Prescriptions<!--2017->**](https://www.amazon.com/dp/1680502506)
 - [Modern Front-End Development for Rails<!--2021->](https://www.amazon.com/dp/1680507214)
 -->
-
+<!--
 ### Design Books
 - Refactoring
-  - [Working Effectively with Legacy Code<!--2004-->](https://www.goodreads.com/book/show/44919)
-  - [Refactoring<!--2018-->](https://www.goodreads.com/book/show/35135772) ([Code](https://github.com/jchunky/Theatrical-Players-Refactoring-Kata))
-  - [Five Lines of Code<!--2021-->](https://www.goodreads.com/book/show/55892270) ([Code](https://github.com/jchunky/five-lines))
-  - [Tidy First?<!--2023-->](https://www.goodreads.com/book/show/171691901)
-  - [Your Code as a Crime Scene<!--2024-->](https://www.goodreads.com/book/show/205481833)
+  - [Working Effectively with Legacy Code<!--2004->](https://www.goodreads.com/book/show/44919)
+  - [Refactoring<!--2018->](https://www.goodreads.com/book/show/35135772) ([Code](https://github.com/jchunky/Theatrical-Players-Refactoring-Kata))
+  - [Five Lines of Code<!--2021->](https://www.goodreads.com/book/show/55892270) ([Code](https://github.com/jchunky/five-lines))
+  - [Tidy First?<!--2023->](https://www.goodreads.com/book/show/171691901)
+  - [Your Code as a Crime Scene<!--2024->](https://www.goodreads.com/book/show/205481833)
 - Algorithms
-  - [A Common-Sense Guide to Data Structures and Algorithms<!--2020-->](https://www.goodreads.com/book/show/55669070)
-  - [Introduction to Algorithms<!--2022-->](https://www.goodreads.com/book/show/58064696)
+  - [A Common-Sense Guide to Data Structures and Algorithms<!--2020->](https://www.goodreads.com/book/show/55669070)
+  - [Introduction to Algorithms<!--2022->](https://www.goodreads.com/book/show/58064696)
 - SQL
-  - [SQL Antipatterns<!--2022-->](https://www.goodreads.com/book/show/7959038)
+  - [SQL Antipatterns<!--2022->](https://www.goodreads.com/book/show/7959038)
 - Modeling
-  - [Domain-Driven Design<!--2003-->](https://www.goodreads.com/book/show/179133)
-  - [Creating Software with Modern Diagramming Techniques<!--2023-->](https://www.goodreads.com/book/show/123451306)
-
+  - [Domain-Driven Design<!--2003->](https://www.goodreads.com/book/show/179133)
+  - [Creating Software with Modern Diagramming Techniques<!--2023->](https://www.goodreads.com/book/show/123451306)
+-->
 <!--
 - [Code That Fits in Your Head<!--2021->](https://www.amazon.com/dp/0137464401)
 - [xUnit Test Patterns<!--2003->](https://www.amazon.com/dp/0131495054)
