@@ -1,3 +1,191 @@
+### 1. Reality is indifferent to your preferences
+
+- [Meditations<!--180-->](https://www.goodreads.com/book/show/10429637)
+<!--
+: <details><summary>
+Assess the ethical value of all habits. Change your motivation to align with ethical value. Work continuously to close the gap between behavior and ethical value. True freedom is liberation from error and passion.</summary> 
+Think deeply, make pictures, name things, strip away until only the essential is left and identified. The Stoics held that virtue was knowledge. Wisdom is knowledge of good and bad; courage is knowledge of what to fear and what not to fear; moderation is knowledge of what to pursue and what to avoid; justice is knowledge of what to give or what not to give others.
+  </details>
+-->
+- [Tao Te Ching<!--600-->](https://www.goodreads.com/book/show/41150280)
+<!--
+: Taoism seeks harmony by freeing the individual from the caustic effects of judgmental thinking, desire, and greed.
+-->
+- [Man's Search for Meaning<!--1946-->](https://www.goodreads.com/book/show/4069)
+<!--
+: <details><summary>
+Sensitive people who were used to a rich intellectual life may have suffered much pain, but the damage to their inner selves was less. Imagining talking with his absent wife.</summary> 
+Live as if you were living already for the second time and as if you had acted the first time as wrongly as you are about to act now. The true meaning of life is to be discovered in the world rather than within man or his own psyche. Super-meaning: what is demanded of man is not to endure the meaninglessness of life, but rather his incapacity to grasp its unconditional meaningfulness in rational terms. For, in the past, nothing is irretrievably lost but everything is irrevocably stored. Anticipatory anxiety: the fear produces precisely that of which the patient is afraid (e.g. fear of blushing). Forced intention makes impossible what one forcibly wishes. Pleasure is a side-effect or by-product, and is destroyed and spoiled to the degree to which it is made a goal in itself. Make use of the human capacity for self-detachment inherent in a sense of humor. Today's society is characterized by achievement orientation, and consequently it adores people who are successful and happy and, in particular, it adores the young. It virtually ignores the value of all those who are otherwise, and in so doing blurs the decisive difference between being valuable in the sense of dignity and being valuable in the sense of usefulness. Learned meaninglessness. Tragic optimism: turn suffering into a human achievement and accomplishment; deriving from guilt the opportunity to change oneself for the better; deriving from life's transitoriness an incentive to take responsible action.
+  </details>
+-->
+- [Finite and Infinite Games<!--1986-->](https://www.goodreads.com/book/show/189989)
+<!--
+: Evil is not the acquisition of power, but the expression of power.
+-->
+
+Core ideas:
+
+- The universe has no built-in fairness.
+- Suffering is inevitable.
+- Meaning is something humans construct.
+
+This removes the expectation that life *should* work out in a particular way.
+
+---
+
+### 2. Humans are evolved animals
+
+- [Sperm Wars<!--1964-->](https://www.goodreads.com/book/show/197073)
+<!--
+: We are built for opportunistic infidelity, and opportunistic rape. Homosexuality receives hostility, since it confers reproductive advantage.
+-->
+- [The Red Queen<!--1993-->](https://www.goodreads.com/book/show/16176)
+<!--
+: How to account for sex? Answer: parasites. The cost of the brain is tremendous. The only advantage is the red queen race of sexual selection: humor and foreplay. Brains are like peacock's feathers: arbitrary, perverse, and conferring no relative advantage.
+-->
+- [The Moral Animal<!--1994-->](https://www.goodreads.com/book/show/681941)
+<!--
+: Humans are built for self-deception.
+-->
+- [The Handicap Principle<!--1997-->](https://www.goodreads.com/book/show/885547)
+<!--
+: An explanation of waste in animal behavior. Altruism is a means of expressing social rank.
+-->
+
+Core ideas:
+
+Human behavior is shaped by:
+
+- status competition  
+- mating strategies  
+- signaling  
+- coalition building  
+
+Many modern problems come from **Stone Age brains in modern environments**.
+
+---
+
+### 3. The mind is biased and unreliable
+
+- [Stumbling on Happiness<!--2006-->](https://www.goodreads.com/book/show/56627)
+<!--
+: On the futility of pursuing happiness.
+-->
+- [The Scout Mindset<!--2021-->](https://www.goodreads.com/book/show/42041926)
+<!--
+: <details><summary>
+Noticing bias: actually imagine counterfactual worlds. An accurate picture of your odds helps you choose between goals. Motivation without self-deception: identify those things worth pursing even when failure is likely.</summary> 
+Focus on facts, not opinions. Thought experiments: double standard test, outsider test, conformity test, selective skeptic test, status quo bias test. How sure are you: the equivalent bet test. Coping with reality: make a plan; notice silver linings; focus on a different goal; things could be worse. Accepting variance gives you equanimity. Admit when you're wrong. See current belief as temporary, uncertain and constantly under assessment and improving. Lean in to confusion. Admit uncertainty. Hold your identity lightly.
+  </details> 
+-->  
+- [The Certainty Illusion<!--2025-->](https://www.goodreads.com/book/show/213045545)
+<!--
+: hype, predatory journals, fake news, health halos, fake reviews.
+-->
+
+Core ideas:
+
+Humans are poor at:
+
+- predicting happiness
+- reasoning objectively
+- noticing bias
+
+So the goal becomes **intellectual humility and curiosity**.
+
+---
+
+### 4. Attention is the scarcest resource
+
+- [The Shallows<!--2010-->](https://www.goodreads.com/book/show/9778945)
+<!--
+:<details><summary>
+The internet degrades our reason, memory, perception and emotions, even as it makes us feel like we're more intelligent.</summary> 
+Quiet breaks vs distraction: calculator, links, video, sound, animation, illustration. Plasticity: internet shapes the brain in 5 hours. Hippocampus: short-term memory, long-term memory (focus, repetition, intellectual or emotional engagement). Google search algorithm, web pages, eye tracking, skimming, Taylorism. Smartphones: supernormal stimulus (pleasurable, novel or unexpected, personally relevant, emotionally engaging), proximity, misattribution and delusions of intelligence, loss of empathy and compassion. Letter writing, email, text: narrowing of expressiveness and loss of eloquence.
+  </details> 
+-->
+- [Irresistible <!--2017-->](https://www.goodreads.com/book/show/30962055)
+<!--
+<details><summary>
+Addiction is rooted in the systems created by evolution in humans to seek out mates, raise children, and to seek the comfort of friends when distressed. This results in a capacity to persist in the face of negative outcomes, and to be motivated to seek behaviors that mitigate distress, even if those behaviors are unpleasant, or have long-term negative consequences.</summary> 
+In the trigger, routine, reward cycle: you must identify the unmet psychological need to understand what behavior to substitute in for the routine, or there's no hope to break the addiction cycle. No distinction substance abuse and behavioral addiction. People relapse when they're at the their best because they think they're not vulnerable. Once the dopamine pathway is laid down, then triggers will consistently motivate the behavior. To break the addiction, it's essential to change environment so that triggers are never encountered. Gamification is very motivating, but it destroys internal motivation.
+  </details> 
+-->
+- [Digital Minimalism<!--2019-->](https://www.goodreads.com/book/show/40672036)
+<!--
+: We are losing the capacity for solace. High quality leisure. **Renunciation** creates more well being than the benefits of what is being renounced. This is only true if the person renouncing has a clear picture of what they value, and how the act of renunciation is optimizing for what they value.
+-->
+- [Stolen Focus<!--2022-->](https://www.goodreads.com/book/show/57933306)
+<!--
+:<details><summary>
+Decreasing attention is due to rise of information. Surveillance capitalism. Cruel optimism. Charge for social media. Four-day work week. The right to disconnect.</summary> 
+Flow state. The medium is the message. Mind-wandering. Magicians can control a person's behavior without their awareness. Endless scroll. Recommendations. Style transfer. Abuse produces hypervigilance, which reduces attention.
+  </details> 
+-->
+
+Core ideas:
+
+Modern systems compete aggressively to capture attention.
+
+Therefore:
+
+- protect focus
+- reduce noise
+- choose inputs deliberately
+
+---
+
+### 5. Life is short and fragile
+
+- [Four Thousand Weeks<!--2021-->](https://www.goodreads.com/book/show/54785515)
+<!--
+: <details><summary>
+We make ourselves busy to numb ourselves to ourselves. Task oriented vs timeline oriented. Procrastination: we can't fail at what we don't start. Labor-saving devices don't save time, since standards rise to offset benefits. The Efficiency Trap: becoming more efficient increases demands that offsets any benefits.</summary> 
+Existential angst leads people to pack their lives with as much experience as possible. Convenience removes the benefits of friction: social ties in community; less likely to make frivolous purchases. Human existence is defined by its finitude. All decisions are radically limited: history constrains what decisions are possible; to decide anything is to give up the infinite alternatives. To avoid existential angst we seek distraction and busyness. Encountering death produces bright sadness, stubborn gladness, sober joy. Finite is depressing compared to infinite, but joyful compared to zero. The joy of missing out. Pay yourself first. Limit your work in progress. Resist the allure of middling priorities. Devoting our full attention to the experience of a task we judge unpleasant can neutralize the experience of suffering. Worrying is the activity of repetitiously contemplating and failing to find how to make the future more secure. Don't use people instrumentally. Don't use digital services (e.g. buy things online). Go for walks. Have hobbies that are embarrassing (pointless, no skill development, no achievements). All technological efficiencies frustrate us because they heighten the awareness that our time is limited. Societal impatience (e.g. email response time). Increasing impatience makes us inclined to interruption and unable to read. Workaholics and alcoholics are both attempting to exert a level of control over their emotions that can never be attained. When we finally admit to ourselves that we don't control time, we lose frustration, and we gain patience and the ability to appreciate and take on challenge. Reseting the tempo (watch art for 3 hours). If you're able to tolerate the discomfort of not knowing, the perfect solution will reveal itself. Three principles of patience: develop a taste for having problems; embrace radical incrementalism; originality lies on the far side of unoriginality. Time is only valuable when it's spent with other people. People think incorrectly that social independence produces freedom and happiness; social regulation is what actually produces happiness. Cosmic insignificance therapy. The end of hope can be motivational; it can give you the freedom to focus on a small number of things that matter.
+  </details> 
+-->
+- [Meditations for Mortals<!--2024-->](https://www.goodreads.com/book/show/205363955)
+<!--
+: Befriend your rats. Other people's negative emotions are ultimately a problem that belongs to them. Start from sanity.
+-->
+- [The Year of Magical Thinking<!--2005-->](https://www.goodreads.com/book/show/7815)
+
+Core ideas:
+
+You only get a small number of:
+
+- years
+- relationships
+- meaningful projects
+
+So **prioritization becomes the central skill of life**.
+
+---
+
+### The Combined Worldview
+
+Put together, the philosophy looks like this:
+
+1. Reality is indifferent.
+2. Humans are evolved animals.
+3. The mind is biased.
+4. Attention is scarce.
+5. Time is limited.
+
+Therefore the practical strategy becomes:
+
+- accept reality
+- understand human nature
+- think clearly
+- guard attention
+- spend time wisely
+
+This combination can be summarized as:
+
+**Stoicism + evolutionary psychology + attention economics.**
+
+---
+
 ### History
 - [**Sapiens<!--2011-->**](https://www.goodreads.com/book/show/23692271): The history of humanity. The arrow of history. Impacted how I think about colonialism, religion, and money.
 - [Zealot<!--2013-->](https://www.goodreads.com/book/show/17568801): The history of Jesus Christ and the creation of Christianity.
@@ -16,24 +204,10 @@ Three advantages Harari doesn't mention:
 -->
 
 ### Philosophy 
-- [Tao Te Ching<!--600-->](https://www.goodreads.com/book/show/41150280): Taoism seeks harmony by freeing the individual from the caustic effects of judgmental thinking, desire, and greed.
-- [**Meditations<!--180-->**](https://www.goodreads.com/book/show/10429637): <details><summary>
-Assess the ethical value of all habits. Change your motivation to align with ethical value. Work continuously to close the gap between behavior and ethical value. True freedom is liberation from error and passion.</summary> 
-Think deeply, make pictures, name things, strip away until only the essential is left and identified. The Stoics held that virtue was knowledge. Wisdom is knowledge of good and bad; courage is knowledge of what to fear and what not to fear; moderation is knowledge of what to pursue and what to avoid; justice is knowledge of what to give or what not to give others.
-  </details>
-- [**Man's Search for Meaning<!--1946-->**](https://www.goodreads.com/book/show/4069): <details><summary>
-Sensitive people who were used to a rich intellectual life may have suffered much pain, but the damage to their inner selves was less. Imagining talking with his absent wife.</summary> 
-Live as if you were living already for the second time and as if you had acted the first time as wrongly as you are about to act now. The true meaning of life is to be discovered in the world rather than within man or his own psyche. Super-meaning: what is demanded of man is not to endure the meaninglessness of life, but rather his incapacity to grasp its unconditional meaningfulness in rational terms. For, in the past, nothing is irretrievably lost but everything is irrevocably stored. Anticipatory anxiety: the fear produces precisely that of which the patient is afraid (e.g. fear of blushing). Forced intention makes impossible what one forcibly wishes. Pleasure is a side-effect or by-product, and is destroyed and spoiled to the degree to which it is made a goal in itself. Make use of the human capacity for self-detachment inherent in a sense of humor. Today's society is characterized by achievement orientation, and consequently it adores people who are successful and happy and, in particular, it adores the young. It virtually ignores the value of all those who are otherwise, and in so doing blurs the decisive difference between being valuable in the sense of dignity and being valuable in the sense of usefulness. Learned meaninglessness. Tragic optimism: turn suffering into a human achievement and accomplishment; deriving from guilt the opportunity to change oneself for the better; deriving from life's transitoriness an incentive to take responsible action.
-  </details>
 
-- [Finite and Infinite Games<!--1986-->](https://www.goodreads.com/book/show/189989): Evil is not the acquisition of power, but the expression of power.
 - [The Happiness Hypothesis<!--2006-->](https://www.goodreads.com/book/show/96884): Cross-level coherence. Shame. Adversity is essential during teen years, detrimental any other time. Sense making.
 - [A Guide to the Good Life<!--2008-->](https://www.goodreads.com/book/show/5617966): An introduction to Stoic thinking.
 - [The Stoic Challenge<!--2019-->](https://www.goodreads.com/book/show/43726564): The stoic reframes all setbacks as tests from the stoic gods. The point of reframing is not to suffer setbacks while remaining calm. The point is to experience setbacks without suffering.
-- [Four Thousand Weeks<!--2021-->](https://www.goodreads.com/book/show/54785515): <details><summary>
-We make ourselves busy to numb ourselves to ourselves. Task oriented vs timeline oriented. Procrastination: we can't fail at what we don't start. Labor-saving devices don't save time, since standards rise to offset benefits. The Efficiency Trap: becoming more efficient increases demands that offsets any benefits.</summary> 
-Existential angst leads people to pack their lives with as much experience as possible. Convenience removes the benefits of friction: social ties in community; less likely to make frivolous purchases. Human existence is defined by its finitude. All decisions are radically limited: history constrains what decisions are possible; to decide anything is to give up the infinite alternatives. To avoid existential angst we seek distraction and busyness. Encountering death produces bright sadness, stubborn gladness, sober joy. Finite is depressing compared to infinite, but joyful compared to zero. The joy of missing out. Pay yourself first. Limit your work in progress. Resist the allure of middling priorities. Devoting our full attention to the experience of a task we judge unpleasant can neutralize the experience of suffering. Worrying is the activity of repetitiously contemplating and failing to find how to make the future more secure. Don't use people instrumentally. Don't use digital services (e.g. buy things online). Go for walks. Have hobbies that are embarrassing (pointless, no skill development, no achievements). All technological efficiencies frustrate us because they heighten the awareness that our time is limited. Societal impatience (e.g. email response time). Increasing impatience makes us inclined to interruption and unable to read. Workaholics and alcoholics are both attempting to exert a level of control over their emotions that can never be attained. When we finally admit to ourselves that we don't control time, we lose frustration, and we gain patience and the ability to appreciate and take on challenge. Reseting the tempo (watch art for 3 hours). If you're able to tolerate the discomfort of not knowing, the perfect solution will reveal itself. Three principles of patience: develop a taste for having problems; embrace radical incrementalism; originality lies on the far side of unoriginality. Time is only valuable when it's spent with other people. People think incorrectly that social independence produces freedom and happiness; social regulation is what actually produces happiness. Cosmic insignificance therapy. The end of hope can be motivational; it can give you the freedom to focus on a small number of things that matter.
-  </details> 
 <!--
 - [The Socratic Method<!---2021->](https://www.goodreads.com/book/show/57185177): Tools for improving how you think.
 -->
@@ -49,7 +223,6 @@ Avoid needless cruelty. Utilitarianism. Hedonism. Integrity. Deontology: followi
 <!--
 - [How to Survive the Modern World<!---2022->](https://www.goodreads.com/book/show/59228581)
 -->
-- [Meditations for Mortals<!--2024-->](https://www.goodreads.com/book/show/205363955): Befriend your rats. Other people's negative emotions are ultimately a problem that belongs to them. Start from sanity.
 <!--
 - [The Grasshopper](https://www.amazon.com/dp/???): There are no conceptual truths. Only empirical tests can reveal truth. Concepts don't have sharp edges. There is no supreme good. Overcoming challenge is a good. Love of challenge is a good.
 - [Games: Agency As Art](https://www.amazon.com/dp/???): Achievement play vs striving play. Aesthetic harmony. Practical goals. Constraints, rules, goals, environment, obstacles. Games provide aesthetic harmony with clear shared goals. Games provide a moral challenge if we expect clear easily measured goals in real life.
@@ -80,7 +253,6 @@ Avoid needless cruelty. Utilitarianism. Hedonism. Integrity. Deontology: followi
 <!--
 - [Moneyball<!--2003->](https://www.goodreads.com/book/show/1301)
 -->
-- [The Year of Magical Thinking<!--2005-->](https://www.goodreads.com/book/show/7815)
 <!--
 - [What I Talk About When I Talk About Running<!--2008->](https://www.goodreads.com/book/show/2195464): Pain is inevitable, suffering is optional. Do not mix friends, and work, and sex. Run every day to compensate for the toxicity of writing.
 - [How to Fail at Almost Everything and Still Win Big<!--2013->](https://www.goodreads.com/book/show/17859574): <details><summary>
@@ -123,28 +295,11 @@ Response to drug validates identity of addict. Mental illness is a means for ins
 
   - [Democracy Needs Religion<!--2022-->](https://www.goodreads.com/book/show/62235380)
   - [The Trading Game<!--2024-->](https://www.goodreads.com/book/show/188543465)
-  - [The Certainty Illusion<!--2025-->](https://www.goodreads.com/book/show/213045545): hype, predatory journals, fake news, health halos, fake reviews.
 
 - The Fragile Millennials
   - [The Coddling of the American Mind<!--2018-->](https://www.goodreads.com/book/show/36556202): The 3 Great Untruths: what doesn't kill you makes you weaker, always trust your feelings, and life is a battle between good people and evil people. Minimize screen time, maximize unsupervised outdoor play.
 
 - The Loss of Attention
-  - [The Shallows<!--2010-->](https://www.goodreads.com/book/show/9778945):<details><summary>
-The internet degrades our reason, memory, perception and emotions, even as it makes us feel like we're more intelligent.</summary> 
-Quiet breaks vs distraction: calculator, links, video, sound, animation, illustration. Plasticity: internet shapes the brain in 5 hours. Hippocampus: short-term memory, long-term memory (focus, repetition, intellectual or emotional engagement). Google search algorithm, web pages, eye tracking, skimming, Taylorism. Smartphones: supernormal stimulus (pleasurable, novel or unexpected, personally relevant, emotionally engaging), proximity, misattribution and delusions of intelligence, loss of empathy and compassion. Letter writing, email, text: narrowing of expressiveness and loss of eloquence.
-  </details> 
-
-  - [Irresistible <!--2017-->](https://www.goodreads.com/book/show/30962055)<details><summary>
-Addiction is rooted in the systems created by evolution in humans to seek out mates, raise children, and to seek the comfort of friends when distressed. This results in a capacity to persist in the face of negative outcomes, and to be motivated to seek behaviors that mitigate distress, even if those behaviors are unpleasant, or have long-term negative consequences.</summary> 
-In the trigger, routine, reward cycle: you must identify the unmet psychological need to understand what behavior to substitute in for the routine, or there's no hope to break the addiction cycle. No distinction substance abuse and behavioral addiction. People relapse when they're at the their best because they think they're not vulnerable. Once the dopamine pathway is laid down, then triggers will consistently motivate the behavior. To break the addiction, it's essential to change environment so that triggers are never encountered. Gamification is very motivating, but it destroys internal motivation.
-  </details> 
-
-  - [Digital Minimalism<!--2019-->](https://www.goodreads.com/book/show/40672036): We are losing the capacity for solace. High quality leisure. **Renunciation** creates more well being than the benefits of what is being renounced. This is only true if the person renouncing has a clear picture of what they value, and how the act of renunciation is optimizing for what they value.
-  - [Stolen Focus<!--2022-->](https://www.goodreads.com/book/show/57933306):<details><summary>
-Decreasing attention is due to rise of information. Surveillance capitalism. Cruel optimism. Charge for social media. Four-day work week. The right to disconnect.</summary> 
-Flow state. The medium is the message. Mind-wandering. Magicians can control a person's behavior without their awareness. Endless scroll. Recommendations. Style transfer. Abuse produces hypervigilance, which reduces attention.
-  </details> 
-
   - [**The Anxious Generation<!--2024-->**](https://www.goodreads.com/book/show/171681821): No smartphones before high school. No social media before 16. Phone-free schools. Far more unsupervised play and childhood independence.
 
 <!--
@@ -366,18 +521,8 @@ Google translation uses deep learning, not grammar. Deep learning is the emergen
   - [**Influence<!--1984-->**](https://www.goodreads.com/book/show/28815): Defense from reciprocation: distinguish between favor and compliance trick. Defense from consistency: follow your gut; tell person the trick they are employing; ask yourself if you would do the same thing if you could go back in time.
   - [**Never Split the Difference<!--2016-->**](https://www.goodreads.com/book/show/123857637): Tone. Mirroring. Tactical empathy. Labelling (it seems, it sounds, it looks). Speak directly to the negative (I'm an asshole). Move to "no".
 - Avoid self-deception
-  - [Sperm Wars<!--1964-->](https://www.goodreads.com/book/show/197073): We are built for opportunistic infidelity, and opportunistic rape. Homosexuality receives hostility, since it confers reproductive advantage.
-  - [The Red Queen<!--1993-->](https://www.goodreads.com/book/show/16176): How to account for sex? Answer: parasites. The cost of the brain is tremendous. The only advantage is the red queen race of sexual selection: humor and foreplay. Brains are like peacock's feathers: arbitrary, perverse, and conferring no relative advantage.
-  - [The Moral Animal<!--1994-->](https://www.goodreads.com/book/show/681941): Humans are built for self-deception.
-  - [The Handicap Principle<!--1997-->](https://www.goodreads.com/book/show/885547): An explanation of waste in animal behavior. Altruism is a means of expressing social rank.
   - [The Robot's Rebellion<!--2004-->](https://www.goodreads.com/book/show/700096): Cognitive dissonance arises from the conflict between the organism and the replicators (genes and memes). Reason is the organism's defense against replicators.
-  - [The Scout Mindset<!--2021-->](https://www.goodreads.com/book/show/42041926): <details><summary>
-Noticing bias: actually imagine counterfactual worlds. An accurate picture of your odds helps you choose between goals. Motivation without self-deception: identify those things worth pursing even when failure is likely.</summary> 
-Focus on facts, not opinions. Thought experiments: double standard test, outsider test, conformity test, selective skeptic test, status quo bias test. How sure are you: the equivalent bet test. Coping with reality: make a plan; notice silver linings; focus on a different goal; things could be worse. Accepting variance gives you equanimity. Admit when you're wrong. See current belief as temporary, uncertain and constantly under assessment and improving. Lean in to confusion. Admit uncertainty. Hold your identity lightly.
-  </details> 
 
-- Seek meaning, not happiness
-  - [Stumbling on Happiness<!--2006-->](https://www.goodreads.com/book/show/56627): On the futility of pursuing happiness.
 - Cultivate strong relationships
   - [Give and Take<!--2013-->](https://www.goodreads.com/book/show/16158498): <details><summary>
 The happiest and unhappiest people are both Givers. The unhappy ones give to everyone. The happy ones do not give to Takers. The Golden Rule: give to everyone, but cutoff Takers once you identify them.</summary> 
