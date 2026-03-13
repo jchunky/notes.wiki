@@ -89,13 +89,13 @@ Timing is often the biggest component of success; try different things until you
   </details> 
 -->
 <!--
-- [Hillbilly Elegy<!--2016-->](https://www.goodreads.com/book/show/27161156)
-- [Can't Hurt Me<!--2018-->](https://www.goodreads.com/book/show/41721428): All negative experience callouses the mind. You choose whether it creates bitterness or resilience.
+- [Hillbilly Elegy<!--2016->](https://www.goodreads.com/book/show/27161156)
+- [Can't Hurt Me<!--2018->](https://www.goodreads.com/book/show/41721428): All negative experience callouses the mind. You choose whether it creates bitterness or resilience.
 -->
 - [Educated<!--2018-->](https://www.goodreads.com/book/show/35133922)
 - [Between Two Kingdoms<!--2021-->](https://www.goodreads.com/book/show/50743767)
 <!--
-- [The Message<!--2023-->](https://www.goodreads.com/book/show/210943364)
+- [The Message<!--2023->](https://www.goodreads.com/book/show/210943364)
 -->
 <!--
 - [Words of the Dragon<!--1997->](https://www.goodreads.com/book/show/???)
