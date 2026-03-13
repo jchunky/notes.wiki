@@ -22,6 +22,7 @@ Assess the ethical value of all habits. Change your motivation to align with eth
 Think deeply, make pictures, name things, strip away until only the essential is left and identified. The Stoics held that virtue was knowledge. Wisdom is knowledge of good and bad; courage is knowledge of what to fear and what not to fear; moderation is knowledge of what to pursue and what to avoid; justice is knowledge of what to give or what not to give others.
   </details>
 - [Finite and Infinite Games<!--1986-->](https://www.goodreads.com/book/show/189989): Evil is not the acquisition of power, but the expression of power.
+- [The Happiness Hypothesis<!--2006-->](https://www.goodreads.com/book/show/96884): Cross-level coherence. Shame. Adversity is essential during teen years, detrimental any other time. Sense making.
 - [A Guide to the Good Life<!--2008-->](https://www.goodreads.com/book/show/5617966): An introduction to Stoic thinking.
 - [The Stoic Challenge<!--2019-->](https://www.goodreads.com/book/show/43726564): The stoic reframes all setbacks as tests from the stoic gods. The point of reframing is not to suffer setbacks while remaining calm. The point is to experience setbacks without suffering.
 - [Four Thousand Weeks<!--2021-->](https://www.goodreads.com/book/show/54785515): <details><summary>
@@ -368,7 +369,6 @@ Focus on facts, not opinions. Thought experiments: double standard test, outside
 
 - Seek meaning, not happiness
   - [Stumbling on Happiness<!--2006-->](https://www.goodreads.com/book/show/56627): On the futility of pursuing happiness.
-  - [The Happiness Hypothesis<!--2006-->](https://www.goodreads.com/book/show/96884): Cross-level coherence. Shame. Adversity is essential during teen years, detrimental any other time. Sense making.
 - Cultivate strong relationships
   - [Give and Take<!--2013-->](https://www.goodreads.com/book/show/16158498): <details><summary>
 The happiest and unhappiest people are both Givers. The unhappy ones give to everyone. The happy ones do not give to Takers. The Golden Rule: give to everyone, but cutoff Takers once you identify them.</summary> 
