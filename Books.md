@@ -228,6 +228,16 @@ Flow state. The medium is the message. Mind-wandering. Magicians can control a p
 The Anxious Generation: No smartphones before high school. No social media before 16. Phone-free schools. Far more unsupervised play and childhood independence.
 -->
 
+### Persuasion / negotiation tactics
+- [Influence<!--1984->](https://www.goodreads.com/book/show/28815)
+- [Made to Stick<!--2006->](https://www.goodreads.com/book/show/69242)
+- [Never Split the Difference<!--2016->](https://www.goodreads.com/book/show/123857637)
+<!--
+Influence: Defense from reciprocation: distinguish between favor and compliance trick. Defense from consistency: follow your gut; tell person the trick they are employing; ask yourself if you would do the same thing if you could go back in time.
+Never Split the Difference: Tone. Mirroring. Tactical empathy. Labelling (it seems, it sounds, it looks). Speak directly to the negative (I'm an asshole). Move to "no".
+Made to Stick: How to present ideas in a compelling manner.
+-->
+
 ### Biography 
 - [The Autobiography of Benjamin Franklin<!--1791-->](https://www.goodreads.com/book/show/52309)
 - [Surely You're Joking, Mr. Feynman<!--1985-->](https://www.goodreads.com/book/show/35167685)
@@ -531,8 +541,6 @@ Google translation uses deep learning, not grammar. Deep learning is the emergen
   </details> 
 - Avoid deception
   - [Games Criminals Play<!--1981->](https://www.goodreads.com/book/show/156800): In any interaction, the person with the strongest agenda and preparation will determine the outcome. Any time you feel like you can't talk to someone (because of embarrassment or fear), you should immediately talk to someone to gain perspective and insight.
-  - [**Influence<!--1984->**](https://www.goodreads.com/book/show/28815): Defense from reciprocation: distinguish between favor and compliance trick. Defense from consistency: follow your gut; tell person the trick they are employing; ask yourself if you would do the same thing if you could go back in time.
-  - [**Never Split the Difference<!--2016->**](https://www.goodreads.com/book/show/123857637): Tone. Mirroring. Tactical empathy. Labelling (it seems, it sounds, it looks). Speak directly to the negative (I'm an asshole). Move to "no".
 - Avoid self-deception
   - [The Robot's Rebellion<!--2004->](https://www.goodreads.com/book/show/700096): Cognitive dissonance arises from the conflict between the organism and the replicators (genes and memes). Reason is the organism's defense against replicators.
 
@@ -730,7 +738,6 @@ How to choose constraints: mutability, minimal change, consistency. How to refra
 - [Thinking, Fast and Slow](https://www.goodreads.com/book/show/???)
 ### Communication
 - [Words in Context<!--1973->](https://www.goodreads.com/book/show/277978): Boundaries in the semantic landscape are, for the most part, arbitrary.
-- [Made to Stick<!--2006->](https://www.goodreads.com/book/show/69242): How to present ideas in a compelling manner.
 - Write well
   - [The Elements of Style<!--1918->](https://www.goodreads.com/book/show/33514): Writing style guide.
   - [On Writing Well<!--1976->](https://www.goodreads.com/book/show/53343): Write for yourself.
