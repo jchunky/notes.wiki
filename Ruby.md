@@ -18,10 +18,10 @@
 -->
 
 ### Gems
-- [object_oculus](https://github.com/jchunky/object_oculus)
 - [rubocop](https://github.com/rubocop-hq/rubocop)
 <!--
 - [guard](https://github.com/guard/guard)
+- [object_oculus](https://github.com/jchunky/object_oculus)
 - [reek](https://github.com/troessner/reek)
   - [Code Smells](https://github.com/troessner/reek/blob/master/docs/Code-Smells.md)
 -->
