@@ -17,9 +17,9 @@
 - [RubyMonk](https://rubymonk.com/)
 -->
 
+<!--
 ### Gems
 - [rubocop](https://github.com/rubocop-hq/rubocop)
-<!--
 - [guard](https://github.com/guard/guard)
 - [object_oculus](https://github.com/jchunky/object_oculus)
 - [reek](https://github.com/troessner/reek)
