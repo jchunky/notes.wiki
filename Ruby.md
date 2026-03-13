@@ -172,8 +172,9 @@
   - [Rails 7 Demo Featuring Live Events Using Redis](https://www.youtube.com/watch?v=mpWFrUwAN88)
   - [Using Importmaps in Rails 7 to use JS with no transpilation/node](https://www.youtube.com/watch?v=k73LKxim6tw)
 -->
-<!--
 - AI  
+  - [From IDEs to AI Agents with Steve Yegge](https://www.youtube.com/watch?v=aFsAOu2bgFk)
+<!--
   - [Introduction to Developing with AI Assistants](https://www.epicweb.dev/tutorials/ai-assistants/real-world-examples/introduction-to-developing-with-ai-assistants)
 -->
 - Modeling
