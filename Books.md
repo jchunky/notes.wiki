@@ -68,9 +68,9 @@ Therefore:
 
 ### 5. Life is short and fragile
 
+- [The Year of Magical Thinking<!--2005-->](https://www.goodreads.com/book/show/7815)
 - [Four Thousand Weeks<!--2021-->](https://www.goodreads.com/book/show/54785515)
 - [Meditations for Mortals<!--2024-->](https://www.goodreads.com/book/show/205363955)
-- [The Year of Magical Thinking<!--2005-->](https://www.goodreads.com/book/show/7815)
 
 You only get a small number of:
 
