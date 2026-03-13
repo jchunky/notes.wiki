@@ -200,7 +200,7 @@ The Moral Animal: Humans are built for self-deception.
 The Handicap Principle: An explanation of waste in animal behavior. Altruism is a means of expressing social rank.
 -->
 
-### Bias and epistemology
+### Clear thinking
 - [Stumbling on Happiness<!--2006-->](https://www.goodreads.com/book/show/56627)
 - [The Scout Mindset<!--2021-->](https://www.goodreads.com/book/show/42041926)
 - [The Certainty Illusion<!--2025-->](https://www.goodreads.com/book/show/213045545)
@@ -213,7 +213,7 @@ Focus on facts, not opinions. Thought experiments: double standard test, outside
 The Certainty Illusion: hype, predatory journals, fake news, health halos, fake reviews.
 -->
 
-### Attention
+### Attention and modern technology
 - [The Shallows<!--2010-->](https://www.goodreads.com/book/show/9778945)
 - [Irresistible <!--2017-->](https://www.goodreads.com/book/show/30962055)
 - [Digital Minimalism<!--2019-->](https://www.goodreads.com/book/show/40672036)
