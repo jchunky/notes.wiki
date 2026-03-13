@@ -243,10 +243,7 @@ Avoid needless cruelty. Utilitarianism. Hedonism. Integrity. Deontology: followi
 <!--
 : If you don't say "no", your body will do so in the form of illness.
 -->
-- [The Body Keeps the Score<!--2014-->]
-<!--
-(https://www.goodreads.com/book/show/18693771)
--->
+- [The Body Keeps the Score<!--2014-->](https://www.goodreads.com/book/show/18693771)
 - [Why We Sleep<!--2017-->](https://www.goodreads.com/book/show/34466963)
 <!--
 : Sleep 7 hours. Turn down the lights. No computer in the bedroom. Set a 10pm alarm to turn off lights. Each night of bad sleep is permanent harm. **Nature has no defense against sleep deprivation.**
