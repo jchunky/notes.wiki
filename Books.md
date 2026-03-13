@@ -229,9 +229,9 @@ The Anxious Generation: No smartphones before high school. No social media befor
 -->
 
 ### Persuasion / negotiation tactics
-- [Influence<!--1984->](https://www.goodreads.com/book/show/28815)
-- [Made to Stick<!--2006->](https://www.goodreads.com/book/show/69242)
-- [Never Split the Difference<!--2016->](https://www.goodreads.com/book/show/123857637)
+- [Influence<!--1984-->](https://www.goodreads.com/book/show/28815)
+- [Made to Stick<!--2006-->](https://www.goodreads.com/book/show/69242)
+- [Never Split the Difference<!--2016-->](https://www.goodreads.com/book/show/123857637)
 <!--
 Influence: Defense from reciprocation: distinguish between favor and compliance trick. Defense from consistency: follow your gut; tell person the trick they are employing; ask yourself if you would do the same thing if you could go back in time.
 Never Split the Difference: Tone. Mirroring. Tactical empathy. Labelling (it seems, it sounds, it looks). Speak directly to the negative (I'm an asshole). Move to "no".
