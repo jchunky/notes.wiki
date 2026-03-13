@@ -714,18 +714,26 @@ It is essential for creating an environment that does not avoid conflict to name
 -->
 
 ### Parenting
+- [The Read-Aloud Handbook<!--1982-->](https://www.goodreads.com/book/show/11089): Read to your child every day.
+- [**Mindset<!--2006-->**](https://www.goodreads.com/book/show/40745): Growth mindset vs fixed mindset. The consequences of calling your child "smart".
+- [How to Raise a Wild Child<!--2015-->](https://www.goodreads.com/book/show/22749747): This book made me appreciate the importance of getting outside every day with the kids.
+- [**Grit<!--2016-->**](https://www.goodreads.com/book/show/27213329): How to cultivate persistence and hard work.
+- [Good Inside<!--2022-->](https://www.goodreads.com/book/show/59627738):<details><summary>
+It's the child's job to express strong emotions. It's the parent's job to validate, express empathy, and to enforce boundaries. Repair after tough moments. Apologize on the child's behalf. Tell the truth.</summary> 
+Most Generous Interpretation. Understanding vs convincing. Focus on internal world, not external behavior. Curious and accepting of another person's perspective. Two things are true. Feelings part of brain is fully developed, but self-regulation part isn't fully developed until the twenties. Boundaries are what we do, not what we tell children not to do. Validation. Empathy. Grounded vs reactive. Repair: say sorry, what happened, what you wish you had done differently, and what you will do going forward. Happiness vs resilience. Anxiety is the intolerance of discomfort. Name and tolerate a wide range of emotions in children. General goal or principle. Support, not solve. Tolerate, not escape. Tell the truth: confirm perceptions, honor the question, label what you don't know, focus on how instead of what. Breathe: belly breathe, long out breaths, label thoughts. Practice self-care.
+  </details> 
+<!--
 - Spend time outside every day
-  - [How to Raise a Wild Child<!--2015-->](https://www.goodreads.com/book/show/22749747): This book made me appreciate the importance of getting outside every day with the kids.
-  - [Let Them Eat Dirt<!--2016-->](https://www.goodreads.com/book/show/29467161): Exposure to bacteria and microbes are essential for healthy digestive and immune system development.
+  - [Let Them Eat Dirt<!--2016->](https://www.goodreads.com/book/show/29467161): Exposure to bacteria and microbes are essential for healthy digestive and immune system development.
 - Read to your child every day
-  - [The Read-Aloud Handbook<!--1982-->](https://www.goodreads.com/book/show/11089): Read to your child every day.
-  - [Igniting a Passion for Reading<!--2009-->](https://www.goodreads.com/book/show/6798354): How to have children fall in love with books, and how to have them develop in their ability to think and talk about books.
-  - [The Read-Aloud Family<!--2018-->](https://www.goodreads.com/book/show/36575805): <details><summary>
+  - [Igniting a Passion for Reading<!--2009->](https://www.goodreads.com/book/show/6798354): How to have children fall in love with books, and how to have them develop in their ability to think and talk about books.
+  - [The Read-Aloud Family<!--2018->](https://www.goodreads.com/book/show/36575805): <details><summary>
 Read for pleasure. Spend time with kids. Lighter books are fine. Let them fidget. No right answers. Focus on questions, not answers. Reading journals. Ten questions: desire, decisions, like, most, remind, fear, change, surprised, reminds of you, remember. Read slower. Repetition. Avoid beginning readers. </summary> 
 Reference stories, create memories. Stories give children practice in being brave. Read picture books even when the child is older. Age 8-12: read-aloud more, read different genres.
   </details>
 - Parent as servant leader
-  - [The Continuum Concept<!--1975-->](https://www.goodreads.com/book/show/331046): An account of how the Yequana South American Indians raise their children. The Yequana hold their children continuously for the first year. They don't protect their children, and they don't coerce or make decisions for their children. The impact of these behaviors on the children is remarkable.
+  - [The Continuum Concept<!--1975->](https://www.goodreads.com/book/show/331046): An account of how the Yequana South American Indians raise their children. The Yequana hold their children continuously for the first year. They don't protect their children, and they don't coerce or make decisions for their children. The impact of these behaviors on the children is remarkable.
+-->
 <!--
   - [NurtureShock<!--2009->](https://www.goodreads.com/book/show/6496815): Teen rebellion: arguing vs lying. Teaching discipline: plan, verbalize, comparisons, spot errors, play prompts.
   - [No-Drama Discipline<!--2014->](https://www.goodreads.com/book/show/40873423):<details><summary>
@@ -735,14 +743,6 @@ Three mindsight outcomes: insight (help kids understand their own feelings and t
 
   - [What Great Parents Do<!--2016->](https://www.goodreads.com/book/show/26891488): A ton of tips and mental models to reframe parenting from controller to servant leader.
 -->
-- Cultivate a growth mindset
-  - [**Mindset<!--2006-->**](https://www.goodreads.com/book/show/40745): Growth mindset vs fixed mindset. The consequences of calling your child "smart".
-  - [**Grit<!--2016-->**](https://www.goodreads.com/book/show/27213329): How to cultivate persistence and hard work.
-  - [Good Inside<!--2022-->](https://www.goodreads.com/book/show/59627738):<details><summary>
-It's the child's job to express strong emotions. It's the parent's job to validate, express empathy, and to enforce boundaries. Repair after tough moments. Apologize on the child's behalf. Tell the truth.</summary> 
-Most Generous Interpretation. Understanding vs convincing. Focus on internal world, not external behavior. Curious and accepting of another person's perspective. Two things are true. Feelings part of brain is fully developed, but self-regulation part isn't fully developed until the twenties. Boundaries are what we do, not what we tell children not to do. Validation. Empathy. Grounded vs reactive. Repair: say sorry, what happened, what you wish you had done differently, and what you will do going forward. Happiness vs resilience. Anxiety is the intolerance of discomfort. Name and tolerate a wide range of emotions in children. General goal or principle. Support, not solve. Tolerate, not escape. Tell the truth: confirm perceptions, honor the question, label what you don't know, focus on how instead of what. Breathe: belly breathe, long out breaths, label thoughts. Practice self-care.
-  </details> 
-
 <!--
 - [1-2-3 Magic](https://www.goodreads.com/book/show/???): How to avoid throwing a tantrum yourself when your child is frustrating you. This book is less about discipline, and more about how you can allow your child to develop and take responsibility for their own behavior.
 - [Birth Story (Movie)](http://www.imdb.com/title/tt2395155): Origins of the modern midwifery movement in the United States.
