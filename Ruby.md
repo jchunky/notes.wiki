@@ -159,7 +159,7 @@
 -->
 - Refactoring  
   - [Organizing Rails code](https://www.youtube.com/watch?v=qdOXtWxy33U&t=186s)
-<--
+<!--
   - [Therapeutic Refactoring](https://www.youtube.com/watch?v=J4dlF0kcThQ) ([Code](https://github.com/jchunky/exos/blob/master/xyz/namer.rb))
   - [Overkill](https://www.youtube.com/watch?v=qLpvc5r6Bb0&t=17s) ([Code](https://exercism.org/tracks/ruby/exercises/bob))
   - [Succession](https://www.youtube.com/watch?v=59YClXmkCVM&t=118s) ([Code](https://exercism.org/tracks/ruby/exercises/food-chain))
