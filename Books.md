@@ -22,8 +22,6 @@ This removes the expectation that life *should* work out in a particular way.
 - [The Moral Animal<!--1994-->](https://www.goodreads.com/book/show/681941)
 - [The Handicap Principle<!--1997-->](https://www.goodreads.com/book/show/885547)
 
-Core ideas:
-
 Human behavior is shaped by:
 
 - status competition  
@@ -40,8 +38,6 @@ Many modern problems come from **Stone Age brains in modern environments**.
 - [Stumbling on Happiness<!--2006-->](https://www.goodreads.com/book/show/56627)
 - [The Scout Mindset<!--2021-->](https://www.goodreads.com/book/show/42041926)
 - [The Certainty Illusion<!--2025-->](https://www.goodreads.com/book/show/213045545)
-
-Core ideas:
 
 Humans are poor at:
 
@@ -60,8 +56,6 @@ So the goal becomes **intellectual humility and curiosity**.
 - [Digital Minimalism<!--2019-->](https://www.goodreads.com/book/show/40672036)
 - [Stolen Focus<!--2022-->](https://www.goodreads.com/book/show/57933306)
 
-Core ideas:
-
 Modern systems compete aggressively to capture attention.
 
 Therefore:
@@ -77,8 +71,6 @@ Therefore:
 - [Four Thousand Weeks<!--2021-->](https://www.goodreads.com/book/show/54785515)
 - [Meditations for Mortals<!--2024-->](https://www.goodreads.com/book/show/205363955)
 - [The Year of Magical Thinking<!--2005-->](https://www.goodreads.com/book/show/7815)
-
-Core ideas:
 
 You only get a small number of:
 
