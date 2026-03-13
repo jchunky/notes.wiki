@@ -218,11 +218,12 @@ Three advantages Harari doesn't mention:
 Fluid intelligence vs crystalized intelligence. Success addiction. Lists give a dopamine hit and create attachment. The reverse bucket list: identify the things you crave, but do not contribute to well-being and happiness (money, power, pleasure, fame). Pay attention to smaller and smaller things.</summary> 
 Friendship hierarchy: friendship based on utility; based on pleasure; based on willing each other's well-being and a shared love for something good an virtuous that is outside either of you. Successful people are good at marginal thinking: making sure each hour is spent on its best use at the moment. The trouble is that this always marginalizes the things in life that don't have a clear payoff in the short run--like **relationships**. Think about what you want for other people. Honesty, compassion, faith. Invest in others to cultivate what you want for them. Four stages of life: learn; ambition; relinquish attachments, focus on the spiritual; bliss. Weakness can become a strength because it can become a source of human connection. Suffering lowers happiness, but has the potential to increase meaning. Use things. Love people. Worship the divine.
   </details>
-
-- [How to Be Perfect<!--2022-->](https://www.goodreads.com/book/show/58484901): <details><summary>
+<!--
+- [How to Be Perfect<!--2022->](https://www.goodreads.com/book/show/58484901): <details><summary>
 The big 3: virtue ethics, deontology, utilitarianism. Virtuous people are flourishing. The path to becoming virtuous is to practice virtue...habituation. Every virtue must be in balance: no deficit, no excess. Be pliable: constant learning, constant trying, constant searching. Practicing virtue makes us flexible, inquisitive, adaptable, and better people.</summary> 
 Avoid needless cruelty. Utilitarianism. Hedonism. Integrity. Deontology: following the right rules = acting morally (regardless of the outcome). The categorical imperative: act only according to that maxim whereby you can, at the same time, will that it should become a universal law. The **practical imperative:** act so that you treat humanity, whether in your own person or in that of another, always as an end and never as a means only. Contractualism: adopt rules that no one would veto. Beyond contractualism: be considerate. Ubuntu: a person is a person through other people. Moral exhaustion. Existentialism: life is absurd, own decisions, make decisions in the presence of others. Apologize. Forgive. Know thyself. Nothing in excess.
   </details>
+-->
 <!--
 - [How to Survive the Modern World<!---2022->](https://www.goodreads.com/book/show/59228581)
 -->
