@@ -122,7 +122,10 @@ Decreasing attention is due to rise of information. Surveillance capitalism. Cru
 Flow state. The medium is the message. Mind-wandering. Magicians can control a person's behavior without their awareness. Endless scroll. Recommendations. Style transfer. Abuse produces hypervigilance, which reduces attention.
   </details> 
 -->
-
+- [The Anxious Generation<!--2024-->](https://www.goodreads.com/book/show/171681821)
+<!--
+: No smartphones before high school. No social media before 16. Phone-free schools. Far more unsupervised play and childhood independence.
+-->
 Core ideas:
 
 Modern systems compete aggressively to capture attention.
@@ -299,8 +302,6 @@ Response to drug validates identity of addict. Mental illness is a means for ins
 - The Fragile Millennials
   - [The Coddling of the American Mind<!--2018-->](https://www.goodreads.com/book/show/36556202): The 3 Great Untruths: what doesn't kill you makes you weaker, always trust your feelings, and life is a battle between good people and evil people. Minimize screen time, maximize unsupervised outdoor play.
 
-- The Loss of Attention
-  - [**The Anxious Generation<!--2024-->**](https://www.goodreads.com/book/show/171681821): No smartphones before high school. No social media before 16. Phone-free schools. Far more unsupervised play and childhood independence.
 
 <!--
   - [Saving Talk Therapy<!--2018->](https://www.goodreads.com/book/show/33198915)
