@@ -17,9 +17,9 @@ This removes the expectation that life *should* work out in a particular way.
 
 ### 2. Humans are evolved animals
 
-- [Sperm Wars<!--1964-->](https://www.goodreads.com/book/show/197073)
 - [The Red Queen<!--1993-->](https://www.goodreads.com/book/show/16176)
 - [The Moral Animal<!--1994-->](https://www.goodreads.com/book/show/681941)
+- [Sperm Wars<!--1996-->](https://www.goodreads.com/book/show/197073)
 - [The Handicap Principle<!--1997-->](https://www.goodreads.com/book/show/885547)
 
 Human behavior is shaped by:
