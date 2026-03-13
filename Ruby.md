@@ -1,8 +1,8 @@
+<!--
 ### Practice
 - [Codecademy](http://www.codecademy.com)
 - [Exercism](http://exercism.org/)
 - [LeetCode](https://leetcode.com/)
-<!--
 - [Advent of Code](https://adventofcode.com/)
 - [CodeCombat](http://codecombat.com)
 - [Code School](https://www.codeschool.com/)
@@ -26,10 +26,10 @@
   - [Code Smells](https://github.com/troessner/reek/blob/master/docs/Code-Smells.md)
 -->
 
+<!--
 ### Katas
 - [Refactoring Guide](https://github.com/jchunky/refactoring_guide)
 - [Refactoring a Test](https://github.com/jchunky/refactoring_a_test)
-<!--
 - [Alphanumeric Sort](https://github.com/jchunky/alphanumeric-sort)
 - [Bowling Game](https://github.com/jchunky/bowling_game_kata)
 - [Emily Bache: Refactoring Katas](https://github.com/emilybache)
