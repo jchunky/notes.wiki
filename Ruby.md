@@ -174,14 +174,14 @@
   - [Rails 7 Demo Featuring Live Events Using Redis](https://www.youtube.com/watch?v=mpWFrUwAN88)
   - [Using Importmaps in Rails 7 to use JS with no transpilation/node](https://www.youtube.com/watch?v=k73LKxim6tw)
 -->
+- Modeling
+  - [Building Models Quickly and Carefully](https://www.youtube.com/watch?v=ty7sV6Zp790&t=40s)
+  - [Modeling on the Right Side of the Brain by Nicholas Henry](https://www.youtube.com/watch?v=ABIvpz50cKU)
 - AI  
   - [From IDEs to AI Agents with Steve Yegge](https://www.youtube.com/watch?v=aFsAOu2bgFk)
 <!--
   - [Introduction to Developing with AI Assistants](https://www.epicweb.dev/tutorials/ai-assistants/real-world-examples/introduction-to-developing-with-ai-assistants)
 -->
-- Modeling
-  - [Building Models Quickly and Carefully](https://www.youtube.com/watch?v=ty7sV6Zp790&t=40s)
-  - [Modeling on the Right Side of the Brain by Nicholas Henry](https://www.youtube.com/watch?v=ABIvpz50cKU)
  
 <!--
 - [Boundaries by Gary Bernhardt](https://www.destroyallsoftware.com/talks/boundaries)
