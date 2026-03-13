@@ -405,19 +405,21 @@ How you handle your differences is more important that finding your similarities
 -->
 
 ### Productivity
+<!--
 - Create a wealth of attention
-  - [Digital Minimalism<!--2019-->](https://www.goodreads.com/book/show/40672036): We are losing the capacity for solace. High quality leisure. **Renunciation** creates more well being than the benefits of what is being renounced. This is only true if the person renouncing has a clear picture of what they value, and how the act of renunciation is optimizing for what they value.
-  - [Dopamine Nation<!--2021-->](https://www.goodreads.com/book/show/55723020): <details><summary>
+  - [Digital Minimalism<!--2019->](https://www.goodreads.com/book/show/40672036): We are losing the capacity for solace. High quality leisure. **Renunciation** creates more well being than the benefits of what is being renounced. This is only true if the person renouncing has a clear picture of what they value, and how the act of renunciation is optimizing for what they value.
+  - [Dopamine Nation<!--2021->](https://www.goodreads.com/book/show/55723020): <details><summary>
 Hedonism, the pursuit of pleasure for its own sake, leads to anhedonia, which is the inability to enjoy pleasure of any kind. Those prone to gambling addiction receive more dopamine when they lose. Loss chasing. Methamphetamine inhibits learning. </summary> 
 With prolonged and repeated exposure to pleasurable stimuli, our capacity to tolerate pain decreases, and our threshold for experiencing pleasure increases. Our brains are well-adapted to environments of scarcity, not abundance. Dopamine fasting. Data. Objectives. Problems. Abstinence. Mindfulness. Insight. Next steps. Experiment. **Self-binding.** Delay discounting. Addicts think of a future 9 days long; non-addicts think of a future 5 years long. Frequent intense natural highs can become addictive and produce anhedonia (e.g. sky diving). Intense pain can also be addictive and produce anhedonia. Small amounts of pain can make life more pleasurable (e.g. **cold showers**). Radical honesty. Awareness. Denial. Recounting our experiences gives us mastery over them. Denial is a disconnect in the brain between rewards centers and the higher cortical brain regions that allow us to narrate the events of our lives, appreciate consequences, and plan for the future. Radical honesty strengthens the prefrontal cortex, which is responsible for future planning, emotional regulation, and delayed gratification. Disclosure porn. Drunkalogues. Empathy without accountability is a shortsighted attempt to relieve suffering. Truth-telling and lying are contagious. Plenty mindset vs the scarcity mindset. Destructive shame vs prosocial shame is determined by the reaction of others towards the shameful behavior. Do people react with judgement or support? Sacrifice and stigma in religious institutions are effective at eliminating free riders.
   </details> 
 
-  - [Four Thousand Weeks<!--2021-->](https://www.goodreads.com/book/show/54785515): <details><summary>
+  - [Four Thousand Weeks<!--2021->](https://www.goodreads.com/book/show/54785515): <details><summary>
 We make ourselves busy to numb ourselves to ourselves. Task oriented vs timeline oriented. Procrastination: we can't fail at what we don't start. Labor-saving devices don't save time, since standards rise to offset benefits. The Efficiency Trap: becoming more efficient increases demands that offsets any benefits.</summary> 
 Existential angst leads people to pack their lives with as much experience as possible. Convenience removes the benefits of friction: social ties in community; less likely to make frivolous purchases. Human existence is defined by its finitude. All decisions are radically limited: history constrains what decisions are possible; to decide anything is to give up the infinite alternatives. To avoid existential angst we seek distraction and busyness. Encountering death produces bright sadness, stubborn gladness, sober joy. Finite is depressing compared to infinite, but joyful compared to zero. The joy of missing out. Pay yourself first. Limit your work in progress. Resist the allure of middling priorities. Devoting our full attention to the experience of a task we judge unpleasant can neutralize the experience of suffering. Worrying is the activity of repetitiously contemplating and failing to find how to make the future more secure. Don't use people instrumentally. Don't use digital services (e.g. buy things online). Go for walks. Have hobbies that are embarrassing (pointless, no skill development, no achievements). All technological efficiencies frustrate us because they heighten the awareness that our time is limited. Societal impatience (e.g. email response time). Increasing impatience makes us inclined to interruption and unable to read. Workaholics and alcoholics are both attempting to exert a level of control over their emotions that can never be attained. When we finally admit to ourselves that we don't control time, we lose frustration, and we gain patience and the ability to appreciate and take on challenge. Reseting the tempo (watch art for 3 hours). If you're able to tolerate the discomfort of not knowing, the perfect solution will reveal itself. Three principles of patience: develop a taste for having problems; embrace radical incrementalism; originality lies on the far side of unoriginality. Time is only valuable when it's spent with other people. People think incorrectly that social independence produces freedom and happiness; social regulation is what actually produces happiness. Cosmic insignificance therapy. The end of hope can be motivational; it can give you the freedom to focus on a small number of things that matter.
   </details> 
 
-  - [Slow Productivity<!--2024-->](https://www.goodreads.com/book/show/197773418): Do fewer things. Work at a natural pace. Obsess over quality.
+  - [Slow Productivity<!--2024->](https://www.goodreads.com/book/show/197773418): Do fewer things. Work at a natural pace. Obsess over quality.
+-->
 <!--
   - [How to Do Nothing<!--2019->](https://www.goodreads.com/book/show/42771901): Reframe: see that others may have a bad day or urgent needs. 3D Render. Digital news is context free: lacking connection to time and place. Self-discipline has no hope against the algorithms of social media; equally likely to use mindfulness to win against a chess AI. Manifest dismantling. Do-nothing farming.
   - [Supernormal Stimuli<!--2010->](https://www.goodreads.com/book/show/6905612): <details><summary>
@@ -435,21 +437,25 @@ The modern world is hyper-novel: we have created an environment where the pace o
 Long-standing cultural traits is adaptive evolution in service to the genes. The appendix is maladaptive in the modern world. Instincts can be overridden by culture and experience (e.g. smell of cheese). Pace of technological change means evolution cannot keep up (e.g. no detection of carbon monoxide). The modern world makes medical diagnosis difficult; consequently, doctors use drugs to treat symptoms. Reductionism, scientism, fake numeracy. Temper boom and bust with ritual feast and long periods of frugality. Do not optimize for a single value. Cannot optimize for both freedom and justice. Trade-offs in society: diminishing returns, unintended consequences, negative externalities, finite nature of resources. Obsession with growth. Regulation: hard to do well, costly, necessary, needs to be designed so it can't be gamed, a good example is safety in the air travel industry.
   </details> 
 -->
+<!--
 - Eliminate clutter
-  - [Getting Things Done<!--2001-->](https://www.goodreads.com/book/show/1633): The brain is a poor tool for holding to do lists.
-  - [The Life-Changing Magic of Tidying Up<!--2011-->](https://www.goodreads.com/book/show/22318578): Minimalism plus optimizing for joy.
-  - [Spark Joy<!--2016-->](https://www.goodreads.com/book/show/25899679): Optimize for joy. Most people have three categories: things you love, things you don't love, and things you have to keep. Marie Kondo refuses to accept the third category. This uncompromising attitude allows her to optimize for joy in creative and surprisingly effective ways.
-  - [The Bullet Journal Method<!--2018-->](https://www.goodreads.com/book/show/39071691): <details><summary>
+  - [Getting Things Done<!--2001->](https://www.goodreads.com/book/show/1633): The brain is a poor tool for holding to do lists.
+  - [The Life-Changing Magic of Tidying Up<!--2011->](https://www.goodreads.com/book/show/22318578): Minimalism plus optimizing for joy.
+  - [Spark Joy<!--2016->](https://www.goodreads.com/book/show/25899679): Optimize for joy. Most people have three categories: things you love, things you don't love, and things you have to keep. Marie Kondo refuses to accept the third category. This uncompromising attitude allows her to optimize for joy in creative and surprisingly effective ways.
+  - [The Bullet Journal Method<!--2018->](https://www.goodreads.com/book/show/39071691): <details><summary>
 Minimize number of words. One line per item. Habit tracking. Prefer concrete over abstract.</summary> 
 Success and improvement is empty and addictive if not connected to meaning and purpose. Pleasure used to be rare; now, it's a commodity. Contentedness is a byproduct of personal industry. Meaning is found in passion. Passion is found in curiosity. Safely indulge curiosity, try things on for size, without wasting time. Prefer small changes. Use the structure and urgency of time boxing to create flow. Focus on process, not goals/outcomes/achievements. Express gratitude: dig deep each day to find something new to be thankful for. Challenge yourself: what to learn, why, how, baby steps. Understand the value of mundane chores. Face challenge: 5 whys, brainstorm options, pick option based on enthusiasm, breakdown option into baby steps. Wabi-sabi: celebrate imperfection.
   </details>
+-->
 <!--
   - [Love Your Home Again<!--2022->](https://www.goodreads.com/book/show/60420666)
 -->
 - Read well
   - [How to Read a Book<!--1940-->](https://www.goodreads.com/book/show/567610): How to read non-fiction efficiently.
-  - [The Pleasures of Reading in an Age of Distraction<!--2011-->](https://www.goodreads.com/book/show/9859899): Read at whim. Enjoy trash without shame. Dislike great classics without shame. Some types of reading demand slow rumination and benefit from rereading. Invest in great works that you dislike now, but may enjoy later. The great digital skinner box.
-  - [You Are What You Read<!--2021-->](https://www.goodreads.com/book/show/55836295)
+<!--
+  - [The Pleasures of Reading in an Age of Distraction<!--2011->](https://www.goodreads.com/book/show/9859899): Read at whim. Enjoy trash without shame. Dislike great classics without shame. Some types of reading demand slow rumination and benefit from rereading. Invest in great works that you dislike now, but may enjoy later. The great digital skinner box.
+  - [You Are What You Read<!--2021->](https://www.goodreads.com/book/show/55836295)
+-->
 <!--
   - [The Child That Books Built<!--2002->](https://www.goodreads.com/book/show/1258388)
   - [The Well-Educated Mind<!--2003->](https://www.goodreads.com/book/show/86145): How to participate in the great human conversation. Keep a reading journal. Only write one sentence per chapter. Write a succinct and descriptive title for each book.
@@ -458,10 +464,12 @@ Read first chapter.</summary>
 Fact questions vs theme questions. Pre-read. Summarize each paragraph in the margins of the book. Keep a journal for new words. Mini-map: thesis, example of thesis, support thesis, attack thesis, different opinion of thesis. Plays: prologue, conflict, climax, epilogue. Natural sciences: highlight key words and ideas, translates technical terms into everyday language. Journalism: identify argument, facts, opinion. Poems: read aloud. Fiction: theme marking, images, characters. Humanities: translate technical terms into everyday language. Social sciences: trace theme, primary vs secondary facts.
   </details>
 -->
+<!--
 - Be intentional about your habits
-  - [The Miracle Morning<!--2012-->](https://www.goodreads.com/book/show/17166225): Keep a **metrics journal**. Develop self-awareness. Change your relationship with yourself to intentionally become the person you want to be.
-  - [Better Than Before<!--2015-->](https://www.goodreads.com/book/show/22889767): **Know thyself.** Do only once or every day.
-  - [**Atomic Habits<!--2018-->**](https://www.goodreads.com/book/show/40121378): Identity and habits form a feedback loop. Point and call: make all habits conscious. Inventory and evaluate all habits. Habit stacking. One space, one use. Social norms. Fall in love with boredom.
+  - [The Miracle Morning<!--2012->](https://www.goodreads.com/book/show/17166225): Keep a **metrics journal**. Develop self-awareness. Change your relationship with yourself to intentionally become the person you want to be.
+  - [Better Than Before<!--2015->](https://www.goodreads.com/book/show/22889767): **Know thyself.** Do only once or every day.
+  - [**Atomic Habits<!--2018->**](https://www.goodreads.com/book/show/40121378): Identity and habits form a feedback loop. Point and call: make all habits conscious. Inventory and evaluate all habits. Habit stacking. One space, one use. Social norms. Fall in love with boredom.
+-->
 <!--
   - [Eat That Frog<!--2001->](https://www.goodreads.com/book/show/95887): <details><summary>
 Success is a daily habit. Use technology to eliminate distraction. Always work on your most important challenge as the first thing every day.</summary> 
@@ -485,19 +493,21 @@ Envision the future four: self, social, skills, service. Have vision and consist
 - [You Are Not a Gadget](https://www.goodreads.com/book/show/???)
 -->
 
+<!--
 ### Self-Help
-- [Affluenza<!--2007-->](https://www.goodreads.com/book/show/48830): Have positive volition (not 'think positive'). Replace virus motives (with intrinsic ones). Be beautiful (not attractive). Be authentic (not sincere). Be vivacious (not hyperactive). Be playful (not game-playing).
-- [Contented Dementia<!--2088-->](https://www.goodreads.com/book/show/3963069): Don’t ask questions. Learn from them as the experts on their disability. Always agree with everything they say, never interrupting them.
-- [12 Rules for Life<!--2018-->](https://www.goodreads.com/book/show/30257963): How to live well? Take on the maximum responsibility you can bear.
-- [From Strength to Strength<!--2022-->](https://www.goodreads.com/book/show/58100575): <details><summary>
+- [Affluenza<!--2007->](https://www.goodreads.com/book/show/48830): Have positive volition (not 'think positive'). Replace virus motives (with intrinsic ones). Be beautiful (not attractive). Be authentic (not sincere). Be vivacious (not hyperactive). Be playful (not game-playing).
+- [Contented Dementia<!--2088->](https://www.goodreads.com/book/show/3963069): Don’t ask questions. Learn from them as the experts on their disability. Always agree with everything they say, never interrupting them.
+- [12 Rules for Life<!--2018->](https://www.goodreads.com/book/show/30257963): How to live well? Take on the maximum responsibility you can bear.
+- [From Strength to Strength<!--2022->](https://www.goodreads.com/book/show/58100575): <details><summary>
 Fluid intelligence vs crystalized intelligence. Success addiction. Lists give a dopamine hit and create attachment. The reverse bucket list: identify the things you crave, but do not contribute to well-being and happiness (money, power, pleasure, fame). Pay attention to smaller and smaller things.</summary> 
 Friendship hierarchy: friendship based on utility; based on pleasure; based on willing each other's well-being and a shared love for something good an virtuous that is outside either of you. Successful people are good at marginal thinking: making sure each hour is spent on its best use at the moment. The trouble is that this always marginalizes the things in life that don't have a clear payoff in the short run--like **relationships**. Think about what you want for other people. Honesty, compassion, faith. Invest in others to cultivate what you want for them. Four stages of life: learn; ambition; relinquish attachments, focus on the spiritual; bliss. Weakness can become a strength because it can become a source of human connection. Suffering lowers happiness, but has the potential to increase meaning. Use things. Love people. Worship the divine.
   </details>
-- [Let Them<!--2024-->](https://www.goodreads.com/book/show/216351768): <details><summary>
+- [Let Them<!--2024->](https://www.goodreads.com/book/show/216351768): <details><summary>
 Let them. Let me. Frame of reference. We're all eight year olds. Emotions are contagious. Let emotions rise and fall. Confront difficult situations, ride the emotional wave. Upward comparison, downward comparison. Jealousy as motivation.</summary> 
 You are not responsible for the emotional, financial, and physical support of other adults. Enabling is when you justify or support someone's problematic behaviors because you think you're helping them. Don't rescue people. Don't allow them to avoid consequences. Don't give them money without conditions. Create an environment that makes change and getting better easier. Start with what you value and what you want. Weigh regret vs resentment.
   </details>
-- [Meditations for Mortals<!--2024-->](https://www.goodreads.com/book/show/205363955): Befriend your rats. Other people's negative emotions are ultimately a problem that belongs to them. Start from sanity.
+- [Meditations for Mortals<!--2024->](https://www.goodreads.com/book/show/205363955): Befriend your rats. Other people's negative emotions are ultimately a problem that belongs to them. Start from sanity.
+-->
 <!--
 - [Don't Trust Your Gut<!--2022->](https://www.goodreads.com/book/show/58490565): <details><summary>
 What predicts romantic happiness? Whether people are happy with themselves before meeting their partner. Best partners: satisfaction with life, secure attachment style, conscientiousness, growth mindset. Happy couples are likely to be happy in the future. Unhappy couples are likely to be unhappy in the future.</summary> 
@@ -536,12 +546,14 @@ Big Five dimensions of personality: extraversion, agreeableness, conscientiousne
 - [Limitless<!--2020->](https://www.goodreads.com/book/show/???): Second-order thinking: longer chains of consequences across longer time periods. Exponential thinking: deep reframing of the problem, play 'what if' scenarios to generate creative alternatives, read, extrapolate.
 -->
 
+<!--
 ### Critical Thinking
-- [Human Nature After Darwin<!--1999-->](https://www.goodreads.com/book/show/1341360): An introduction to critical thinking.
-- [Good Strategy Bad Strategy<!--2011-->](https://www.goodreads.com/book/show/11721966): <details><summary>
+- [Human Nature After Darwin<!--1999->](https://www.goodreads.com/book/show/1341360): An introduction to critical thinking.
+- [Good Strategy Bad Strategy<!--2011->](https://www.goodreads.com/book/show/11721966): <details><summary>
 Strategy: a diagnosis, a guiding policy, and coherent action. Walmart redefined store to be a network. Walmart had a design of complementary policies that competitors could not benefit from if they did not understand and adopt the whole design.</summary> 
 US cold war strategy: use your relative advantages to impose out-of-proportion costs on the opposition and complicate their problems of competing with you. Bad strategy: fluff, failure to face the challenge, mistaking goals for strategy, bad strategic objectives. If you fail to identify and analyze the obstacles, you don't have a strategy. Instead, you have either a stretch goal, a budget, or a list of things you wish would happen. When a leader characterizes the challenge as underperformance, it sets the stage for bad strategy. Underperformance is a result. The true challenges are the reasons for the underperformance.
   </details>  
+-->
 <!--
 - [Algorithms to Live By<!--2016->](https://www.goodreads.com/book/show/25666050): How to apply computer algorithms to solve human problems.
 - [Everybody Lies<!--2017->](https://www.goodreads.com/book/show/28512671)
@@ -571,24 +583,27 @@ How to choose constraints: mutability, minimal change, consistency. How to refra
 ### Communication
 - Understand the nature of language
   - [Words in Context<!--1973-->](https://www.goodreads.com/book/show/277978): Boundaries in the semantic landscape are, for the most part, arbitrary.
+<!--
 - Write well
-  - [The Elements of Style<!--1918-->](https://www.goodreads.com/book/show/33514): Writing style guide.
-  - [On Writing Well<!--1976-->](https://www.goodreads.com/book/show/53343): Write for yourself.
-  - [Manager's Guide To Business Writing<!--1998-->](https://www.goodreads.com/book/show/13029664): <details><summary>Clear, economical, straightforward. Subject-verb-object order. Accentuate the positive. Active voice. Avoid noun and adjective stacks. Informal. Twelve-year old vocabulary. Concrete over abstract. Specific over general. That vs which. Who vs whom. You and I.</summary> 
+  - [The Elements of Style<!--1918->](https://www.goodreads.com/book/show/33514): Writing style guide.
+  - [On Writing Well<!--1976->](https://www.goodreads.com/book/show/53343): Write for yourself.
+  - [Manager's Guide To Business Writing<!--1998->](https://www.goodreads.com/book/show/13029664): <details><summary>Clear, economical, straightforward. Subject-verb-object order. Accentuate the positive. Active voice. Avoid noun and adjective stacks. Informal. Twelve-year old vocabulary. Concrete over abstract. Specific over general. That vs which. Who vs whom. You and I.</summary> 
 Opening: context, purpose, organization. Closing: summarize, major points, importance, recommendations. Don't teach (claim you know what's right). Don't preach (claim you have moral authority). Don't reach (make claims without evidence). 
   </details>
 
-  - [10 Steps to Successful Business Writing<!--2008-->](https://www.goodreads.com/book/show/36667397): Keep your writing concise, clear, and consistent.
-  - [Writing to Persuade<!--2019-->](https://www.goodreads.com/book/show/41817516): Summarize other people's work as deliberate practice. Be concise. Use conversational tone. Speak to the moral values of your audience. Be concrete. Be personal. Share your personal narrative. Be curious; ask questions. Avoid jargon. Edit. Set the frame.
-  - [A Swim in a Pond in the Rain<!--2021-->](https://www.goodreads.com/book/show/53487237): <details><summary>The craft of the short story. Lessons in how to write, read, and think.</summary> 
+  - [10 Steps to Successful Business Writing<!--2008->](https://www.goodreads.com/book/show/36667397): Keep your writing concise, clear, and consistent.
+  - [Writing to Persuade<!--2019->](https://www.goodreads.com/book/show/41817516): Summarize other people's work as deliberate practice. Be concise. Use conversational tone. Speak to the moral values of your audience. Be concrete. Be personal. Share your personal narrative. Be curious; ask questions. Avoid jargon. Edit. Set the frame.
+  - [A Swim in a Pond in the Rain<!--2021->](https://www.goodreads.com/book/show/53487237): <details><summary>The craft of the short story. Lessons in how to write, read, and think.</summary> 
 What makes a piece of writing a story is that something happens within it that changes the character forever. The true beauty of a story is not in the apparent conclusion but in the alteration in the mind of the reader that has occurred along the way. Characters are present so that we can accurately assess events based on their reactions. Continuous incremental editing. Eliminate the extraneous. Pattern. Escalation. Specificity. Variation. Desire/problem/setback/improvement. Willingness to revise. Make causality.
   </details>
-
+-->
 - Speak well
   - [Words That Work In Business<!--2010-->](https://www.goodreads.com/book/show/8720445): A simple recipe for how to apply Non-Violent Communication.
 - Present well
   - [Made to Stick<!--2006-->](https://www.goodreads.com/book/show/69242): How to present ideas in a compelling manner.
-  - [Illuminate<!--2016-->](https://www.goodreads.com/book/show/25733618): How to use narrative to align and motivate people in a shared challenge.
+<!--  
+  - [Illuminate<!--2016->](https://www.goodreads.com/book/show/25733618): How to use narrative to align and motivate people in a shared challenge.
+-->
 
 <!--
 - [Crucial Conversations](https://www.goodreads.com/book/show/???)
@@ -620,39 +635,42 @@ What makes a piece of writing a story is that something happens within it that c
 - [Questioning Extreme Programming](https://www.goodreads.com/book/show/???)
 -->
 
+<!--
 ### Business
 - Build effective teams
-  - [Extreme Programming Explained<!--1999-->](https://www.goodreads.com/book/show/67833): Use test-driven development, pairing programming, refactoring, and simple design to build sustainable software.
-  - [The Five Dysfunctions of a Team<!--2002-->](https://www.goodreads.com/book/show/21343): Many teams never overcome "avoid conflict". Only teams that can engage in **catalytic conflict** have a hope of becoming strong teams.
-  - [Extreme Ownership<!--2015-->](https://www.goodreads.com/book/show/23848190): Cover and move. Simple. Prioritize and execute. Decentralized command. Ask questions until you understand the 'why'. Propagate the 'why' to others. Place the **shared mission above personal agendas** (yours and others).
-  - [Nine Lies About Work<!--2019-->](https://www.goodreads.com/book/show/40086702): Why corporate management is ineffective. How, instead, to cultivate great teams.
-  - [A World Without Email<!--2021-->](https://www.goodreads.com/book/show/54326146): <details><summary>
+  - [Extreme Programming Explained<!--1999->](https://www.goodreads.com/book/show/67833): Use test-driven development, pairing programming, refactoring, and simple design to build sustainable software.
+  - [The Five Dysfunctions of a Team<!--2002->](https://www.goodreads.com/book/show/21343): Many teams never overcome "avoid conflict". Only teams that can engage in **catalytic conflict** have a hope of becoming strong teams.
+  - [Extreme Ownership<!--2015->](https://www.goodreads.com/book/show/23848190): Cover and move. Simple. Prioritize and execute. Decentralized command. Ask questions until you understand the 'why'. Propagate the 'why' to others. Place the **shared mission above personal agendas** (yours and others).
+  - [Nine Lies About Work<!--2019->](https://www.goodreads.com/book/show/40086702): Why corporate management is ineffective. How, instead, to cultivate great teams.
+  - [A World Without Email<!--2021->](https://www.goodreads.com/book/show/54326146): <details><summary>
 Technological determinism. Collaborative pacing. Autonomy. Short message protocol: short reply or schedule meeting. Pair programming: accountability, no goofing. Budget attention: requests that exceed budget must confront other stakeholders. Explicitly contract deep-to-shallow ratios.</summary> 
 Tragedy of the commons. Allow everyone to improve system. Create seamless interface. Accumulate idiosyncratic credits by always delivering. Kanban. Deep thinking each day (1.5 hours for everyone, 3 hours for managers). **Work execution vs production process.** Use systems to manage projects. Instead of corporate management, build effective teams. "To Discuss" column (replace email with face-to-face). "Waiting to Hear Back" column (capture who and next action). Personal Kanban: WIP limit of 3. 30x Rule: spend 30x effort to train someone else as to do the task yourself. For all repeated tasks, schedule/structure/automate them. Office hours. Client portal. Weekly status meetings. Escalation protocols. Fire problem clients. Non personal emails. Status meeting protocol: replace weekly 1-on-1's with daily scrum. Productivity Puzzle: personal computers did not lead to increased productivity.  Computers led to reduced support staff and increased administrative work. Say "no" to the non-essential. Make time: escape digital addiction. Outsource what you don't do well. Take on more accountability for increased autonomy. Google Design Sprints: focused time without being plugged into the hyperactive hive mind. Peer review quota. Meeting budgets. Hire support staff. Make support requests transactional. Prefer systems that require in-person resolution. Invisible UI for submitting support requests. Put all support staff announcements in a weekly company newsletter. Simulate your own support staff: schedule, separate emails.
   </details> 
+-->
 <!--
   - [The Future Is Analog<!--2022->](https://www.goodreads.com/book/show/60568520): <details><summary>
 Offices provide a mental barrier between work and personal life. Physical space supports people knowing each other and forming deep ties. Work commute offers time for reflection, preparation, and inspiration. With digital technology, the goal is to remove friction and increase speed, but the result is distraction and burnout.</summary> 
 Solitary work: writers, software developers. Shared physical space is essential for design. Shared attention and collective experience is the foundation of culture. Friendships can't be built online. The future of work is craft.
   </details> 
 -->
-
+<!--
 - Be explicit about responsibility and delegation levels
-  - [The One Minute Manager<!--1981-->](https://www.goodreads.com/book/show/763362): A recipe for how to do explicit contracting.
-  - [The Responsibility Virus<!--1990-->](https://www.goodreads.com/book/show/255656): On the costs of avoiding uncomfortable conversations, and how to hold such conversations well.
+  - [The One Minute Manager<!--1981->](https://www.goodreads.com/book/show/763362): A recipe for how to do explicit contracting.
+  - [The Responsibility Virus<!--1990->](https://www.goodreads.com/book/show/255656): On the costs of avoiding uncomfortable conversations, and how to hold such conversations well.
 - Use data and short feedback cycles to drive innovation
-  - [**Lean Startup<!--2011-->**](https://www.goodreads.com/book/show/10127019): Developing software is the most costly way to validate a business model. Be explicit about business model validation. Create short learning cycles for customer discovery. Use customer interviews, prototypes, concierge method, innovation accounting, MVP.
+  - [**Lean Startup<!--2011->**](https://www.goodreads.com/book/show/10127019): Developing software is the most costly way to validate a business model. Be explicit about business model validation. Create short learning cycles for customer discovery. Use customer interviews, prototypes, concierge method, innovation accounting, MVP.
 - Exploit the power of simplicity
-  - [**Rework<!--2010-->**](https://www.goodreads.com/book/show/6732019): Principles for business success from the founders of Basecamp. Say no by default. Let your customers outgrow you. Be at-home good. Marketing is not a department. Hire managers of one. Hire great writers. Test-drive employees. Don't scar on the first cut.
-  - [Remote<!--2013-->](https://www.goodreads.com/book/show/17316682): <details><summary>
+  - [**Rework<!--2010->**](https://www.goodreads.com/book/show/6732019): Principles for business success from the founders of Basecamp. Say no by default. Let your customers outgrow you. Be at-home good. Marketing is not a department. Hire managers of one. Hire great writers. Test-drive employees. Don't scar on the first cut.
+  - [Remote<!--2013->](https://www.goodreads.com/book/show/17316682): <details><summary>
 Hire candidates for trial runs to determine skill. Equal pay for equal work. Everyone has access by default to everything they need. You can't control people's motivations with punishment or rewards. Instead, encourage people to work on stuff they like and care about, with people they like and care about.</summary> 
 No broken windows on personal communication patterns (sarcasm, passive aggressiveness). Meet with team to determine fit. Meet twice a year in-person for 5 days (industry conference, arts festival). Use colocation to start or finish project. Use routine to separate work from personal life. Use engagement and enthusiasm as a barometer to gauge if work and work environment are healthy. Everyone gets a company credit card (no expense reports).
   </details> 
 
-  - [It Doesn't Have to Be Crazy at Work<!--2018-->](https://www.goodreads.com/book/show/38900866): <details><summary>
+  - [It Doesn't Have to Be Crazy at Work<!--2018->](https://www.goodreads.com/book/show/38900866): <details><summary>
 No goals. Don't negotiate salary. No dreadlines: respect dates, cut scope. Disagree and commit. Narrow as you go. Do nothing by default. Escape collaborative pacing: 1-hour response time is enough. Do fewer things: processing checks vs credit cards. Team of three. Six-week projects, no interruptions.</summary> 
 Be profitable: otherwise you're burning money and people. Reject per-seat pricing: so you can say no to problem customers. Library rules. Ask "What will it take?"; decide if it's worth it. May-Sep: 4-day weeks. Launch and learn. No roadmaps. Two tokens: no big deal, end of the world. Don't chase growth, scale back.
   </details>
+-->
 <!--
 - Understand your industry
   - [Retail Therapy<!--2019->](https://www.goodreads.com/book/show/41080780): How e-commerce and Millennials are destroying the retail industry. Use stores to funnel customers to online. Use stores to create communities. Company must be virtuous. Retailers must create private labels. Brands must sell direct to consumers.
