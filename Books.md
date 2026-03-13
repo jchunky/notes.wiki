@@ -188,32 +188,28 @@ This combination can be summarized as:
 **Stoicism + evolutionary psychology + attention economics.**
 
 ---
-<!--
-### History
-- [**Sapiens<!--2011->**](https://www.goodreads.com/book/show/23692271): The history of humanity. The arrow of history. Impacted how I think about colonialism, religion, and money.
-- [Zealot<!--2013->](https://www.goodreads.com/book/show/17568801): The history of Jesus Christ and the creation of Christianity.
-- [Origin Story<!--2018->](https://www.goodreads.com/book/show/36204285): <details><summary>
-The drive toward systems of increasing complexity in history. </summary> 
-Big bang. Stars. Heavy metals. Planets. Life. Photosynthesis. Animals. Large organisms. Language. Culture. Fire. Domesticated animals. Farming. Politics. Accounting. Ships. Slavery. Merchants. Science. Fossil fuels. Steam engine. Industrialization. Capitalism. Electricity. War. Atomic bomb. Cold war. Nuclear power. Artificial fertilizer. Middle class. Democracy. Government. Nationalism. Consumerism. Internet. Global warming.
-  </details>
-- [Unstoppable Us<!--2022->](https://www.goodreads.com/book/show/60690713)
-Harari claims: story telling, and inculcate belief in others, flexible cooperation.
-Three advantages Harari doesn't mention:
-- Domesticated dogs.
-- Neanderthals had different should joints so they couldn't throw objects overhand.
-- We alone can both communicate in person and across distance and time. (Apes have thumbs but no larynx)
-- [The Lessons of History](https://www.goodreads.com/book/show/???)
--->
 
 ### Philosophy 
 
-- [The Happiness Hypothesis<!--2006-->](https://www.goodreads.com/book/show/96884): Cross-level coherence. Shame. Adversity is essential during teen years, detrimental any other time. Sense making.
-- [A Guide to the Good Life<!--2008-->](https://www.goodreads.com/book/show/5617966): An introduction to Stoic thinking.
-- [The Stoic Challenge<!--2019-->](https://www.goodreads.com/book/show/43726564): The stoic reframes all setbacks as tests from the stoic gods. The point of reframing is not to suffer setbacks while remaining calm. The point is to experience setbacks without suffering.
-- [From Strength to Strength<!--2022-->](https://www.goodreads.com/book/show/58100575): <details><summary>
+- [The Happiness Hypothesis<!--2006-->](https://www.goodreads.com/book/show/96884)
+<!--
+: Cross-level coherence. Shame. Adversity is essential during teen years, detrimental any other time. Sense making.
+-->
+- [A Guide to the Good Life<!--2008-->](https://www.goodreads.com/book/show/5617966)
+<!--
+: An introduction to Stoic thinking.
+-->
+- [The Stoic Challenge<!--2019-->](https://www.goodreads.com/book/show/43726564)
+<!--
+: The stoic reframes all setbacks as tests from the stoic gods. The point of reframing is not to suffer setbacks while remaining calm. The point is to experience setbacks without suffering.
+-->
+- [From Strength to Strength<!--2022-->](https://www.goodreads.com/book/show/58100575)
+<!--
+: <details><summary>
 Fluid intelligence vs crystalized intelligence. Success addiction. Lists give a dopamine hit and create attachment. The reverse bucket list: identify the things you crave, but do not contribute to well-being and happiness (money, power, pleasure, fame). Pay attention to smaller and smaller things.</summary> 
 Friendship hierarchy: friendship based on utility; based on pleasure; based on willing each other's well-being and a shared love for something good an virtuous that is outside either of you. Successful people are good at marginal thinking: making sure each hour is spent on its best use at the moment. The trouble is that this always marginalizes the things in life that don't have a clear payoff in the short run--like **relationships**. Think about what you want for other people. Honesty, compassion, faith. Invest in others to cultivate what you want for them. Four stages of life: learn; ambition; relinquish attachments, focus on the spiritual; bliss. Weakness can become a strength because it can become a source of human connection. Suffering lowers happiness, but has the potential to increase meaning. Use things. Love people. Worship the divine.
   </details>
+-->
 <!--
 - [The Socratic Method<!---2021->](https://www.goodreads.com/book/show/57185177): Tools for improving how you think.
 - [How to Be Perfect<!--2022->](https://www.goodreads.com/book/show/58484901): <details><summary>
@@ -239,18 +235,36 @@ Avoid needless cruelty. Utilitarianism. Hedonism. Integrity. Deontology: followi
 -->
 
 ### Human psychology and biology
-- [The Developing Mind<!--1999-->](https://www.goodreads.com/book/show/403028): The brain is principally a tool for social navigation. Consequently, the most influential stimulus in the development of a child is the quality of the emotional interaction the child has with adults.
-- [When the Body Says No<!--2003-->](https://www.goodreads.com/book/show/450534): If you don't say "no", your body will do so in the form of illness.
-- [The Body Keeps the Score<!--2014-->](https://www.goodreads.com/book/show/18693771)
-- [Why We Sleep<!--2017-->](https://www.goodreads.com/book/show/34466963): Sleep 7 hours. Turn down the lights. No computer in the bedroom. Set a 10pm alarm to turn off lights. Each night of bad sleep is permanent harm. **Nature has no defense against sleep deprivation.**
-- [Dopamine Nation<!--2021-->](https://www.goodreads.com/book/show/55723020): <details><summary>
+- [The Developing Mind<!--1999-->](https://www.goodreads.com/book/show/403028)
+<!--
+: The brain is principally a tool for social navigation. Consequently, the most influential stimulus in the development of a child is the quality of the emotional interaction the child has with adults.
+-->
+- [When the Body Says No<!--2003-->](https://www.goodreads.com/book/show/450534)
+<!--
+: If you don't say "no", your body will do so in the form of illness.
+-->
+- [The Body Keeps the Score<!--2014-->]
+<!--
+(https://www.goodreads.com/book/show/18693771)
+-->
+- [Why We Sleep<!--2017-->](https://www.goodreads.com/book/show/34466963)
+<!--
+: Sleep 7 hours. Turn down the lights. No computer in the bedroom. Set a 10pm alarm to turn off lights. Each night of bad sleep is permanent harm. **Nature has no defense against sleep deprivation.**
+-->
+- [Dopamine Nation<!--2021-->](https://www.goodreads.com/book/show/55723020)
+<!--
+: <details><summary>
 Hedonism, the pursuit of pleasure for its own sake, leads to anhedonia, which is the inability to enjoy pleasure of any kind. Those prone to gambling addiction receive more dopamine when they lose. Loss chasing. Methamphetamine inhibits learning. </summary> 
 With prolonged and repeated exposure to pleasurable stimuli, our capacity to tolerate pain decreases, and our threshold for experiencing pleasure increases. Our brains are well-adapted to environments of scarcity, not abundance. Dopamine fasting. Data. Objectives. Problems. Abstinence. Mindfulness. Insight. Next steps. Experiment. **Self-binding.** Delay discounting. Addicts think of a future 9 days long; non-addicts think of a future 5 years long. Frequent intense natural highs can become addictive and produce anhedonia (e.g. sky diving). Intense pain can also be addictive and produce anhedonia. Small amounts of pain can make life more pleasurable (e.g. **cold showers**). Radical honesty. Awareness. Denial. Recounting our experiences gives us mastery over them. Denial is a disconnect in the brain between rewards centers and the higher cortical brain regions that allow us to narrate the events of our lives, appreciate consequences, and plan for the future. Radical honesty strengthens the prefrontal cortex, which is responsible for future planning, emotional regulation, and delayed gratification. Disclosure porn. Drunkalogues. Empathy without accountability is a shortsighted attempt to relieve suffering. Truth-telling and lying are contagious. Plenty mindset vs the scarcity mindset. Destructive shame vs prosocial shame is determined by the reaction of others towards the shameful behavior. Do people react with judgement or support? Sacrifice and stigma in religious institutions are effective at eliminating free riders.
   </details> 
+-->
 
 ### Biography 
-- [The Autobiography of Benjamin Franklin<!--1791-->](https://www.goodreads.com/book/show/52309): <details><summary>Franklin's virtues: 1. Temperance: Eat not to dulness. Drink not to elevation. 2. Silence: Speak not but what may benefit others or your self. Avoiding trifling conversation. 3. Order: Let all your things have their places. Let each part of your business have its time. </summary>4. Resolution: Resolve to perform what you ought. Perform without fail what you resolve. 5. Frugality: Make no expense but to do good to others or yourself (i.e. waste nothing). 6. Industry: Lose no time. Be always employed in something useful. Cut off all unnecessary actions. 7. Sincerity: Use no hurtful deceit. Think innocently and justly; and, if you speak; speak accordingly. 8. Justice: Wrong none, by doing injuries or omitting the benefits that are your duty. 9. Moderation: Avoid extremes. Forbear resenting injuries so much as you think they deserve. 10. Cleanliness: Tolerate no uncleanness in body, clothes or habitation. 11. Tranquility: Be not disturbed at trifles, or at accidents common or unavoidable. 12. Chastity: Rarely use venery but for health or offspring; never to dulness, weakness, or the injury of your own or another's peace or reputation. 13. Humility: Imitate Jesus and Socrates.
+- [The Autobiography of Benjamin Franklin<!--1791-->](https://www.goodreads.com/book/show/52309)
+<!--
+: <details><summary>Franklin's virtues: 1. Temperance: Eat not to dulness. Drink not to elevation. 2. Silence: Speak not but what may benefit others or your self. Avoiding trifling conversation. 3. Order: Let all your things have their places. Let each part of your business have its time. </summary>4. Resolution: Resolve to perform what you ought. Perform without fail what you resolve. 5. Frugality: Make no expense but to do good to others or yourself (i.e. waste nothing). 6. Industry: Lose no time. Be always employed in something useful. Cut off all unnecessary actions. 7. Sincerity: Use no hurtful deceit. Think innocently and justly; and, if you speak; speak accordingly. 8. Justice: Wrong none, by doing injuries or omitting the benefits that are your duty. 9. Moderation: Avoid extremes. Forbear resenting injuries so much as you think they deserve. 10. Cleanliness: Tolerate no uncleanness in body, clothes or habitation. 11. Tranquility: Be not disturbed at trifles, or at accidents common or unavoidable. 12. Chastity: Rarely use venery but for health or offspring; never to dulness, weakness, or the injury of your own or another's peace or reputation. 13. Humility: Imitate Jesus and Socrates.
   </details>
+-->
 - [Surely You're Joking, Mr. Feynman<!--1985-->](https://www.goodreads.com/book/show/35167685)
 - [Educated<!--2018-->](https://www.goodreads.com/book/show/35133922)
 - [Between Two Kingdoms<!--2021-->](https://www.goodreads.com/book/show/50743767)
@@ -277,14 +291,29 @@ Timing is often the biggest component of success; try different things until you
 - [Wintering<!--2020->](https://www.goodreads.com/book/show/???)
 -->
 ### Parenting
-- [The Read-Aloud Handbook<!--1982-->](https://www.goodreads.com/book/show/11089): Read to your child every day.
-- [Mindset<!--2006-->](https://www.goodreads.com/book/show/40745): Growth mindset vs fixed mindset. The consequences of calling your child "smart".
-- [How to Raise a Wild Child<!--2015-->](https://www.goodreads.com/book/show/22749747): This book made me appreciate the importance of getting outside every day with the kids.
-- [Grit<!--2016-->](https://www.goodreads.com/book/show/27213329): How to cultivate persistence and hard work.
-- [Good Inside<!--2022-->](https://www.goodreads.com/book/show/59627738):<details><summary>
+- [The Read-Aloud Handbook<!--1982-->](https://www.goodreads.com/book/show/11089)
+<!--
+: Read to your child every day.
+-->
+- [Mindset<!--2006-->](https://www.goodreads.com/book/show/40745)
+<!--
+: Growth mindset vs fixed mindset. The consequences of calling your child "smart".
+-->
+- [How to Raise a Wild Child<!--2015-->](https://www.goodreads.com/book/show/22749747)
+<!--
+: This book made me appreciate the importance of getting outside every day with the kids.
+-->
+- [Grit<!--2016-->](https://www.goodreads.com/book/show/27213329)
+<!--
+: How to cultivate persistence and hard work.
+-->
+- [Good Inside<!--2022-->](https://www.goodreads.com/book/show/59627738)
+<!--
+:<details><summary>
 It's the child's job to express strong emotions. It's the parent's job to validate, express empathy, and to enforce boundaries. Repair after tough moments. Apologize on the child's behalf. Tell the truth.</summary> 
 Most Generous Interpretation. Understanding vs convincing. Focus on internal world, not external behavior. Curious and accepting of another person's perspective. Two things are true. Feelings part of brain is fully developed, but self-regulation part isn't fully developed until the twenties. Boundaries are what we do, not what we tell children not to do. Validation. Empathy. Grounded vs reactive. Repair: say sorry, what happened, what you wish you had done differently, and what you will do going forward. Happiness vs resilience. Anxiety is the intolerance of discomfort. Name and tolerate a wide range of emotions in children. General goal or principle. Support, not solve. Tolerate, not escape. Tell the truth: confirm perceptions, honor the question, label what you don't know, focus on how instead of what. Breathe: belly breathe, long out breaths, label thoughts. Practice self-care.
   </details> 
+-->
 <!--
 - Spend time outside every day
   - [Let Them Eat Dirt<!--2016->](https://www.goodreads.com/book/show/29467161): Exposure to bacteria and microbes are essential for healthy digestive and immune system development.
@@ -301,21 +330,18 @@ Reference stories, create memories. Stories give children practice in being brav
 First connect, then redirect. Three questions: why did my child act this way? what lesson do you want to teach? how can you best teach it?</summary> 
 Three mindsight outcomes: insight (help kids understand their own feelings and their responses to difficult situations), empathy (give kids practice reflecting on how their actions impact others), repair (ask kids what they can do to make things right).
   </details> 
-
-  - [What Great Parents Do<!--2016->](https://www.goodreads.com/book/show/26891488): A ton of tips and mental models to reframe parenting from controller to servant leader.
+- [What Great Parents Do<!--2016->](https://www.goodreads.com/book/show/26891488): A ton of tips and mental models to reframe parenting from controller to servant leader.
 - [1-2-3 Magic](https://www.goodreads.com/book/show/???): How to avoid throwing a tantrum yourself when your child is frustrating you. This book is less about discipline, and more about how you can allow your child to develop and take responsibility for their own behavior.
 - [Birth Story (Movie)](http://www.imdb.com/title/tt2395155): Origins of the modern midwifery movement in the United States.
 - [Bringing Up Bebe](https://www.goodreads.com/book/show/???): How the French focus on socializing their children, and how the role of "Parent" does not dominate their identity the way it does for Americans.
-  - [Dedicated<!--2021->](https://www.goodreads.com/book/show/55711620):<details><summary>
+- [Dedicated<!--2021->](https://www.goodreads.com/book/show/55711620):<details><summary>
 Fears: regret, association, missing out. Long-haul heroes vs dragon slayers. Arcadians, utopians. People want novelty, flexibility, authenticity without paralysis, anomie, shallowness. Boomers vs stickers.</summary> 
 The taste gap. Novelty vs purpose. Threats to depth: boredom, distraction, uncertainty, temptation, mission creep, pain, exhaustion. Vows of poverty. Dull the highs and the lows. Purpose, friends, depth. Anomie is the lack of community, cultural norms, moral guidance, rules, and the accountability that comes with being part of a mission-driven community. Building virtue is the art of balancing extremes.
   </details> 
-
-  - [Digital Detox<!--2022->](https://www.goodreads.com/book/show/58543355)<details><summary>
+- [Digital Detox<!--2022->](https://www.goodreads.com/book/show/58543355)<details><summary>
 No general purpose devices. Limit time. Limit content. Exceptions.</summary> 
 No general purpose devices: TV only, no tables, no phones. Limit time: no more than 1 hour per week, no more than 1 hour per weekend day, no screen time after dinner, no screen time before breakfast. Limit content: Netflix only, no internet, no YouTube, no games. Exceptions: audiobooks over Alexa are okay, e-reader is okay, family movie. 
   </details> 
-
 - [Hold On to Your Kids](https://www.goodreads.com/book/show/???): How peer relationships take over parental relationships, and why this is a bad thing.
 - [How to Talk So Kids Will Listen](https://www.goodreads.com/book/show/???): Ostensibly, a guide for parents on how to talk with their children. Really, it's about how to talk with human beings.
 - [Imagine If<!--2022->](https://www.goodreads.com/book/show/???)
@@ -325,7 +351,6 @@ No general purpose devices: TV only, no tables, no phones. Limit time: no more t
 - [Reclaiming Conversation](https://www.goodreads.com/book/show/???)
 - [Self-Reg](https://www.goodreads.com/book/show/???)
 - [Selfish Reasons to Have More Kids]: Twin studies show genetics matter much more than nurture, so parents spend too much time worrying about things they can’t control. Parenting effects can make a short term impact, but fade entirely later in life. Parents should consider their own happiness when making decisions about how they spend time with their children. Kids are safer now than they have ever been. If you focus on the pain of raising children in the first few years, you’ll have fewer than you’ll want later in life.
-
 Caplan's main point, as others have mentioned, is “don't sweat it”. To a large extent, you don't have that much say in how your kids turn out: in the unsolvable nature/nurture debate, he presents evidence that nature accounts for more than we like to think. So if you're holding off at one child because you want to devote all your resources to him/her, Caplan's message is: quit being a superparent. It's your genes that will make the kid.
 - [Sign With Your Baby](https://www.goodreads.com/book/show/???): Babies can learn sign language before their vocal cords are ready for speech.
 - [Simplicity Parenting](https://www.goodreads.com/book/show/???): Children need lots of unstructured time. When it comes to toys, books, and structured activities, less is more. Children benefit from ritual.
@@ -333,6 +358,23 @@ Caplan's main point, as others have mentioned, is “don't sweat it”. To a lar
 - [The Business of Being Born (Movie)](http://www.imdb.com/title/tt0995061): Shows the escalation of intervention in the modern medical system in the United States.
 - [The New Basics](https://www.goodreads.com/book/show/???)
 - [When Your Doctor is Wrong: Hepatitis B Vaccine and Autism](https://www.goodreads.com/book/show/???)
+-->
+
+<!--
+### History
+- [**Sapiens<!--2011->**](https://www.goodreads.com/book/show/23692271): The history of humanity. The arrow of history. Impacted how I think about colonialism, religion, and money.
+- [Zealot<!--2013->](https://www.goodreads.com/book/show/17568801): The history of Jesus Christ and the creation of Christianity.
+- [Origin Story<!--2018->](https://www.goodreads.com/book/show/36204285): <details><summary>
+The drive toward systems of increasing complexity in history. </summary> 
+Big bang. Stars. Heavy metals. Planets. Life. Photosynthesis. Animals. Large organisms. Language. Culture. Fire. Domesticated animals. Farming. Politics. Accounting. Ships. Slavery. Merchants. Science. Fossil fuels. Steam engine. Industrialization. Capitalism. Electricity. War. Atomic bomb. Cold war. Nuclear power. Artificial fertilizer. Middle class. Democracy. Government. Nationalism. Consumerism. Internet. Global warming.
+  </details>
+- [Unstoppable Us<!--2022->](https://www.goodreads.com/book/show/60690713)
+Harari claims: story telling, and inculcate belief in others, flexible cooperation.
+Three advantages Harari doesn't mention:
+- Domesticated dogs.
+- Neanderthals had different should joints so they couldn't throw objects overhand.
+- We alone can both communicate in person and across distance and time. (Apes have thumbs but no larynx)
+- [The Lessons of History](https://www.goodreads.com/book/show/???)
 -->
 <!--
 ### Culture
