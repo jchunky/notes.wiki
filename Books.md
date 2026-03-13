@@ -59,7 +59,9 @@ Live as if you were living already for the second time and as if you had acted t
   </details>
 - [Pimp<!--1967-->](https://www.goodreads.com/book/show/108713)
 - [**Surely You're Joking, Mr. Feynman<!--1985-->**](https://www.goodreads.com/book/show/35167685)
-- [Moneyball<!--2003-->](https://www.goodreads.com/book/show/1301)
+<!--
+- [Moneyball<!--2003->](https://www.goodreads.com/book/show/1301)
+-->
 - [The Year of Magical Thinking<!--2005-->](https://www.goodreads.com/book/show/7815)
 - [What I Talk About When I Talk About Running<!--2008-->](https://www.goodreads.com/book/show/2195464): Pain is inevitable, suffering is optional. Do not mix friends, and work, and sex. Run every day to compensate for the toxicity of writing.
 - [How to Fail at Almost Everything and Still Win Big<!--2013-->](https://www.goodreads.com/book/show/17859574): <details><summary>
@@ -113,6 +115,7 @@ Addiction is rooted in the systems created by evolution in humans to seek out ma
 In the trigger, routine, reward cycle: you must identify the unmet psychological need to understand what behavior to substitute in for the routine, or there's no hope to break the addiction cycle. No distinction substance abuse and behavioral addiction. People relapse when they're at the their best because they think they're not vulnerable. Once the dopamine pathway is laid down, then triggers will consistently motivate the behavior. To break the addiction, it's essential to change environment so that triggers are never encountered. Gamification is very motivating, but it destroys internal motivation.
   </details> 
 
+  - [Digital Minimalism<!--2019-->](https://www.goodreads.com/book/show/40672036): We are losing the capacity for solace. High quality leisure. **Renunciation** creates more well being than the benefits of what is being renounced. This is only true if the person renouncing has a clear picture of what they value, and how the act of renunciation is optimizing for what they value.
   - [Stolen Focus<!--2022-->](https://www.goodreads.com/book/show/57933306):<details><summary>
 Decreasing attention is due to rise of information. Surveillance capitalism. Cruel optimism. Charge for social media. Four-day work week. The right to disconnect.</summary> 
 Flow state. The medium is the message. Mind-wandering. Magicians can control a person's behavior without their awareness. Endless scroll. Recommendations. Style transfer. Abuse produces hypervigilance, which reduces attention.
@@ -205,11 +208,13 @@ Trees depend on fungal network for water and nutrients. Trees sleep: they die if
 ### Design
 - Architecture
   - [**A Pattern Language<!--1977-->**](https://www.goodreads.com/book/show/79766): How to resolve design forces to create habitable spaces.
+<!--
 - Visual Design
-  - [The Visual Display of Quantitative Information<!--1983-->](https://www.goodreads.com/book/show/17744)
-  - [Envisioning Information<!--1990-->](https://www.goodreads.com/book/show/17745)
-  - [Visual Explanations<!--1997-->](https://www.goodreads.com/book/show/17746)
-  - [Beautiful Evidence<!--2006-->](https://www.goodreads.com/book/show/17743): Avoid PowerPoint.
+  - [The Visual Display of Quantitative Information<!--1983->](https://www.goodreads.com/book/show/17744)
+  - [Envisioning Information<!--1990->](https://www.goodreads.com/book/show/17745)
+  - [Visual Explanations<!--1997->](https://www.goodreads.com/book/show/17746)
+  - [Beautiful Evidence<!--2006->](https://www.goodreads.com/book/show/17743): Avoid PowerPoint.
+-->
 - Urban Design
   - [Building the Cycling City<!--2018-->](https://www.goodreads.com/book/show/39858764): First, maximize pedestrian safety; next, cyclist safety; last, driver safety.
 - Application Design
@@ -407,7 +412,6 @@ How you handle your differences is more important that finding your similarities
 ### Productivity
 <!--
 - Create a wealth of attention
-  - [Digital Minimalism<!--2019->](https://www.goodreads.com/book/show/40672036): We are losing the capacity for solace. High quality leisure. **Renunciation** creates more well being than the benefits of what is being renounced. This is only true if the person renouncing has a clear picture of what they value, and how the act of renunciation is optimizing for what they value.
   - [Dopamine Nation<!--2021->](https://www.goodreads.com/book/show/55723020): <details><summary>
 Hedonism, the pursuit of pleasure for its own sake, leads to anhedonia, which is the inability to enjoy pleasure of any kind. Those prone to gambling addiction receive more dopamine when they lose. Loss chasing. Methamphetamine inhibits learning. </summary> 
 With prolonged and repeated exposure to pleasurable stimuli, our capacity to tolerate pain decreases, and our threshold for experiencing pleasure increases. Our brains are well-adapted to environments of scarcity, not abundance. Dopamine fasting. Data. Objectives. Problems. Abstinence. Mindfulness. Insight. Next steps. Experiment. **Self-binding.** Delay discounting. Addicts think of a future 9 days long; non-addicts think of a future 5 years long. Frequent intense natural highs can become addictive and produce anhedonia (e.g. sky diving). Intense pain can also be addictive and produce anhedonia. Small amounts of pain can make life more pleasurable (e.g. **cold showers**). Radical honesty. Awareness. Denial. Recounting our experiences gives us mastery over them. Denial is a disconnect in the brain between rewards centers and the higher cortical brain regions that allow us to narrate the events of our lives, appreciate consequences, and plan for the future. Radical honesty strengthens the prefrontal cortex, which is responsible for future planning, emotional regulation, and delayed gratification. Disclosure porn. Drunkalogues. Empathy without accountability is a shortsighted attempt to relieve suffering. Truth-telling and lying are contagious. Plenty mindset vs the scarcity mindset. Destructive shame vs prosocial shame is determined by the reaction of others towards the shameful behavior. Do people react with judgement or support? Sacrifice and stigma in religious institutions are effective at eliminating free riders.
@@ -596,12 +600,10 @@ Opening: context, purpose, organization. Closing: summarize, major points, impor
   - [A Swim in a Pond in the Rain<!--2021->](https://www.goodreads.com/book/show/53487237): <details><summary>The craft of the short story. Lessons in how to write, read, and think.</summary> 
 What makes a piece of writing a story is that something happens within it that changes the character forever. The true beauty of a story is not in the apparent conclusion but in the alteration in the mind of the reader that has occurred along the way. Characters are present so that we can accurately assess events based on their reactions. Continuous incremental editing. Eliminate the extraneous. Pattern. Escalation. Specificity. Variation. Desire/problem/setback/improvement. Willingness to revise. Make causality.
   </details>
--->
 - Speak well
-  - [Words That Work In Business<!--2010-->](https://www.goodreads.com/book/show/8720445): A simple recipe for how to apply Non-Violent Communication.
+  - [Words That Work In Business<!--2010->](https://www.goodreads.com/book/show/8720445): A simple recipe for how to apply Non-Violent Communication.
 - Present well
-  - [Made to Stick<!--2006-->](https://www.goodreads.com/book/show/69242): How to present ideas in a compelling manner.
-<!--  
+  - [Made to Stick<!--2006->](https://www.goodreads.com/book/show/69242): How to present ideas in a compelling manner.
   - [Illuminate<!--2016->](https://www.goodreads.com/book/show/25733618): How to use narrative to align and motivate people in a shared challenge.
 -->
 
