@@ -156,7 +156,10 @@
 - Basics
   - [How to Code](https://www.youtube.com/watch?v=GU5j6sfPMeg)
   - [Computer Basics](https://www.youtube.com/playlist?list=PLWKjhJtqVAbmfoj2Th9fvxhHIeqFO7wOy)
+-->
 - Refactoring  
+  - [Organizing Rails code](https://www.youtube.com/watch?v=qdOXtWxy33U&t=186s)
+<--
   - [Therapeutic Refactoring](https://www.youtube.com/watch?v=J4dlF0kcThQ) ([Code](https://github.com/jchunky/exos/blob/master/xyz/namer.rb))
   - [Overkill](https://www.youtube.com/watch?v=qLpvc5r6Bb0&t=17s) ([Code](https://exercism.org/tracks/ruby/exercises/bob))
   - [Succession](https://www.youtube.com/watch?v=59YClXmkCVM&t=118s) ([Code](https://exercism.org/tracks/ruby/exercises/food-chain))
@@ -168,7 +171,6 @@
   - [Polly want a message](https://www.youtube.com/watch?v=XXi_FBrZQiU)
 - Rails
   - [Primitive Obsession](https://www.youtube.com/watch?v=LhX5COR8WXc&t=38s) ([Code](https://github.com/jchunky/greatbook))
-  - [Organizing Rails code](https://www.youtube.com/watch?v=qdOXtWxy33U&t=186s)
   - [Rails 7 Demo Featuring Live Events Using Redis](https://www.youtube.com/watch?v=mpWFrUwAN88)
   - [Using Importmaps in Rails 7 to use JS with no transpilation/node](https://www.youtube.com/watch?v=k73LKxim6tw)
 -->
