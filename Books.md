@@ -426,8 +426,13 @@ How you handle your differences is more important that finding your similarities
 - [Willpower](https://www.goodreads.com/book/show/???)
 -->
 
-### Productivity
+### Reading
+- [How to Read a Book<!--1940-->](https://www.goodreads.com/book/show/567610): How to read non-fiction efficiently.
+- [A Swim in a Pond in the Rain<!--2021-->](https://www.goodreads.com/book/show/53487237): <details><summary>The craft of the short story. Lessons in how to write, read, and think.</summary> 
+What makes a piece of writing a story is that something happens within it that changes the character forever. The true beauty of a story is not in the apparent conclusion but in the alteration in the mind of the reader that has occurred along the way. Characters are present so that we can accurately assess events based on their reactions. Continuous incremental editing. Eliminate the extraneous. Pattern. Escalation. Specificity. Variation. Desire/problem/setback/improvement. Willingness to revise. Make causality.
+  </details>
 <!--
+### Productivity
 - Create a wealth of attention
   - [Slow Productivity<!--2024->](https://www.goodreads.com/book/show/197773418): Do fewer things. Work at a natural pace. Obsess over quality.
 -->
@@ -461,8 +466,6 @@ Success and improvement is empty and addictive if not connected to meaning and p
 <!--
   - [Love Your Home Again<!--2022->](https://www.goodreads.com/book/show/60420666)
 -->
-- Read well
-  - [How to Read a Book<!--1940-->](https://www.goodreads.com/book/show/567610): How to read non-fiction efficiently.
 <!--
   - [The Pleasures of Reading in an Age of Distraction<!--2011->](https://www.goodreads.com/book/show/9859899): Read at whim. Enjoy trash without shame. Dislike great classics without shame. Some types of reading demand slow rumination and benefit from rereading. Invest in great works that you dislike now, but may enjoy later. The great digital skinner box.
   - [You Are What You Read<!--2021->](https://www.goodreads.com/book/show/55836295)
@@ -587,8 +590,8 @@ How to choose constraints: mutability, minimal change, consistency. How to refra
 -->
 
 ### Communication
-- Understand the nature of language
-  - [Words in Context<!--1973-->](https://www.goodreads.com/book/show/277978): Boundaries in the semantic landscape are, for the most part, arbitrary.
+- [Words in Context<!--1973-->](https://www.goodreads.com/book/show/277978): Boundaries in the semantic landscape are, for the most part, arbitrary.
+- [Made to Stick<!--2006-->](https://www.goodreads.com/book/show/69242): How to present ideas in a compelling manner.
 <!--
 - Write well
   - [The Elements of Style<!--1918->](https://www.goodreads.com/book/show/33514): Writing style guide.
@@ -599,13 +602,9 @@ Opening: context, purpose, organization. Closing: summarize, major points, impor
 
   - [10 Steps to Successful Business Writing<!--2008->](https://www.goodreads.com/book/show/36667397): Keep your writing concise, clear, and consistent.
   - [Writing to Persuade<!--2019->](https://www.goodreads.com/book/show/41817516): Summarize other people's work as deliberate practice. Be concise. Use conversational tone. Speak to the moral values of your audience. Be concrete. Be personal. Share your personal narrative. Be curious; ask questions. Avoid jargon. Edit. Set the frame.
-  - [A Swim in a Pond in the Rain<!--2021->](https://www.goodreads.com/book/show/53487237): <details><summary>The craft of the short story. Lessons in how to write, read, and think.</summary> 
-What makes a piece of writing a story is that something happens within it that changes the character forever. The true beauty of a story is not in the apparent conclusion but in the alteration in the mind of the reader that has occurred along the way. Characters are present so that we can accurately assess events based on their reactions. Continuous incremental editing. Eliminate the extraneous. Pattern. Escalation. Specificity. Variation. Desire/problem/setback/improvement. Willingness to revise. Make causality.
-  </details>
 - Speak well
   - [Words That Work In Business<!--2010->](https://www.goodreads.com/book/show/8720445): A simple recipe for how to apply Non-Violent Communication.
 - Present well
-  - [Made to Stick<!--2006->](https://www.goodreads.com/book/show/69242): How to present ideas in a compelling manner.
   - [Illuminate<!--2016->](https://www.goodreads.com/book/show/25733618): How to use narrative to align and motivate people in a shared challenge.
 -->
 
