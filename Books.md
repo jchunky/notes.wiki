@@ -28,8 +28,6 @@ Stoicism emerged in ancient Greece and Rome and remains one of the most
 practical philosophies for navigating uncertainty, adversity, and
 emotional volatility.
 
-Representative books include:
-
 - [Meditations<!--180-->](https://www.goodreads.com/book/show/10429637)
 - [Man's Search for Meaning<!--1946-->](https://www.goodreads.com/book/show/4069)
 - [A Guide to the Good Life<!--2008-->](https://www.goodreads.com/book/show/5617966)
@@ -57,8 +55,6 @@ Evolutionary psychology takes a different starting point:
 Many aspects of human behavior—status competition, jealousy, signaling,
 tribal loyalty—are best understood through the lens of evolutionary
 incentives.
-
-Key books in this tradition include:
 
 - [The Red Queen<!--1993-->](https://www.goodreads.com/book/show/16176)
 - [The Moral Animal<!--1994-->](https://www.goodreads.com/book/show/681941)
@@ -92,8 +88,6 @@ explanation, another tradition focuses on a deeper question:
 Meaning-centered humanism emphasizes purpose, commitment, and
 participation in long-term projects.
 
-Representative works include:
-
 - [The Meaning of Life<!--1981-->](https://www.goodreads.com/book/show/34927468)
 - [Finite and Infinite Games<!--1986-->](https://www.goodreads.com/book/show/189989)
 - [Four Thousand Weeks<!--2021-->](https://www.goodreads.com/book/show/55717229)
@@ -122,8 +116,6 @@ evolutionary biology to contemporary decision science.
 Evolutionary theory revealed that human cognition evolved for survival
 rather than truth.
 
-Books in this stage include:
-
 - [The Red Queen<!--1993-->](https://www.goodreads.com/book/show/16176)
 - [The Moral Animal<!--1994-->](https://www.goodreads.com/book/show/681941)
 - [Sperm Wars<!--1996-->](https://www.goodreads.com/book/show/197073)
@@ -142,8 +134,6 @@ This perspective explains many human tendencies:
 
 Once researchers understood the evolutionary roots of cognition,
 attention turned to the systematic errors humans make.
-
-Important works include:
 
 - [Stumbling on Happiness<!--2006-->](https://www.goodreads.com/book/show/56627)
 - [The Certainty Illusion<!--2025-->](https://www.goodreads.com/book/show/213045545)
@@ -164,8 +154,6 @@ Common biases include:
 
 Modern decision science emphasizes probability rather than certainty.
 
-Key works include:
-
 - [Thinking in Bets<!--2018-->](https://www.goodreads.com/book/show/35957157)
 - [How to Decide<!--2020-->](https://www.goodreads.com/book/show/55271538)
 
@@ -185,8 +173,6 @@ Important ideas include:
 Recognizing uncertainty leads to a new intellectual posture:
 epistemic humility.
 
-Important works include:
-
 - [The Pyramid Principle<!--1987-->](https://www.goodreads.com/book/show/881003)
 - [The Scout Mindset<!--2021-->](https://www.goodreads.com/book/show/42041926)
 
@@ -202,8 +188,6 @@ This stage emphasizes:
 
 Understanding evidence becomes essential in an information-rich world.
 
-Classic works include:
-
 - [The Visual Display of Quantitative Information<!--1983-->](https://www.goodreads.com/book/show/17744)
 - [Envisioning Information<!--1990-->](https://www.goodreads.com/book/show/17745)
 - [Visual Explanations<!--1997-->](https://www.goodreads.com/book/show/17746)
@@ -217,8 +201,6 @@ and understand visualized evidence.
 ## Stage 6: Strategy Under Uncertainty
 
 Finally, decision science becomes practical strategy.
-
-Key books include:
 
 - [Antifragile<!--2012-->](https://www.goodreads.com/book/show/13530973)
 - [Thinking in Bets<!--2018-->](https://www.goodreads.com/book/show/35957157)
@@ -253,8 +235,6 @@ canon**.
 Several books argue that modern digital platforms compete aggressively
 for attention.
 
-Key works include:
-
 - [The Shallows<!--2010-->](https://www.goodreads.com/book/show/9778945)
 - [Irresistible <!--2017-->](https://www.goodreads.com/book/show/30962055)
 - [Stolen Focus<!--2022-->](https://www.goodreads.com/book/show/57933306)
@@ -276,17 +256,15 @@ Consequences include:
 A second group of books examines the psychological effects of attention
 capture.
 
-Important works include:
-
-- *The Anxious Generation* — Jonathan Haidt  
-- *The Coddling of the American Mind* — Greg Lukianoff & Jonathan Haidt  
-- *Dopamine Nation* — Anna Lembke  
+- [The Coddling of the American Mind<!--2018->](https://www.goodreads.com/book/show/36556202)  
+- [Dopamine Nation<!--2021-->](https://www.goodreads.com/book/show/55723020)
+- [The Anxious Generation<!--2024-->](https://www.goodreads.com/book/show/171681821)
 
 These authors link constant stimulation with:
 
-- Rising anxiety  
 - Emotional fragility  
 - Addictive behavioral loops  
+- Rising anxiety  
 
 ---
 
@@ -294,8 +272,6 @@ These authors link constant stimulation with:
 
 Other books explore the economic incentives driving the attention
 economy.
-
-Examples include:
 
 - [Affluenza<!--2007->](https://www.goodreads.com/book/show/48830) 
 - [Pound Foolish<!--2012->](https://www.goodreads.com/book/show/13542612) 
@@ -308,8 +284,6 @@ distraction.
 ## The Personal Response
 
 Several authors propose strategies for reclaiming attention.
-
-Key works include:
 
 - [Digital Minimalism<!--2019-->](https://www.goodreads.com/book/show/40672036)
 - [Four Thousand Weeks<!--2021-->](https://www.goodreads.com/book/show/54785515)
