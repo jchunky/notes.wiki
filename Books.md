@@ -89,7 +89,7 @@ Meaning-centered humanism emphasizes purpose, commitment, and
 participation in long-term projects.
 
 - [The Meaning of Life<!--1981-->](https://www.goodreads.com/book/show/34927468)
-- [Finite and Infinite Games<!--1986-->](https://www.goodreads.com/book/show/189989)
+- [Finite and Infinite Games<!--1986-->](https://www.goodreads.com/book/show/16117440)
 - [Four Thousand Weeks<!--2021-->](https://www.goodreads.com/book/show/55717229)
 - [Life Is Hard<!--2022-->](https://www.goodreads.com/book/show/59785502)
 
@@ -348,7 +348,7 @@ It requires:
 - [Meditations<!--180->](https://www.goodreads.com/book/show/10429637)
 - [Tao Te Ching<!--600->](https://www.goodreads.com/book/show/41150280)
 - [Man's Search for Meaning<!--1946->](https://www.goodreads.com/book/show/4069)
-- [Finite and Infinite Games<!--1986->](https://www.goodreads.com/book/show/189989)
+- [Finite and Infinite Games<!--1986->](https://www.goodreads.com/book/show/16117440)
 - [The Happiness Hypothesis<!--2006->](https://www.goodreads.com/book/show/96884)
 - [A Guide to the Good Life<!--2008->](https://www.goodreads.com/book/show/5617966)
 - [The Stoic Challenge<!--2019->](https://www.goodreads.com/book/show/43726564)
