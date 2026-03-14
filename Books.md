@@ -230,12 +230,13 @@ The Anxious Generation: No smartphones before high school. No social media befor
 
 ### Design
 - [A Pattern Language<!--1977-->](https://www.goodreads.com/book/show/79766)
-- [The Visual Display of Quantitative Information<!--1983-->](https://www.goodreads.com/book/show/17744)
 - [The Design of Everyday Things<!--1988-->](https://www.goodreads.com/book/show/840)
-- [Envisioning Information<!--1990-->](https://www.goodreads.com/book/show/17745)
-- [Visual Explanations<!--1997-->](https://www.goodreads.com/book/show/17746)
 - [Don't Make Me Think<!--2000-->](https://www.goodreads.com/book/show/18197267)
-- [Beautiful Evidence<!--2006-->](https://www.goodreads.com/book/show/17743)
+- Visual Design
+  - [The Visual Display of Quantitative Information<!--1983-->](https://www.goodreads.com/book/show/17744)
+  - [Envisioning Information<!--1990-->](https://www.goodreads.com/book/show/17745)
+  - [Visual Explanations<!--1997-->](https://www.goodreads.com/book/show/17746)
+  - [Beautiful Evidence<!--2006-->](https://www.goodreads.com/book/show/17743)
 
 ### Persuasion / negotiation tactics
 - [Influence<!--1984-->](https://www.goodreads.com/book/show/28815)
