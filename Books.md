@@ -256,7 +256,7 @@ Consequences include:
 A second group of books examines the psychological effects of attention
 capture.
 
-- [The Coddling of the American Mind<!--2018->](https://www.goodreads.com/book/show/36556202)  
+- [The Coddling of the American Mind<!--2018-->](https://www.goodreads.com/book/show/36556202)  
 - [Dopamine Nation<!--2021-->](https://www.goodreads.com/book/show/55723020)
 - [The Anxious Generation<!--2024-->](https://www.goodreads.com/book/show/171681821)
 
@@ -273,8 +273,8 @@ These authors link constant stimulation with:
 Other books explore the economic incentives driving the attention
 economy.
 
-- [Affluenza<!--2007->](https://www.goodreads.com/book/show/48830) 
-- [Pound Foolish<!--2012->](https://www.goodreads.com/book/show/13542612) 
+- [Affluenza<!--2007-->](https://www.goodreads.com/book/show/48830) 
+- [Pound Foolish<!--2012-->](https://www.goodreads.com/book/show/13542612) 
 
 These works argue that modern consumer economies monetize insecurity and
 distraction.
@@ -287,7 +287,7 @@ Several authors propose strategies for reclaiming attention.
 
 - [Digital Minimalism<!--2019-->](https://www.goodreads.com/book/show/40672036)
 - [Four Thousand Weeks<!--2021-->](https://www.goodreads.com/book/show/54785515)
-- [Slow Productivity<!--2024->](https://www.goodreads.com/book/show/197773418)
+- [Slow Productivity<!--2024-->](https://www.goodreads.com/book/show/197773418)
 
 These approaches emphasize:
 
