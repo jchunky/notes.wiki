@@ -1335,7 +1335,7 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 - [Neuromancer<!--1984-->](https://www.goodreads.com/book/show/22328)
 - [Ender's Game<!--1985-->](https://www.goodreads.com/book/show/20337943)
 - [The Player of Games<!--1988-->](https://www.goodreads.com/book/show/11316767)
-- [Stories of Your Life and Others<!--2002-->](https://www.goodreads.com/book/show/18626849)
+- [Stories of Your Life and Others<!--2002-->](https://www.goodreads.com/book/show/729760)
 - [Children of Time<!--2015-->](https://www.goodreads.com/book/show/25499718)
 - [All Systems Red<!--2017-->](https://www.goodreads.com/book/show/32758901)
 - [Exhalation<!--2019-->](https://www.goodreads.com/book/show/41160292)
