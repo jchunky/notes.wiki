@@ -1330,7 +1330,7 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 -->
 
 ### Science Fiction
-- [Dune<!--1965-->](https://www.goodreads.com/book/show/44767458)
+- [Dune<!--1965-->](https://www.goodreads.com/book/show/53747)
 - [Flowers for Algernon<!--1966-->](https://www.goodreads.com/book/show/18373)
 - [Neuromancer<!--1984-->](https://www.goodreads.com/book/show/22328)
 - [Ender's Game<!--1985-->](https://www.goodreads.com/book/show/375802)
