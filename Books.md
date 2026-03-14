@@ -235,7 +235,7 @@ canon**.
 Several books argue that modern digital platforms compete aggressively
 for attention.
 
-- [The Shallows<!--2010-->](https://www.goodreads.com/book/show/9778945)
+- [The Shallows<!--2010-->](https://www.goodreads.com/book/show/45894067)
 - [Irresistible <!--2017-->](https://www.goodreads.com/book/show/30962055)
 - [Stolen Focus<!--2022-->](https://www.goodreads.com/book/show/57933306)
 - [The Chaos Machine<!--2022-->](https://www.goodreads.com/book/show/58950736)
@@ -447,7 +447,7 @@ The Certainty Illusion: hype, predatory journals, fake news, health halos, fake 
 -->
 <!--
 ### Attention and modern technology
-- [The Shallows<!--2010->](https://www.goodreads.com/book/show/9778945)
+- [The Shallows<!--2010->](https://www.goodreads.com/book/show/45894067)
 - [Irresistible <!--2017->](https://www.goodreads.com/book/show/30962055)
 - [Digital Minimalism<!--2019->](https://www.goodreads.com/book/show/40672036)
 - [Stolen Focus<!--2022->](https://www.goodreads.com/book/show/57933306)
