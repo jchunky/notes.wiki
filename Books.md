@@ -1,123 +1,387 @@
-### 1. Reality is indifferent to your preferences
+# A Reading Map for the Modern Mind
 
-- [Meditations<!--180-->](https://www.goodreads.com/book/show/10429637)
-- [Tao Te Ching<!--600-->](https://www.goodreads.com/book/show/41150280)
-- [Man's Search for Meaning<!--1946-->](https://www.goodreads.com/book/show/4069)
-- [Finite and Infinite Games<!--1986-->](https://www.goodreads.com/book/show/189989)
+Many contemporary nonfiction books can be grouped into a few large
+intellectual traditions. Seen together, they form a framework for
+understanding human nature, decision-making, attention, and meaning
+in the modern world.
 
-Core ideas:
+This guide organizes a large collection of books into five major themes:
 
-- The universe has no built-in fairness.
-- Suffering is inevitable.
-- Meaning is something humans construct.
+1. Stoic Realism  
+2. Evolutionary Cynicism  
+3. Meaning-Centered Humanism  
+4. The Evolution of Modern Decision Science  
+5. The Attention Crisis Canon  
 
-This removes the expectation that life *should* work out in a particular way.
+Together, they outline a coherent way of thinking about life in an age
+of information overload and rapidly advancing technology.
 
 ---
 
-### 2. Humans are evolved animals
+# 1. Stoic Realism
+
+Stoic realism is built around a simple idea:
+
+> You cannot control the world, but you can control how you respond to it.
+
+Stoicism emerged in ancient Greece and Rome and remains one of the most
+practical philosophies for navigating uncertainty, adversity, and
+emotional volatility.
+
+Representative books include:
+
+- [Meditations<!--180-->](https://www.goodreads.com/book/show/10429637)
+- [A Guide to the Good Life<!--2008-->](https://www.goodreads.com/book/show/5617966)
+- [The Stoic Challenge<!--2019-->](https://www.goodreads.com/book/show/43726564)
+- [How to Think Like a Roman Emperor<!--2019->](https://www.goodreads.com/book/show/???): So what. What next. Decatastrophizing language.  Always be polite. Honesty is valuable only if it benefits the listener. Imagine your role models always present with you. Write down the principles of your role models. 
+- [Man's Search for Meaning<!--1946-->](https://www.goodreads.com/book/show/4069)
+
+Core Stoic principles include:
+
+- Focus on what you control and accept what you cannot.
+- Develop emotional resilience.
+- Cultivate virtue rather than chasing outcomes.
+- Treat hardship as training rather than misfortune.
+
+In a volatile world, Stoicism functions as a psychological operating
+system. It emphasizes internal stability rather than external success.
+
+---
+
+# 2. Evolutionary Cynicism
+
+Evolutionary psychology takes a different starting point:
+
+> Humans are biological organisms shaped by natural selection.
+
+Many aspects of human behavior—status competition, jealousy, signaling,
+tribal loyalty—are best understood through the lens of evolutionary
+incentives.
+
+Key books in this tradition include:
 
 - [The Red Queen<!--1993-->](https://www.goodreads.com/book/show/16176)
 - [The Moral Animal<!--1994-->](https://www.goodreads.com/book/show/681941)
 - [Sperm Wars<!--1996-->](https://www.goodreads.com/book/show/197073)
 - [The Handicap Principle<!--1997-->](https://www.goodreads.com/book/show/885547)
 
-Human behavior is shaped by:
+This perspective suggests that many social behaviors are not purely moral
+or rational but are rooted in evolutionary strategy.
 
-- status competition  
-- mating strategies  
-- signaling  
-- coalition building  
+Examples include:
 
-Many modern problems come from **Stone Age brains in modern environments**.
+- Status displays  
+- Competitive signaling  
+- Mating strategies  
+- Coalition formation  
+- Reputation management  
+
+Evolutionary psychology does not necessarily prescribe how people should
+live. Instead, it provides a descriptive model of why people behave the
+way they do.
 
 ---
 
-### 3. The mind is biased and unreliable
+# 3. Meaning-Centered Humanism
+
+If Stoicism provides stability and evolutionary psychology provides
+explanation, another tradition focuses on a deeper question:
+
+> What makes life meaningful?
+
+Meaning-centered humanism emphasizes purpose, commitment, and
+participation in long-term projects.
+
+Representative works include:
+
+- [The Meaning of Life<!--1981-->](https://www.goodreads.com/book/show/34927468)
+- [Finite and Infinite Games<!--1986-->](https://www.goodreads.com/book/show/189989)
+- [Four Thousand Weeks<!--2021-->](https://www.goodreads.com/book/show/55717229)
+- [Life Is Hard<!--2022-->](https://www.goodreads.com/book/show/59785502)
+
+These works emphasize several ideas:
+
+- Life is finite.
+- Optimization is not the ultimate goal.
+- Meaning comes from participation in long-term commitments.
+- Relationships and responsibilities shape a worthwhile life.
+
+Rather than detachment or strategic self-interest, this tradition
+emphasizes engagement with meaningful pursuits.
+
+---
+
+# 4. The Evolution of Modern Decision Science
+
+Modern thinking about judgment and decision-making has evolved through
+several intellectual stages. These stages trace a progression from
+evolutionary biology to contemporary decision science.
+
+## Stage 1: Darwinian Foundations
+
+Evolutionary theory revealed that human cognition evolved for survival
+rather than truth.
+
+Books in this stage include:
+
+- [The Red Queen<!--1993-->](https://www.goodreads.com/book/show/16176)
+- [The Moral Animal<!--1994-->](https://www.goodreads.com/book/show/681941)
+- [Sperm Wars<!--1996-->](https://www.goodreads.com/book/show/197073)
+- [The Handicap Principle<!--1997-->](https://www.goodreads.com/book/show/885547)
+
+This perspective explains many human tendencies:
+
+- Status competition  
+- Social signaling  
+- Tribal thinking  
+- Strategic self-presentation  
+
+---
+
+## Stage 2: Cognitive Bias Research
+
+Once researchers understood the evolutionary roots of cognition,
+attention turned to the systematic errors humans make.
+
+Important works include:
 
 - [Stumbling on Happiness<!--2006-->](https://www.goodreads.com/book/show/56627)
-- [The Scout Mindset<!--2021-->](https://www.goodreads.com/book/show/42041926)
 - [The Certainty Illusion<!--2025-->](https://www.goodreads.com/book/show/213045545)
 
-Humans are poor at:
+This research shows that human reasoning often relies on heuristics that
+lead to predictable mistakes.
 
-- predicting happiness
-- reasoning objectively
-- noticing bias
+Common biases include:
 
-So the goal becomes **intellectual humility and curiosity**.
+- Overconfidence  
+- Confirmation bias  
+- Narrative fallacy  
+- Prediction errors  
 
 ---
 
-### 4. Attention is the scarcest resource
+## Stage 3: Probabilistic Thinking
+
+Modern decision science emphasizes probability rather than certainty.
+
+Key works include:
+
+- [Thinking in Bets<!--2018-->](https://www.goodreads.com/book/show/35957157)
+- [How to Decide<!--2020-->](https://www.goodreads.com/book/show/55271538)
+
+This approach treats decisions as bets made under uncertainty.
+
+Important ideas include:
+
+- Good decisions can produce bad outcomes.
+- Uncertainty is unavoidable.
+- The goal is improving the quality of decisions rather than guaranteeing
+  results.
+
+---
+
+## Stage 4: Epistemic Humility
+
+Recognizing uncertainty leads to a new intellectual posture:
+epistemic humility.
+
+Important works include:
+
+- [The Pyramid Principle<!--1987-->](https://www.goodreads.com/book/show/881003)
+- [The Scout Mindset<!--2021-->](https://www.goodreads.com/book/show/42041926)
+
+This stage emphasizes:
+
+- Seeking truth over ego  
+- Updating beliefs when evidence changes  
+- Communicating ideas clearly and logically  
+
+---
+
+## Stage 5: Evidence Literacy
+
+Understanding evidence becomes essential in an information-rich world.
+
+Classic works include:
+
+- [The Visual Display of Quantitative Information<!--1983-->](https://www.goodreads.com/book/show/17744)
+- [Envisioning Information<!--1990-->](https://www.goodreads.com/book/show/17745)
+- [Visual Explanations<!--1997-->](https://www.goodreads.com/book/show/17746)
+- [Beautiful Evidence<!--2006-->](https://www.goodreads.com/book/show/17743)
+
+These works teach how to interpret data, detect misleading arguments,
+and understand visualized evidence.
+
+---
+
+## Stage 6: Strategy Under Uncertainty
+
+Finally, decision science becomes practical strategy.
+
+Key books include:
+
+- [Antifragile<!--2012-->](https://www.goodreads.com/book/show/13530973)
+- [Thinking in Bets<!--2018-->](https://www.goodreads.com/book/show/35957157)
+- [Four Thousand Weeks<!--2021-->](https://www.goodreads.com/book/show/55717229)
+
+The central insight:
+
+> Life cannot be optimized perfectly. It must be navigated under
+> uncertainty.
+
+Strategies include:
+
+- Building resilience  
+- Avoiding fragility  
+- Playing long-term games  
+
+---
+
+# 5. The Core Attention-Crisis Books
+
+In the past two decades, a group of authors has converged on a shared
+diagnosis: modern systems are designed to capture and exploit human
+attention.
+
+Together these books form what could be called the **attention crisis
+canon**.
+
+---
+
+## Attention Is Being Systematically Captured
+
+Several books argue that modern digital platforms compete aggressively
+for attention.
+
+Key works include:
 
 - [The Shallows<!--2010-->](https://www.goodreads.com/book/show/9778945)
 - [Irresistible <!--2017-->](https://www.goodreads.com/book/show/30962055)
-- [Digital Minimalism<!--2019-->](https://www.goodreads.com/book/show/40672036)
 - [Stolen Focus<!--2022-->](https://www.goodreads.com/book/show/57933306)
+- [The Chaos Machine<!--2022-->](https://www.goodreads.com/book/show/58950736)
 
-Modern systems compete aggressively to capture attention.
+These works describe systems optimized for engagement rather than
+well-being.
 
-Therefore:
+Consequences include:
 
-- protect focus
-- reduce noise
-- choose inputs deliberately
+- Fragmented thinking  
+- Compulsive use  
+- Emotional manipulation  
 
 ---
 
-### 5. Life is short and fragile
+## The Psychological Consequences
 
-- [The Year of Magical Thinking<!--2005-->](https://www.goodreads.com/book/show/7815)
+A second group of books examines the psychological effects of attention
+capture.
+
+Important works include:
+
+- *The Anxious Generation* — Jonathan Haidt  
+- *The Coddling of the American Mind* — Greg Lukianoff & Jonathan Haidt  
+- *Dopamine Nation* — Anna Lembke  
+
+These authors link constant stimulation with:
+
+- Rising anxiety  
+- Emotional fragility  
+- Addictive behavioral loops  
+
+---
+
+## The Economic Layer
+
+Other books explore the economic incentives driving the attention
+economy.
+
+Examples include:
+
+- [Affluenza<!--2007->](https://www.goodreads.com/book/show/48830) 
+- [Pound Foolish<!--2012->](https://www.goodreads.com/book/show/13542612) 
+
+These works argue that modern consumer economies monetize insecurity and
+distraction.
+
+---
+
+## The Personal Response
+
+Several authors propose strategies for reclaiming attention.
+
+Key works include:
+
+- [Digital Minimalism<!--2019-->](https://www.goodreads.com/book/show/40672036)
 - [Four Thousand Weeks<!--2021-->](https://www.goodreads.com/book/show/54785515)
-- [Meditations for Mortals<!--2024-->](https://www.goodreads.com/book/show/205363955)
+- [Slow Productivity<!--2024->](https://www.goodreads.com/book/show/197773418)
 
-You only get a small number of:
+These approaches emphasize:
 
-- years
-- relationships
-- meaningful projects
-
-So **prioritization becomes the central skill of life**.
+- Intentional technology use  
+- Protecting deep focus  
+- Prioritizing meaningful work and relationships  
 
 ---
 
-### The Combined Worldview
+## Why This Matters Even More With AI
 
-Put together, the philosophy looks like this:
+Artificial intelligence may intensify the attention crisis.
 
-1. Reality is indifferent.
-2. Humans are evolved animals.
-3. The mind is biased.
-4. Attention is scarce.
-5. Time is limited.
+Three trends are especially important.
 
-Therefore the practical strategy becomes:
+### Infinite Content Generation
 
-- accept reality
-- understand human nature
-- think clearly
-- guard attention
-- spend time wisely
+AI can produce articles, videos, posts, and images at near-zero cost.
+This dramatically increases competition for attention.
 
-This combination can be summarized as:
+### Precision Persuasion
 
-**Stoicism + evolutionary psychology + attention economics.**
+AI systems can tailor messages to individual psychological profiles,
+optimizing for engagement and emotional reaction.
+
+### Synthetic Social Environments
+
+AI-generated personalities, influencers, and communities may compete
+for attention in ways that blur the line between human and machine
+interaction.
 
 ---
 
+# The Big Pattern
+
+Taken together, these books form a broad framework for navigating modern
+life:
+
+1. Evolutionary psychology explains human behavior.  
+2. Bias and decision science improve thinking and judgment.  
+3. Stoicism provides emotional stability.  
+4. Attention discipline protects cognitive capacity.  
+5. Meaning-centered philosophy guides long-term commitments.  
+
+Thriving in the modern world requires more than knowledge.
+
+It requires:
+
+- Clear thinking  
+- Emotional resilience  
+- Disciplined attention  
+- Meaningful engagement with life’s long-term pursuits
+
+---
+<!--
 ### Philosophy / meaning
 
-- [Meditations<!--180-->](https://www.goodreads.com/book/show/10429637)
-- [Tao Te Ching<!--600-->](https://www.goodreads.com/book/show/41150280)
-- [Man's Search for Meaning<!--1946-->](https://www.goodreads.com/book/show/4069)
-- [Finite and Infinite Games<!--1986-->](https://www.goodreads.com/book/show/189989)
-- [The Happiness Hypothesis<!--2006-->](https://www.goodreads.com/book/show/96884)
-- [A Guide to the Good Life<!--2008-->](https://www.goodreads.com/book/show/5617966)
-- [The Stoic Challenge<!--2019-->](https://www.goodreads.com/book/show/43726564)
-- [Four Thousand Weeks<!--2021-->](https://www.goodreads.com/book/show/54785515)
-- [From Strength to Strength<!--2022-->](https://www.goodreads.com/book/show/58100575)
-- [Meditations for Mortals<!--2024-->](https://www.goodreads.com/book/show/205363955)
+- [Meditations<!--180->](https://www.goodreads.com/book/show/10429637)
+- [Tao Te Ching<!--600->](https://www.goodreads.com/book/show/41150280)
+- [Man's Search for Meaning<!--1946->](https://www.goodreads.com/book/show/4069)
+- [Finite and Infinite Games<!--1986->](https://www.goodreads.com/book/show/189989)
+- [The Happiness Hypothesis<!--2006->](https://www.goodreads.com/book/show/96884)
+- [A Guide to the Good Life<!--2008->](https://www.goodreads.com/book/show/5617966)
+- [The Stoic Challenge<!--2019->](https://www.goodreads.com/book/show/43726564)
+- [Four Thousand Weeks<!--2021->](https://www.goodreads.com/book/show/54785515)
+- [From Strength to Strength<!--2022->](https://www.goodreads.com/book/show/58100575)
+- [Meditations for Mortals<!--2024->](https://www.goodreads.com/book/show/205363955)
+-->
 <!--
 Four Thousand Weeks: <details><summary>
 We make ourselves busy to numb ourselves to ourselves. Task oriented vs timeline oriented. Procrastination: we can't fail at what we don't start. Labor-saving devices don't save time, since standards rise to offset benefits. The Efficiency Trap: becoming more efficient increases demands that offsets any benefits.</summary> 
@@ -163,13 +427,14 @@ Avoid needless cruelty. Utilitarianism. Hedonism. Integrity. Deontology: followi
 - [The Obstacle Is The Way](https://www.goodreads.com/book/show/???)
 - [The Self Illusion](https://www.goodreads.com/book/show/???)
 -->
-
+<!--
 ### Human psychology and biology
-- [The Developing Mind<!--1999-->](https://www.goodreads.com/book/show/403028)
-- [When the Body Says No<!--2003-->](https://www.goodreads.com/book/show/450534)
-- [The Body Keeps the Score<!--2014-->](https://www.goodreads.com/book/show/18693771)
-- [Why We Sleep<!--2017-->](https://www.goodreads.com/book/show/34466963)
-- [Dopamine Nation<!--2021-->](https://www.goodreads.com/book/show/55723020)
+- [The Developing Mind<!--1999->](https://www.goodreads.com/book/show/403028)
+- [When the Body Says No<!--2003->](https://www.goodreads.com/book/show/450534)
+- [The Body Keeps the Score<!--2014->](https://www.goodreads.com/book/show/18693771)
+- [Why We Sleep<!--2017->](https://www.goodreads.com/book/show/34466963)
+- [Dopamine Nation<!--2021->](https://www.goodreads.com/book/show/55723020)
+-->
 <!--
 The Developing Mind: The brain is principally a tool for social navigation. Consequently, the most influential stimulus in the development of a child is the quality of the emotional interaction the child has with adults.
 When the Body Says No: If you don't say "no", your body will do so in the form of illness.
@@ -179,23 +444,25 @@ Hedonism, the pursuit of pleasure for its own sake, leads to anhedonia, which is
 With prolonged and repeated exposure to pleasurable stimuli, our capacity to tolerate pain decreases, and our threshold for experiencing pleasure increases. Our brains are well-adapted to environments of scarcity, not abundance. Dopamine fasting. Data. Objectives. Problems. Abstinence. Mindfulness. Insight. Next steps. Experiment. **Self-binding.** Delay discounting. Addicts think of a future 9 days long; non-addicts think of a future 5 years long. Frequent intense natural highs can become addictive and produce anhedonia (e.g. sky diving). Intense pain can also be addictive and produce anhedonia. Small amounts of pain can make life more pleasurable (e.g. **cold showers**). Radical honesty. Awareness. Denial. Recounting our experiences gives us mastery over them. Denial is a disconnect in the brain between rewards centers and the higher cortical brain regions that allow us to narrate the events of our lives, appreciate consequences, and plan for the future. Radical honesty strengthens the prefrontal cortex, which is responsible for future planning, emotional regulation, and delayed gratification. Disclosure porn. Drunkalogues. Empathy without accountability is a shortsighted attempt to relieve suffering. Truth-telling and lying are contagious. Plenty mindset vs the scarcity mindset. Destructive shame vs prosocial shame is determined by the reaction of others towards the shameful behavior. Do people react with judgement or support? Sacrifice and stigma in religious institutions are effective at eliminating free riders.
   </details> 
 -->
-
+<!--
 ### Evolutionary psychology
-- [The Red Queen<!--1993-->](https://www.goodreads.com/book/show/16176)
-- [The Moral Animal<!--1994-->](https://www.goodreads.com/book/show/681941)
-- [Sperm Wars<!--1996-->](https://www.goodreads.com/book/show/197073)
-- [The Handicap Principle<!--1997-->](https://www.goodreads.com/book/show/885547)
+- [The Red Queen<!--1993->](https://www.goodreads.com/book/show/16176)
+- [The Moral Animal<!--1994->](https://www.goodreads.com/book/show/681941)
+- [Sperm Wars<!--1996->](https://www.goodreads.com/book/show/197073)
+- [The Handicap Principle<!--1997->](https://www.goodreads.com/book/show/885547)
+-->
 <!--
 Sperm Wars: We are built for opportunistic infidelity, and opportunistic rape. Homosexuality receives hostility, since it confers reproductive advantage.
 The Red Queen: How to account for sex? Answer: parasites. The cost of the brain is tremendous. The only advantage is the red queen race of sexual selection: humor and foreplay. Brains are like peacock's feathers: arbitrary, perverse, and conferring no relative advantage.
 The Moral Animal: Humans are built for self-deception.
 The Handicap Principle: An explanation of waste in animal behavior. Altruism is a means of expressing social rank.
 -->
-
+<!--
 ### Clear thinking
-- [Stumbling on Happiness<!--2006-->](https://www.goodreads.com/book/show/56627)
-- [The Scout Mindset<!--2021-->](https://www.goodreads.com/book/show/42041926)
-- [The Certainty Illusion<!--2025-->](https://www.goodreads.com/book/show/213045545)
+- [Stumbling on Happiness<!--2006->](https://www.goodreads.com/book/show/56627)
+- [The Scout Mindset<!--2021->](https://www.goodreads.com/book/show/42041926)
+- [The Certainty Illusion<!--2025->](https://www.goodreads.com/book/show/213045545)
+-->
 <!--
 Stumbling on Happiness: On the futility of pursuing happiness.
 The Scout Mindset: <details><summary>
@@ -204,13 +471,14 @@ Focus on facts, not opinions. Thought experiments: double standard test, outside
   </details> 
 The Certainty Illusion: hype, predatory journals, fake news, health halos, fake reviews.
 -->
-
+<!--
 ### Attention and modern technology
-- [The Shallows<!--2010-->](https://www.goodreads.com/book/show/9778945)
-- [Irresistible <!--2017-->](https://www.goodreads.com/book/show/30962055)
-- [Digital Minimalism<!--2019-->](https://www.goodreads.com/book/show/40672036)
-- [Stolen Focus<!--2022-->](https://www.goodreads.com/book/show/57933306)
-- [The Anxious Generation<!--2024-->](https://www.goodreads.com/book/show/171681821)
+- [The Shallows<!--2010->](https://www.goodreads.com/book/show/9778945)
+- [Irresistible <!--2017->](https://www.goodreads.com/book/show/30962055)
+- [Digital Minimalism<!--2019->](https://www.goodreads.com/book/show/40672036)
+- [Stolen Focus<!--2022->](https://www.goodreads.com/book/show/57933306)
+- [The Anxious Generation<!--2024->](https://www.goodreads.com/book/show/171681821)
+-->
 <!--
 The Shallows:<details><summary>
 The internet degrades our reason, memory, perception and emotions, even as it makes us feel like we're more intelligent.</summary> 
@@ -227,21 +495,23 @@ Flow state. The medium is the message. Mind-wandering. Magicians can control a p
   </details> 
 The Anxious Generation: No smartphones before high school. No social media before 16. Phone-free schools. Far more unsupervised play and childhood independence.
 -->
-
+<!--
 ### Design
-- [A Pattern Language<!--1977-->](https://www.goodreads.com/book/show/79766)
-- [The Design of Everyday Things<!--1988-->](https://www.goodreads.com/book/show/840)
-- [Don't Make Me Think<!--2000-->](https://www.goodreads.com/book/show/18197267)
+- [A Pattern Language<!--1977->](https://www.goodreads.com/book/show/79766)
+- [The Design of Everyday Things<!--1988->](https://www.goodreads.com/book/show/840)
+- [Don't Make Me Think<!--2000->](https://www.goodreads.com/book/show/18197267)
 - Visual Design
-  - [The Visual Display of Quantitative Information<!--1983-->](https://www.goodreads.com/book/show/17744)
-  - [Envisioning Information<!--1990-->](https://www.goodreads.com/book/show/17745)
-  - [Visual Explanations<!--1997-->](https://www.goodreads.com/book/show/17746)
-  - [Beautiful Evidence<!--2006-->](https://www.goodreads.com/book/show/17743)
-
+  - [The Visual Display of Quantitative Information<!--1983->](https://www.goodreads.com/book/show/17744)
+  - [Envisioning Information<!--1990->](https://www.goodreads.com/book/show/17745)
+  - [Visual Explanations<!--1997->](https://www.goodreads.com/book/show/17746)
+  - [Beautiful Evidence<!--2006->](https://www.goodreads.com/book/show/17743)
+-->
+<!--
 ### Persuasion / negotiation tactics
-- [Influence<!--1984-->](https://www.goodreads.com/book/show/28815)
-- [Made to Stick<!--2006-->](https://www.goodreads.com/book/show/69242)
-- [Never Split the Difference<!--2016-->](https://www.goodreads.com/book/show/123857637)
+- [Influence<!--1984->](https://www.goodreads.com/book/show/28815)
+- [Made to Stick<!--2006->](https://www.goodreads.com/book/show/69242)
+- [Never Split the Difference<!--2016->](https://www.goodreads.com/book/show/123857637)
+-->
 <!--
 Influence: Defense from reciprocation: distinguish between favor and compliance trick. Defense from consistency: follow your gut; tell person the trick they are employing; ask yourself if you would do the same thing if you could go back in time.
 Never Split the Difference: Tone. Mirroring. Tactical empathy. Labelling (it seems, it sounds, it looks). Speak directly to the negative (I'm an asshole). Move to "no".
