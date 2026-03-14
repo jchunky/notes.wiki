@@ -1266,7 +1266,7 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 - [Middlemarch<!--1871-->](https://www.goodreads.com/book/show/19089)
 - [The Little Prince<!--1943-->](https://www.goodreads.com/book/show/157993)
 - [Kindred<!--1979-->](https://www.goodreads.com/book/show/60931)
-- [Hard-Boiled Wonderland and the End of the World<!--1985-->](https://www.goodreads.com/book/show/10374)
+- [Hard-Boiled Wonderland and the End of the World<!--1985-->](https://www.goodreads.com/book/show/27216148)
 - [The Wind-Up Bird Chronicle<!--1994-->](https://www.goodreads.com/book/show/40099883)
 - [Alias Grace<!--1996-->](https://www.goodreads.com/book/show/72579)
 - [Life of Pi<!--2001-->](https://www.goodreads.com/book/show/832381)
