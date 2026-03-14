@@ -34,7 +34,7 @@ Representative books include:
 - [Man's Search for Meaning<!--1946-->](https://www.goodreads.com/book/show/4069)
 - [A Guide to the Good Life<!--2008-->](https://www.goodreads.com/book/show/5617966)
 - [The Stoic Challenge<!--2019-->](https://www.goodreads.com/book/show/43726564)
-- [How to Think Like a Roman Emperor<!--2019->](https://www.goodreads.com/book/show/39863499)
+- [How to Think Like a Roman Emperor<!--2019-->](https://www.goodreads.com/book/show/39863499)
 
 Core Stoic principles include:
 
