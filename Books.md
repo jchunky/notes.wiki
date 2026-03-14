@@ -1262,7 +1262,7 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 -->
 
 ### Literature
-- [Pride and Prejudice<!--1813-->](https://www.goodreads.com/book/show/1885)
+- [Pride and Prejudice<!--1813-->](https://www.goodreads.com/book/show/56969366)
 - [Middlemarch<!--1871-->](https://www.goodreads.com/book/show/19089)
 - [The Little Prince<!--1943-->](https://www.goodreads.com/book/show/157993)
 - [Kindred<!--1979-->](https://www.goodreads.com/book/show/60931)
