@@ -130,13 +130,15 @@ This perspective explains many human tendencies:
 
 ---
 
-## Stage 2: Cognitive Bias Research
+## Stage 2: Cognitive Bias and Behavioral Economics
 
 Once researchers understood the evolutionary roots of cognition,
 attention turned to the systematic errors humans make.
 
 - [Stumbling on Happiness<!--2006-->](https://www.goodreads.com/book/show/56627)
+- [Thinking, Fast and Slow<!--2011-->](https://www.goodreads.com/book/show/11468377)
 - [The Certainty Illusion<!--2025-->](https://www.goodreads.com/book/show/213045545)
+
 
 This research shows that human reasoning often relies on heuristics that
 lead to predictable mistakes.
