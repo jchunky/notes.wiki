@@ -286,7 +286,7 @@ distraction.
 Several authors propose strategies for reclaiming attention.
 
 - [Digital Minimalism<!--2019-->](https://www.goodreads.com/book/show/40672036)
-- [Four Thousand Weeks<!--2021-->](https://www.goodreads.com/book/show/54785515)
+- [Four Thousand Weeks<!--2021-->](https://www.goodreads.com/book/show/55717229)
 - [Slow Productivity<!--2024-->](https://www.goodreads.com/book/show/197773418)
 
 These approaches emphasize:
@@ -352,7 +352,7 @@ It requires:
 - [The Happiness Hypothesis<!--2006->](https://www.goodreads.com/book/show/96884)
 - [A Guide to the Good Life<!--2008->](https://www.goodreads.com/book/show/5617966)
 - [The Stoic Challenge<!--2019->](https://www.goodreads.com/book/show/43726564)
-- [Four Thousand Weeks<!--2021->](https://www.goodreads.com/book/show/54785515)
+- [Four Thousand Weeks<!--2021->](https://www.goodreads.com/book/show/55717229)
 - [From Strength to Strength<!--2022->](https://www.goodreads.com/book/show/58100575)
 - [Meditations for Mortals<!--2024->](https://www.goodreads.com/book/show/205363955)
 -->
