@@ -33,7 +33,7 @@ Representative books include:
 - [Meditations<!--180-->](https://www.goodreads.com/book/show/10429637)
 - [A Guide to the Good Life<!--2008-->](https://www.goodreads.com/book/show/5617966)
 - [The Stoic Challenge<!--2019-->](https://www.goodreads.com/book/show/43726564)
-- [How to Think Like a Roman Emperor<!--2019->](https://www.goodreads.com/book/show/???): So what. What next. Decatastrophizing language.  Always be polite. Honesty is valuable only if it benefits the listener. Imagine your role models always present with you. Write down the principles of your role models. 
+- [How to Think Like a Roman Emperor<!--2019->](https://www.goodreads.com/book/show/39863499)
 - [Man's Search for Meaning<!--1946-->](https://www.goodreads.com/book/show/4069)
 
 Core Stoic principles include:
