@@ -1320,9 +1320,9 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 - [The Name of the Wind<!--2007-->](https://www.goodreads.com/book/show/186074)
 - [The Way of Kings<!--2010-->](https://www.goodreads.com/book/show/7235533)
 - [The Emperor's Soul<!--2012-->](https://www.goodreads.com/book/show/13578175)
+- [Uprooted<!--2015-->](https://www.goodreads.com/book/show/22544764)
 <!--
 - [The Emperor's Blades<!--2014->](https://www.goodreads.com/book/show/17910124)
-- [Uprooted<!--2015->](https://www.goodreads.com/book/show/22544764)
 - [The Lies of Locke Lamora<!--2006->]()
 - [Vicious<!--2013->]()
 - [A Darker Shade of Magic<!--2015->]()
