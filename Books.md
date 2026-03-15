@@ -544,7 +544,7 @@ The strange power of storytelling.
 
 ## Culture — The Failures of Capitalism
 
-The system is leaking.
+The system leaks suffering.
 
 [The Selfish Capitalist<!--2008-->](https://www.goodreads.com/book/show/2485371)<br>
 Wealth explodes upward. Anxiety spreads everywhere else.
