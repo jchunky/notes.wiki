@@ -900,16 +900,16 @@ Strategy requires:
 
 ## Communication
 
-[Words in Context<!--1973-->](https://www.goodreads.com/book/show/277978)<br>
-[The Elements of Style<!--1918-->](https://www.goodreads.com/book/show/33514)<br>
-[On Writing Well<!--1976-->](https://www.goodreads.com/book/show/53343)<br>
-[Manager's Guide To Business Writing<!--1998-->](https://www.goodreads.com/book/show/13029664)<br>
-[10 Steps to Successful Business Writing<!--2008-->](https://www.goodreads.com/book/show/36667397)<br>
-[Writing to Persuade<!--2019-->](https://www.goodreads.com/book/show/41817516)<br>
-[Words That Work In Business<!--2010-->](https://www.goodreads.com/book/show/8720445)<br>
-[Illuminate<!--2016-->](https://www.goodreads.com/book/show/25733618)<br>
-[Made to Stick<!--2006-->](https://www.goodreads.com/book/show/69242)<br>
-[A Swim in a Pond in the Rain<!--2021-->](https://www.goodreads.com/book/show/53487237)
+- [Words in Context<!--1973-->](https://www.goodreads.com/book/show/277978)
+- [The Elements of Style<!--1918-->](https://www.goodreads.com/book/show/33514)
+- [On Writing Well<!--1976-->](https://www.goodreads.com/book/show/53343)
+- [Manager's Guide To Business Writing<!--1998-->](https://www.goodreads.com/book/show/13029664)
+- [10 Steps to Successful Business Writing<!--2008-->](https://www.goodreads.com/book/show/36667397)
+- [Writing to Persuade<!--2019-->](https://www.goodreads.com/book/show/41817516)
+- [Words That Work In Business<!--2010-->](https://www.goodreads.com/book/show/8720445)
+- [Illuminate<!--2016-->](https://www.goodreads.com/book/show/25733618)
+- [Made to Stick<!--2006-->](https://www.goodreads.com/book/show/69242)
+- [A Swim in a Pond in the Rain<!--2021-->](https://www.goodreads.com/book/show/53487237)
 
 Language is slippery.
 
@@ -927,17 +927,17 @@ Speaking should be:
 
 ## Business
 
-[Extreme Programming Explained<!--1999-->](https://www.goodreads.com/book/show/67833)<br>
-[The Five Dysfunctions of a Team<!--2002-->](https://www.goodreads.com/book/show/21343)<br>
-[Extreme Ownership<!--2015-->](https://www.goodreads.com/book/show/23848190)<br>
-[Nine Lies About Work<!--2019-->](https://www.goodreads.com/book/show/40086702)<br>
-[A World Without Email<!--2021-->](https://www.goodreads.com/book/show/54326146)<br>
-[The One Minute Manager<!--1981-->](https://www.goodreads.com/book/show/763362)<br>
-[The Responsibility Virus<!--1990-->](https://www.goodreads.com/book/show/255656)<br>
-[Lean Startup<!--2011-->](https://www.goodreads.com/book/show/10127019)<br>
-[Rework<!--2010-->](https://www.goodreads.com/book/show/6732019)<br>
-[Remote<!--2013-->](https://www.goodreads.com/book/show/17316682)<br>
-[It Doesn't Have to Be Crazy at Work<!--2018-->](https://www.goodreads.com/book/show/38900866)
+- [Extreme Programming Explained<!--1999-->](https://www.goodreads.com/book/show/67833)
+- [The Five Dysfunctions of a Team<!--2002-->](https://www.goodreads.com/book/show/21343)
+- [Extreme Ownership<!--2015-->](https://www.goodreads.com/book/show/23848190)
+- [Nine Lies About Work<!--2019-->](https://www.goodreads.com/book/show/40086702)
+- [A World Without Email<!--2021-->](https://www.goodreads.com/book/show/54326146)
+- [The One Minute Manager<!--1981-->](https://www.goodreads.com/book/show/763362)
+- [The Responsibility Virus<!--1990-->](https://www.goodreads.com/book/show/255656)
+- [Lean Startup<!--2011-->](https://www.goodreads.com/book/show/10127019)
+- [Rework<!--2010-->](https://www.goodreads.com/book/show/6732019)
+- [Remote<!--2013-->](https://www.goodreads.com/book/show/17316682)
+- [It Doesn't Have to Be Crazy at Work<!--2018-->](https://www.goodreads.com/book/show/38900866)
 
 Build teams that can fight constructively.
 
@@ -951,15 +951,15 @@ Respect attention as a scarce resource.
 
 ## Parenting
 
-[The Continuum Concept<!--1975-->](https://www.goodreads.com/book/show/331046)<br>
-[The Read-Aloud Handbook<!--1982-->](https://www.goodreads.com/book/show/11089)<br>
-[Igniting a Passion for Reading<!--2009-->](https://www.goodreads.com/book/show/6798354)<br>
-[The Read-Aloud Family<!--2018-->](https://www.goodreads.com/book/show/36575805)<br>
-[Mindset<!--2006-->](https://www.goodreads.com/book/show/40745)<br>
-[Grit<!--2016-->](https://www.goodreads.com/book/show/27213329)<br>
-[How to Raise a Wild Child<!--2015-->](https://www.goodreads.com/book/show/22749747)<br>
-[Let Them Eat Dirt<!--2016-->](https://www.goodreads.com/book/show/29467161)<br>
-[Good Inside<!--2022-->](https://www.goodreads.com/book/show/59627738)
+- [The Continuum Concept<!--1975-->](https://www.goodreads.com/book/show/331046)
+- [The Read-Aloud Handbook<!--1982-->](https://www.goodreads.com/book/show/11089)
+- [Igniting a Passion for Reading<!--2009-->](https://www.goodreads.com/book/show/6798354)
+- [The Read-Aloud Family<!--2018-->](https://www.goodreads.com/book/show/36575805)
+- [Mindset<!--2006-->](https://www.goodreads.com/book/show/40745)
+- [Grit<!--2016-->](https://www.goodreads.com/book/show/27213329)
+- [How to Raise a Wild Child<!--2015-->](https://www.goodreads.com/book/show/22749747)
+- [Let Them Eat Dirt<!--2016-->](https://www.goodreads.com/book/show/29467161)
+- [Good Inside<!--2022-->](https://www.goodreads.com/book/show/59627738)
 
 Kids need:
 - dirt
