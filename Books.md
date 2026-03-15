@@ -355,7 +355,7 @@ It requires:
 - [The Stoic Challenge<!--2019-->](https://www.goodreads.com/book/show/43726564)
 - [Four Thousand Weeks<!--2021-->](https://www.goodreads.com/book/show/55717229)
 - [From Strength to Strength<!--2022-->](https://www.goodreads.com/book/show/58100575)
-- [Meditations for Mortals<!--2024-->](https://www.goodreads.com/book/show/205363955)
+- [Meditations for Mortals<!--2024-->](https://www.goodreads.com/book/show/223426086)
 <!--
 Four Thousand Weeks: <details><summary>
 We make ourselves busy to numb ourselves to ourselves. Task oriented vs timeline oriented. Procrastination: we can't fail at what we don't start. Labor-saving devices don't save time, since standards rise to offset benefits. The Efficiency Trap: becoming more efficient increases demands that offsets any benefits.</summary> 
@@ -404,7 +404,7 @@ Avoid needless cruelty. Utilitarianism. Hedonism. Integrity. Deontology: followi
 
 ### Human psychology and biology
 - [The Developing Mind<!--1999-->](https://www.goodreads.com/book/show/403028)
-- [When the Body Says No<!--2003-->](https://www.goodreads.com/book/show/450534)
+- [When the Body Says No<!--2003-->](https://www.goodreads.com/book/show/3157845)
 - [The Body Keeps the Score<!--2014-->](https://www.goodreads.com/book/show/18693771)
 - [Why We Sleep<!--2017-->](https://www.goodreads.com/book/show/34466963)
 - [Dopamine Nation<!--2021-->](https://www.goodreads.com/book/show/55723020)
@@ -468,7 +468,7 @@ The Anxious Generation: No smartphones before high school. No social media befor
 
 ### Design
 - [A Pattern Language<!--1977-->](https://www.goodreads.com/book/show/79766)
-- [The Design of Everyday Things<!--1988-->](https://www.goodreads.com/book/show/840)
+- [The Design of Everyday Things<!--1988-->](https://www.goodreads.com/book/show/126691839)
 - [Don't Make Me Think<!--2000-->](https://www.goodreads.com/book/show/18197267)
 - Visual Design
   - [The Visual Display of Quantitative Information<!--1983-->](https://www.goodreads.com/book/show/17744)
@@ -479,7 +479,7 @@ The Anxious Generation: No smartphones before high school. No social media befor
 ### Persuasion / negotiation tactics
 - [Influence<!--1984-->](https://www.goodreads.com/book/show/28815)
 - [Made to Stick<!--2006-->](https://www.goodreads.com/book/show/69242)
-- [Never Split the Difference<!--2016-->](https://www.goodreads.com/book/show/123857637)
+- [Never Split the Difference<!--2016-->](https://www.goodreads.com/book/show/26156469)
 <!--
 Influence: Defense from reciprocation: distinguish between favor and compliance trick. Defense from consistency: follow your gut; tell person the trick they are employing; ask yourself if you would do the same thing if you could go back in time.
 Never Split the Difference: Tone. Mirroring. Tactical empathy. Labelling (it seems, it sounds, it looks). Speak directly to the negative (I'm an asshole). Move to "no".
@@ -699,7 +699,7 @@ Trees depend on fungal network for water and nutrients. Trees sleep: they die if
 - Urban Design
   - [Building the Cycling City<!--2018->](https://www.goodreads.com/book/show/39858764): First, maximize pedestrian safety; next, cyclist safety; last, driver safety.
 - Application Design
-  - [**The Design of Everyday Things<!--1988->**](https://www.goodreads.com/book/show/840): Design to maximize ease of user acquiring the same mental model as the designer.
+  - [**The Design of Everyday Things<!--1988->**](https://www.goodreads.com/book/show/126691839): Design to maximize ease of user acquiring the same mental model as the designer.
   - [**Don't Make Me Think<!--2000->**](https://www.goodreads.com/book/show/18197267)
 - [Thinking with Type<!--2004->](https://www.goodreads.com/book/show/69736)
 - [The Non-Designer's Design Book<!--2011->](https://www.goodreads.com/book/show/41597)
