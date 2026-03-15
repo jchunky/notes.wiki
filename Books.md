@@ -1973,7 +1973,7 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 - [The Mistletoe Murder]
 -->
 
-### Fantasy
+# Fantasy
 - [Mistborn<!--2002-->](https://www.goodreads.com/book/show/68428)
 - [The Name of the Wind<!--2007-->](https://www.goodreads.com/book/show/186074)
 - [The Way of Kings<!--2010-->](https://www.goodreads.com/book/show/7235533)
