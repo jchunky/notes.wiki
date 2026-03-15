@@ -592,8 +592,7 @@ Markets as competitive theater.
 [The Certainty Illusion<!--2025-->](https://www.goodreads.com/book/show/213045545)<br>
 Fake science. Fake certainty. Fake reviews. Fake authority.
 
-[The Coddling of the American Mind<!--2018-->](https://www.goodreads.com/book/show/36556202)
-
+[The Coddling of the American Mind<!--2018-->](https://www.goodreads.com/book/show/36556202)<br>
 Three catastrophic lies:
 
 1. What doesn’t kill you makes you weaker
@@ -625,8 +624,7 @@ Possible fixes:
 - four-day work week
 - right to disconnect
 
-[The Anxious Generation<!--2024-->](https://www.goodreads.com/book/show/171681821)
-
+[The Anxious Generation<!--2024-->](https://www.goodreads.com/book/show/171681821)<br>
 Rules for childhood survival:
 
 - No smartphones before high school
@@ -677,9 +675,8 @@ Usability is mercy.
 
 ### Sleep
 
-[Why We Sleep<!--2017-->](https://www.goodreads.com/book/show/34466963)
-
-Sleep like your life depends on it.
+[Why We Sleep<!--2017-->](https://www.goodreads.com/book/show/34466963)<br>
+Sleep like your life depends on it.<br>
 Because it does.
 
 Rules:
@@ -697,23 +694,19 @@ Nature never evolved a defense against sleep deprivation.
 
 ### Food
 
-[The China Study<!--2004-->](https://www.goodreads.com/book/show/178788)
-
-Plants: good.
+[The China Study<!--2004-->](https://www.goodreads.com/book/show/178788)<br>
+Plants: good.<br>
 Animal products: less good.
 
-[In Defense of Food<!--2008-->](https://www.goodreads.com/book/show/315425)
-
-Eat food.
-Not too much.
+[In Defense of Food<!--2008-->](https://www.goodreads.com/book/show/315425)<br>
+Eat food.<br>
+Not too much.<br>
 Mostly plants.
 
-[How Not to Die<!--2015-->](https://www.goodreads.com/book/show/25663961)
-
+[How Not to Die<!--2015-->](https://www.goodreads.com/book/show/25663961)<br>
 Whole plant foods dominate.
 
-[The Ageless Brain<!--2025-->](https://www.goodreads.com/book/show/212070084)
-
+[The Ageless Brain<!--2025-->](https://www.goodreads.com/book/show/212070084)<br>
 Protect the brain:
 
 - plant-heavy diet
@@ -728,8 +721,7 @@ Neurology and psychology are basically the same system.
 
 ### Exercise
 
-[The Time-Saver's Workout<!--2019-->](https://www.goodreads.com/book/show/40036630)
-
+[The Time-Saver's Workout<!--2019-->](https://www.goodreads.com/book/show/40036630)<br>
 Simple brutal routine:
 
 3 sets of 10<br>
@@ -824,15 +816,13 @@ Adversity builds meaning — but only at the right time in life.
 
 ## Relationships
 
-[Give and Take<!--2013-->](https://www.goodreads.com/book/show/16158498)
-
+[Give and Take<!--2013-->](https://www.goodreads.com/book/show/16158498)<br>
 Happy givers:
 
 - generous
 - but ruthless about cutting off takers
 
-[Stop the Fight<!--2015-->](https://www.goodreads.com/book/show/24944966)
-
+[Stop the Fight<!--2015-->](https://www.goodreads.com/book/show/24944966)<br>
 Rules for conflict:
 
 - “I” statements
@@ -844,22 +834,18 @@ Rules for conflict:
 
 ## Productivity — Attention Is Currency
 
-[Digital Minimalism<!--2019-->](https://www.goodreads.com/book/show/40672036)
-
+[Digital Minimalism<!--2019-->](https://www.goodreads.com/book/show/40672036)<br>
 Renunciation can create freedom.
 
 But only if you know what you’re optimizing for.
 
-[Dopamine Nation<!--2021-->](https://www.goodreads.com/book/show/55723020)
-
+[Dopamine Nation<!--2021-->](https://www.goodreads.com/book/show/55723020)<br>
 Pleasure addiction leads to numbness.
 
-[Four Thousand Weeks<!--2021-->](https://www.goodreads.com/book/show/55717229)
-
+[Four Thousand Weeks<!--2021-->](https://www.goodreads.com/book/show/55717229)<br>
 Productivity is often a distraction from mortality.
 
-[Slow Productivity<!--2024-->](https://www.goodreads.com/book/show/197773418)
-
+[Slow Productivity<!--2024-->](https://www.goodreads.com/book/show/197773418)<br>
 Do fewer things.<br>
 Work slowly.<br>
 Obsess over quality.
@@ -896,7 +882,7 @@ Ignore literary snobs.
 [Miracle Morning<!--2012-->](https://www.goodreads.com/book/show/17166225)<br>
 Measure yourself.
 
-Better Than Before<!--2015-->](https://www.goodreads.com/book/show/22889767)<br>
+[Better Than Before<!--2015-->](https://www.goodreads.com/book/show/22889767)<br>
 Know your tendencies.
 
 [Atomic Habits<!--2018-->](https://www.goodreads.com/book/show/40121378)<br>
@@ -943,7 +929,7 @@ Strategy requires:
 [Words That Work In Business<!--2010-->](https://www.goodreads.com/book/show/8720445)<br>
 [Illuminate<!--2016-->](https://www.goodreads.com/book/show/25733618)<br>
 [Made to Stick<!--2006-->](https://www.goodreads.com/book/show/69242)<br>
-[A Swim in a Pond in the Rain<!--2021-->](https://www.goodreads.com/book/show/53487237)<br>
+[A Swim in a Pond in the Rain<!--2021-->](https://www.goodreads.com/book/show/53487237)
 
 Language is slippery.
 
@@ -995,7 +981,7 @@ Respect attention as a scarce resource.
 [Grit<!--2016-->](https://www.goodreads.com/book/show/27213329)<br>
 [How to Raise a Wild Child<!--2015-->](https://www.goodreads.com/book/show/22749747)<br>
 [Let Them Eat Dirt<!--2016-->](https://www.goodreads.com/book/show/29467161)<br>
-[Good Inside<!--2022-->](https://www.goodreads.com/book/show/59627738)<br>
+[Good Inside<!--2022-->](https://www.goodreads.com/book/show/59627738)
 
 Kids need:
 
