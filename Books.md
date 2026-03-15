@@ -742,7 +742,27 @@ Character strengths:
 - temperance
 - transcendence
 
-[The Body Keeps the Score<!--2014-->](https://www.goodreads.com/book/show/18693771)
+[The Body Keeps the Score<!--2014-->](https://www.goodreads.com/book/show/18693771)<br>
+Trauma is not a memory problem. It’s a **nervous system problem**.
+
+The brain forgets the story, but the body keeps the receipt.
+
+Heart rate. Muscles. Hormones. Startle reflex. Nightmares. The quiet
+permanent hum of danger in a room that is objectively safe.
+
+Trauma rewires the operating system.  
+The past keeps interrupting the present.
+
+Healing means retraining the body:
+
+- safety
+- connection
+- movement
+- breath
+- attention
+
+Not just talking about the past, but **teaching the nervous system
+that the war is over**.
 
 ---
 
