@@ -742,6 +742,8 @@ Character strengths:
 - temperance
 - transcendence
 
+[The Body Keeps the Score<!--2014-->](https://www.goodreads.com/book/show/18693771)
+
 ---
 
 ## Self-Deception — The Great Human Talent
