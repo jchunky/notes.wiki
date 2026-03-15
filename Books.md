@@ -15,7 +15,6 @@ But squint a little and the chaos resolves into a handful of intellectual tribes
 If you stack the books just right, the whole thing forms a crooked map.
 
 Five territories.
-
 - Stoic Realism
 - Evolutionary Cynicism
 - Meaning-Centered Humanism
@@ -44,7 +43,6 @@ Two thousand years ago a bunch of Greek and Roman philosophers looked around at 
 So they built a philosophy designed for psychological turbulence.
 
 The classics in this corner include:
-
 - [Meditations<!--180-->](https://www.goodreads.com/book/show/10429637)
 - [Man's Search for Meaning<!--1946-->](https://www.goodreads.com/book/show/59929594)
 - [A Guide to the Good Life<!--2008-->](https://www.goodreads.com/book/show/5617966)
@@ -52,7 +50,6 @@ The classics in this corner include:
 - [How to Think Like a Roman Emperor<!--2019-->](https://www.goodreads.com/book/show/39863499)
 
 The core Stoic moves are elegant and slightly ruthless:
-
 - Separate what you control from what you don’t.
 - Accept reality instead of negotiating with it.
 - Train your mind the way athletes train their bodies.
@@ -82,14 +79,12 @@ Its starting premise is less philosophical and more zoological:
 Which means a lot of our behavior—much more than we’d like to admit—comes from ancient reproductive and survival incentives.
 
 Books in this tradition include:
-
 - [The Red Queen<!--1993-->](https://www.goodreads.com/book/show/16176)
 - [The Moral Animal<!--1994-->](https://www.goodreads.com/book/show/681941)
 - [Sperm Wars<!--1996-->](https://www.goodreads.com/book/show/197073)
 - [The Handicap Principle<!--1997-->](https://www.goodreads.com/book/show/885547)
 
 These authors peer behind the polite curtain of civilization and notice some awkward patterns:
-
 - Status competition everywhere
 - People signaling wealth, intelligence, and virtue
 - Coalition building and tribal loyalty
@@ -126,7 +121,6 @@ This is the territory of meaning.
 The books here push back against the modern obsession with efficiency, productivity, and life-hacking.
 
 Key works include:
-
 - [The Meaning of Life<!--1981-->](https://www.goodreads.com/book/show/34927468)
 - [Finite and Infinite Games<!--1986-->](https://www.goodreads.com/book/show/16117440)
 - [Four Thousand Weeks<!--2021-->](https://www.goodreads.com/book/show/55717229)
@@ -145,7 +139,6 @@ You cannot experience everything.<br>
 You cannot keep all doors open forever.
 
 Meaning comes from something else entirely:
-
 - committing to people
 - participating in long projects
 - accepting responsibility
@@ -171,7 +164,6 @@ The next intellectual arc is a slow, humbling journey.
 It begins with **Darwin** and ends somewhere in the probabilistic fog of modern decision theory.
 
 ## Stage 1: Darwinian Foundations
-
 - [The Red Queen<!--1993-->](https://www.goodreads.com/book/show/16176)
 - [The Moral Animal<!--1994-->](https://www.goodreads.com/book/show/681941)
 - [Sperm Wars<!--1996-->](https://www.goodreads.com/book/show/197073)
@@ -182,7 +174,6 @@ Evolution tells us something awkward:
 The human brain evolved for **survival**, not truth.
 
 Which explains:
-
 - tribal thinking
 - status obsession
 - social signaling
@@ -199,7 +190,6 @@ It’s a clever ape trying to win social games.
 Once psychologists realized this, they started cataloging our mistakes.
 
 Enter books like:
-
 - [Stumbling on Happiness<!--2006-->](https://www.goodreads.com/book/show/56627)
 - [Thinking, Fast and Slow<!--2011-->](https://www.goodreads.com/book/show/11468377)
 - [The Certainty Illusion<!--2025-->](https://www.goodreads.com/book/show/213045545)
@@ -207,7 +197,6 @@ Enter books like:
 The verdict is devastating.
 
 Human reasoning is riddled with bugs:
-
 - overconfidence
 - confirmation bias
 - narrative fallacies
@@ -227,14 +216,12 @@ Instead of asking *What is the right answer?* it asks:
 **What are the odds?**
 
 Books like:
-
 - [Thinking in Bets<!--2018-->](https://www.goodreads.com/book/show/35957157)
 - [How to Decide<!--2020-->](https://www.goodreads.com/book/show/55271538)
 
 treat decisions as wagers under uncertainty.
 
 Key lessons:
-
 - Good decisions can produce bad outcomes.
 - Bad decisions can get lucky.
 - Certainty is a mirage.
@@ -252,12 +239,10 @@ Eventually you reach a strange philosophical destination.
 If uncertainty is everywhere, the smartest intellectual posture is humility.
 
 Enter books like:
-
 - [The Pyramid Principle<!--1987-->](https://www.goodreads.com/book/show/881003)
 - [The Scout Mindset<!--2021-->](https://www.goodreads.com/book/show/42041926)
 
 These promote habits like:
-
 - updating beliefs when evidence changes
 - separating truth from ego
 - communicating ideas clearly
@@ -271,7 +256,6 @@ In other words: think like a scout mapping terrain, not a soldier defending terr
 Then comes the practical skill: **reading evidence correctly**.
 
 Books like:
-
 - [The Visual Display of Quantitative Information<!--1983-->](https://www.goodreads.com/book/show/17744)
 - [Envisioning Information<!--1990-->](https://www.goodreads.com/book/show/17745)
 - [Visual Explanations<!--1997-->](https://www.goodreads.com/book/show/17746)
@@ -294,13 +278,11 @@ Eventually all of this theory collapses into a single practical insight:
 It must be navigated.
 
 Books like:
-
 - [Antifragile<!--2012-->](https://www.goodreads.com/book/show/13530973)
 - [Thinking in Bets<!--2018-->](https://www.goodreads.com/book/show/35957157)
 - [Four Thousand Weeks<!--2021-->](https://www.goodreads.com/book/show/55717229)
 
 suggest strategies such as:
-
 - build resilience
 - avoid fragility
 - favor long-term games over short-term wins
@@ -322,7 +304,6 @@ The modern economy runs on **capturing human attention**.
 And it’s getting very, very good at it.
 
 Some key books sounding the alarm:
-
 - [The Shallows<!--2010-->](https://www.goodreads.com/book/show/45894067)
 - [Irresistible <!--2017-->](https://www.goodreads.com/book/show/30962055)
 - [Stolen Focus<!--2022-->](https://www.goodreads.com/book/show/57933306)
@@ -343,7 +324,6 @@ Consequences include:
 ## The Psychological Fallout
 
 Another set of books looks at what this does to people:
-
 - [The Coddling of the American Mind<!--2018-->](https://www.goodreads.com/book/show/36556202)  
 - [Dopamine Nation<!--2021-->](https://www.goodreads.com/book/show/55723020)
 - [The Anxious Generation<!--2024-->](https://www.goodreads.com/book/show/171681821)
@@ -351,7 +331,6 @@ Another set of books looks at what this does to people:
 Their diagnosis:
 
 Constant stimulation produces
-
 - addictive feedback loops
 - emotional fragility
 - rising anxiety
@@ -365,7 +344,6 @@ The brain evolved for savannas, not notification badges.
 Other authors trace the incentives behind the chaos.
 
 Books like:
-
 - [Affluenza<!--2007-->](https://www.goodreads.com/book/show/48830) 
 - [Pound Foolish<!--2012-->](https://www.goodreads.com/book/show/13542612) 
 
@@ -380,13 +358,11 @@ Which makes attention a very profitable commodity.
 ## The Personal Counterattack
 
 A few writers propose resistance strategies:
-
 - [Digital Minimalism<!--2019-->](https://www.goodreads.com/book/show/40672036)
 - [Four Thousand Weeks<!--2021-->](https://www.goodreads.com/book/show/55717229)
 - [Slow Productivity<!--2024-->](https://www.goodreads.com/book/show/197773418)
 
 Their advice is almost suspiciously simple:
-
 - use technology intentionally
 - protect deep focus
 - prioritize relationships and meaningful work
@@ -430,7 +406,6 @@ Very blurry.
 Step back and the bookshelf reveals a strange kind of wisdom.
 
 Each intellectual tradition solves a different piece of the human puzzle:
-
 - **Evolutionary psychology** explains our instincts.
 - **Decision science** improves our thinking.
 - **Stoicism** stabilizes our emotions.
@@ -442,7 +417,6 @@ Put together, they form a survival strategy for modern life.
 Because thriving today requires more than information.
 
 It requires:
-
 - clear thinking
 - emotional resilience
 - disciplined attention
@@ -497,7 +471,6 @@ A toolkit for dismantling your own bullshit thinking.
 
 [How to Be Perfect<!--2022-->](https://www.goodreads.com/book/show/58484901)<br>
 Three big moral engines:
-
 - Virtue ethics
 - Deontology
 - Utilitarianism
@@ -517,7 +490,6 @@ A manual for staying sane inside systems nobody designed for humans.
 A walking self-improvement experiment.
 
 His virtues read like a productivity app:
-
 1. Temperance
 2. Silence
 3. Order
@@ -594,7 +566,6 @@ Fake science. Fake certainty. Fake reviews. Fake authority.
 
 [The Coddling of the American Mind<!--2018-->](https://www.goodreads.com/book/show/36556202)<br>
 Three catastrophic lies:
-
 1. What doesn’t kill you makes you weaker
 2. Always trust your feelings
 3. The world is good people vs evil people
@@ -613,20 +584,17 @@ Addiction hijacks ancient reward circuits meant for survival.
 
 [Stolen Focus<!--2022-->](https://www.goodreads.com/book/show/57933306)<br>
 Attention collapse caused by:
-
 - information overload
 - surveillance capitalism
 - constant digital stimulation
 
 Possible fixes:
-
 - charge for social media
 - four-day work week
 - right to disconnect
 
 [The Anxious Generation<!--2024-->](https://www.goodreads.com/book/show/171681821)<br>
 Rules for childhood survival:
-
 - No smartphones before high school
 - No social media before 16
 - Phone-free schools
@@ -658,7 +626,6 @@ PowerPoint is a crime against thought.
 
 [Building the Cycling City<!--2018-->](https://www.goodreads.com/book/show/39858764)<br>
 Design rule:
-
 1. Pedestrians first
 2. Cyclists second
 3. Drivers last
@@ -680,7 +647,6 @@ Sleep like your life depends on it.<br>
 Because it does.
 
 Rules:
-
 - 7 hours minimum
 - dim lights
 - no screens in bedroom
@@ -708,7 +674,6 @@ Whole plant foods dominate.
 
 [The Ageless Brain<!--2025-->](https://www.goodreads.com/book/show/212070084)<br>
 Protect the brain:
-
 - plant-heavy diet
 - exercise
 - novelty
@@ -770,7 +735,6 @@ Integrate the shadow.
 
 [Positive Psychology<!--2014-->](https://www.goodreads.com/book/show/21329621)<br>
 Character strengths:
-
 - wisdom
 - courage
 - love
@@ -818,13 +782,11 @@ Adversity builds meaning — but only at the right time in life.
 
 [Give and Take<!--2013-->](https://www.goodreads.com/book/show/16158498)<br>
 Happy givers:
-
 - generous
 - but ruthless about cutting off takers
 
 [Stop the Fight<!--2015-->](https://www.goodreads.com/book/show/24944966)<br>
 Rules for conflict:
-
 - “I” statements
 - no judgment
 - assume good intent
@@ -911,7 +873,6 @@ Focus on your response.
 
 [Good Strategy / Bad Strategy<!--2011-->](https://www.goodreads.com/book/show/11721966)<br>
 Strategy requires:
-
 1. diagnosis
 2. guiding policy
 3. coherent action
@@ -934,13 +895,11 @@ Strategy requires:
 Language is slippery.
 
 Writing should be:
-
 - clear
 - direct
 - concrete
 
 Speaking should be:
-
 - human
 - narrative
 - emotionally resonant
@@ -984,7 +943,6 @@ Respect attention as a scarce resource.
 [Good Inside<!--2022-->](https://www.goodreads.com/book/show/59627738)
 
 Kids need:
-
 - dirt
 - books
 - freedom
