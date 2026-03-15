@@ -615,11 +615,9 @@ The human species invents numbers and begins measuring the universe.
 Good architecture balances invisible design forces until spaces feel alive.
 
 [The Visual Display of Quantitative Information<!--1983-->](https://www.goodreads.com/book/show/17744)<br>
+[Envisioning Information<!--1990-->](https://www.goodreads.com/book/show/17745)<br>
+[Visual Explanations<!--1997-->](https://www.goodreads.com/book/show/17746)<br>
 Data deserves elegance.
-
-[Envisioning Information<!--1990-->](https://www.goodreads.com/book/show/17745)
-
-[Visual Explanations<!--1997-->](https://www.goodreads.com/book/show/17746)
 
 [Beautiful Evidence<!--2006-->](https://www.goodreads.com/book/show/17743)<br>
 PowerPoint is a crime against thought.
