@@ -6,10 +6,8 @@ You start pulling books down at random—history, psychology, philosophy,
 behavioral economics—and eventually you notice they’re all circling the
 same carcass: **the problem of being a human in the 21st century**.
 
-Too much information.
-
-Too many incentives.
-
+Too much information.<br>
+Too many incentives.<br>
 Too many glowing rectangles whispering look at me look at me look at me.
 
 But squint a little and the chaos resolves into a handful of intellectual tribes. Big traditions. Schools of thought. Survival strategies for the nervous system.
@@ -34,7 +32,7 @@ Together they sketch a rough operating manual for living in an age where the mac
 
 The Stoics start with a brutally simple observation:
 
-**You don’t control the world.**
+**You don’t control the world.**<br>
 **You only control how you react to the world.**
 
 That’s it. That’s the whole pitch.
@@ -55,15 +53,12 @@ The classics in this corner include:
 
 The core Stoic moves are elegant and slightly ruthless:
 
-Separate what you control from what you don’t.
+- Separate what you control from what you don’t.
+- Accept reality instead of negotiating with it.
+- Train your mind the way athletes train their bodies.
+- Treat adversity like resistance in a weight room.
 
-Accept reality instead of negotiating with it.
-
-Train your mind the way athletes train their bodies.
-
-Treat adversity like resistance in a weight room.
-
-The Stoics weren’t chasing happiness.
+The Stoics weren’t chasing happiness.<br>
 They were chasing **stability**.
 
 In the modern world this philosophy works like a psychological operating system: quiet, durable, and extremely hard to crash.
@@ -95,21 +90,17 @@ Books in this tradition include:
 
 These authors peer behind the polite curtain of civilization and notice some awkward patterns:
 
-Status competition everywhere
-
-People signaling wealth, intelligence, and virtue
-
-Coalition building and tribal loyalty
-
-Strategic reputation management
-
-Mating strategies disguised as social norms
+- Status competition everywhere
+- People signaling wealth, intelligence, and virtue
+- Coalition building and tribal loyalty
+- Strategic reputation management
+- Mating strategies disguised as social norms
 
 The implication is mildly disturbing.
 
 Many behaviors that feel moral or rational are actually **evolutionary tactics wearing a tuxedo**.
 
-That doesn’t mean humans are hopeless.
+That doesn’t mean humans are hopeless.<br>
 But it does mean our motivations are… complicated.
 
 Evolutionary psychology doesn’t tell you how to live.
@@ -149,19 +140,16 @@ On average you get about four thousand weeks on this planet, give or take a few 
 
 Which means optimization is the wrong goal.
 
-You cannot maximize everything.
-You cannot experience everything.
+You cannot maximize everything.<br>
+You cannot experience everything.<br>
 You cannot keep all doors open forever.
 
 Meaning comes from something else entirely:
 
-committing to people
-
-participating in long projects
-
-accepting responsibility
-
-playing games that don’t end
+- committing to people
+- participating in long projects
+- accepting responsibility
+- playing games that don’t end
 
 Instead of detachment or strategic maneuvering, this tradition argues for **engagement**.
 
@@ -225,7 +213,7 @@ Human reasoning is riddled with bugs:
 - narrative fallacies
 - prediction errors
 
-The brain loves stories.
+The brain loves stories.<br>
 Reality prefers probabilities.
 
 ---
