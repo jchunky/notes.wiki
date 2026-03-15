@@ -750,11 +750,10 @@ The brain forgets the story, but the body keeps the receipt.
 Heart rate. Muscles. Hormones. Startle reflex. Nightmares. The quiet
 permanent hum of danger in a room that is objectively safe.
 
-Trauma rewires the operating system.  
+Trauma rewires the operating system.
 The past keeps interrupting the present.
 
 Healing means retraining the body:
-
 - safety
 - connection
 - movement
