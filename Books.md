@@ -401,7 +401,7 @@ Very blurry.
 
 ---
 
-# The Big Pattern
+## The Big Pattern
 
 Step back and the bookshelf reveals a strange kind of wisdom.
 
