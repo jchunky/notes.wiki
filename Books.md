@@ -1255,9 +1255,7 @@ Increases in productivity happen because labor got cheaper. Mill: use taxation t
 
 <!--
 ### Young Readers Edition
-----6
 - [Shoe dog<!--2019->](https://www.goodreads.com/book/show/???)
-----5
 - [The disappearing spoon<!--2019->](https://www.goodreads.com/book/show/???)
 - [Principles for Success<!--2019->](https://www.goodreads.com/book/show/???): <details><summary>
 The things that we strive for are just the bait...the struggle to get them with people that we care about gives us the personal evolution and the meaningful relationships that are the real rewards. </summary>
@@ -1326,7 +1324,6 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 - [Midnight's Children<!--1981->]()
 - [The Shadow of the Wind<!--2001->]()
 - [Instant Karma<!--2020->]()
-- Short Story
 - [Sleep No More]
 - [The Mistletoe Murder]
 -->
