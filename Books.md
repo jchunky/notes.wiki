@@ -542,9 +542,25 @@ The strange power of storytelling.
 
 ---
 
-## Culture — Civilization’s Bugs
+## Culture — The Machine Is Leaking
 
-The system leaks suffering.
+Step outside the polite story and you can hear the gears grinding.
+
+Civilization runs on systems — markets, institutions, ideologies — and
+every system produces side effects. Wealth pools in strange places.<br>
+Anxiety spreads through the population like humidity. Entire industries
+spring up to manage the psychological fallout.
+
+This shelf is a field report from inside the machinery.
+
+Capitalism promises efficiency but often manufactures insecurity.<br>
+Medicine promises healing but sometimes medicates normal human pain.<br>
+Politics promises rational governance while quietly running on moral
+myths and tribal instincts.
+
+None of this is conspiracy. It’s just how complex systems behave.
+
+These books map the bugs in the code.
 
 [The Selfish Capitalist<!--2008-->](https://www.goodreads.com/book/show/2485371)<br>
 Wealth explodes upward. Anxiety spreads everywhere else.
