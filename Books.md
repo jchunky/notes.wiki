@@ -8,7 +8,7 @@ same carcass: **the problem of being a human in the 21st century**.
 
 Too much information.<br>
 Too many incentives.<br>
-Too many glowing rectangles whispering look at me look at me look at me.
+Too many glowing rectangles whispering *look at me look at me look at me*.
 
 But squint a little and the chaos resolves into a handful of intellectual tribes. Big traditions. Schools of thought. Survival strategies for the nervous system.
 
