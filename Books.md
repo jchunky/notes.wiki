@@ -450,6 +450,583 @@ It requires:
 
 ---
 
+# Field Notes From the Library
+
+A long, strange expedition through books, trying to reverse-engineer the operating system of reality.
+
+## History — The Long Fever Dream
+
+History is the story of humans accidentally inventing things they don’t understand and then organizing entire civilizations around them.
+
+[Sapiens<!--2011-->](https://www.goodreads.com/book/show/23692271)<br>
+Humanity invents gods, nations, money, and corporations — then believes in them so hard they become real. Colonialism, religion, finance: all shared hallucinations that scaled.
+
+[Zealot<!--2013-->](https://www.goodreads.com/book/show/17568801)<br>
+Jesus: radical Jewish preacher in an occupied land. Christianity: the strange machine built afterward.
+
+[Origin Story<!--2018-->](https://www.goodreads.com/book/show/36204285)<br>
+The universe likes complexity. Atoms become molecules, molecules become life, life becomes minds, and minds invent stock markets.
+
+History has an arrow. It points toward systems so complicated nobody understands them anymore.
+
+---
+
+## Philosophy — The Mental Martial Arts
+
+[Tao Te Ching<!--600-->](https://www.goodreads.com/book/show/41150280)<br>
+Stop thrashing. Stop judging. Stop grasping. Harmony shows up when the ego shuts up.
+
+[Meditations<!--180-->](https://www.goodreads.com/book/show/10429637)<br>
+Audit your habits like a ruthless accountant.<br>
+Align behavior with values.<br>
+Freedom = escape from stupidity and emotional chaos.
+
+[Finite and Infinite Games<!--1986-->](https://www.goodreads.com/book/show/16117440)<br>
+Power itself isn’t evil. The expression of power is where the trouble begins.
+
+[A Guide to the Good Life<!--2008-->](https://www.goodreads.com/book/show/5617966)<br>
+Stoicism: emotional shock absorbers for reality.
+
+[The Stoic Challenge<!--2019-->](https://www.goodreads.com/book/show/43726564)<br>
+Every disaster is a test from imaginary Stoic gods.<br>
+Not: “stay calm despite pain.”<br>
+Instead: “experience pain without suffering.”
+
+[The Socratic Method<!---2021-->](https://www.goodreads.com/book/show/57185177)<br>
+A toolkit for dismantling your own bullshit thinking.
+
+[How to Be Perfect<!--2022-->](https://www.goodreads.com/book/show/58484901)<br>
+Three big moral engines:
+
+- Virtue ethics
+- Deontology
+- Utilitarianism
+
+Virtue grows through practice.<br>
+Every virtue has two cliffs: excess and deficiency.<br>
+Stay flexible. Curiosity is a moral discipline.
+
+[How to Survive the Modern World<!---2022-->](https://www.goodreads.com/book/show/59228581)<br>
+A manual for staying sane inside systems nobody designed for humans.
+
+---
+
+## Biography — Humans in the Wild
+
+[Benjamin Franklin<!--1791-->](https://www.goodreads.com/book/show/52309)<br>
+A walking self-improvement experiment.
+
+His virtues read like a productivity app:
+
+1. Temperance
+2. Silence
+3. Order
+
+Eat lightly. Speak carefully. Put your damn things away.
+
+[The Story of a Soul<!--1898-->](https://www.goodreads.com/book/show/439945)<br>
+Radical interior spirituality.
+
+[The Story of My Life<!--1902-->](https://www.goodreads.com/book/show/51918)<br>
+Helen Keller breaks every assumption about human limits.
+
+[Man's Search for Meaning<!--1946-->](https://www.goodreads.com/book/show/59929594)<br>
+In a concentration camp, imagination becomes survival.<br>
+Love becomes a psychological shelter.
+
+[Pimp<!--1967-->](https://www.goodreads.com/book/show/108713)<br>
+Iceberg Slim documenting the machinery of exploitation.
+
+[Surely You're Joking, Mr. Feynman<!--1985-->](https://www.goodreads.com/book/show/35167685)<br>
+Scientific curiosity as recreational chaos.
+
+[Moneyball<!--2003-->](https://www.goodreads.com/book/show/1301)<br>
+Data humiliates tradition.
+
+[The Year of Magical Thinking<!--2005-->](https://www.goodreads.com/book/show/7815)<br>
+Grief bends reality.
+
+[What I Talk About When I Talk About Running<!--2008-->](https://www.goodreads.com/book/show/2195464)<br>
+Running as psychological detox.<br>
+Pain is mandatory. Suffering optional.
+
+[How to Fail at Almost Everything and Still Win Big<!--2013-->](https://www.goodreads.com/book/show/17859574)<br>
+Consistency beats passion. Passion makes people irrational.
+
+[Hillbilly Elegy<!--2016-->](https://www.goodreads.com/book/show/27161156)<br>
+Culture traps people as effectively as economics.
+
+[Can't Hurt Me<!--2018-->](https://www.goodreads.com/book/show/41721428)<br>
+Suffering builds psychological calluses.
+
+[Educated<!--2018-->](https://www.goodreads.com/book/show/35133922)<br>
+Escaping intellectual isolation.
+
+[Between Two Kingdoms<!--2021-->](https://www.goodreads.com/book/show/50743767)<br>
+Illness as identity earthquake.
+
+[The Message<!--2023-->](https://www.goodreads.com/book/show/210943364)<br>
+The strange power of storytelling.
+
+---
+
+## Culture — Civilization’s Bugs
+
+The system leaks suffering.
+
+[The Selfish Capitalist<!--2008-->](https://www.goodreads.com/book/show/2485371)<br>
+Wealth explodes upward. Anxiety spreads everywhere else.
+
+[Pound Foolish<!--2012-->](https://www.goodreads.com/book/show/13542612)<br>
+“Personal finance” is an industry selling anxiety management.
+
+[Drug Dealer, MD<!--2016-->](https://www.goodreads.com/book/show/33116317)<br>
+Modern culture pathologizes pain and difference.
+
+[Democracy Needs Religion<!--2022-->](https://www.goodreads.com/book/show/62235380)<br>
+Societies need shared moral scaffolding.
+
+[The Trading Game<!--2024-->](https://www.goodreads.com/book/show/188543465)<br>
+Markets as competitive theater.
+
+[The Certainty Illusion<!--2025-->](https://www.goodreads.com/book/show/213045545)<br>
+Fake science. Fake certainty. Fake reviews. Fake authority.
+
+[The Coddling of the American Mind<!--2018-->](https://www.goodreads.com/book/show/36556202)
+
+Three catastrophic lies:
+
+1. What doesn’t kill you makes you weaker
+2. Always trust your feelings
+3. The world is good people vs evil people
+
+Also: kids need less screens and more unsupervised woods.
+
+---
+
+## Attention — The War for Your Brain
+
+[The Shallows<!--2010-->](https://www.goodreads.com/book/show/45894067)<br>
+The internet dissolves deep thinking.
+
+[Irresistible <!--2017-->](https://www.goodreads.com/book/show/30962055)<br>
+Addiction hijacks ancient reward circuits meant for survival.
+
+[Stolen Focus<!--2022-->](https://www.goodreads.com/book/show/57933306)<br>
+Attention collapse caused by:
+
+- information overload
+- surveillance capitalism
+- constant digital stimulation
+
+Possible fixes:
+
+- charge for social media
+- four-day work week
+- right to disconnect
+
+[The Anxious Generation<!--2024-->](https://www.goodreads.com/book/show/171681821)
+
+Rules for childhood survival:
+
+- No smartphones before high school
+- No social media before 16
+- Phone-free schools
+- Wild childhoods
+
+---
+
+## Math — Counting the World
+
+[Arithmetic<!--2017-->](https://www.goodreads.com/book/show/34758216)<br>
+The human species invents numbers and begins measuring the universe.
+
+---
+
+## Design — Making Reality Usable
+
+[A Pattern Language<!--1977-->](https://www.goodreads.com/book/show/79766)<br>
+Good architecture balances invisible design forces until spaces feel alive.
+
+[The Visual Display of Quantitative Information<!--1983-->](https://www.goodreads.com/book/show/17744)<br>
+Data deserves elegance.
+
+[Envisioning Information<!--1990-->](https://www.goodreads.com/book/show/17745)
+
+[Visual Explanations<!--1997-->](https://www.goodreads.com/book/show/17746)
+
+[Beautiful Evidence<!--2006-->](https://www.goodreads.com/book/show/17743)<br>
+PowerPoint is a crime against thought.
+
+[Building the Cycling City<!--2018-->](https://www.goodreads.com/book/show/39858764)<br>
+Design rule:
+
+1. Pedestrians first
+2. Cyclists second
+3. Drivers last
+
+[The Design of Everyday Things<!--1988-->](https://www.goodreads.com/book/show/126691839)<br>
+Great design aligns the user’s mental model with the designer’s.
+
+[Don't Make Me Think<!--2000-->](https://www.goodreads.com/book/show/18197267)<br>
+Usability is mercy.
+
+---
+
+## Health — Maintenance for the Meat Machine
+
+### Sleep
+
+[Why We Sleep<!--2017-->](https://www.goodreads.com/book/show/34466963)
+
+Sleep like your life depends on it.
+Because it does.
+
+Rules:
+
+- 7 hours minimum
+- dim lights
+- no screens in bedroom
+- lights out at 10
+
+Sleep debt is permanent damage.
+
+Nature never evolved a defense against sleep deprivation.
+
+---
+
+### Food
+
+[The China Study<!--2004-->](https://www.goodreads.com/book/show/178788)
+
+Plants: good.
+Animal products: less good.
+
+[In Defense of Food<!--2008-->](https://www.goodreads.com/book/show/315425)
+
+Eat food.
+Not too much.
+Mostly plants.
+
+[How Not to Die<!--2015-->](https://www.goodreads.com/book/show/25663961)
+
+Whole plant foods dominate.
+
+[The Ageless Brain<!--2025-->](https://www.goodreads.com/book/show/212070084)
+
+Protect the brain:
+
+- plant-heavy diet
+- exercise
+- novelty
+- sleep
+- reading
+
+Neurology and psychology are basically the same system.
+
+---
+
+### Exercise
+
+[The Time-Saver's Workout<!--2019-->](https://www.goodreads.com/book/show/40036630)
+
+Simple brutal routine:
+
+3 sets of 10<br>
+minimal rest
+
+Machines or free weights.
+
+Lift. Leave.
+
+---
+
+### Posture
+
+[Becoming a Supple Leopard<!--2013-->](https://www.goodreads.com/book/show/13594266)<br>
+Pain = bad movement patterns.
+
+[Deskbound<!--2015-->](https://www.goodreads.com/book/show/22557522)<br>
+Chairs don’t save you.<br>
+Movement does.
+
+---
+
+## Psychology — The Operating System
+
+[The Road Less Traveled<!--1978-->](https://www.goodreads.com/book/show/347852)<br>
+Love requires strong ego boundaries.
+
+[The Developing Mind<!--1999-->](https://www.goodreads.com/book/show/403028)<br>
+The brain evolved for social navigation.
+
+Children grow in the emotional climate around them.
+
+[When the Body Says No<!--2003-->](https://www.goodreads.com/book/show/3157845)<br>
+If you refuse boundaries, illness will enforce them.
+
+[In the Realm of Hungry Ghosts<!--2007-->](https://www.goodreads.com/book/show/617702)<br>
+Addiction often begins with childhood misattunement.
+
+[Far From the Tree<!--2012-->](https://www.goodreads.com/book/show/13547504)<br>
+Humans can transform adversity into meaning.
+
+[The Tools<!--2012-->](https://www.goodreads.com/book/show/13152847)<br>
+Face pain.<br>
+Love actively.<br>
+Integrate the shadow.
+
+[Positive Psychology<!--2014-->](https://www.goodreads.com/book/show/21329621)<br>
+Character strengths:
+
+- wisdom
+- courage
+- love
+- justice
+- temperance
+- transcendence
+
+---
+
+## Self-Deception — The Great Human Talent
+
+[Sperm Wars<!--1996-->](https://www.goodreads.com/book/show/197073)<br>
+Evolution designed humans for opportunistic reproduction.
+
+[The Red Queen<!--1993-->](https://www.goodreads.com/book/show/16176)<br>
+Sexual selection drives intelligence.
+
+Brains are peacock feathers.
+
+[The Moral Animal<!--1994-->](https://www.goodreads.com/book/show/681941)<br>
+Humans lie to themselves constantly.
+
+[The Handicap Principle<!--1997-->](https://www.goodreads.com/book/show/885547)<br>
+Wasteful behavior signals status.
+
+[The Robot's Rebellion<!--2004-->](https://www.goodreads.com/book/show/700096)<br>
+Reason exists to resist manipulation by genes and memes.
+
+[The Scout Mindset<!--2021-->](https://www.goodreads.com/book/show/42041926)<br>
+Accuracy over ego.
+
+---
+
+## Meaning — The Long Game
+
+[Stumbling on Happiness<!--2006-->](https://www.goodreads.com/book/show/56627)<br>
+Humans are terrible at predicting what will make them happy.
+
+[The Happiness Hypothesis<!--2006-->](https://www.goodreads.com/book/show/96884)<br>
+Adversity builds meaning — but only at the right time in life.
+
+---
+
+## Relationships
+
+[Give and Take<!--2013-->](https://www.goodreads.com/book/show/16158498)
+
+Happy givers:
+
+- generous
+- but ruthless about cutting off takers
+
+[Stop the Fight<!--2015-->](https://www.goodreads.com/book/show/24944966)
+
+Rules for conflict:
+
+- “I” statements
+- no judgment
+- assume good intent
+- pause when flooded
+
+---
+
+## Productivity — Attention Is Currency
+
+[Digital Minimalism<!--2019-->](https://www.goodreads.com/book/show/40672036)
+
+Renunciation can create freedom.
+
+But only if you know what you’re optimizing for.
+
+[Dopamine Nation<!--2021-->](https://www.goodreads.com/book/show/55723020)
+
+Pleasure addiction leads to numbness.
+
+[Four Thousand Weeks<!--2021-->](https://www.goodreads.com/book/show/55717229)
+
+Productivity is often a distraction from mortality.
+
+[Slow Productivity<!--2024-->](https://www.goodreads.com/book/show/197773418)
+
+Do fewer things.<br>
+Work slowly.<br>
+Obsess over quality.
+
+---
+
+## Organization
+
+[Getting Things Done<!--2001-->](https://www.goodreads.com/book/show/1633)<br>
+Your brain is terrible at storing tasks.
+
+[Tidying Up<!--2011-->](https://www.goodreads.com/book/show/22318578)<br>
+Minimalism with emotional honesty.
+
+[Bullet Journal<!--2018-->](https://www.goodreads.com/book/show/39071691)<br>
+Short lists. Concrete language. Track habits.
+
+---
+
+## Reading
+
+[How to Read a Book<!--1940-->](https://www.goodreads.com/book/show/567610)<br>
+Active reading beats passive reading.
+
+[The Pleasures of Reading<!--2011-->](https://www.goodreads.com/book/show/9859899)<br>
+Read what you like.<br>
+Reread great books.<br>
+Ignore literary snobs.
+
+---
+
+## Habits
+
+[Miracle Morning<!--2012-->](https://www.goodreads.com/book/show/17166225)<br>
+Measure yourself.
+
+Better Than Before<!--2015-->](https://www.goodreads.com/book/show/22889767)<br>
+Know your tendencies.
+
+[Atomic Habits<!--2018-->](https://www.goodreads.com/book/show/40121378)<br>
+Identity and behavior reinforce each other.
+
+---
+
+## Self-Help
+
+[Affluenza<!--2007-->](https://www.goodreads.com/book/show/48830)<br>
+Replace status motives with intrinsic ones.
+
+[12 Rules for Life<!--2018-->](https://www.goodreads.com/book/show/30257963)<br>
+Carry as much responsibility as you can.
+
+[From Strength to Strength<!--2022-->](https://www.goodreads.com/book/show/58100575)<br>
+Trade youthful intelligence for wisdom.
+
+[Let Them<!--2024-->](https://www.goodreads.com/book/show/216351768)<br>
+Let people behave as they will.<br>
+Focus on your response.
+
+---
+
+## Critical Thinking
+
+[Good Strategy / Bad Strategy<!--2011-->](https://www.goodreads.com/book/show/11721966)<br>
+Strategy requires:
+
+1. diagnosis
+2. guiding policy
+3. coherent action
+
+---
+
+## Communication
+
+[Words in Context<!--1973-->](https://www.goodreads.com/book/show/277978)<br>
+[The Elements of Style<!--1918-->](https://www.goodreads.com/book/show/33514)<br>
+[On Writing Well<!--1976-->](https://www.goodreads.com/book/show/53343)<br>
+[Manager's Guide To Business Writing<!--1998-->](https://www.goodreads.com/book/show/13029664)<br>
+[10 Steps to Successful Business Writing<!--2008-->](https://www.goodreads.com/book/show/36667397)<br>
+[Writing to Persuade<!--2019-->](https://www.goodreads.com/book/show/41817516)<br>
+[Words That Work In Business<!--2010-->](https://www.goodreads.com/book/show/8720445)<br>
+[Illuminate<!--2016-->](https://www.goodreads.com/book/show/25733618)<br>
+[Made to Stick<!--2006-->](https://www.goodreads.com/book/show/69242)<br>
+[A Swim in a Pond in the Rain<!--2021-->](https://www.goodreads.com/book/show/53487237)<br>
+
+Language is slippery.
+
+Writing should be:
+
+- clear
+- direct
+- concrete
+
+Speaking should be:
+
+- human
+- narrative
+- emotionally resonant
+
+---
+
+## Business
+
+[Extreme Programming Explained<!--1999-->](https://www.goodreads.com/book/show/67833)<br>
+[The Five Dysfunctions of a Team<!--2002-->](https://www.goodreads.com/book/show/21343)<br>
+[Extreme Ownership<!--2015-->](https://www.goodreads.com/book/show/23848190)<br>
+[Nine Lies About Work<!--2019-->](https://www.goodreads.com/book/show/40086702)<br>
+[A World Without Email<!--2021-->](https://www.goodreads.com/book/show/54326146)<br>
+[The One Minute Manager<!--1981-->](https://www.goodreads.com/book/show/763362)<br>
+[The Responsibility Virus<!--1990-->](https://www.goodreads.com/book/show/255656)<br>
+[Lean Startup<!--2011-->](https://www.goodreads.com/book/show/10127019)<br>
+[Rework<!--2010-->](https://www.goodreads.com/book/show/6732019)<br>
+[Remote<!--2013-->](https://www.goodreads.com/book/show/17316682)<br>
+[It Doesn't Have to Be Crazy at Work<!--2018-->](https://www.goodreads.com/book/show/38900866)
+
+Build teams that can fight constructively.
+
+Use rapid feedback loops.
+
+Prefer simplicity over complexity.
+
+Respect attention as a scarce resource.
+
+---
+
+## Parenting
+
+[The Continuum Concept<!--1975-->](https://www.goodreads.com/book/show/331046)<br>
+[The Read-Aloud Handbook<!--1982-->](https://www.goodreads.com/book/show/11089)<br>
+[Igniting a Passion for Reading<!--2009-->](https://www.goodreads.com/book/show/6798354)<br>
+[The Read-Aloud Family<!--2018-->](https://www.goodreads.com/book/show/36575805)<br>
+[Mindset<!--2006-->](https://www.goodreads.com/book/show/40745)<br>
+[Grit<!--2016-->](https://www.goodreads.com/book/show/27213329)<br>
+[How to Raise a Wild Child<!--2015-->](https://www.goodreads.com/book/show/22749747)<br>
+[Let Them Eat Dirt<!--2016-->](https://www.goodreads.com/book/show/29467161)<br>
+[Good Inside<!--2022-->](https://www.goodreads.com/book/show/59627738)<br>
+
+Kids need:
+
+- dirt
+- books
+- freedom
+- emotional attunement
+
+Hold them when small.<br>
+Let them roam when bigger.
+
+Validate feelings.<br>
+Maintain boundaries.
+
+Repair after mistakes.
+
+---
+
+## Final Observation
+
+After wandering through all these books, a few patterns emerge:
+
+Humans crave meaning.<br>
+Attention is fragile.<br>
+Relationships matter more than almost everything else.<br>
+And most of civilization is a set of fragile stories we agreed to believe.
+
+The trick is learning which ones are worth keeping.
+
+---
+
 <!--
 ### Philosophy / meaning
 - [Meditations<!--180->](https://www.goodreads.com/book/show/10429637)
@@ -593,13 +1170,13 @@ Never Split the Difference: Tone. Mirroring. Tactical empathy. Labelling (it see
 Made to Stick: How to present ideas in a compelling manner.
 -->
 
-### Parenting
-- [The Read-Aloud Handbook<!--1982-->](https://www.goodreads.com/book/show/11089)
-- [Mindset<!--2006-->](https://www.goodreads.com/book/show/40745)
-- [How to Raise a Wild Child<!--2015-->](https://www.goodreads.com/book/show/22749747)
-- [Grit<!--2016-->](https://www.goodreads.com/book/show/27213329)
-- [Good Inside<!--2022-->](https://www.goodreads.com/book/show/59627738)
 <!--
+### Parenting
+- [The Read-Aloud Handbook<!--1982->](https://www.goodreads.com/book/show/11089)
+- [Mindset<!--2006->](https://www.goodreads.com/book/show/40745)
+- [How to Raise a Wild Child<!--2015->](https://www.goodreads.com/book/show/22749747)
+- [Grit<!--2016->](https://www.goodreads.com/book/show/27213329)
+- [Good Inside<!--2022->](https://www.goodreads.com/book/show/59627738)
 The Read-Aloud Handbook: Read to your child every day.
 Mindset: Growth mindset vs fixed mindset. The consequences of calling your child "smart".
 How to Raise a Wild Child: This book made me appreciate the importance of getting outside every day with the kids.
@@ -653,14 +1230,14 @@ Caplan's main point, as others have mentioned, is “don't sweat it”. To a lar
 - [When Your Doctor is Wrong: Hepatitis B Vaccine and Autism](https://www.goodreads.com/book/show/???)
 -->
 
-### Biography 
-- [The Autobiography of Benjamin Franklin<!--1791-->](https://www.goodreads.com/book/show/52309)
-- [Surely You're Joking, Mr. Feynman<!--1985-->](https://www.goodreads.com/book/show/35167685)
-- [The Year of Magical Thinking<!--2005-->](https://www.goodreads.com/book/show/7815)
-- [Hillbilly Elegy<!--2016-->](https://www.goodreads.com/book/show/27161156)
-- [Educated<!--2018-->](https://www.goodreads.com/book/show/35133922)
-- [Between Two Kingdoms<!--2021-->](https://www.goodreads.com/book/show/50743767)
 <!--
+### Biography 
+- [The Autobiography of Benjamin Franklin<!--1791->](https://www.goodreads.com/book/show/52309)
+- [Surely You're Joking, Mr. Feynman<!--1985->](https://www.goodreads.com/book/show/35167685)
+- [The Year of Magical Thinking<!--2005->](https://www.goodreads.com/book/show/7815)
+- [Hillbilly Elegy<!--2016->](https://www.goodreads.com/book/show/27161156)
+- [Educated<!--2018->](https://www.goodreads.com/book/show/35133922)
+- [Between Two Kingdoms<!--2021->](https://www.goodreads.com/book/show/50743767)
 The Autobiography of Benjamin Franklin: <details><summary>Franklin's virtues: 1. Temperance: Eat not to dulness. Drink not to elevation. 2. Silence: Speak not but what may benefit others or your self. Avoiding trifling conversation. 3. Order: Let all your things have their places. Let each part of your business have its time. </summary>4. Resolution: Resolve to perform what you ought. Perform without fail what you resolve. 5. Frugality: Make no expense but to do good to others or yourself (i.e. waste nothing). 6. Industry: Lose no time. Be always employed in something useful. Cut off all unnecessary actions. 7. Sincerity: Use no hurtful deceit. Think innocently and justly; and, if you speak; speak accordingly. 8. Justice: Wrong none, by doing injuries or omitting the benefits that are your duty. 9. Moderation: Avoid extremes. Forbear resenting injuries so much as you think they deserve. 10. Cleanliness: Tolerate no uncleanness in body, clothes or habitation. 11. Tranquility: Be not disturbed at trifles, or at accidents common or unavoidable. 12. Chastity: Rarely use venery but for health or offspring; never to dulness, weakness, or the injury of your own or another's peace or reputation. 13. Humility: Imitate Jesus and Socrates.
   </details>
 - [The Story of a Soul<!--1898->](https://www.goodreads.com/book/show/439945)
