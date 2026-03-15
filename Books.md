@@ -345,18 +345,18 @@ It requires:
 
 ---
 
-### Philosophy / meaning
-- [Meditations<!--180-->](https://www.goodreads.com/book/show/10429637)
-- [Tao Te Ching<!--600-->](https://www.goodreads.com/book/show/41150280)
-- [Man's Search for Meaning<!--1946-->](https://www.goodreads.com/book/show/59929594)
-- [Finite and Infinite Games<!--1986-->](https://www.goodreads.com/book/show/16117440)
-- [The Happiness Hypothesis<!--2006-->](https://www.goodreads.com/book/show/96884)
-- [A Guide to the Good Life<!--2008-->](https://www.goodreads.com/book/show/5617966)
-- [The Stoic Challenge<!--2019-->](https://www.goodreads.com/book/show/43726564)
-- [Four Thousand Weeks<!--2021-->](https://www.goodreads.com/book/show/55717229)
-- [From Strength to Strength<!--2022-->](https://www.goodreads.com/book/show/58100575)
-- [Meditations for Mortals<!--2024-->](https://www.goodreads.com/book/show/223426086)
 <!--
+### Philosophy / meaning
+- [Meditations<!--180->](https://www.goodreads.com/book/show/10429637)
+- [Tao Te Ching<!--600->](https://www.goodreads.com/book/show/41150280)
+- [Man's Search for Meaning<!--1946->](https://www.goodreads.com/book/show/59929594)
+- [Finite and Infinite Games<!--1986->](https://www.goodreads.com/book/show/16117440)
+- [The Happiness Hypothesis<!--2006->](https://www.goodreads.com/book/show/96884)
+- [A Guide to the Good Life<!--2008->](https://www.goodreads.com/book/show/5617966)
+- [The Stoic Challenge<!--2019->](https://www.goodreads.com/book/show/43726564)
+- [Four Thousand Weeks<!--2021->](https://www.goodreads.com/book/show/55717229)
+- [From Strength to Strength<!--2022->](https://www.goodreads.com/book/show/58100575)
+- [Meditations for Mortals<!--2024->](https://www.goodreads.com/book/show/223426086)
 Four Thousand Weeks: <details><summary>
 We make ourselves busy to numb ourselves to ourselves. Task oriented vs timeline oriented. Procrastination: we can't fail at what we don't start. Labor-saving devices don't save time, since standards rise to offset benefits. The Efficiency Trap: becoming more efficient increases demands that offsets any benefits.</summary> 
 Existential angst leads people to pack their lives with as much experience as possible. Convenience removes the benefits of friction: social ties in community; less likely to make frivolous purchases. Human existence is defined by its finitude. All decisions are radically limited: history constrains what decisions are possible; to decide anything is to give up the infinite alternatives. To avoid existential angst we seek distraction and busyness. Encountering death produces bright sadness, stubborn gladness, sober joy. Finite is depressing compared to infinite, but joyful compared to zero. The joy of missing out. Pay yourself first. Limit your work in progress. Resist the allure of middling priorities. Devoting our full attention to the experience of a task we judge unpleasant can neutralize the experience of suffering. Worrying is the activity of repetitiously contemplating and failing to find how to make the future more secure. Don't use people instrumentally. Don't use digital services (e.g. buy things online). Go for walks. Have hobbies that are embarrassing (pointless, no skill development, no achievements). All technological efficiencies frustrate us because they heighten the awareness that our time is limited. Societal impatience (e.g. email response time). Increasing impatience makes us inclined to interruption and unable to read. Workaholics and alcoholics are both attempting to exert a level of control over their emotions that can never be attained. When we finally admit to ourselves that we don't control time, we lose frustration, and we gain patience and the ability to appreciate and take on challenge. Reseting the tempo (watch art for 3 hours). If you're able to tolerate the discomfort of not knowing, the perfect solution will reveal itself. Three principles of patience: develop a taste for having problems; embrace radical incrementalism; originality lies on the far side of unoriginality. Time is only valuable when it's spent with other people. People think incorrectly that social independence produces freedom and happiness; social regulation is what actually produces happiness. Cosmic insignificance therapy. The end of hope can be motivational; it can give you the freedom to focus on a small number of things that matter.
@@ -402,13 +402,13 @@ Avoid needless cruelty. Utilitarianism. Hedonism. Integrity. Deontology: followi
 - [The Self Illusion](https://www.goodreads.com/book/show/???)
 -->
 
-### Human psychology and biology
-- [The Developing Mind<!--1999-->](https://www.goodreads.com/book/show/403028)
-- [When the Body Says No<!--2003-->](https://www.goodreads.com/book/show/3157845)
-- [The Body Keeps the Score<!--2014-->](https://www.goodreads.com/book/show/18693771)
-- [Why We Sleep<!--2017-->](https://www.goodreads.com/book/show/34466963)
-- [Dopamine Nation<!--2021-->](https://www.goodreads.com/book/show/55723020)
 <!--
+### Human psychology and biology
+- [The Developing Mind<!--1999->](https://www.goodreads.com/book/show/403028)
+- [When the Body Says No<!--2003->](https://www.goodreads.com/book/show/3157845)
+- [The Body Keeps the Score<!--2014->](https://www.goodreads.com/book/show/18693771)
+- [Why We Sleep<!--2017->](https://www.goodreads.com/book/show/34466963)
+- [Dopamine Nation<!--2021->](https://www.goodreads.com/book/show/55723020)
 The Developing Mind: The brain is principally a tool for social navigation. Consequently, the most influential stimulus in the development of a child is the quality of the emotional interaction the child has with adults.
 When the Body Says No: If you don't say "no", your body will do so in the form of illness.
 Why We Sleep: Sleep 7 hours. Turn down the lights. No computer in the bedroom. Set a 10pm alarm to turn off lights. Each night of bad sleep is permanent harm. **Nature has no defense against sleep deprivation.**
@@ -418,23 +418,23 @@ With prolonged and repeated exposure to pleasurable stimuli, our capacity to tol
   </details> 
 -->
 
-### Evolutionary psychology
-- [The Red Queen<!--1993-->](https://www.goodreads.com/book/show/16176)
-- [The Moral Animal<!--1994-->](https://www.goodreads.com/book/show/681941)
-- [Sperm Wars<!--1996-->](https://www.goodreads.com/book/show/197073)
-- [The Handicap Principle<!--1997-->](https://www.goodreads.com/book/show/885547)
 <!--
+### Evolutionary psychology
+- [The Red Queen<!--1993->](https://www.goodreads.com/book/show/16176)
+- [The Moral Animal<!--1994->](https://www.goodreads.com/book/show/681941)
+- [Sperm Wars<!--1996->](https://www.goodreads.com/book/show/197073)
+- [The Handicap Principle<!--1997->](https://www.goodreads.com/book/show/885547)
 Sperm Wars: We are built for opportunistic infidelity, and opportunistic rape. Homosexuality receives hostility, since it confers reproductive advantage.
 The Red Queen: How to account for sex? Answer: parasites. The cost of the brain is tremendous. The only advantage is the red queen race of sexual selection: humor and foreplay. Brains are like peacock's feathers: arbitrary, perverse, and conferring no relative advantage.
 The Moral Animal: Humans are built for self-deception.
 The Handicap Principle: An explanation of waste in animal behavior. Altruism is a means of expressing social rank.
 -->
 
-### Clear thinking
-- [Stumbling on Happiness<!--2006-->](https://www.goodreads.com/book/show/56627)
-- [The Scout Mindset<!--2021-->](https://www.goodreads.com/book/show/42041926)
-- [The Certainty Illusion<!--2025-->](https://www.goodreads.com/book/show/213045545)
 <!--
+### Clear thinking
+- [Stumbling on Happiness<!--2006->](https://www.goodreads.com/book/show/56627)
+- [The Scout Mindset<!--2021->](https://www.goodreads.com/book/show/42041926)
+- [The Certainty Illusion<!--2025->](https://www.goodreads.com/book/show/213045545)
 Stumbling on Happiness: On the futility of pursuing happiness.
 The Scout Mindset: <details><summary>
 Noticing bias: actually imagine counterfactual worlds. An accurate picture of your odds helps you choose between goals. Motivation without self-deception: identify those things worth pursing even when failure is likely.</summary> 
@@ -443,13 +443,13 @@ Focus on facts, not opinions. Thought experiments: double standard test, outside
 The Certainty Illusion: hype, predatory journals, fake news, health halos, fake reviews.
 -->
 
-### Attention and modern technology
-- [The Shallows<!--2010-->](https://www.goodreads.com/book/show/45894067)
-- [Irresistible <!--2017-->](https://www.goodreads.com/book/show/30962055)
-- [Digital Minimalism<!--2019-->](https://www.goodreads.com/book/show/40672036)
-- [Stolen Focus<!--2022-->](https://www.goodreads.com/book/show/57933306)
-- [The Anxious Generation<!--2024-->](https://www.goodreads.com/book/show/171681821)
 <!--
+### Attention and modern technology
+- [The Shallows<!--2010->](https://www.goodreads.com/book/show/45894067)
+- [Irresistible <!--2017->](https://www.goodreads.com/book/show/30962055)
+- [Digital Minimalism<!--2019->](https://www.goodreads.com/book/show/40672036)
+- [Stolen Focus<!--2022->](https://www.goodreads.com/book/show/57933306)
+- [The Anxious Generation<!--2024->](https://www.goodreads.com/book/show/171681821)
 The Shallows:<details><summary>
 The internet degrades our reason, memory, perception and emotions, even as it makes us feel like we're more intelligent.</summary> 
 Quiet breaks vs distraction: calculator, links, video, sound, animation, illustration. Plasticity: internet shapes the brain in 5 hours. Hippocampus: short-term memory, long-term memory (focus, repetition, intellectual or emotional engagement). Google search algorithm, web pages, eye tracking, skimming, Taylorism. Smartphones: supernormal stimulus (pleasurable, novel or unexpected, personally relevant, emotionally engaging), proximity, misattribution and delusions of intelligence, loss of empathy and compassion. Letter writing, email, text: narrowing of expressiveness and loss of eloquence.
@@ -466,21 +466,23 @@ Flow state. The medium is the message. Mind-wandering. Magicians can control a p
 The Anxious Generation: No smartphones before high school. No social media before 16. Phone-free schools. Far more unsupervised play and childhood independence.
 -->
 
-### Design
-- [A Pattern Language<!--1977-->](https://www.goodreads.com/book/show/79766)
-- [The Design of Everyday Things<!--1988-->](https://www.goodreads.com/book/show/126691839)
-- [Don't Make Me Think<!--2000-->](https://www.goodreads.com/book/show/18197267)
-- Visual Design
-  - [The Visual Display of Quantitative Information<!--1983-->](https://www.goodreads.com/book/show/17744)
-  - [Envisioning Information<!--1990-->](https://www.goodreads.com/book/show/17745)
-  - [Visual Explanations<!--1997-->](https://www.goodreads.com/book/show/17746)
-  - [Beautiful Evidence<!--2006-->](https://www.goodreads.com/book/show/17743)
-
-### Persuasion / negotiation tactics
-- [Influence<!--1984-->](https://www.goodreads.com/book/show/28815)
-- [Made to Stick<!--2006-->](https://www.goodreads.com/book/show/69242)
-- [Never Split the Difference<!--2016-->](https://www.goodreads.com/book/show/26156469)
 <!--
+### Design
+- [A Pattern Language<!--1977->](https://www.goodreads.com/book/show/79766)
+- [The Design of Everyday Things<!--1988->](https://www.goodreads.com/book/show/126691839)
+- [Don't Make Me Think<!--2000->](https://www.goodreads.com/book/show/18197267)
+- Visual Design
+  - [The Visual Display of Quantitative Information<!--1983->](https://www.goodreads.com/book/show/17744)
+  - [Envisioning Information<!--1990->](https://www.goodreads.com/book/show/17745)
+  - [Visual Explanations<!--1997->](https://www.goodreads.com/book/show/17746)
+  - [Beautiful Evidence<!--2006->](https://www.goodreads.com/book/show/17743)
+-->
+
+<!--
+### Persuasion / negotiation tactics
+- [Influence<!--1984->](https://www.goodreads.com/book/show/28815)
+- [Made to Stick<!--2006->](https://www.goodreads.com/book/show/69242)
+- [Never Split the Difference<!--2016->](https://www.goodreads.com/book/show/26156469)
 Influence: Defense from reciprocation: distinguish between favor and compliance trick. Defense from consistency: follow your gut; tell person the trick they are employing; ask yourself if you would do the same thing if you could go back in time.
 Never Split the Difference: Tone. Mirroring. Tactical empathy. Labelling (it seems, it sounds, it looks). Speak directly to the negative (I'm an asshole). Move to "no".
 Made to Stick: How to present ideas in a compelling manner.
