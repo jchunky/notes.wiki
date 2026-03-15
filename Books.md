@@ -25,7 +25,7 @@ Together they sketch a rough operating manual for living in an age where the mac
 
 ---
 
-# 1. Stoic Realism
+## 1. Stoic Realism
 
 *(The ancient emotional survival kit)*
 
@@ -66,7 +66,7 @@ Not a bad trade.
 
 ---
 
-# 2. Evolutionary Cynicism
+## 2. Evolutionary Cynicism
 
 *(The uncomfortable biology of human behavior)*
 
@@ -108,7 +108,7 @@ And once you see it, you can’t unsee it.
 
 ---
 
-# 3. Meaning-Centered Humanism
+## 3. Meaning-Centered Humanism
 
 *(The rebellion against optimization)*
 
@@ -155,7 +155,7 @@ Stay with it.
 
 ---
 
-# 4. The Evolution of Modern Decision Science
+## 4. The Evolution of Modern Decision Science
 
 *(How humans learned they’re terrible at thinking)*
 
@@ -163,7 +163,7 @@ The next intellectual arc is a slow, humbling journey.
 
 It begins with **Darwin** and ends somewhere in the probabilistic fog of modern decision theory.
 
-## Stage 1: Darwinian Foundations
+### Stage 1: Darwinian Foundations
 - [The Red Queen<!--1993-->](https://www.goodreads.com/book/show/16176)
 - [The Moral Animal<!--1994-->](https://www.goodreads.com/book/show/681941)
 - [Sperm Wars<!--1996-->](https://www.goodreads.com/book/show/197073)
@@ -185,7 +185,7 @@ It’s a clever ape trying to win social games.
 
 ---
 
-## Stage 2: Cognitive Bias
+### Stage 2: Cognitive Bias
 
 Once psychologists realized this, they started cataloging our mistakes.
 
@@ -207,7 +207,7 @@ Reality prefers probabilities.
 
 ---
 
-## Stage 3: Probabilistic Thinking
+### Stage 3: Probabilistic Thinking
 
 So decision science pivots.
 
@@ -232,7 +232,7 @@ The goal is **better bets**.
 
 ---
 
-## Stage 4: Epistemic Humility
+### Stage 4: Epistemic Humility
 
 Eventually you reach a strange philosophical destination.
 
@@ -251,7 +251,7 @@ In other words: think like a scout mapping terrain, not a soldier defending terr
 
 ---
 
-## Stage 5: Evidence Literacy
+### Stage 5: Evidence Literacy
 
 Then comes the practical skill: **reading evidence correctly**.
 
@@ -269,7 +269,7 @@ Which happens more often than you’d think.
 
 ---
 
-## Stage 6: Strategy Under Uncertainty
+### Stage 6: Strategy Under Uncertainty
 
 Eventually all of this theory collapses into a single practical insight:
 
@@ -293,7 +293,7 @@ You’re steering through it.
 
 ---
 
-# 5. The Attention Crisis Canon
+## 5. The Attention Crisis Canon
 
 *(The books that noticed the machines were eating our brains)*
 
@@ -321,7 +321,7 @@ Consequences include:
 
 ---
 
-## The Psychological Fallout
+### The Psychological Fallout
 
 Another set of books looks at what this does to people:
 - [The Coddling of the American Mind<!--2018-->](https://www.goodreads.com/book/show/36556202)  
@@ -339,7 +339,7 @@ The brain evolved for savannas, not notification badges.
 
 ---
 
-## The Economic Layer
+### The Economic Layer
 
 Other authors trace the incentives behind the chaos.
 
@@ -355,7 +355,7 @@ Which makes attention a very profitable commodity.
 
 ---
 
-## The Personal Counterattack
+### The Personal Counterattack
 
 A few writers propose resistance strategies:
 - [Digital Minimalism<!--2019-->](https://www.goodreads.com/book/show/40672036)
@@ -371,19 +371,19 @@ Basically: reclaim your brain before Silicon Valley rents it out.
 
 ---
 
-## Why This Gets Even Stranger With AI
+### Why This Gets Even Stranger With AI
 
 Now throw artificial intelligence into the mix and things get weird fast.
 
 Three trends matter.
 
-### Infinite Content
+#### Infinite Content
 
 AI can generate articles, posts, videos, and images at near-zero cost.
 
 Which means the internet is about to become an **infinite attention casino**.
 
-### Precision Persuasion
+#### Precision Persuasion
 
 AI systems can tailor messages to individual psychological profiles.
 
@@ -391,7 +391,7 @@ Advertising becomes personal psychology.
 
 Persuasion becomes algorithmic.
 
-### Synthetic Social Worlds
+#### Synthetic Social Worlds
 
 AI personalities, influencers, and communities may soon compete for attention alongside humans.
 
