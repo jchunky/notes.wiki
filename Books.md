@@ -547,14 +547,14 @@ The strange power of storytelling.
 Step outside the polite story and you can hear the gears grinding.
 
 Civilization runs on systems — markets, institutions, ideologies — and
-every system produces side effects. Wealth pools in strange places.<br>
+every system produces side effects. Wealth pools in strange places.
 Anxiety spreads through the population like humidity. Entire industries
 spring up to manage the psychological fallout.
 
 This shelf is a field report from inside the machinery.
 
-Capitalism promises efficiency but often manufactures insecurity.<br>
-Medicine promises healing but sometimes medicates normal human pain.<br>
+Capitalism promises efficiency but often manufactures insecurity.
+Medicine promises healing but sometimes medicates normal human pain.
 Politics promises rational governance while quietly running on moral
 myths and tribal instincts.
 
