@@ -23,6 +23,7 @@ Five territories.
 - The Attention Crisis Canon
 
 Together they sketch a rough operating manual for living in an age where the machines are accelerating and the monkeys (us) are still running 200,000-year-old firmware.
+
 ---
 
 # 1. Stoic Realism
