@@ -1923,7 +1923,7 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 - [StarTalk<!--2018->](https://www.goodreads.com/book/show/???)
 -->
 
-### Literature
+# Literature
 - [Pride and Prejudice<!--1813-->](https://www.goodreads.com/book/show/84979)
 - [Middlemarch<!--1871-->](https://www.goodreads.com/book/show/11451284)
 - [Kindred<!--1979-->](https://www.goodreads.com/book/show/60931)
@@ -1990,7 +1990,7 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 - [Spinning Silver<!--2018->]()
 -->
 
-### Science Fiction
+# Science Fiction
 - [Dune<!--1965-->](https://www.goodreads.com/book/show/5022352)
 - [Flowers for Algernon<!--1966-->](https://www.goodreads.com/book/show/199249547)
 - [Neuromancer<!--1984-->](https://www.goodreads.com/book/show/22328)
