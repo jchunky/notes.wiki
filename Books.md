@@ -494,36 +494,6 @@ Never Split the Difference: Tone. Mirroring. Tactical empathy. Labelling (it see
 Made to Stick: How to present ideas in a compelling manner.
 -->
 
-### Biography 
-- [The Autobiography of Benjamin Franklin<!--1791-->](https://www.goodreads.com/book/show/52309)
-- [Surely You're Joking, Mr. Feynman<!--1985-->](https://www.goodreads.com/book/show/35167685)
-- [The Year of Magical Thinking<!--2005-->](https://www.goodreads.com/book/show/7815)
-- [Hillbilly Elegy<!--2016-->](https://www.goodreads.com/book/show/27161156)
-- [Educated<!--2018-->](https://www.goodreads.com/book/show/35133922)
-- [Between Two Kingdoms<!--2021-->](https://www.goodreads.com/book/show/50743767)
-<!--
-The Autobiography of Benjamin Franklin: <details><summary>Franklin's virtues: 1. Temperance: Eat not to dulness. Drink not to elevation. 2. Silence: Speak not but what may benefit others or your self. Avoiding trifling conversation. 3. Order: Let all your things have their places. Let each part of your business have its time. </summary>4. Resolution: Resolve to perform what you ought. Perform without fail what you resolve. 5. Frugality: Make no expense but to do good to others or yourself (i.e. waste nothing). 6. Industry: Lose no time. Be always employed in something useful. Cut off all unnecessary actions. 7. Sincerity: Use no hurtful deceit. Think innocently and justly; and, if you speak; speak accordingly. 8. Justice: Wrong none, by doing injuries or omitting the benefits that are your duty. 9. Moderation: Avoid extremes. Forbear resenting injuries so much as you think they deserve. 10. Cleanliness: Tolerate no uncleanness in body, clothes or habitation. 11. Tranquility: Be not disturbed at trifles, or at accidents common or unavoidable. 12. Chastity: Rarely use venery but for health or offspring; never to dulness, weakness, or the injury of your own or another's peace or reputation. 13. Humility: Imitate Jesus and Socrates.
-  </details>
-- [The Story of a Soul<!--1898->](https://www.goodreads.com/book/show/439945)
-- [The Story of My Life<!--1902->](https://www.goodreads.com/book/show/51918)
-- [Pimp<!--1967->](https://www.goodreads.com/book/show/108713)
-- [Moneyball<!--2003->](https://www.goodreads.com/book/show/1301)
-- [What I Talk About When I Talk About Running<!--2008->](https://www.goodreads.com/book/show/2195464): Pain is inevitable, suffering is optional. Do not mix friends, and work, and sex. Run every day to compensate for the toxicity of writing.
-- [How to Fail at Almost Everything and Still Win Big<!--2013->](https://www.goodreads.com/book/show/17859574): <details><summary>
-Consistency is the best marker of truth. Use lack of embarrassment to conduct aggressive experiments. Passion is bullshit. Passionate people over-invest in unlikely goals.</summary>
-Timing is often the biggest component of success; try different things until you get the timing right by luck. Systems trump goals. Produce something that was easy to reproduce in unlimited quantities. Deciding vs wanting. If you want success, figure out the price, then pay it. Our obsession with generosity causes people to think in the short term. Take care of yourself first, so you can do a better job of being generous in the long run. Wealth produces altruism, since lack of concern over your own basic needs leads to focusing outwards. One main metric: your energy. Capitalism inspires people to work hard, to take reasonable risks, and to create value for customers. Simplifiers vs optimizers. If the situation involves communication with others, simplification is almost always the right answer. Pick practical illusions. Adopt ways of looking at the world that have a positive impact on you. Things that will someday work out well start out well. Things that will never work out start out bad and stay that way. Good + Good > Excellent. Read primarily for pleasure to ensure that you develop the habit of reading, which will naturally snowball into expanding knowledge. No criticism. Praise. The vast majority of decision are completely irrational. Story: setup, twist, punch line or thought. To overcome shyness, act. Pessimism is often a failure of imagination. The big five: flexible schedule, imagination, sleep, diet, exercise. You can reprogram your food preferences. <!-- Power of simplicity. Failure is a resource that can be managed. Fail towards success. Execution is more valuable than ideas. Seek opportunities in which you have an advantage. Learn skills. Acquire knowledge. Don't trust experts. Don't trust your personal investment intuition. Appearance matters. Affirmations. The most important form of selfishness involves spending time on your fitness, eating right, pursuing your career, and still spending quality time with your family and friends. Each Unnecessary Word = $100. Volunteers only. The tendency to make irrational comparisons. Business writing: remove unnecessary words; use direct, rather than passive, voice. Persuasion: because, would you mind, i'm not interested, i don't do that, i have a rule, i just wanted to clarify, is there anything you can do for me, thank you, decisiveness, energy, insanity. ->
-  </details> 
-- [Can't Hurt Me<!--2018->](https://www.goodreads.com/book/show/41721428): All negative experience callouses the mind. You choose whether it creates bitterness or resilience.
-- [The Message<!--2023->](https://www.goodreads.com/book/show/210943364)
-- [Words of the Dragon<!--1997->](https://www.goodreads.com/book/show/???)
-- [Eat Me<!--2008->](https://www.goodreads.com/book/show/???): Work 'with' people, not 'for' people. Only work with people you love. Create a system that forces confrontation and filters out relationships that lack mutual love.
-- [When Breath Becomes Air<!--2016->](https://www.goodreads.com/book/show/???)
-- [Arbitrary Stupid Goal<!--2017->](https://www.goodreads.com/book/show/???)
-- [Elon Musk<!--2017->](https://www.goodreads.com/book/show/???)
-- [Make Life Beautiful<!--2020->](https://www.goodreads.com/book/show/???)
-- [Untamed<!--2020->](https://www.goodreads.com/book/show/???)
-- [Wintering<!--2020->](https://www.goodreads.com/book/show/???)
--->
 ### Parenting
 - [The Read-Aloud Handbook<!--1982-->](https://www.goodreads.com/book/show/11089)
 - [Mindset<!--2006-->](https://www.goodreads.com/book/show/40745)
@@ -582,6 +552,37 @@ Caplan's main point, as others have mentioned, is “don't sweat it”. To a lar
 - [The Business of Being Born (Movie)](http://www.imdb.com/title/tt0995061): Shows the escalation of intervention in the modern medical system in the United States.
 - [The New Basics](https://www.goodreads.com/book/show/???)
 - [When Your Doctor is Wrong: Hepatitis B Vaccine and Autism](https://www.goodreads.com/book/show/???)
+-->
+
+### Biography 
+- [The Autobiography of Benjamin Franklin<!--1791-->](https://www.goodreads.com/book/show/52309)
+- [Surely You're Joking, Mr. Feynman<!--1985-->](https://www.goodreads.com/book/show/35167685)
+- [The Year of Magical Thinking<!--2005-->](https://www.goodreads.com/book/show/7815)
+- [Hillbilly Elegy<!--2016-->](https://www.goodreads.com/book/show/27161156)
+- [Educated<!--2018-->](https://www.goodreads.com/book/show/35133922)
+- [Between Two Kingdoms<!--2021-->](https://www.goodreads.com/book/show/50743767)
+<!--
+The Autobiography of Benjamin Franklin: <details><summary>Franklin's virtues: 1. Temperance: Eat not to dulness. Drink not to elevation. 2. Silence: Speak not but what may benefit others or your self. Avoiding trifling conversation. 3. Order: Let all your things have their places. Let each part of your business have its time. </summary>4. Resolution: Resolve to perform what you ought. Perform without fail what you resolve. 5. Frugality: Make no expense but to do good to others or yourself (i.e. waste nothing). 6. Industry: Lose no time. Be always employed in something useful. Cut off all unnecessary actions. 7. Sincerity: Use no hurtful deceit. Think innocently and justly; and, if you speak; speak accordingly. 8. Justice: Wrong none, by doing injuries or omitting the benefits that are your duty. 9. Moderation: Avoid extremes. Forbear resenting injuries so much as you think they deserve. 10. Cleanliness: Tolerate no uncleanness in body, clothes or habitation. 11. Tranquility: Be not disturbed at trifles, or at accidents common or unavoidable. 12. Chastity: Rarely use venery but for health or offspring; never to dulness, weakness, or the injury of your own or another's peace or reputation. 13. Humility: Imitate Jesus and Socrates.
+  </details>
+- [The Story of a Soul<!--1898->](https://www.goodreads.com/book/show/439945)
+- [The Story of My Life<!--1902->](https://www.goodreads.com/book/show/51918)
+- [Pimp<!--1967->](https://www.goodreads.com/book/show/108713)
+- [Moneyball<!--2003->](https://www.goodreads.com/book/show/1301)
+- [What I Talk About When I Talk About Running<!--2008->](https://www.goodreads.com/book/show/2195464): Pain is inevitable, suffering is optional. Do not mix friends, and work, and sex. Run every day to compensate for the toxicity of writing.
+- [How to Fail at Almost Everything and Still Win Big<!--2013->](https://www.goodreads.com/book/show/17859574): <details><summary>
+Consistency is the best marker of truth. Use lack of embarrassment to conduct aggressive experiments. Passion is bullshit. Passionate people over-invest in unlikely goals.</summary>
+Timing is often the biggest component of success; try different things until you get the timing right by luck. Systems trump goals. Produce something that was easy to reproduce in unlimited quantities. Deciding vs wanting. If you want success, figure out the price, then pay it. Our obsession with generosity causes people to think in the short term. Take care of yourself first, so you can do a better job of being generous in the long run. Wealth produces altruism, since lack of concern over your own basic needs leads to focusing outwards. One main metric: your energy. Capitalism inspires people to work hard, to take reasonable risks, and to create value for customers. Simplifiers vs optimizers. If the situation involves communication with others, simplification is almost always the right answer. Pick practical illusions. Adopt ways of looking at the world that have a positive impact on you. Things that will someday work out well start out well. Things that will never work out start out bad and stay that way. Good + Good > Excellent. Read primarily for pleasure to ensure that you develop the habit of reading, which will naturally snowball into expanding knowledge. No criticism. Praise. The vast majority of decision are completely irrational. Story: setup, twist, punch line or thought. To overcome shyness, act. Pessimism is often a failure of imagination. The big five: flexible schedule, imagination, sleep, diet, exercise. You can reprogram your food preferences. <!-- Power of simplicity. Failure is a resource that can be managed. Fail towards success. Execution is more valuable than ideas. Seek opportunities in which you have an advantage. Learn skills. Acquire knowledge. Don't trust experts. Don't trust your personal investment intuition. Appearance matters. Affirmations. The most important form of selfishness involves spending time on your fitness, eating right, pursuing your career, and still spending quality time with your family and friends. Each Unnecessary Word = $100. Volunteers only. The tendency to make irrational comparisons. Business writing: remove unnecessary words; use direct, rather than passive, voice. Persuasion: because, would you mind, i'm not interested, i don't do that, i have a rule, i just wanted to clarify, is there anything you can do for me, thank you, decisiveness, energy, insanity. ->
+  </details> 
+- [Can't Hurt Me<!--2018->](https://www.goodreads.com/book/show/41721428): All negative experience callouses the mind. You choose whether it creates bitterness or resilience.
+- [The Message<!--2023->](https://www.goodreads.com/book/show/210943364)
+- [Words of the Dragon<!--1997->](https://www.goodreads.com/book/show/???)
+- [Eat Me<!--2008->](https://www.goodreads.com/book/show/???): Work 'with' people, not 'for' people. Only work with people you love. Create a system that forces confrontation and filters out relationships that lack mutual love.
+- [When Breath Becomes Air<!--2016->](https://www.goodreads.com/book/show/???)
+- [Arbitrary Stupid Goal<!--2017->](https://www.goodreads.com/book/show/???)
+- [Elon Musk<!--2017->](https://www.goodreads.com/book/show/???)
+- [Make Life Beautiful<!--2020->](https://www.goodreads.com/book/show/???)
+- [Untamed<!--2020->](https://www.goodreads.com/book/show/???)
+- [Wintering<!--2020->](https://www.goodreads.com/book/show/???)
 -->
 
 <!--
