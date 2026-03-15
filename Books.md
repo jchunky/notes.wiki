@@ -344,9 +344,8 @@ It requires:
 - Meaningful engagement with life’s long-term pursuits
 
 ---
-<!--
-### Philosophy / meaning
 
+### Philosophy / meaning
 - [Meditations<!--180->](https://www.goodreads.com/book/show/10429637)
 - [Tao Te Ching<!--600->](https://www.goodreads.com/book/show/41150280)
 - [Man's Search for Meaning<!--1946->](https://www.goodreads.com/book/show/59929594)
@@ -357,7 +356,6 @@ It requires:
 - [Four Thousand Weeks<!--2021->](https://www.goodreads.com/book/show/55717229)
 - [From Strength to Strength<!--2022->](https://www.goodreads.com/book/show/58100575)
 - [Meditations for Mortals<!--2024->](https://www.goodreads.com/book/show/205363955)
--->
 <!--
 Four Thousand Weeks: <details><summary>
 We make ourselves busy to numb ourselves to ourselves. Task oriented vs timeline oriented. Procrastination: we can't fail at what we don't start. Labor-saving devices don't save time, since standards rise to offset benefits. The Efficiency Trap: becoming more efficient increases demands that offsets any benefits.</summary> 
@@ -403,14 +401,13 @@ Avoid needless cruelty. Utilitarianism. Hedonism. Integrity. Deontology: followi
 - [The Obstacle Is The Way](https://www.goodreads.com/book/show/???)
 - [The Self Illusion](https://www.goodreads.com/book/show/???)
 -->
-<!--
+
 ### Human psychology and biology
-- [The Developing Mind<!--1999->](https://www.goodreads.com/book/show/403028)
-- [When the Body Says No<!--2003->](https://www.goodreads.com/book/show/450534)
-- [The Body Keeps the Score<!--2014->](https://www.goodreads.com/book/show/18693771)
-- [Why We Sleep<!--2017->](https://www.goodreads.com/book/show/34466963)
-- [Dopamine Nation<!--2021->](https://www.goodreads.com/book/show/55723020)
--->
+- [The Developing Mind<!--1999-->](https://www.goodreads.com/book/show/403028)
+- [When the Body Says No<!--2003-->](https://www.goodreads.com/book/show/450534)
+- [The Body Keeps the Score<!--2014-->](https://www.goodreads.com/book/show/18693771)
+- [Why We Sleep<!--2017-->](https://www.goodreads.com/book/show/34466963)
+- [Dopamine Nation<!--2021-->](https://www.goodreads.com/book/show/55723020)
 <!--
 The Developing Mind: The brain is principally a tool for social navigation. Consequently, the most influential stimulus in the development of a child is the quality of the emotional interaction the child has with adults.
 When the Body Says No: If you don't say "no", your body will do so in the form of illness.
@@ -420,25 +417,23 @@ Hedonism, the pursuit of pleasure for its own sake, leads to anhedonia, which is
 With prolonged and repeated exposure to pleasurable stimuli, our capacity to tolerate pain decreases, and our threshold for experiencing pleasure increases. Our brains are well-adapted to environments of scarcity, not abundance. Dopamine fasting. Data. Objectives. Problems. Abstinence. Mindfulness. Insight. Next steps. Experiment. **Self-binding.** Delay discounting. Addicts think of a future 9 days long; non-addicts think of a future 5 years long. Frequent intense natural highs can become addictive and produce anhedonia (e.g. sky diving). Intense pain can also be addictive and produce anhedonia. Small amounts of pain can make life more pleasurable (e.g. **cold showers**). Radical honesty. Awareness. Denial. Recounting our experiences gives us mastery over them. Denial is a disconnect in the brain between rewards centers and the higher cortical brain regions that allow us to narrate the events of our lives, appreciate consequences, and plan for the future. Radical honesty strengthens the prefrontal cortex, which is responsible for future planning, emotional regulation, and delayed gratification. Disclosure porn. Drunkalogues. Empathy without accountability is a shortsighted attempt to relieve suffering. Truth-telling and lying are contagious. Plenty mindset vs the scarcity mindset. Destructive shame vs prosocial shame is determined by the reaction of others towards the shameful behavior. Do people react with judgement or support? Sacrifice and stigma in religious institutions are effective at eliminating free riders.
   </details> 
 -->
-<!--
+
 ### Evolutionary psychology
-- [The Red Queen<!--1993->](https://www.goodreads.com/book/show/16176)
-- [The Moral Animal<!--1994->](https://www.goodreads.com/book/show/681941)
-- [Sperm Wars<!--1996->](https://www.goodreads.com/book/show/197073)
-- [The Handicap Principle<!--1997->](https://www.goodreads.com/book/show/885547)
--->
+- [The Red Queen<!--1993-->](https://www.goodreads.com/book/show/16176)
+- [The Moral Animal<!--1994-->](https://www.goodreads.com/book/show/681941)
+- [Sperm Wars<!--1996-->](https://www.goodreads.com/book/show/197073)
+- [The Handicap Principle<!--1997-->](https://www.goodreads.com/book/show/885547)
 <!--
 Sperm Wars: We are built for opportunistic infidelity, and opportunistic rape. Homosexuality receives hostility, since it confers reproductive advantage.
 The Red Queen: How to account for sex? Answer: parasites. The cost of the brain is tremendous. The only advantage is the red queen race of sexual selection: humor and foreplay. Brains are like peacock's feathers: arbitrary, perverse, and conferring no relative advantage.
 The Moral Animal: Humans are built for self-deception.
 The Handicap Principle: An explanation of waste in animal behavior. Altruism is a means of expressing social rank.
 -->
-<!--
+
 ### Clear thinking
-- [Stumbling on Happiness<!--2006->](https://www.goodreads.com/book/show/56627)
-- [The Scout Mindset<!--2021->](https://www.goodreads.com/book/show/42041926)
-- [The Certainty Illusion<!--2025->](https://www.goodreads.com/book/show/213045545)
--->
+- [Stumbling on Happiness<!--2006-->](https://www.goodreads.com/book/show/56627)
+- [The Scout Mindset<!--2021-->](https://www.goodreads.com/book/show/42041926)
+- [The Certainty Illusion<!--2025-->](https://www.goodreads.com/book/show/213045545)
 <!--
 Stumbling on Happiness: On the futility of pursuing happiness.
 The Scout Mindset: <details><summary>
@@ -447,14 +442,13 @@ Focus on facts, not opinions. Thought experiments: double standard test, outside
   </details> 
 The Certainty Illusion: hype, predatory journals, fake news, health halos, fake reviews.
 -->
-<!--
+
 ### Attention and modern technology
-- [The Shallows<!--2010->](https://www.goodreads.com/book/show/45894067)
-- [Irresistible <!--2017->](https://www.goodreads.com/book/show/30962055)
-- [Digital Minimalism<!--2019->](https://www.goodreads.com/book/show/40672036)
-- [Stolen Focus<!--2022->](https://www.goodreads.com/book/show/57933306)
-- [The Anxious Generation<!--2024->](https://www.goodreads.com/book/show/171681821)
--->
+- [The Shallows<!--2010-->](https://www.goodreads.com/book/show/45894067)
+- [Irresistible <!--2017-->](https://www.goodreads.com/book/show/30962055)
+- [Digital Minimalism<!--2019-->](https://www.goodreads.com/book/show/40672036)
+- [Stolen Focus<!--2022-->](https://www.goodreads.com/book/show/57933306)
+- [The Anxious Generation<!--2024-->](https://www.goodreads.com/book/show/171681821)
 <!--
 The Shallows:<details><summary>
 The internet degrades our reason, memory, perception and emotions, even as it makes us feel like we're more intelligent.</summary> 
@@ -471,23 +465,21 @@ Flow state. The medium is the message. Mind-wandering. Magicians can control a p
   </details> 
 The Anxious Generation: No smartphones before high school. No social media before 16. Phone-free schools. Far more unsupervised play and childhood independence.
 -->
-<!--
+
 ### Design
-- [A Pattern Language<!--1977->](https://www.goodreads.com/book/show/79766)
-- [The Design of Everyday Things<!--1988->](https://www.goodreads.com/book/show/840)
-- [Don't Make Me Think<!--2000->](https://www.goodreads.com/book/show/18197267)
+- [A Pattern Language<!--1977-->](https://www.goodreads.com/book/show/79766)
+- [The Design of Everyday Things<!--1988-->](https://www.goodreads.com/book/show/840)
+- [Don't Make Me Think<!--2000-->](https://www.goodreads.com/book/show/18197267)
 - Visual Design
-  - [The Visual Display of Quantitative Information<!--1983->](https://www.goodreads.com/book/show/17744)
-  - [Envisioning Information<!--1990->](https://www.goodreads.com/book/show/17745)
-  - [Visual Explanations<!--1997->](https://www.goodreads.com/book/show/17746)
-  - [Beautiful Evidence<!--2006->](https://www.goodreads.com/book/show/17743)
--->
-<!--
+  - [The Visual Display of Quantitative Information<!--1983-->](https://www.goodreads.com/book/show/17744)
+  - [Envisioning Information<!--1990-->](https://www.goodreads.com/book/show/17745)
+  - [Visual Explanations<!--1997-->](https://www.goodreads.com/book/show/17746)
+  - [Beautiful Evidence<!--2006-->](https://www.goodreads.com/book/show/17743)
+
 ### Persuasion / negotiation tactics
-- [Influence<!--1984->](https://www.goodreads.com/book/show/28815)
-- [Made to Stick<!--2006->](https://www.goodreads.com/book/show/69242)
-- [Never Split the Difference<!--2016->](https://www.goodreads.com/book/show/123857637)
--->
+- [Influence<!--1984-->](https://www.goodreads.com/book/show/28815)
+- [Made to Stick<!--2006-->](https://www.goodreads.com/book/show/69242)
+- [Never Split the Difference<!--2016-->](https://www.goodreads.com/book/show/123857637)
 <!--
 Influence: Defense from reciprocation: distinguish between favor and compliance trick. Defense from consistency: follow your gut; tell person the trick they are employing; ask yourself if you would do the same thing if you could go back in time.
 Never Split the Difference: Tone. Mirroring. Tactical empathy. Labelling (it seems, it sounds, it looks). Speak directly to the negative (I'm an asshole). Move to "no".
@@ -600,22 +592,22 @@ Three advantages Harari doesn't mention:
 - Neanderthals had different should joints so they couldn't throw objects overhand.
 - We alone can both communicate in person and across distance and time. (Apes have thumbs but no larynx)
 - [The Lessons of History](https://www.goodreads.com/book/show/???)
+-->
+
+<!--
 ### Culture
 - The Failures of Capitalism
   - [The Selfish Capitalist<!--2008->](https://www.goodreads.com/book/show/2485371):<details><summary>
 Selfish Capitalism led to a massive increase in the wealth of the wealthy, with no rise in average wages and there has been a substantial increase in emotional distress since the 1970s.</summary> 
 Emotional distress is mental illness in the form of depression, anxiety, substance abuse, and impulse disorder. Policies under Reagan, Thatcher and Blair led to following trends for English-speaking developed nations (vs. non-English speaking mainland western European nations and Japan): businesses judged largely by its short-term share price; privatization of collective goods; minimal regulation of labor and financial markets; and minimize the use of taxes to redistribute wealth. Consequences: taxes for the wealthiest people have dropped very sharply since the 1970s; in Britain, the top 1 per cent of income earners in Britain has doubled its share of the national income from 6.5 per to 13 per cent since 1982; internationally, the income gap between the bottom one-fifth richest countries and the top one-fifth richest changed from 1:30 in 1960, to 1:60 in 1990, to 1:74 in 1997; the world's richest 200 people more than doubled their net worth in just the four years between 1994 and 1998 to more than $1 trillion; real wages have either decreased or remained static in the USA and Britain since the 1970s; the growth in average household income that has occurred in the last thirty years has been achieved in two ways: women becoming as likely as men to have paid employment; and working hours have substantially increased for the average household, especially the average professional or managerial worker. The rise of geneticism, in general, and of evolutionary psychology, in particular, have been highly significant as ideologies in gaining support for Selfish Capitalism. A variety of social trends were encouraged by Selfish Capitalism to help it thrive, from the rise of positive psychology and Cognitive Behavioural Therapy (CBT), to the pressure for both parents to do paid work when their children are small. The principal causes of emotional distress in English-speaking developed nations: early childhood maltreatment and the rise of consumerism and materialism promoted by Selfish Capitalism. Materialists value money, possessions, appearances and fame. Materialists are more emotionally insecure, have poorer quality personal relationships, are more inauthentic and lacking in a sense of autonomy, and have lower self-esteem. They watch more television, and the kind of programmes they tend to prefer make them more materialistic. As children they are likely to have parents who make love conditional on performance and are obsessed with results at school, making their offspring materialistic.
   </details> 
-
   - [Pound Foolish<!--2012->](https://www.goodreads.com/book/show/13542612): The idea of "personal finance" is a myth propagated by the personal finance industry.
   - [Drug Dealer, MD<!--2016->](https://www.goodreads.com/book/show/33116317):<details><summary>
 Recent phenomena: pain is dangerous, difference is psychopathology. Less able to tolerate pain.</summary> 
 Response to drug validates identity of addict. Mental illness is a means for institutions to exert control. Psychiatry becomes reductionist and moves from talk therapy to drug dispensation. Financial incentives. Millennials are the first generation to embrace better living through chemistry. Nothing was as rewarding as working. Maintaining income means perpetuating illness status. Professional patients. Social roles. Previously, patient role was to get better, and doctor role was to improve health of patient. Now, patient role is to earn income through illness, and doctor role is to maximize income of patient via diagnosis. Two changes: value of social security went up, and shift to emphasizing reported pain and distress. Victim narrative. Culture creates people who didn't exist before. Maiming for profit. Drug dealer pretending to be a doctor. Billing targets. Patient satisfaction surveys. Privacy laws. All addictive drugs work on the same brain reward pathway (marijuana, alcohol, opioids, heroin). Lies propagated by Big Pharma: opioids are effective for treating chronic pain, can't overdose on opioids, opioids aren't addictive. Neuroadaptation and the pleasure-pain balance. A hijacked brain takes over basic survival mechanisms to pursue addiction. Narcissistic injury and the primitive defense. Psychological defense mechanisms: passive aggression, projection, splitting, denial, wishful thinking, rationalization, humor. Insurance companies won't pay for addiction and mental illness. AA works. Building community works. Methadone works. 
   </details> 
-
   - [Democracy Needs Religion<!--2022->](https://www.goodreads.com/book/show/62235380)
   - [The Trading Game<!--2024->](https://www.goodreads.com/book/show/188543465)
-
 - The Fragile Millennials
   - [The Coddling of the American Mind<!--2018->](https://www.goodreads.com/book/show/36556202): The 3 Great Untruths: what doesn't kill you makes you weaker, always trust your feelings, and life is a battle between good people and evil people. Minimize screen time, maximize unsupervised outdoor play.
   - [Saving Talk Therapy<!--2018->](https://www.goodreads.com/book/show/33198915)
@@ -647,21 +639,21 @@ New heroes: Miles Morales (2011), Kamala Khan (2013), Jane Foster (2014), Falcon
   - [Homo Deus<!--2017->](https://www.goodreads.com/book/show/???): The future of humanity. What holds humanities attention once war, disease, and poverty are overcome.
   - [Nordic model](https://en.wikipedia.org/wiki/Nordic_model#Misconceptions): Americans imagine that "welfare state" means the U.S. welfare system on steroids. Actually, the Nordics scrapped their American-style welfare system at least 60 years ago, and substituted universal services, which means everyone—rich and poor—gets free higher education, free medical services, free eldercare, etc.
   - [Why Buddhism is True]: Wright’s essential message is that the evolutionary process that shaped the human brain did not adequately program us for life in the modern world; and that mindfulness meditation can help to correct this bad programming.
-
 The first of these claims is fairly uncontroversial. To give an obvious example, our love of salt, beneficial when sodium was hard to come by in natural products, has become maladaptive in the modern world where salt is cheap and plentiful. Our emotions, too, can misfire nowadays. Caring deeply that people have a high opinion of you makes sense when you are, say, living in a small village full of people you know and interact with daily; but it makes little sense when you are surrounded by strangers on a bus.
-
 This mismatch between our emotional setup and the newly complex social world is one reason for rampant stress and anxiety. Something like a job interview—trying to impress a perfect stranger to earn a livelihood—simply didn’t exist for our ancestors. This can also explain tribalism, which Wright sees as the most pressing danger of the modern world. It makes evolutionary sense to care deeply for oneself and one’s kin, with some close friends thrown in; and those who fall outside of this circle should, following evolutionary logic, be treated with suspicion—which explains why humans are so prone to dividing themselves into mutually antagonistic groups.
-
 But how can mindfulness meditation help? Most obviously, it is a practice designed to give us some distance from our emotions. This is done by separating the feeling from its narrative. In daily life, for example, anger is never experienced “purely”; we always get angry about something; and the thought of this event is a huge component of its experience. But the meditator does her best to focus on the feeling itself, to examine its manifestation in her body and brain, while letting go of the corresponding narrative. Stripped of the provoking incident, the feeling itself ceases to be provocative; and the anger may even disappear completely.
-
 Explained in this way, mindfulness meditation is the mirror image of Cognitive-Behavioral Therapy (CBT). In CBT the anger is attacked from the opposite side: by focusing on the narrative and subjecting it to logical criticism. In my experience, at least, the things one tells oneself while angry rarely stand up to cool analysis. And when one ceases to believe in the thought, the feeling disappears. The efficacy of both mindfulness meditation and CBT, then, is based on the interdependence of feeling and thought. If separated—either by focusing on the feeling during meditation, or the thought through analysis—the emotion disappears.
 - [Big Data]: 1. Sampling was important when collecting data was expensive and difficult, but we now we have access by one means or another to all data.
-
 2. Since we have so much data, the quality of individual data points is not important and we can allow inexactness in measurement processes as long as there isn't a systematic bias.
-
 3. Causality and understanding why things happen is no longer as important as correlation and discovering the correct strategies or course of action based upon large bodies of data.
+-->
+
+<!--
 ### Math 
 - [Arithmetic<!--2017->](https://www.goodreads.com/book/show/34758216): The history of counting.
+-->
+
+<!--
 ### Science 
 - [How We Got To Now<!--2018->](https://www.goodreads.com/book/show/38255206): Glass, cold, sound, clean, time, light.
 - [On the Origin of Species<!--2018->](https://www.goodreads.com/book/show/38531411)
@@ -676,6 +668,9 @@ Trees depend on fungal network for water and nutrients. Trees sleep: they die if
 - [Science Matters](https://www.goodreads.com/book/show/???)
 - [The Pattern on the Stone](https://www.goodreads.com/book/show/???): Systems that result from design can be understood by studying the parts. Systems that result from evolution cannot be understood by that method.
 - [Who Owns the Future?](https://www.goodreads.com/book/show/???)
+-->
+
+<!--
 ### Drawing
 - [Picture This<!--1991->](https://www.goodreads.com/book/show/???)
 - [Understanding Comics<!--1993->](https://www.goodreads.com/book/show/???)
@@ -683,10 +678,16 @@ Trees depend on fungal network for water and nutrients. Trees sleep: they die if
 - [How to Draw Fantasy Art and RPG Maps<!--2015->](https://www.goodreads.com/book/show/???)
 - [A Middle-earth Traveler<!--2018->](https://www.goodreads.com/book/show/???)
 - [Drawing on the Dominant Eye<!--2020->](https://www.goodreads.com/book/show/???): Drawing is about perception. Perception has five fundamental skills. These skills are essential for human development and problem solving. Identify and speak to the dominant eye of others. For hostile individuals, speak to the subdominant eye.
+-->
+
+<!--
 ### Photographs
 - [Retronaut<!--2014->]()
 - [The Singing Bones<!--2016->]()
 - [The Paper Time Machine<!--2017->]()
+-->
+
+<!--
 ### Design
 - Architecture
   - [**A Pattern Language<!--1977->**](https://www.goodreads.com/book/show/79766): How to resolve design forces to create habitable spaces.
@@ -709,6 +710,9 @@ Trees depend on fungal network for water and nutrients. Trees sleep: they die if
 - [Grid Systems in Graphic Design](https://www.goodreads.com/book/show/???)
 - [The Laws of Simplicity](https://www.goodreads.com/book/show/???)
 - [The Timeless Way of Building](https://www.goodreads.com/book/show/???)
+-->
+
+<!--
 ### Health
 - Eat well
   - [The China Study<!--2004->](https://www.goodreads.com/book/show/178788): Eat fruits and vegetables. Minimize refined carbohydrates, vegetable oils, fish. Avoid meat, poultry, dairy, eggs.
@@ -717,7 +721,6 @@ Trees depend on fungal network for water and nutrients. Trees sleep: they die if
 **Eat whole, plant-based foods.** Minimize meats, dairy products, eggs, and refined and processed foods.</summary> 
 Unprocessed food: nothing bad added, nothing good removed. Don't add salt (during cooking or after). Five-to-One Rule: only eat "whole grain" products with carbohydrate-to-dietary-fiber ratio of 5 or less. <!-- Avoid eating out (fast-food or non-fast-food). Avoid eating processed food. Avoid aspartame. Avoid alcohol. Sweet potato > white potato > french fries. Avoid sugary drinks. Avoid processed meat: bacon, ham, hot dogs, sausage, lunch meats. Tomato juice (without salt) is good. Brown rice > white rice. Cocoa power > chocolate (sugar). Almonds are good. Almond butter (without salt) is good. Almond milk is not good. Oatmeal (without salt or sugar) is good. Whole-grain pasta > white pasta. Nine meal rotation. Hummus dips are good. Miso soup is good. Kimchi is bad. Vegetables > veggie-based meat substitutes (e.g. Beyond Chicken). Canned beans (unsalted) are good. Black bean brownies. Greens are the healthiest vegetable. Berries are the healthiest fruit. Red onion > white onion. Red cabbage > green cabbage. Never peel apples. Seek the darkest fruits and vegetables. Frozen berries are good. Frozen greens are good. Blending > juicing. Avoid olives (too much salt). Avoid olive oil. Dried fruit (no sugar, no sulfur) is good. Grapefruit suppresses enzymes that clear drugs from the body. Frozen broccoli and kale is not good. Alfalfa sprouts are bad. Eat sweet potatoes with the skin. Purple potatoes > white/yellow potatoes. Flaxseeds are good. Oatmeal > brown rice > cereal. Dutched (alkali-processed) cocoa tastes better. One-quarter teaspoon of turmeric per day. One tablespoon of flaxseeds per day. Ice cream: bananas, berries, cocoa powder, milk, vanilla, dates, almond butter. Oatmeal, canned cherries, cocoa powder, pumpkin seeds. Smoothie: water, frozen banana, frozen berries, spinach. Greens must be paired with a source of fat for proper absorption. Pumpkin pie smoothie: pumpkin puree, frozen cranberries, dates, pumpkin pie spice, turmeric, unsweetened soy milk. Smoothie: flaxseeds, frozen berries, banana or mango, dates, unsweetened soy milk, cocoa powder. ->
   </details> 
-
   - [The Ageless Brain<!--2025->](https://www.goodreads.com/book/show/212070084): <details><summary>
 The brain and body will make tradeoffs between short-term gain and long-term consequences. Avoid sugar. Plant-rich diet. Exercise. Take on new challenges. Noise and movies cause stress. Sleep from 10pm to 6am every day. Read. Neurology and psychiatry are the same field: therapy is just neuroplasticity.</summary> 
 Diet: no grains or dairy; no simple carbohydrates; high in fibre; high in avocados, nuts, seeds; wild-caught fish (no tuna), pastured chicken, pastured eggs, grass-fed beef; brussels sprouts, cabbage; organic leafy greens; fermented vegetables; fast for 3 hours before bed, and 12 hours between dinner and breakfast.
@@ -769,6 +772,9 @@ A split routine should be invoked as soon as the the trainee witnesses a slowdow
 - [The How Not to Diet Cookbook]()
 - [Thug Kitchen]()
 - [Thug Kitchen 101]()
+-->
+
+<!--
 ### Psychology
 - Understand healthy and unhealthy patterns in psychological development
   - [The Road Less Traveled<!--1978->](https://www.goodreads.com/book/show/347852): On infatuation, love, and the development of ego boundaries.
@@ -776,13 +782,11 @@ A split routine should be invoked as soon as the the trainee witnesses a slowdow
 Lack of attunement in the first 3 years of life makes people vulnerable to addiction. Attunement happens when a child feels understood, accepted, mirrored. </summary> 
 Bare attention. Counter will: we naturally resist external and internal imposition. Shame destroys motivation. Functional differentiation is the ability to function depending on certain conditions in the environments. Basic differentiation is the ability to function independent of the environmental context.
   </details>
-
   - [Far From the Tree<!--2012->](https://www.goodreads.com/book/show/13547504): This removed all fear I had of having children. This book shows that most people have a great capacity for meeting challenge. Challenge is something we work hard to avoid, but it can serve to give meaning to our lives.
   - [The Tools<!--2012->](https://www.goodreads.com/book/show/13152847): Embrace pain, active love, align with shadow self, express gratitude.
   - [Achieve Your Potential with Positive Psychology<!--2014->](https://www.goodreads.com/book/show/21329621): <details><summary>Reset buttons. Hedonic adaptation. Values: wisdom, courage, love, justice, temperance, transcendence. Practical wisdom is a foundational virtue. Zest, hope, and curiosity are important values. Developing pathways. Defensive pessimism. Learned optimism (permanent, personal, pervasive). Active and constructive responding.</summary> 
 CBT five-part model: situation, emotions, thoughts, body, behavior. Serenity prayer. Use meditation to cultivate calmness and non-reactivity. Four Horsemen: criticism, contempt, defensiveness, stonewalling. Psychological problems arise from imbalance of three emotional systems: drive system (pleasure, achievement), protective system (protection against danger), soothing system (soothing and contentment). Sternberg's balance theory of wisdom: interest in self vs others; long-term vs short-term interest; whether to adapt, shape, or select environments. Focus on what you can control. Focus on intentions, not outcomes. Change judgements to change emotions. Do not think of yourself as the center. Pay continual attention to your judgements and actions. Recognize upsetting thoughts as impressions. Consider yourself as part of the human race.   
   </details> 
-
   - [On Mental Toughness<!--2018->](https://www.goodreads.com/book/show/36133333): <details><summary>Resilient people have certain traits. Tendency to orient towards the future and **focus on solutions**, rather than tendency to focus on the past and focus on problems. Physically strong. Always learning. Seek competition. Open to critique. Encourage debate.</summary>
 Find meaning in adversity. React optimistically to failure. Collaborate with others to generate solutions. Walk the floor to remain in touch with people and have access to their perspectives. Maintain good habits. Have mentors and proteges. Rooted in their values. Motivated by a higher cause. Reflect deeply. Participative management.
   </details> 
@@ -800,20 +804,17 @@ Google translation uses deep learning, not grammar. Deep learning is the emergen
   - [Games Criminals Play<!--1981->](https://www.goodreads.com/book/show/156800): In any interaction, the person with the strongest agenda and preparation will determine the outcome. Any time you feel like you can't talk to someone (because of embarrassment or fear), you should immediately talk to someone to gain perspective and insight.
 - Avoid self-deception
   - [The Robot's Rebellion<!--2004->](https://www.goodreads.com/book/show/700096): Cognitive dissonance arises from the conflict between the organism and the replicators (genes and memes). Reason is the organism's defense against replicators.
-
 - Cultivate strong relationships
   - [Give and Take<!--2013->](https://www.goodreads.com/book/show/16158498): <details><summary>
 The happiest and unhappiest people are both Givers. The unhappy ones give to everyone. The happy ones do not give to Takers. The Golden Rule: give to everyone, but cutoff Takers once you identify them.</summary> 
 Givers see the best in people, and their expectations usually cause others to meet those expectations. Givers outperform others because they create networks of learning. **Givers outperform others because they have stronger motivation (purpose beyond themselves).** Cultivate activities outside of work, but related to the larger mission of work, to avoid burnout. One Taker will neutralize the presence of ten Givers. Givers are successful because the vast majority of people are Matchers. Matchers go out of their way to reward Givers and punish Takers. Matchers handicap themselves because they don't ask for help if they don't think they can reciprocate. Givers ask for help easily.
   </details> 
-
   - [Stop the Fight<!--2015->](https://www.goodreads.com/book/show/24944966): How to avoid all arguments. "I" statements. No judgement. Benefit of doubt. Ask questions. Intent and impact. Time out. Say "ouch". Discuss while holding both key values. Establish spending budgets.
   - [Mating in Captivity<!--2006->](https://www.goodreads.com/book/show/27485): Affection/intimacy kill desire; flirt; maintain privacy/mystery; live apart. Lust is physiologically expensive; it dies once there are children. Parents invest their sensual energy into their children. Have dinner out, without kids, dress up, pay for babysitters. Engage in fantasy, assertiveness. Threat of infidelity feeds desire.
   - [The State of Affairs<!--2017->](https://www.goodreads.com/book/show/34017010): <details><summary>
 Trying to be vigilant does not reduce risk, it increases the allure of transgression. Great relationships have great communication and the ability to maintain spark by playing with the edge of transgression (e.g. flirting).</summary> 
 Once upon a time people never expected love in their marriage, and they sought it elsewhere. Now, people expect it, are disappointed when they don't find it, and then seek it elsewhere. In the past, people believed marriages took work. Now, because of the development of individuality, consumerism and a sense of entitlement to personal happiness, people are more likely to have affairs. Consensual open relationships are just as vulnerable to infidelity, because they are equally prone to the temptations of transgression. Sufferers hang on to the past. Builders seek security and safety. Explorers meet ambiguity, uncertainty and challenge with playfulness, vulnerability and communication.
-  </details> 
-
+  </details>
   - [How to Not Die Alone<!--2021->](https://www.goodreads.com/book/show/54304221): Seek emotional stability, kindness, loyalty (someone with old friends), growth mindset, brings out the best in you, skills to fight well, ability to repair, ability to make hard decisions with you. Support response vs shift response. Deciding vs sliding. Define the relationship. Ditchers and hitchers.
   - [8 Rules of Love<!--2023->](https://www.goodreads.com/book/show/62634115): <details><summary>
 How you handle your differences is more important that finding your similarities. Don't criticize, judge, or abuse. Help others to achieve their goals, not your own. Every time one of you loses, you both lose. Every time the problem loses, you both win. Seek out shared adventures.</summary> 
@@ -857,6 +858,9 @@ How you handle your differences is more important that finding your similarities
 - [The Upside of Irrationality](https://www.goodreads.com/book/show/???): Ignoring someone's work is equally demotivating as destroying their work.
 - [The Way of the Superior Man](https://www.goodreads.com/book/show/???)
 - [Willpower](https://www.goodreads.com/book/show/???)
+-->
+
+<!--
 ### Reading
 - [How to Read a Book<!--1940->](https://www.goodreads.com/book/show/567610): How to read non-fiction efficiently.
 - [A Swim in a Pond in the Rain<!--2021->](https://www.goodreads.com/book/show/53487237): <details><summary>The craft of the short story. Lessons in how to write, read, and think.</summary> 
@@ -921,6 +925,9 @@ Envision the future four: self, social, skills, service. Have vision and consist
 - [The Miracle Equation](https://www.goodreads.com/book/show/???)
 - [The Miracle Morning for Addiction Recovery](https://www.goodreads.com/book/show/???)
 - [You Are Not a Gadget](https://www.goodreads.com/book/show/???)
+-->
+
+<!--
 ### Self-Help
 - [Affluenza<!--2007->](https://www.goodreads.com/book/show/48830): Have positive volition (not 'think positive'). Replace virus motives (with intrinsic ones). Be beautiful (not attractive). Be authentic (not sincere). Be vivacious (not hyperactive). Be playful (not game-playing).
 - [Contented Dementia<!--2088->](https://www.goodreads.com/book/show/3963069): Don’t ask questions. Learn from them as the experts on their disability. Always agree with everything they say, never interrupting them.
@@ -976,12 +983,10 @@ US cold war strategy: use your relative advantages to impose out-of-proportion c
 Consensus-Contrarian Matrix. Secret. Why now? Product/Market Fit. Resonant Frequency. Customer Development. OODA Loop. Pivot. Jobs To Be Done. Bright Spots. Idea Maze. Heat Seeking Missiles. Moat. Cargo Cult. Circle of Competence.</summary> 
 Hanlon's Razor: never attribute to malice what can be explained by carelessness. Goodhart's Law: when a measure becomes a target, it ceases to be a good measure. Gambler's Fallacy: streaks are more likely to end with next sample. Base Rate Fallacy: We tend to assign greater value to the specific information and often ignore the base rate information altogether. Directly Responsible Individual (DRI) defeats Bystander Effect. 
 </details>  
-
 - [What's Your Problem<!--2020->](https://www.goodreads.com/book/show/51949252): <details><summary>
 Examine bright spots (e.g. no serious topics after 10pm).</summary> 
 Have you already solved the problem at least once? (e.g. hotels got higher ratings if they handled problems well, include talented associates in long-term goal brainstorming) Are there positive outliers in our group? (e.g. teachers helped kids solve their parent's problems) Who else deals with this type of problem? (e.g. recruiting analysts from hospitality industry) Can we broadcast the problem widely? (e.g. 5 employees provide solutions for laminate glue)
 </details>  
-
 - [Framers<!--2021->](https://www.goodreads.com/book/show/55502856): <details><summary>
 Causality, counterfactuals, constraints. Metaphor. Visualization. Understanding intent and what others expect from us. People learn more effectively by explaining rather than describing. As parents, we need to share our reasoning, and invite our children to share their reasoning.</summary> 
 How to choose constraints: mutability, minimal change, consistency. How to reframe: repertoire, repurpose, reinvent. How to learn reframing: broadening the range of frames in our own repertoire, engaging in cognitive foraging, and practicing the clean-slate strategy. Dialectical education: every subject taught from at least two contrasting points of view. For framing to be successful, what is required is agility of mind. Camden police identity reframed from warrior to guardian. When reframing is necessary, participants must think alone before bringing ideas to the group. Three qualities Apple looks for in managers: area knowledge, command of details, willingness to debate. The only bad frame is one that denies other frames. Such frames are bad because they reduce frame plurality. That is why virtue signaling, identity politics, and cancel culture are bad. The Rise of the Creative Class: three elements of success: technology, talent, tolerance. Representative democracy diminishes frame pluralism.
@@ -993,6 +998,9 @@ How to choose constraints: mutability, minimal change, consistency. How to refra
 - [The Undoing Project](https://www.goodreads.com/book/show/???)
 - [The Organized Mind](https://www.goodreads.com/book/show/???)
 - [Thinking, Fast and Slow](https://www.goodreads.com/book/show/???)
+-->
+
+<!--
 ### Communication
 - [Words in Context<!--1973->](https://www.goodreads.com/book/show/277978): Boundaries in the semantic landscape are, for the most part, arbitrary.
 - Write well
@@ -1001,7 +1009,6 @@ How to choose constraints: mutability, minimal change, consistency. How to refra
   - [Manager's Guide To Business Writing<!--1998->](https://www.goodreads.com/book/show/13029664): <details><summary>Clear, economical, straightforward. Subject-verb-object order. Accentuate the positive. Active voice. Avoid noun and adjective stacks. Informal. Twelve-year old vocabulary. Concrete over abstract. Specific over general. That vs which. Who vs whom. You and I.</summary> 
 Opening: context, purpose, organization. Closing: summarize, major points, importance, recommendations. Don't teach (claim you know what's right). Don't preach (claim you have moral authority). Don't reach (make claims without evidence). 
   </details>
-
   - [10 Steps to Successful Business Writing<!--2008->](https://www.goodreads.com/book/show/36667397): Keep your writing concise, clear, and consistent.
   - [Writing to Persuade<!--2019->](https://www.goodreads.com/book/show/41817516): Summarize other people's work as deliberate practice. Be concise. Use conversational tone. Speak to the moral values of your audience. Be concrete. Be personal. Share your personal narrative. Be curious; ask questions. Avoid jargon. Edit. Set the frame.
 - Speak well
@@ -1016,12 +1023,18 @@ Opening: context, purpose, organization. Closing: summarize, major points, impor
 - [True and False: Heresy and Common Sense for the Actor](https://www.goodreads.com/book/show/???): Belief produces self-deception.
 - [Why Am I Afraid to Tell You Who I Am](https://www.goodreads.com/book/show/???): Express "gut level" feelings and emotions as they are experienced.
 - [Writing Down the Bones](https://www.goodreads.com/book/show/???)
+-->
+
+<!--
 ### Money
 - [The Psychology of Money<!--2021->](https://www.goodreads.com/book/show/41881472): For most investors, dollar-cost averaging into low-cost index funds will provide the highest odds of long-term success.
 - [The Wealthy Barber](https://www.goodreads.com/book/show/???)
 - [Your Money or Your Life](https://www.goodreads.com/book/show/???)
 - [The Index Card<!--2016->](https://www.goodreads.com/book/show/???): The basics of personal finance.
 - [The Young Adult's Guide to Investing<!--2021->](https://www.goodreads.com/book/show/???)
+-->
+
+<!--
 ### Agile
 - [Agile Adoption Patterns](https://www.goodreads.com/book/show/???)
 - [Agile Estimating and Planning](https://www.goodreads.com/book/show/???)
@@ -1029,6 +1042,9 @@ Opening: context, purpose, organization. Closing: summarize, major points, impor
 - [Agile Retrospectives](https://www.goodreads.com/book/show/???)
 - [Agile Software Development](https://www.goodreads.com/book/show/???)
 - [Questioning Extreme Programming](https://www.goodreads.com/book/show/???)
+-->
+
+<!--
 ### Business
 - Build effective teams
   - [Extreme Programming Explained<!--1999->](https://www.goodreads.com/book/show/67833): Use test-driven development, pairing programming, refactoring, and simple design to build sustainable software.
@@ -1054,7 +1070,6 @@ Solitary work: writers, software developers. Shared physical space is essential 
 Hire candidates for trial runs to determine skill. Equal pay for equal work. Everyone has access by default to everything they need. You can't control people's motivations with punishment or rewards. Instead, encourage people to work on stuff they like and care about, with people they like and care about.</summary> 
 No broken windows on personal communication patterns (sarcasm, passive aggressiveness). Meet with team to determine fit. Meet twice a year in-person for 5 days (industry conference, arts festival). Use colocation to start or finish project. Use routine to separate work from personal life. Use engagement and enthusiasm as a barometer to gauge if work and work environment are healthy. Everyone gets a company credit card (no expense reports).
   </details> 
-
   - [It Doesn't Have to Be Crazy at Work<!--2018->](https://www.goodreads.com/book/show/38900866): <details><summary>
 No goals. Don't negotiate salary. No dreadlines: respect dates, cut scope. Disagree and commit. Narrow as you go. Do nothing by default. Escape collaborative pacing: 1-hour response time is enough. Do fewer things: processing checks vs credit cards. Team of three. Six-week projects, no interruptions.</summary> 
 Be profitable: otherwise you're burning money and people. Reject per-seat pricing: so you can say no to problem customers. Library rules. Ask "What will it take?"; decide if it's worth it. May-Sep: 4-day weeks. Launch and learn. No roadmaps. Two tokens: no big deal, end of the world. Don't chase growth, scale back.
@@ -1137,7 +1152,6 @@ In real life, people are selfless in the face of tragedy. Unstable equilibrium (
   - [Naturalist<!--2020->](https://www.goodreads.com/book/show/???): <details><summary>Sociobiology. Genetic determinism. Humans inherit a propensity to acquire behavior and social structure, a propensity shared by enough people that we call it "human nature". The channels of our psychological development are nevertheless cut more deeply by the genes in certain directions. So, while cultures vary greatly, they converge toward these traits. </summary> 
 Genes could determine aggression, altruism, and other behaviors. Heredity interacts with environment to create a gravitational pull toward a fixed mean. Assumptions called into question: biology can play no contributory role in the social sciences; different cultures must be accorded moral equivalency, and deserve respect; the cultures of oppressed peoples are to be specially valued, because the histories of cultural conflict are written by the victors. Tribalism and gender differences might then be judged unavoidable, and class differences and war in some manner might seem "natural". Because people unquestionably vary in hereditary physical traits, they might also differ irreversibly in personal and emotional attributes. Biodiversity. Greatest problem of modern life: mass extinction due to loss of biodiversity. Biophilia: the "ideal" habitat most people pick if given a free choice: near a lake, ocean; on a hill, bluff, prominence; in a park-like environment; close to ground, with small or finely divided leaves; it happens that this archetype fits a tropical savanna of the kind prevailing in Africa, where humanity evolved for several millions of years.
   </details> 
-
 - Biography
   - [Fun Home<!--2007->]()
   - [Are You My Mother?<!--2013->]()
