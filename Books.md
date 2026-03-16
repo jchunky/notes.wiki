@@ -1036,8 +1036,7 @@ The trick is learning which ones are worth keeping.
 
 1. **Reality is messy, humans are fragile, and uncertainty is inevitable.**
    - Evolution shaped us with instincts that often conflict with reason.
-
-Systems, technology, and culture create pressures beyond individual control.
+   - Systems, technology, and culture create pressures beyond individual control.
 
 2. **Agency is limited but meaningful.**
    - You can’t control everything, but you can control your responses, attention, habits, and commitments.
