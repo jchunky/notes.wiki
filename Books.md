@@ -1032,7 +1032,7 @@ The trick is learning which ones are worth keeping.
 
 # The Philosophy of Practical Human Flourishing in a Complex World
 
-Core Tenets:
+**Core Tenets:**
 
 1. **Reality is messy, humans are fragile, and uncertainty is inevitable.**
    - Evolution shaped us with instincts that often conflict with reason.
