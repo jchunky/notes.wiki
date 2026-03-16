@@ -993,40 +993,40 @@ The trick is learning which ones are worth keeping.
 # 12 core ideas that capture the survival logic behind all these books
 
 1. **You don’t control reality, only your response**
-  - Stoicism: external chaos is inevitable; internal composure is a choice.
+   - Stoicism: external chaos is inevitable; internal composure is a choice.
 
 2. **Humans are evolved animals with hidden motives**
-  - Evolutionary psychology: status, mating, and social strategies shape behavior.
+   - Evolutionary psychology: status, mating, and social strategies shape behavior.
 
 3. **Life is finite; meaning is chosen, not optimized**
-  - Existential insight: commit, participate, take responsibility, play long games.
+   - Existential insight: commit, participate, take responsibility, play long games.
 
 4. **Brains are wired for survival, not truth**
-  - Cognitive bias & decision science: overconfidence, narrative fallacy, tribal thinking.
+   - Cognitive bias & decision science: overconfidence, narrative fallacy, tribal thinking.
 
 5. **Good decisions ≠ good outcomes**
-  - Probabilistic thinking: life is uncertainty; act like a scout, update beliefs.
+   - Probabilistic thinking: life is uncertainty; act like a scout, update beliefs.
 
 6. **Attention is scarce; digital systems exploit it**
-  - The Attention Crisis: focus is a resource, protect it before the algorithms rent it out.
+   - The Attention Crisis: focus is a resource, protect it before the algorithms rent it out.
 
 7. **Relationships and social bonds are essential**
-  - Humans thrive or collapse based on the quality of their connections.
+   - Humans thrive or collapse based on the quality of their connections.
 
 8. **Physical and mental systems are inseparable**
-  - Sleep, exercise, nutrition, and movement shape cognition and resilience.
+   - Sleep, exercise, nutrition, and movement shape cognition and resilience.
 
 9. **Trauma and early environment program the nervous system**
-  - Healing requires retraining the body, not just talking about the past.
+   - Healing requires retraining the body, not just talking about the past.
 
 10. **Systems—social, economic, environmental—create consequences beyond intent**
-  - History, culture, and design show emergent effects of human collective action.
+    - History, culture, and design show emergent effects of human collective action.
 
 11. **Stories, incentives, and norms govern behavior more than facts**
-  - Money, culture, religion, and markets are shared hallucinations with real power.
+    - Money, culture, religion, and markets are shared hallucinations with real power.
 
 12. **Learning, reflection, and deliberate practice are survival tools**
-  - Reading, habits, skill-building, and self-experimentation shape adaptability.
+    - Reading, habits, skill-building, and self-experimentation shape adaptability.
 
 ---
 
@@ -1035,33 +1035,33 @@ The trick is learning which ones are worth keeping.
 Core Tenets:
 
 1. **Reality is messy, humans are fragile, and uncertainty is inevitable.**
-  - Evolution shaped us with instincts that often conflict with reason.
+   - Evolution shaped us with instincts that often conflict with reason.
 
 Systems, technology, and culture create pressures beyond individual control.
 
 2. **Agency is limited but meaningful.**
-  - You can’t control everything, but you can control your responses, attention, habits, and commitments.
+   - You can’t control everything, but you can control your responses, attention, habits, and commitments.
 
 3. **Meaning is created, not guaranteed.**
-  - Life is finite; focus on projects, relationships, and values that endure.
-  - Pursue long-term engagement rather than short-term gratification.
+   - Life is finite; focus on projects, relationships, and values that endure.
+   - Pursue long-term engagement rather than short-term gratification.
 
 4. **Resilience is skill, not luck.**
-  - Emotional, cognitive, and physical resilience can be trained systematically.
+   - Emotional, cognitive, and physical resilience can be trained systematically.
 
 Anticipate adversity and use it to grow.
 
 5. **Clarity over certainty.**
-  - Probabilistic thinking, critical reasoning, and evidence literacy guide decision-making.
-  - Acknowledge biases and embrace epistemic humility.
+   - Probabilistic thinking, critical reasoning, and evidence literacy guide decision-making.
+   - Acknowledge biases and embrace epistemic humility.
 
 6. **Attention is sacred.**
-  - Protect focus from distraction and manipulation.
-  - Prioritize deep work, meaningful interaction, and intentional consumption of media.
+   - Protect focus from distraction and manipulation.
+   - Prioritize deep work, meaningful interaction, and intentional consumption of media.
 
 7. **Integration of mind, body, and society.**
-  - Physical health, emotional awareness, and social navigation are inseparable.
-  - Mastery of each domain amplifies overall human effectiveness.
+   - Physical health, emotional awareness, and social navigation are inseparable.
+   - Mastery of each domain amplifies overall human effectiveness.
 
 ---
 
