@@ -1065,7 +1065,7 @@ The trick is learning which ones are worth keeping.
 
 **In one line:**
 
-> Live deliberately, think clearly, cultivate resilience, commit to what matters, and navigate the human condition with awareness and intention.
+> *Live deliberately, think clearly, cultivate resilience, commit to what matters, and navigate the human condition with awareness and intention.*
 
 It’s basically a **manual for thriving as a conscious human in a world built for chaos, distraction, and complexity**—a survival philosophy for the mind, body, and society.
 
