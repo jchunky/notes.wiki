@@ -1047,8 +1047,7 @@ The trick is learning which ones are worth keeping.
 
 4. **Resilience is skill, not luck.**
    - Emotional, cognitive, and physical resilience can be trained systematically.
-
-Anticipate adversity and use it to grow.
+   - Anticipate adversity and use it to grow.
 
 5. **Clarity over certainty.**
    - Probabilistic thinking, critical reasoning, and evidence literacy guide decision-making.
