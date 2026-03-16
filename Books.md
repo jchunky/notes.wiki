@@ -1,3 +1,4 @@
+<!--
 # A Reading Map for the Modern Mind (Filed Somewhere Between Wisdom and Mild Panic)
 
 Somewhere along the way the modern nonfiction shelf turned into a survival manual.
@@ -43,11 +44,11 @@ Two thousand years ago a bunch of Greek and Roman philosophers looked around at 
 So they built a philosophy designed for psychological turbulence.
 
 The classics in this corner include:
-- [Meditations<!--180-->](https://www.goodreads.com/book/show/10429637)
-- [Man's Search for Meaning<!--1946-->](https://www.goodreads.com/book/show/59929594)
-- [A Guide to the Good Life<!--2008-->](https://www.goodreads.com/book/show/5617966)
-- [The Stoic Challenge<!--2019-->](https://www.goodreads.com/book/show/43726564)
-- [How to Think Like a Roman Emperor<!--2019-->](https://www.goodreads.com/book/show/39863499)
+- [Meditations<!--180->](https://www.goodreads.com/book/show/10429637)
+- [Man's Search for Meaning<!--1946->](https://www.goodreads.com/book/show/59929594)
+- [A Guide to the Good Life<!--2008->](https://www.goodreads.com/book/show/5617966)
+- [The Stoic Challenge<!--2019->](https://www.goodreads.com/book/show/43726564)
+- [How to Think Like a Roman Emperor<!--2019->](https://www.goodreads.com/book/show/39863499)
 
 The core Stoic moves are elegant and slightly ruthless:
 - Separate what you control from what you don’t.
@@ -79,10 +80,10 @@ Its starting premise is less philosophical and more zoological:
 Which means a lot of our behavior—much more than we’d like to admit—comes from ancient reproductive and survival incentives.
 
 Books in this tradition include:
-- [The Red Queen<!--1993-->](https://www.goodreads.com/book/show/16176)
-- [The Moral Animal<!--1994-->](https://www.goodreads.com/book/show/681941)
-- [Sperm Wars<!--1996-->](https://www.goodreads.com/book/show/197073)
-- [The Handicap Principle<!--1997-->](https://www.goodreads.com/book/show/885547)
+- [The Red Queen<!--1993->](https://www.goodreads.com/book/show/16176)
+- [The Moral Animal<!--1994->](https://www.goodreads.com/book/show/681941)
+- [Sperm Wars<!--1996->](https://www.goodreads.com/book/show/197073)
+- [The Handicap Principle<!--1997->](https://www.goodreads.com/book/show/885547)
 
 These authors peer behind the polite curtain of civilization and notice some awkward patterns:
 - Status competition everywhere
@@ -121,10 +122,10 @@ This is the territory of meaning.
 The books here push back against the modern obsession with efficiency, productivity, and life-hacking.
 
 Key works include:
-- [The Meaning of Life<!--1981-->](https://www.goodreads.com/book/show/34927468)
-- [Finite and Infinite Games<!--1986-->](https://www.goodreads.com/book/show/16117440)
-- [Four Thousand Weeks<!--2021-->](https://www.goodreads.com/book/show/55717229)
-- [Life Is Hard<!--2022-->](https://www.goodreads.com/book/show/59785502)
+- [The Meaning of Life<!--1981->](https://www.goodreads.com/book/show/34927468)
+- [Finite and Infinite Games<!--1986->](https://www.goodreads.com/book/show/16117440)
+- [Four Thousand Weeks<!--2021->](https://www.goodreads.com/book/show/55717229)
+- [Life Is Hard<!--2022->](https://www.goodreads.com/book/show/59785502)
 
 The central insight is disarmingly simple:
 
@@ -164,10 +165,10 @@ The next intellectual arc is a slow, humbling journey.
 It begins with **Darwin** and ends somewhere in the probabilistic fog of modern decision theory.
 
 ### Stage 1: Darwinian Foundations
-- [The Red Queen<!--1993-->](https://www.goodreads.com/book/show/16176)
-- [The Moral Animal<!--1994-->](https://www.goodreads.com/book/show/681941)
-- [Sperm Wars<!--1996-->](https://www.goodreads.com/book/show/197073)
-- [The Handicap Principle<!--1997-->](https://www.goodreads.com/book/show/885547)
+- [The Red Queen<!--1993->](https://www.goodreads.com/book/show/16176)
+- [The Moral Animal<!--1994->](https://www.goodreads.com/book/show/681941)
+- [Sperm Wars<!--1996->](https://www.goodreads.com/book/show/197073)
+- [The Handicap Principle<!--1997->](https://www.goodreads.com/book/show/885547)
 
 Evolution tells us something awkward:
 
@@ -190,9 +191,9 @@ It’s a clever ape trying to win social games.
 Once psychologists realized this, they started cataloging our mistakes.
 
 Enter books like:
-- [Stumbling on Happiness<!--2006-->](https://www.goodreads.com/book/show/56627)
-- [Thinking, Fast and Slow<!--2011-->](https://www.goodreads.com/book/show/11468377)
-- [The Certainty Illusion<!--2025-->](https://www.goodreads.com/book/show/213045545)
+- [Stumbling on Happiness<!--2006->](https://www.goodreads.com/book/show/56627)
+- [Thinking, Fast and Slow<!--2011->](https://www.goodreads.com/book/show/11468377)
+- [The Certainty Illusion<!--2025->](https://www.goodreads.com/book/show/213045545)
 
 The verdict is devastating.
 
@@ -216,8 +217,8 @@ Instead of asking *What is the right answer?* it asks:
 **What are the odds?**
 
 Books like:
-- [Thinking in Bets<!--2018-->](https://www.goodreads.com/book/show/35957157)
-- [How to Decide<!--2020-->](https://www.goodreads.com/book/show/55271538)
+- [Thinking in Bets<!--2018->](https://www.goodreads.com/book/show/35957157)
+- [How to Decide<!--2020->](https://www.goodreads.com/book/show/55271538)
 
 treat decisions as wagers under uncertainty.
 
@@ -239,8 +240,8 @@ Eventually you reach a strange philosophical destination.
 If uncertainty is everywhere, the smartest intellectual posture is humility.
 
 Enter books like:
-- [The Pyramid Principle<!--1987-->](https://www.goodreads.com/book/show/881003)
-- [The Scout Mindset<!--2021-->](https://www.goodreads.com/book/show/42041926)
+- [The Pyramid Principle<!--1987->](https://www.goodreads.com/book/show/881003)
+- [The Scout Mindset<!--2021->](https://www.goodreads.com/book/show/42041926)
 
 These promote habits like:
 - updating beliefs when evidence changes
@@ -256,10 +257,10 @@ In other words: think like a scout mapping terrain, not a soldier defending terr
 Then comes the practical skill: **reading evidence correctly**.
 
 Books like:
-- [The Visual Display of Quantitative Information<!--1983-->](https://www.goodreads.com/book/show/17744)
-- [Envisioning Information<!--1990-->](https://www.goodreads.com/book/show/17745)
-- [Visual Explanations<!--1997-->](https://www.goodreads.com/book/show/17746)
-- [Beautiful Evidence<!--2006-->](https://www.goodreads.com/book/show/17743)
+- [The Visual Display of Quantitative Information<!--1983->](https://www.goodreads.com/book/show/17744)
+- [Envisioning Information<!--1990->](https://www.goodreads.com/book/show/17745)
+- [Visual Explanations<!--1997->](https://www.goodreads.com/book/show/17746)
+- [Beautiful Evidence<!--2006->](https://www.goodreads.com/book/show/17743)
 
 teach a crucial survival skill for the modern era:
 
@@ -278,9 +279,9 @@ Eventually all of this theory collapses into a single practical insight:
 It must be navigated.
 
 Books like:
-- [Antifragile<!--2012-->](https://www.goodreads.com/book/show/13530973)
-- [Thinking in Bets<!--2018-->](https://www.goodreads.com/book/show/35957157)
-- [Four Thousand Weeks<!--2021-->](https://www.goodreads.com/book/show/55717229)
+- [Antifragile<!--2012->](https://www.goodreads.com/book/show/13530973)
+- [Thinking in Bets<!--2018->](https://www.goodreads.com/book/show/35957157)
+- [Four Thousand Weeks<!--2021->](https://www.goodreads.com/book/show/55717229)
 
 suggest strategies such as:
 - build resilience
@@ -304,10 +305,10 @@ The modern economy runs on **capturing human attention**.
 And it’s getting very, very good at it.
 
 Some key books sounding the alarm:
-- [The Shallows<!--2010-->](https://www.goodreads.com/book/show/45894067)
-- [Irresistible <!--2017-->](https://www.goodreads.com/book/show/30962055)
-- [Stolen Focus<!--2022-->](https://www.goodreads.com/book/show/57933306)
-- [The Chaos Machine<!--2022-->](https://www.goodreads.com/book/show/58950736)
+- [The Shallows<!--2010->](https://www.goodreads.com/book/show/45894067)
+- [Irresistible <!--2017->](https://www.goodreads.com/book/show/30962055)
+- [Stolen Focus<!--2022->](https://www.goodreads.com/book/show/57933306)
+- [The Chaos Machine<!--2022->](https://www.goodreads.com/book/show/58950736)
 
 These authors describe digital systems engineered for one goal:
 
@@ -324,9 +325,9 @@ Consequences include:
 ### The Psychological Fallout
 
 Another set of books looks at what this does to people:
-- [The Coddling of the American Mind<!--2018-->](https://www.goodreads.com/book/show/36556202)  
-- [Dopamine Nation<!--2021-->](https://www.goodreads.com/book/show/55723020)
-- [The Anxious Generation<!--2024-->](https://www.goodreads.com/book/show/171681821)
+- [The Coddling of the American Mind<!--2018->](https://www.goodreads.com/book/show/36556202)  
+- [Dopamine Nation<!--2021->](https://www.goodreads.com/book/show/55723020)
+- [The Anxious Generation<!--2024->](https://www.goodreads.com/book/show/171681821)
 
 Their diagnosis:
 
@@ -344,8 +345,8 @@ The brain evolved for savannas, not notification badges.
 Other authors trace the incentives behind the chaos.
 
 Books like:
-- [Affluenza<!--2007-->](https://www.goodreads.com/book/show/48830) 
-- [Pound Foolish<!--2012-->](https://www.goodreads.com/book/show/13542612) 
+- [Affluenza<!--2007->](https://www.goodreads.com/book/show/48830) 
+- [Pound Foolish<!--2012->](https://www.goodreads.com/book/show/13542612) 
 
 argue that modern consumer economies monetize dissatisfaction.
 
@@ -358,9 +359,9 @@ Which makes attention a very profitable commodity.
 ### The Personal Counterattack
 
 A few writers propose resistance strategies:
-- [Digital Minimalism<!--2019-->](https://www.goodreads.com/book/show/40672036)
-- [Four Thousand Weeks<!--2021-->](https://www.goodreads.com/book/show/55717229)
-- [Slow Productivity<!--2024-->](https://www.goodreads.com/book/show/197773418)
+- [Digital Minimalism<!--2019->](https://www.goodreads.com/book/show/40672036)
+- [Four Thousand Weeks<!--2021->](https://www.goodreads.com/book/show/55717229)
+- [Slow Productivity<!--2024->](https://www.goodreads.com/book/show/197773418)
 
 Their advice is almost suspiciously simple:
 - use technology intentionally
@@ -423,7 +424,7 @@ It requires:
 - and the stubborn decision to spend your limited weeks on things that actually matter.
 
 ---
-
+-->
 # Field Notes From the Library
 
 A long, strange expedition through books, trying to reverse-engineer the operating system of reality.
@@ -990,6 +991,7 @@ The trick is learning which ones are worth keeping.
 
 ---
 
+<!--
 # 12 core ideas that capture the survival logic behind all these books
 
 1. **You don’t control reality, only your response**
@@ -1070,6 +1072,7 @@ The trick is learning which ones are worth keeping.
 It’s basically a **manual for thriving as a conscious human in a world built for chaos, distraction, and complexity**—a survival philosophy for the mind, body, and society.
 
 ---
+-->
 
 <!--
 ### Philosophy / meaning
