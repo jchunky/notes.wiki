@@ -179,6 +179,7 @@
   - [Modeling on the Right Side of the Brain by Nicholas Henry](https://www.youtube.com/watch?v=ABIvpz50cKU)
 - AI  
   - [From IDEs to AI Agents with Steve Yegge](https://www.youtube.com/watch?v=aFsAOu2bgFk)
+  - [No Vibes Allowed: Solving Hard Problems in Complex Codebases – Dex Horthy, HumanLayer](https://www.youtube.com/watch?v=rmvDxxNubIg)
 <!--
   - [Introduction to Developing with AI Assistants](https://www.epicweb.dev/tutorials/ai-assistants/real-world-examples/introduction-to-developing-with-ai-assistants)
 -->
