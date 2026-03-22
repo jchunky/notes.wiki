@@ -549,6 +549,7 @@ Maintain boundaries.
 
 Repair after mistakes.
 
+<!--
 ---
 
 ## Final Observation
@@ -563,7 +564,7 @@ And most of civilization is a set of fragile stories we agreed to believe.
 The trick is learning which ones are worth keeping.
 
 ---
-
+-->
 <!--
 # Suggested Reading Order
 
