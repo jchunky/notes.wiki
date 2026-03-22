@@ -1,3 +1,4 @@
+<!--
 # Suggested Reading Order
 
 ## 1. The Call to Adventure – Reality Punches You in the Mouth
@@ -7,9 +8,9 @@ People talking confidently about things they clearly don’t understand.
 
 Then the books arrive.
 
-- [The Red Queen<!--1993-->](https://www.goodreads.com/book/show/16176)
-- [The Shallows<!--2010-->](https://www.goodreads.com/book/show/45894067)
-- [Stolen Focus<!--2022-->](https://www.goodreads.com/book/show/57933306)
+- [The Red Queen<!--1993->](https://www.goodreads.com/book/show/16176)
+- [The Shallows<!--2010->](https://www.goodreads.com/book/show/45894067)
+- [Stolen Focus<!--2022->](https://www.goodreads.com/book/show/57933306)
 
 Suddenly the walls peel back and you see the machinery:
 algorithms chewing on your attention,
@@ -33,9 +34,9 @@ Patterns appear everywhere.
 
 Once the shock settles, the old Romans step in.
 
-- [Meditations<!--180-->](https://www.goodreads.com/book/show/10429637)
-- [A Guide to the Good Life<!--2008-->](https://www.goodreads.com/book/show/5617966)
-- [The Stoic Challenge<!--2019-->](https://www.goodreads.com/book/show/43726564)
+- [Meditations<!--180->](https://www.goodreads.com/book/show/10429637)
+- [A Guide to the Good Life<!--2008->](https://www.goodreads.com/book/show/5617966)
+- [The Stoic Challenge<!--2019->](https://www.goodreads.com/book/show/43726564)
 
 These people lived through plagues, assassinations,
 and emperors who behaved like unhinged rock stars.
@@ -60,9 +61,9 @@ The armor fits.
 
 Then things get weird again.
 
-- [The Moral Animal<!--1994-->](https://www.goodreads.com/book/show/681941)
-- [Sperm Wars<!--1996-->](https://www.goodreads.com/book/show/197073)
-- [The Handicap Principle<!--1997-->](https://www.goodreads.com/book/show/885547)
+- [The Moral Animal<!--1994->](https://www.goodreads.com/book/show/681941)
+- [Sperm Wars<!--1996->](https://www.goodreads.com/book/show/197073)
+- [The Handicap Principle<!--1997->](https://www.goodreads.com/book/show/885547)
 
 These books lean in close and whisper:
 
@@ -91,9 +92,9 @@ What is all this for?
 
 Enter the existential heavy artillery.
 
-- [Man's Search for Meaning<!--1946-->](https://www.goodreads.com/book/show/59929594)
-- [Finite and Infinite Games<!--1986-->](https://www.goodreads.com/book/show/16117440)
-- [Four Thousand Weeks<!--2021-->](https://www.goodreads.com/book/show/55717229)
+- [Man's Search for Meaning<!--1946->](https://www.goodreads.com/book/show/59929594)
+- [Finite and Infinite Games<!--1986->](https://www.goodreads.com/book/show/16117440)
+- [Four Thousand Weeks<!--2021->](https://www.goodreads.com/book/show/55717229)
 
 These books don’t scream.
 
@@ -126,9 +127,9 @@ Once meaning is in place, the next problem appears:
 
 Your brain is still a buggy operating system.
 
-- [Thinking, Fast and Slow<!--2011-->](https://www.goodreads.com/book/show/11468377)
-- [Thinking in Bets<!--2018-->](https://www.goodreads.com/book/show/35957157)
-- [The Scout Mindset<!--2021-->](https://www.goodreads.com/book/show/42041926)
+- [Thinking, Fast and Slow<!--2011->](https://www.goodreads.com/book/show/11468377)
+- [Thinking in Bets<!--2018->](https://www.goodreads.com/book/show/35957157)
+- [The Scout Mindset<!--2021->](https://www.goodreads.com/book/show/42041926)
 
 These books dismantle the illusion that you are a
 perfectly rational creature.
@@ -153,9 +154,9 @@ curious, adaptable, willing to revise the map.
 
 Now comes the real enemy: the modern environment.
 
-- [The Body Keeps the Score<!--2014-->](https://www.goodreads.com/book/show/18693771)
-- [Digital Minimalism<!--2019-->](https://www.goodreads.com/book/show/40672036)
-- [Dopamine Nation<!--2021-->](https://www.goodreads.com/book/show/55723020)
+- [The Body Keeps the Score<!--2014->](https://www.goodreads.com/book/show/18693771)
+- [Digital Minimalism<!--2019->](https://www.goodreads.com/book/show/40672036)
+- [Dopamine Nation<!--2021->](https://www.goodreads.com/book/show/55723020)
 
 These books reveal the battlefield you’re standing on.
 
@@ -208,7 +209,7 @@ without losing their attention, their relationships,
 or their sanity.
 
 ---
-
+-->
 <!--
 # A Reading Map for the Modern Mind (Filed Somewhere Between Wisdom and Mild Panic)
 
