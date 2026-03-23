@@ -322,7 +322,7 @@ Character strengths:
 - temperance
 - transcendence
 
-[The Body Keeps the Score<!--2014-->](https://www.goodreads.com/book/show/18693771)<br>
+[**The Body Keeps the Score**<!--2014-->](https://www.goodreads.com/book/show/18693771)<br>
 Trauma is not a memory problem. It’s a **nervous system problem**.
 
 The brain forgets the story, but the body keeps the receipt.
