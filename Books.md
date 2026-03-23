@@ -19,7 +19,9 @@ Jesus: radical Jewish preacher in an occupied land. Christianity: the strange ma
 [Origin Story<!--2018-->](https://www.goodreads.com/book/show/36204285)<br>
 The universe likes complexity. Atoms become molecules, molecules become life, life becomes minds, and minds invent stock markets.
 
+<!--
 History has an arrow. It points toward systems so complicated nobody understands them anymore.
+-->
 
 ---
 
