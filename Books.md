@@ -1,6 +1,8 @@
+<!--
 # Field Notes From the Library
 
 A long, strange expedition through books, trying to reverse-engineer the operating system of reality.
+-->
 
 ## History — The Long Fever Dream
 
