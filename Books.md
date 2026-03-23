@@ -10,10 +10,10 @@ A long, strange expedition through books, trying to reverse-engineer the operati
 History is the story of humans accidentally inventing things they don’t understand and then organizing entire civilizations around them.
 -->
 
-[Sapiens<!--2011-->](https://www.goodreads.com/book/show/23692271)<br>
+[**Sapiens**<!--2011-->](https://www.goodreads.com/book/show/23692271)<br>
 Humanity invents gods, nations, money, and corporations — then believes in them so hard they become real. Colonialism, religion, finance: all shared hallucinations that scaled.
 
-[Zealot<!--2013-->](https://www.goodreads.com/book/show/17568801)<br>
+[**Zealot**<!--2013-->](https://www.goodreads.com/book/show/17568801)<br>
 Jesus: radical Jewish preacher in an occupied land. Christianity: the strange machine built afterward.
 
 [Origin Story<!--2018-->](https://www.goodreads.com/book/show/36204285)<br>
@@ -49,7 +49,7 @@ Instead: “experience pain without suffering.”
 [The Socratic Method<!---2021-->](https://www.goodreads.com/book/show/57185177)<br>
 A toolkit for dismantling your own bullshit thinking.
 
-[How to Be Perfect<!--2022-->](https://www.goodreads.com/book/show/58484901)<br>
+[**How to Be Perfect**<!--2022-->](https://www.goodreads.com/book/show/58484901)<br>
 Three big moral engines:
 - Virtue ethics
 - Deontology
@@ -92,32 +92,32 @@ Iceberg Slim documenting the machinery of exploitation.
 [Surely You're Joking, Mr. Feynman<!--1985-->](https://www.goodreads.com/book/show/35167685)<br>
 Scientific curiosity as recreational chaos.
 
-[Moneyball<!--2003-->](https://www.goodreads.com/book/show/1301)<br>
+[**Moneyball**<!--2003-->](https://www.goodreads.com/book/show/1301)<br>
 Data humiliates tradition.
 
-[The Year of Magical Thinking<!--2005-->](https://www.goodreads.com/book/show/7815)<br>
+[**The Year of Magical Thinking**<!--2005-->](https://www.goodreads.com/book/show/7815)<br>
 Grief bends reality.
 
-[What I Talk About When I Talk About Running<!--2008-->](https://www.goodreads.com/book/show/2195464)<br>
+[**What I Talk About When I Talk About Running**<!--2008-->](https://www.goodreads.com/book/show/2195464)<br>
 Running as psychological detox.<br>
 Pain is mandatory. Suffering optional.
 
 [How to Fail at Almost Everything and Still Win Big<!--2013-->](https://www.goodreads.com/book/show/17859574)<br>
 Consistency beats passion. Passion makes people irrational.
 
-[Hillbilly Elegy<!--2016-->](https://www.goodreads.com/book/show/27161156)<br>
+[**Hillbilly Elegy**<!--2016-->](https://www.goodreads.com/book/show/27161156)<br>
 Culture traps people as effectively as economics.
 
 [Can't Hurt Me<!--2018-->](https://www.goodreads.com/book/show/41721428)<br>
 Suffering builds psychological calluses.
 
-[Educated<!--2018-->](https://www.goodreads.com/book/show/35133922)<br>
+[**Educated**<!--2018-->](https://www.goodreads.com/book/show/35133922)<br>
 Escaping intellectual isolation.
 
-[Between Two Kingdoms<!--2021-->](https://www.goodreads.com/book/show/50743767)<br>
+[**Between Two Kingdoms**<!--2021-->](https://www.goodreads.com/book/show/50743767)<br>
 Illness as identity earthquake.
 
-[The Message<!--2023-->](https://www.goodreads.com/book/show/210943364)<br>
+[**The Message**<!--2023-->](https://www.goodreads.com/book/show/210943364)<br>
 The strange power of storytelling.
 
 ---
@@ -146,7 +146,7 @@ Markets as competitive theater.
 [The Certainty Illusion<!--2025-->](https://www.goodreads.com/book/show/213045545)<br>
 Fake science. Fake certainty. Fake reviews. Fake authority.
 
-[The Coddling of the American Mind<!--2018-->](https://www.goodreads.com/book/show/36556202)<br>
+[**The Coddling of the American Mind**<!--2018-->](https://www.goodreads.com/book/show/36556202)<br>
 Three catastrophic lies:
 1. What doesn’t kill you makes you weaker
 2. Always trust your feelings
@@ -175,7 +175,7 @@ Possible fixes:
 - four-day work week
 - right to disconnect
 
-[The Anxious Generation<!--2024-->](https://www.goodreads.com/book/show/171681821)<br>
+[**The Anxious Generation**<!--2024-->](https://www.goodreads.com/book/show/171681821)<br>
 Rules for childhood survival:
 - No smartphones before high school
 - No social media before 16
@@ -222,7 +222,7 @@ Usability is mercy.
 
 ### Sleep
 
-[Why We Sleep<!--2017-->](https://www.goodreads.com/book/show/34466963)<br>
+[**Why We Sleep**<!--2017-->](https://www.goodreads.com/book/show/34466963)<br>
 Sleep like your life depends on it.<br>
 Because it does.
 
@@ -244,7 +244,7 @@ Nature never evolved a defense against sleep deprivation.
 Plants: good.<br>
 Animal products: less good.
 
-[In Defense of Food<!--2008-->](https://www.goodreads.com/book/show/315425)<br>
+[**In Defense of Food**<!--2008-->](https://www.goodreads.com/book/show/315425)<br>
 Eat food.<br>
 Not too much.<br>
 Mostly plants.
@@ -291,7 +291,7 @@ Movement does.
 
 ## Psychology  <!-- — The Operating System -->
 
-[The Road Less Traveled<!--1978-->](https://www.goodreads.com/book/show/347852)<br>
+[**The Road Less Traveled**<!--1978-->](https://www.goodreads.com/book/show/347852)<br>
 Love requires strong ego boundaries.
 
 [The Developing Mind<!--1999-->](https://www.goodreads.com/book/show/403028)<br>
@@ -305,7 +305,7 @@ If you refuse boundaries, illness will enforce them.
 [In the Realm of Hungry Ghosts<!--2007-->](https://www.goodreads.com/book/show/617702)<br>
 Addiction often begins with childhood misattunement.
 
-[Far From the Tree<!--2012-->](https://www.goodreads.com/book/show/13547504)<br>
+[**Far From the Tree**<!--2012-->](https://www.goodreads.com/book/show/13547504)<br>
 Humans can transform adversity into meaning.
 
 [The Tools<!--2012-->](https://www.goodreads.com/book/show/13152847)<br>
@@ -371,7 +371,7 @@ Accuracy over ego.
 
 ## Meaning  <!-- — The Long Game -->
 
-[Stumbling on Happiness<!--2006-->](https://www.goodreads.com/book/show/56627)<br>
+[**Stumbling on Happiness**<!--2006-->](https://www.goodreads.com/book/show/56627)<br>
 Humans are terrible at predicting what will make them happy.
 
 [The Happiness Hypothesis<!--2006-->](https://www.goodreads.com/book/show/96884)<br>
@@ -381,7 +381,7 @@ Adversity builds meaning — but only at the right time in life.
 
 ## Relationships
 
-[Give and Take<!--2013-->](https://www.goodreads.com/book/show/16158498)<br>
+[**Give and Take**<!--2013-->](https://www.goodreads.com/book/show/16158498)<br>
 Happy givers:
 - generous
 - but ruthless about cutting off takers
@@ -402,7 +402,7 @@ Renunciation can create freedom.
 
 But only if you know what you’re optimizing for.
 
-[Dopamine Nation<!--2021-->](https://www.goodreads.com/book/show/55723020)<br>
+[**Dopamine Nation**<!--2021-->](https://www.goodreads.com/book/show/55723020)<br>
 Pleasure addiction leads to numbness.
 
 [Four Thousand Weeks<!--2021-->](https://www.goodreads.com/book/show/55717229)<br>
@@ -430,7 +430,7 @@ Short lists. Concrete language. Track habits.
 
 ## Reading
 
-[How to Read a Book<!--1940-->](https://www.goodreads.com/book/show/567610)<br>
+[**How to Read a Book**<!--1940-->](https://www.goodreads.com/book/show/567610)<br>
 Active reading beats passive reading.
 
 [The Pleasures of Reading<!--2011-->](https://www.goodreads.com/book/show/9859899)<br>
@@ -461,7 +461,7 @@ Replace status motives with intrinsic ones.
 [12 Rules for Life<!--2018-->](https://www.goodreads.com/book/show/30257963)<br>
 Carry as much responsibility as you can.
 
-[From Strength to Strength<!--2022-->](https://www.goodreads.com/book/show/58100575)<br>
+[**From Strength to Strength**<!--2022-->](https://www.goodreads.com/book/show/58100575)<br>
 Trade youthful intelligence for wisdom.
 
 [Let Them<!--2024-->](https://www.goodreads.com/book/show/216351768)<br>
@@ -483,7 +483,7 @@ Strategy requires:
 ## Communication
 
 - [Words in Context<!--1973-->](https://www.goodreads.com/book/show/277978)
-- [The Elements of Style<!--1918-->](https://www.goodreads.com/book/show/33514)
+- [**The Elements of Style**<!--1918-->](https://www.goodreads.com/book/show/33514)
 - [On Writing Well<!--1976-->](https://www.goodreads.com/book/show/53343)
 - [Manager's Guide To Business Writing<!--1998-->](https://www.goodreads.com/book/show/13029664)
 - [10 Steps to Successful Business Writing<!--2008-->](https://www.goodreads.com/book/show/36667397)
@@ -491,7 +491,7 @@ Strategy requires:
 - [Words That Work In Business<!--2010-->](https://www.goodreads.com/book/show/8720445)
 - [Illuminate<!--2016-->](https://www.goodreads.com/book/show/25733618)
 - [Made to Stick<!--2006-->](https://www.goodreads.com/book/show/69242)
-- [A Swim in a Pond in the Rain<!--2021-->](https://www.goodreads.com/book/show/53487237)
+- [**A Swim in a Pond in the Rain**<!--2021-->](https://www.goodreads.com/book/show/53487237)
 
 Language is slippery.
 
@@ -511,10 +511,10 @@ Speaking should be:
 
 - [Extreme Programming Explained<!--1999-->](https://www.goodreads.com/book/show/67833)
 - [The Five Dysfunctions of a Team<!--2002-->](https://www.goodreads.com/book/show/21343)
-- [Extreme Ownership<!--2015-->](https://www.goodreads.com/book/show/23848190)
+- [**Extreme Ownership**<!--2015-->](https://www.goodreads.com/book/show/23848190)
 - [Nine Lies About Work<!--2019-->](https://www.goodreads.com/book/show/40086702)
 - [A World Without Email<!--2021-->](https://www.goodreads.com/book/show/54326146)
-- [The One Minute Manager<!--1981-->](https://www.goodreads.com/book/show/763362)
+- [**The One Minute Manager**<!--1981-->](https://www.goodreads.com/book/show/763362)
 - [The Responsibility Virus<!--1990-->](https://www.goodreads.com/book/show/255656)
 - [Lean Startup<!--2011-->](https://www.goodreads.com/book/show/10127019)
 - [Rework<!--2010-->](https://www.goodreads.com/book/show/6732019)
@@ -538,7 +538,7 @@ Respect attention as a scarce resource.
 - [Igniting a Passion for Reading<!--2009-->](https://www.goodreads.com/book/show/6798354)
 - [The Read-Aloud Family<!--2018-->](https://www.goodreads.com/book/show/36575805)
 - [Mindset<!--2006-->](https://www.goodreads.com/book/show/40745)
-- [Grit<!--2016-->](https://www.goodreads.com/book/show/27213329)
+- [**Grit**<!--2016-->](https://www.goodreads.com/book/show/27213329)
 - [How to Raise a Wild Child<!--2015-->](https://www.goodreads.com/book/show/22749747)
 - [Let Them Eat Dirt<!--2016-->](https://www.goodreads.com/book/show/29467161)
 - [Good Inside<!--2022-->](https://www.goodreads.com/book/show/59627738)
@@ -2236,52 +2236,52 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 - [<!--1979-->Kindred](https://www.goodreads.com/book/show/60931)
 - [<!--1994-->The Wind-Up Bird Chronicle](https://www.goodreads.com/book/show/40099883)
 - [<!--2010-->Foster](https://www.goodreads.com/book/show/61022861)
-- [<!--2021-->Small Things Like These](https://www.goodreads.com/book/show/58662236)
+- [<!--2021-->**Small Things Like These**](https://www.goodreads.com/book/show/58662236)
 - [<!--2023-->Whalefall](https://www.goodreads.com/book/show/62919162)
 <!--
 - [<!--1872->Carmilla](https://www.goodreads.com/book/show/48037)
 - [<!--1919->Demian](https://www.goodreads.com/book/show/61501159)
-- [<!--1923->Lady Chatterley's Lover](https://www.goodreads.com/book/show/32049)
+- [<!--1923->**Lady Chatterley's Lover**](https://www.goodreads.com/book/show/32049)
 - [<!--1943->The Little Prince](https://www.goodreads.com/book/show/157993)
 - [<!--1958->Nip the Bud, Shoot the Kids](https://www.goodreads.com/book/show/501635)
 - [<!--1959->The Gormenghast Novels](https://www.goodreads.com/book/show/39058)
 - [<!--1962->A Clockwork Orange](https://www.goodreads.com/book/show/41817486)
-- [<!--1967->One Hundred Years of Solitude]()
-- [<!--1970->Jonathan Livingston Seagull](https://www.goodreads.com/book/show/71728)
+- [<!--1967->**One Hundred Years of Solitude**]()
+- [<!--1970->**Jonathan Livingston Seagull**](https://www.goodreads.com/book/show/71728)
 - [<!--1981->Midnight's Children]()
 - [<!--1985->Hard-Boiled Wonderland and the End of the World](https://www.goodreads.com/book/show/27216148)
 - [<!--1985->In the Skin of a Lion](https://www.goodreads.com/book/show/5946)
 - [<!--1988->The Alchemist]()
-- [<!--1990->Possession](https://www.goodreads.com/book/show/130614263)
+- [<!--1990->**Possession**](https://www.goodreads.com/book/show/130614263)
 - [<!--1993->A Suitable Boy](https://www.goodreads.com/book/show/50365)
 - [<!--1993->The Giver](https://www.goodreads.com/book/show/3636)
-- [<!--1996->Alias Grace](https://www.goodreads.com/book/show/72579)
-- [<!--1997->Memoirs of a Geisha]()
-- [<!--2001->Life of Pi](https://www.goodreads.com/book/show/832381)
+- [<!--1996->**Alias Grace**](https://www.goodreads.com/book/show/72579)
+- [<!--1997->**Memoirs of a Geisha**]()
+- [<!--2001->**Life of Pi**](https://www.goodreads.com/book/show/832381)
 - [<!--2001->The Shadow of the Wind]()
-- [<!--2003->The Curious Incident of the Dog in the Night-Time](https://www.goodreads.com/book/show/1618)
+- [<!--2003->**The Curious Incident of the Dog in the Night-Time**](https://www.goodreads.com/book/show/1618)
 - [<!--2003->The Kite Runner]()
-- [<!--2003->The Time Traveler's Wife]()
+- [<!--2003->**The Time Traveler's Wife**]()
 - [<!--2010->Days at the Morisaki Bookshop](https://www.goodreads.com/book/show/62047992)
-- [<!--2011->The Night Circus](https://www.goodreads.com/book/show/9361589)
-- [<!--2014->Station Eleven](https://www.goodreads.com/book/show/20170404)
+- [<!--2011->**The Night Circus**](https://www.goodreads.com/book/show/9361589)
+- [<!--2014->**Station Eleven**](https://www.goodreads.com/book/show/20170404)
 - [<!--2017->Borne](https://www.goodreads.com/book/show/31451186)
 - [<!--2018->The 7 1/2 Deaths of Evelyn Hardcastle](https://www.goodreads.com/book/show/36337550)
 - [<!--2020->Instant Karma]()
-- [<!--2020->Piranesi](https://www.goodreads.com/book/show/50202953)
+- [<!--2020->**Piranesi**](https://www.goodreads.com/book/show/50202953)
 - [<!--2020->The House in the Cerulean Sea](https://www.goodreads.com/book/show/45047384)
-- [<!--2021->Klara and the Sun](https://www.goodreads.com/book/show/54120408)
-- [<!--2022->Sea of Tranquility](https://www.goodreads.com/book/show/58446227)
-- [<!--2022->The School for Good Mothers](https://www.goodreads.com/book/show/57846320)
+- [<!--2021->**Klara and the Sun**](https://www.goodreads.com/book/show/54120408)
+- [<!--2022->**Sea of Tranquility**](https://www.goodreads.com/book/show/58446227)
+- [<!--2022->**The School for Good Mothers**](https://www.goodreads.com/book/show/57846320)
 - [<!--2023->Audition](https://www.goodreads.com/book/show/168410451)
-- [<!--2023->Camp Zero](https://www.goodreads.com/book/show/61273342)
+- [<!--2023->**Camp Zero**](https://www.goodreads.com/book/show/61273342)
 - [<!--2023->Rose/House](https://www.goodreads.com/book/show/52263339)
 -->
 
 # Fantasy
 - [<!--2002-->Mistborn](https://www.goodreads.com/book/show/68428)
 - [<!--2007-->The Name of the Wind](https://www.goodreads.com/book/show/186074)
-- [<!--2010-->The Way of Kings](https://www.goodreads.com/book/show/7235533)
+- [<!--2010-->**The Way of Kings**](https://www.goodreads.com/book/show/7235533)
 - [<!--2012-->The Emperor's Soul](https://www.goodreads.com/book/show/13578175)
 - [<!--2015-->Uprooted](https://www.goodreads.com/book/show/22544764)
 <!--
@@ -2291,9 +2291,9 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 - [<!--2014->The Emperor's Blades](https://www.goodreads.com/book/show/17910124)
 - [<!--2015->A Darker Shade of Magic]()
 - [<!--2015->Six of Crows]()
-- [<!--2018->Spinning Silver]()
+- [<!--2018->**Spinning Silver**]()
 - [<!--2018->The Poppy War](https://www.goodreads.com/book/show/35068705)
-- [<!--2022->Fairy Tale](https://www.goodreads.com/book/show/60177373)
+- [<!--2022->**Fairy Tale**](https://www.goodreads.com/book/show/60177373)
 -->
 
 # Science Fiction
@@ -2305,27 +2305,27 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 - [<!--1995-->The Diamond Age](https://www.goodreads.com/book/show/1056946)
 - [<!--2002-->Stories of Your Life and Others](https://www.goodreads.com/book/show/729760)
 - [<!--2006-->The Three-Body Problem](https://www.goodreads.com/book/show/20518872)
-- [<!--2008-->Anathem](https://www.goodreads.com/book/show/2845024)
+- [<!--2008-->**Anathem**](https://www.goodreads.com/book/show/2845024)
 - [<!--2015-->Children of Time](https://www.goodreads.com/book/show/25499718)
 - [<!--2017-->All Systems Red](https://www.goodreads.com/book/show/32758901)
-- [<!--2019-->Exhalation](https://www.goodreads.com/book/show/41160292)
+- [<!--2019-->**Exhalation**](https://www.goodreads.com/book/show/41160292)
 - [<!--2021-->Elder Race](https://www.goodreads.com/book/show/50663055)
-- [<!--2021-->Project Hail Mary](https://www.goodreads.com/book/show/54493401)
+- [<!--2021-->**Project Hail Mary**](https://www.goodreads.com/book/show/54493401)
 <!--
 - [<!--1950->I, Robot](https://www.goodreads.com/book/show/41804)
-- [<!--1951->Foundation](https://www.goodreads.com/book/show/29579)
+- [<!--1951->**Foundation**](https://www.goodreads.com/book/show/29579)
 - [<!--1953->More Than Human](https://www.goodreads.com/book/show/541024)
 - [<!--1956->The Stars My Destination](https://www.goodreads.com/book/show/333867)
 - [<!--1961->Stranger in a Strange Land]()
 - [<!--1974->The Dispossessed]()
 - [<!--2005->Old Man's War](https://www.goodreads.com/book/show/36510196)
 - [<!--2011->Leviathan Wakes](https://www.goodreads.com/book/show/8855321)
-- [<!--2011->Ready Player One](https://www.goodreads.com/book/show/20603758)
+- [<!--2011->**Ready Player One**](https://www.goodreads.com/book/show/20603758)
 - [<!--2012->Wool](https://www.goodreads.com/book/show/18626815)
-- [<!--2014->Red Rising](https://www.goodreads.com/book/show/15839976)
-- [<!--2016->Dark Matter](https://www.goodreads.com/book/show/27833670)
+- [<!--2014->**Red Rising**](https://www.goodreads.com/book/show/15839976)
+- [<!--2016->**Dark Matter**](https://www.goodreads.com/book/show/27833670)
 - [<!--2016->We Are Legion (We Are Bob)](https://www.goodreads.com/book/show/35014337)
 - [<!--2019->One Word Kill]()
-- [<!--2020->To Sleep in a Sea of Stars](https://www.goodreads.com/book/show/48829708)
+- [<!--2020->**To Sleep in a Sea of Stars**](https://www.goodreads.com/book/show/48829708)
 - [<!--2025->Shroud](https://www.goodreads.com/book/show/210384823)
 -->
