@@ -92,32 +92,32 @@ Iceberg Slim documenting the machinery of exploitation.
 [Surely You're Joking, Mr. Feynman<!--1985-->](https://www.goodreads.com/book/show/35167685)<br>
 Scientific curiosity as recreational chaos.
 
-[**Moneyball**<!--2003-->](https://www.goodreads.com/book/show/1301)<br>
+[Moneyball<!--2003-->](https://www.goodreads.com/book/show/1301)<br>
 Data humiliates tradition.
 
-[**The Year of Magical Thinking**<!--2005-->](https://www.goodreads.com/book/show/7815)<br>
+[The Year of Magical Thinking<!--2005-->](https://www.goodreads.com/book/show/7815)<br>
 Grief bends reality.
 
-[**What I Talk About When I Talk About Running**<!--2008-->](https://www.goodreads.com/book/show/2195464)<br>
+[What I Talk About When I Talk About Running<!--2008-->](https://www.goodreads.com/book/show/2195464)<br>
 Running as psychological detox.<br>
 Pain is mandatory. Suffering optional.
 
 [How to Fail at Almost Everything and Still Win Big<!--2013-->](https://www.goodreads.com/book/show/17859574)<br>
 Consistency beats passion. Passion makes people irrational.
 
-[**Hillbilly Elegy**<!--2016-->](https://www.goodreads.com/book/show/27161156)<br>
+[Hillbilly Elegy<!--2016-->](https://www.goodreads.com/book/show/27161156)<br>
 Culture traps people as effectively as economics.
 
 [Can't Hurt Me<!--2018-->](https://www.goodreads.com/book/show/41721428)<br>
 Suffering builds psychological calluses.
 
-[**Educated**<!--2018-->](https://www.goodreads.com/book/show/35133922)<br>
+[Educated<!--2018-->](https://www.goodreads.com/book/show/35133922)<br>
 Escaping intellectual isolation.
 
-[**Between Two Kingdoms**<!--2021-->](https://www.goodreads.com/book/show/50743767)<br>
+[Between Two Kingdoms<!--2021-->](https://www.goodreads.com/book/show/50743767)<br>
 Illness as identity earthquake.
 
-[**The Message**<!--2023-->](https://www.goodreads.com/book/show/210943364)<br>
+[The Message<!--2023-->](https://www.goodreads.com/book/show/210943364)<br>
 The strange power of storytelling.
 
 ---
