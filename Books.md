@@ -4,9 +4,11 @@
 A long, strange expedition through books, trying to reverse-engineer the operating system of reality.
 -->
 
-## History — The Long Fever Dream
+## History <!-- — The Long Fever Dream -->
 
+<!--
 History is the story of humans accidentally inventing things they don’t understand and then organizing entire civilizations around them.
+-->
 
 [Sapiens<!--2011-->](https://www.goodreads.com/book/show/23692271)<br>
 Humanity invents gods, nations, money, and corporations — then believes in them so hard they become real. Colonialism, religion, finance: all shared hallucinations that scaled.
@@ -21,7 +23,7 @@ History has an arrow. It points toward systems so complicated nobody understands
 
 ---
 
-## Philosophy — The Mental Martial Arts
+## Philosophy <!-- — The Mental Martial Arts -->
 
 [Tao Te Ching<!--600-->](https://www.goodreads.com/book/show/41150280)<br>
 Stop thrashing. Stop judging. Stop grasping. Harmony shows up when the ego shuts up.
@@ -60,7 +62,7 @@ A manual for staying sane inside systems nobody designed for humans.
 
 ---
 
-## Biography — Humans in the Wild
+## Biography <!-- — Humans in the Wild -->
 
 [Benjamin Franklin<!--1791-->](https://www.goodreads.com/book/show/52309)<br>
 A walking self-improvement experiment.
@@ -118,9 +120,11 @@ The strange power of storytelling.
 
 ---
 
-## Culture — The Failures of Capitalism
+## Culture <!-- — The Failures of Capitalism -->
 
+<!--
 The system leaks suffering.
+-->
 
 [The Selfish Capitalist<!--2008-->](https://www.goodreads.com/book/show/2485371)<br>
 Wealth explodes upward. Anxiety spreads everywhere else.
@@ -150,7 +154,7 @@ Also: kids need less screens and more unsupervised woods.
 
 ---
 
-## Attention — The War for Your Brain
+## Attention <!-- — The War for Your Brain -->
 
 [The Shallows<!--2010-->](https://www.goodreads.com/book/show/45894067)<br>
 The internet dissolves deep thinking.
@@ -178,14 +182,14 @@ Rules for childhood survival:
 
 ---
 
-## Math — Counting the World
+## Math <!-- — Counting the World -->
 
 [Arithmetic<!--2017-->](https://www.goodreads.com/book/show/34758216)<br>
 The human species invents numbers and begins measuring the universe.
 
 ---
 
-## Design — Making Reality Usable
+## Design <!-- — Making Reality Usable -->
 
 [A Pattern Language<!--1977-->](https://www.goodreads.com/book/show/79766)<br>
 Good architecture balances invisible design forces until spaces feel alive.
@@ -212,7 +216,7 @@ Usability is mercy.
 
 ---
 
-## Health — Maintenance for the Meat Machine
+## Health <!-- — Maintenance for the Meat Machine ->
 
 ### Sleep
 
@@ -283,7 +287,7 @@ Movement does.
 
 ---
 
-## Psychology — The Operating System
+## Psychology  <!-- — The Operating System -->
 
 [The Road Less Traveled<!--1978-->](https://www.goodreads.com/book/show/347852)<br>
 Love requires strong ego boundaries.
@@ -339,7 +343,7 @@ that the war is over**.
 
 ---
 
-## Self-Deception — The Great Human Talent
+## Self-Deception  <!-- — The Great Human Talent -->
 
 [Sperm Wars<!--1996-->](https://www.goodreads.com/book/show/197073)<br>
 Evolution designed humans for opportunistic reproduction.
@@ -363,7 +367,7 @@ Accuracy over ego.
 
 ---
 
-## Meaning — The Long Game
+## Meaning  <!-- — The Long Game -->
 
 [Stumbling on Happiness<!--2006-->](https://www.goodreads.com/book/show/56627)<br>
 Humans are terrible at predicting what will make them happy.
@@ -389,7 +393,7 @@ Rules for conflict:
 
 ---
 
-## Productivity — Attention Is Currency
+## Productivity  <!-- — Attention Is Currency -->
 
 [Digital Minimalism<!--2019-->](https://www.goodreads.com/book/show/40672036)<br>
 Renunciation can create freedom.
