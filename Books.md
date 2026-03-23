@@ -164,7 +164,7 @@ The internet dissolves deep thinking.
 [Irresistible <!--2017-->](https://www.goodreads.com/book/show/30962055)<br>
 Addiction hijacks ancient reward circuits meant for survival.
 
-[Stolen Focus<!--2022-->](https://www.goodreads.com/book/show/57933306)<br>
+[**Stolen Focus**<!--2022-->](https://www.goodreads.com/book/show/57933306)<br>
 Attention collapse caused by:
 - information overload
 - surveillance capitalism
