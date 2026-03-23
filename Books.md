@@ -2285,6 +2285,7 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 - [<!--2012-->The Emperor's Soul](https://www.goodreads.com/book/show/13578175)
 - [<!--2015-->Uprooted](https://www.goodreads.com/book/show/22544764)
 <!--
+- [<!--1993->The Last Wish](https://www.goodreads.com/book/show/40603587)
 - [<!--2006->The Lies of Locke Lamora]()
 - [<!--2013->Vicious]()
 - [<!--2014->The Emperor's Blades](https://www.goodreads.com/book/show/17910124)
