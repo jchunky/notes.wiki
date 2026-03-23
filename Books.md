@@ -82,7 +82,7 @@ Radical interior spirituality.
 [The Story of My Life<!--1902-->](https://www.goodreads.com/book/show/51918)<br>
 Helen Keller breaks every assumption about human limits.
 
-[Man's Search for Meaning<!--1946-->](https://www.goodreads.com/book/show/59929594)<br>
+[**Man's Search for Meaning**<!--1946-->](https://www.goodreads.com/book/show/59929594)<br>
 In a concentration camp, imagination becomes survival.<br>
 Love becomes a psychological shelter.
 
@@ -448,7 +448,7 @@ Measure yourself.
 [Better Than Before<!--2015-->](https://www.goodreads.com/book/show/22889767)<br>
 Know your tendencies.
 
-[Atomic Habits<!--2018-->](https://www.goodreads.com/book/show/40121378)<br>
+[**Atomic Habits**<!--2018-->](https://www.goodreads.com/book/show/40121378)<br>
 Identity and behavior reinforce each other.
 
 ---
@@ -729,7 +729,7 @@ curious, adaptable, willing to revise the map.
 
 Now comes the real enemy: the modern environment.
 
-- [The Body Keeps the Score<!--2014->](https://www.goodreads.com/book/show/18693771)
+- [**The Body Keeps the Score**<!--2014->](https://www.goodreads.com/book/show/18693771)
 - [Digital Minimalism<!--2019->](https://www.goodreads.com/book/show/40672036)
 - [Dopamine Nation<!--2021->](https://www.goodreads.com/book/show/55723020)
 
@@ -2305,7 +2305,7 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 - [<!--1988-->The Player of Games](https://www.goodreads.com/book/show/11316767)
 - [<!--1995-->The Diamond Age](https://www.goodreads.com/book/show/1056946)
 - [<!--2002-->Stories of Your Life and Others](https://www.goodreads.com/book/show/729760)
-- [<!--2006-->The Three-Body Problem](https://www.goodreads.com/book/show/20518872)
+- [<!--2006-->**The Three-Body Problem**](https://www.goodreads.com/book/show/20518872)
 - [<!--2008-->**Anathem**](https://www.goodreads.com/book/show/2845024)
 - [<!--2011-->**Ready Player One**](https://www.goodreads.com/book/show/20603758)
 - [<!--2014-->**Red Rising**](https://www.goodreads.com/book/show/15839976)
