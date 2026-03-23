@@ -2280,7 +2280,7 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 
 # Fantasy
 - [<!--2002-->**Mistborn**](https://www.goodreads.com/book/show/68428)
-- [<!--2007-->The Name of the Wind](https://www.goodreads.com/book/show/186074)
+- [<!--2007-->**The Name of the Wind**](https://www.goodreads.com/book/show/186074)
 - [<!--2010-->**The Way of Kings**](https://www.goodreads.com/book/show/7235533)
 - [<!--2012-->The Emperor's Soul](https://www.goodreads.com/book/show/13578175)
 - [<!--2015-->Uprooted](https://www.goodreads.com/book/show/22544764)
