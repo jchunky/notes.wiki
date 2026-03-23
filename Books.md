@@ -2297,12 +2297,7 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 -->
 
 # Science Fiction
-- [<!--1951-->**Foundation**](https://www.goodreads.com/book/show/29579)
-- [<!--1965-->**Dune**](https://www.goodreads.com/book/show/5022352)
-- [<!--1966-->Flowers for Algernon](https://www.goodreads.com/book/show/199249547)
-- [<!--1984-->Neuromancer](https://www.goodreads.com/book/show/22328)
 - [<!--1985-->**Ender's Game**](https://www.goodreads.com/book/show/20337943)
-- [<!--1988-->The Player of Games](https://www.goodreads.com/book/show/11316767)
 - [<!--1995-->The Diamond Age](https://www.goodreads.com/book/show/1056946)
 - [<!--2002-->Stories of Your Life and Others](https://www.goodreads.com/book/show/729760)
 - [<!--2006-->**The Three-Body Problem**](https://www.goodreads.com/book/show/20518872)
@@ -2314,14 +2309,19 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 - [<!--2017-->**All Systems Red**](https://www.goodreads.com/book/show/32758901)
 - [<!--2019-->**Exhalation**](https://www.goodreads.com/book/show/41160292)
 - [<!--2020-->**To Sleep in a Sea of Stars**](https://www.goodreads.com/book/show/48829708)
-- [<!--2021-->Elder Race](https://www.goodreads.com/book/show/50663055)
 - [<!--2021-->**Project Hail Mary**](https://www.goodreads.com/book/show/54493401)
+- [<!--2021-->Elder Race](https://www.goodreads.com/book/show/50663055)
 <!--
 - [<!--1950->I, Robot](https://www.goodreads.com/book/show/41804)
+- [<!--1951->**Foundation**](https://www.goodreads.com/book/show/29579)
 - [<!--1953->More Than Human](https://www.goodreads.com/book/show/541024)
 - [<!--1956->The Stars My Destination](https://www.goodreads.com/book/show/333867)
 - [<!--1961->Stranger in a Strange Land]()
+- [<!--1965->**Dune**](https://www.goodreads.com/book/show/5022352)
+- [<!--1966->Flowers for Algernon](https://www.goodreads.com/book/show/199249547)
 - [<!--1974->The Dispossessed]()
+- [<!--1984->Neuromancer](https://www.goodreads.com/book/show/22328)
+- [<!--1988->The Player of Games](https://www.goodreads.com/book/show/11316767)
 - [<!--2005->Old Man's War](https://www.goodreads.com/book/show/36510196)
 - [<!--2011->Leviathan Wakes](https://www.goodreads.com/book/show/8855321)
 - [<!--2012->Wool](https://www.goodreads.com/book/show/18626815)
