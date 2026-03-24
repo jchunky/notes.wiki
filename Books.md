@@ -2233,7 +2233,6 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 # Literature
 - [<!--1813-->Pride and Prejudice](https://www.goodreads.com/book/show/84979)
 - [<!--1871-->Middlemarch](https://www.goodreads.com/book/show/11451284)
-- [<!--1979-->Kindred](https://www.goodreads.com/book/show/60931)
 - [<!--1994-->The Wind-Up Bird Chronicle](https://www.goodreads.com/book/show/40099883)
 - [<!--2010-->Foster](https://www.goodreads.com/book/show/61022861)
 - [<!--2021-->Small Things Like These](https://www.goodreads.com/book/show/58662236)
@@ -2248,6 +2247,7 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 - [<!--1962->A Clockwork Orange](https://www.goodreads.com/book/show/41817486)
 - [<!--1967->One Hundred Years of Solitude]()
 - [<!--1970->Jonathan Livingston Seagull](https://www.goodreads.com/book/show/71728)
+- [<!--1979->Kindred](https://www.goodreads.com/book/show/60931)
 - [<!--1981->Midnight's Children]()
 - [<!--1985->Hard-Boiled Wonderland and the End of the World](https://www.goodreads.com/book/show/27216148)
 - [<!--1985->In the Skin of a Lion](https://www.goodreads.com/book/show/5946)
