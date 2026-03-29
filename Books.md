@@ -516,7 +516,7 @@ Speaking should be:
 - [A World Without Email<!--2021-->](https://www.goodreads.com/book/show/54326146)
 - [**The One Minute Manager**<!--1981-->](https://www.goodreads.com/book/show/763362)
 - [The Responsibility Virus<!--1990-->](https://www.goodreads.com/book/show/255656)
-- [Lean Startup<!--2011-->](https://www.goodreads.com/book/show/10127019)
+- [**Lean Startup**<!--2011-->](https://www.goodreads.com/book/show/10127019)
 - [Rework<!--2010-->](https://www.goodreads.com/book/show/6732019)
 - [Remote<!--2013-->](https://www.goodreads.com/book/show/17316682)
 - [It Doesn't Have to Be Crazy at Work<!--2018-->](https://www.goodreads.com/book/show/38900866)
