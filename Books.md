@@ -111,7 +111,7 @@ Culture traps people as effectively as economics.
 [Can't Hurt Me<!--2018-->](https://www.goodreads.com/book/show/41721428)<br>
 Suffering builds psychological calluses.
 
-[Educated<!--2018-->](https://www.goodreads.com/book/show/35133922)<br>
+[**Educated**<!--2018-->](https://www.goodreads.com/book/show/35133922)<br>
 Escaping intellectual isolation.
 
 [Between Two Kingdoms<!--2021-->](https://www.goodreads.com/book/show/50743767)<br>
