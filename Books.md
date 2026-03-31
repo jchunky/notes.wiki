@@ -27,7 +27,7 @@ History has an arrow. It points toward systems so complicated nobody understands
 
 ## Philosophy <!-- — The Mental Martial Arts -->
 
-[Tao Te Ching<!--600-->](https://www.goodreads.com/book/show/41150280)<br>
+[**Tao Te Ching**<!--600-->](https://www.goodreads.com/book/show/41150280)<br>
 Stop thrashing. Stop judging. Stop grasping. Harmony shows up when the ego shuts up.
 
 [**Meditations**<!--180-->](https://www.goodreads.com/book/show/10429637)<br>
@@ -89,7 +89,7 @@ Love becomes a psychological shelter.
 [Pimp<!--1967-->](https://www.goodreads.com/book/show/108713)<br>
 Iceberg Slim documenting the machinery of exploitation.
 
-[**Surely You're Joking, Mr. Feynman**<!--1985-->](https://www.goodreads.com/book/show/35167685)<br>
+[Surely You're Joking, Mr. Feynman<!--1985-->](https://www.goodreads.com/book/show/35167685)<br>
 Scientific curiosity as recreational chaos.
 
 [Moneyball<!--2003-->](https://www.goodreads.com/book/show/1301)<br>
@@ -158,13 +158,13 @@ Also: kids need less screens and more unsupervised woods.
 
 ## Attention <!-- — The War for Your Brain -->
 
-[The Shallows<!--2010-->](https://www.goodreads.com/book/show/45894067)<br>
+[**The Shallows**<!--2010-->](https://www.goodreads.com/book/show/45894067)<br>
 The internet dissolves deep thinking.
 
 [Irresistible <!--2017-->](https://www.goodreads.com/book/show/30962055)<br>
 Addiction hijacks ancient reward circuits meant for survival.
 
-[Stolen Focus<!--2022-->](https://www.goodreads.com/book/show/57933306)<br>
+[**Stolen Focus**<!--2022-->](https://www.goodreads.com/book/show/57933306)<br>
 Attention collapse caused by:
 - information overload
 - surveillance capitalism
@@ -175,7 +175,7 @@ Possible fixes:
 - four-day work week
 - right to disconnect
 
-[The Anxious Generation<!--2024-->](https://www.goodreads.com/book/show/171681821)<br>
+[**The Anxious Generation**<!--2024-->](https://www.goodreads.com/book/show/171681821)<br>
 Rules for childhood survival:
 - No smartphones before high school
 - No social media before 16
@@ -193,10 +193,10 @@ The human species invents numbers and begins measuring the universe.
 
 ## Design <!-- — Making Reality Usable -->
 
-[A Pattern Language<!--1977-->](https://www.goodreads.com/book/show/79766)<br>
+[**A Pattern Language**<!--1977-->](https://www.goodreads.com/book/show/79766)<br>
 Good architecture balances invisible design forces until spaces feel alive.
 
-[The Visual Display of Quantitative Information<!--1983-->](https://www.goodreads.com/book/show/17744)<br>
+[**The Visual Display of Quantitative Information**<!--1983-->](https://www.goodreads.com/book/show/17744)<br>
 [Envisioning Information<!--1990-->](https://www.goodreads.com/book/show/17745)<br>
 [Visual Explanations<!--1997-->](https://www.goodreads.com/book/show/17746)<br>
 Data deserves elegance.
@@ -405,7 +405,7 @@ But only if you know what you’re optimizing for.
 [Dopamine Nation<!--2021-->](https://www.goodreads.com/book/show/55723020)<br>
 Pleasure addiction leads to numbness.
 
-[Four Thousand Weeks<!--2021-->](https://www.goodreads.com/book/show/55717229)<br>
+[**Four Thousand Weeks**<!--2021-->](https://www.goodreads.com/book/show/55717229)<br>
 Productivity is often a distraction from mortality.
 
 [Slow Productivity<!--2024-->](https://www.goodreads.com/book/show/197773418)<br>
@@ -1837,7 +1837,7 @@ The modern world is hyper-novel: we have created an environment where the pace o
 Long-standing cultural traits is adaptive evolution in service to the genes. The appendix is maladaptive in the modern world. Instincts can be overridden by culture and experience (e.g. smell of cheese). Pace of technological change means evolution cannot keep up (e.g. no detection of carbon monoxide). The modern world makes medical diagnosis difficult; consequently, doctors use drugs to treat symptoms. Reductionism, scientism, fake numeracy. Temper boom and bust with ritual feast and long periods of frugality. Do not optimize for a single value. Cannot optimize for both freedom and justice. Trade-offs in society: diminishing returns, unintended consequences, negative externalities, finite nature of resources. Obsession with growth. Regulation: hard to do well, costly, necessary, needs to be designed so it can't be gamed, a good example is safety in the air travel industry.
   </details> 
 - Eliminate clutter
-  - [**Getting Things Done**<!--2001->](https://www.goodreads.com/book/show/1633): The brain is a poor tool for holding to do lists.
+  - [Getting Things Done<!--2001->](https://www.goodreads.com/book/show/1633): The brain is a poor tool for holding to do lists.
   - [The Life-Changing Magic of Tidying Up<!--2011->](https://www.goodreads.com/book/show/22318578): Minimalism plus optimizing for joy.
   - [Spark Joy<!--2016->](https://www.goodreads.com/book/show/25899679): Optimize for joy. Most people have three categories: things you love, things you don't love, and things you have to keep. Marie Kondo refuses to accept the third category. This uncompromising attitude allows her to optimize for joy in creative and surprisingly effective ways.
   - [The Bullet Journal Method<!--2018->](https://www.goodreads.com/book/show/39071691): <details><summary>
@@ -2232,7 +2232,8 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 
 # Literature
 - [<!--1813-->**Pride and Prejudice**](https://www.goodreads.com/book/show/84979)
-- [<!--1871-->**Middlemarch**](https://www.goodreads.com/book/show/11451284)
+- [<!--1871-->Middlemarch](https://www.goodreads.com/book/show/11451284)
+- [<!--1943-->**The Little Prince**](https://www.goodreads.com/book/show/157993)
 - [<!--1994-->The Wind-Up Bird Chronicle](https://www.goodreads.com/book/show/40099883)
 - [<!--2010-->Foster](https://www.goodreads.com/book/show/61022861)
 - [<!--2021-->Small Things Like These](https://www.goodreads.com/book/show/58662236)
@@ -2241,7 +2242,6 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 - [<!--1872->Carmilla](https://www.goodreads.com/book/show/48037)
 - [<!--1919->Demian](https://www.goodreads.com/book/show/61501159)
 - [<!--1923->Lady Chatterley's Lover](https://www.goodreads.com/book/show/32049)
-- [<!--1943->The Little Prince](https://www.goodreads.com/book/show/157993)
 - [<!--1958->Nip the Bud, Shoot the Kids](https://www.goodreads.com/book/show/501635)
 - [<!--1959->The Gormenghast Novels](https://www.goodreads.com/book/show/39058)
 - [<!--1962->A Clockwork Orange](https://www.goodreads.com/book/show/41817486)
@@ -2280,8 +2280,8 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 
 # Fantasy
 - [<!--2002-->Mistborn](https://www.goodreads.com/book/show/68428)
-- [<!--2007-->**The Name of the Wind**](https://www.goodreads.com/book/show/186074)
-- [<!--2010-->**The Way of Kings**](https://www.goodreads.com/book/show/7235533)
+- [<!--2007-->The Name of the Wind](https://www.goodreads.com/book/show/186074)
+- [<!--2010-->The Way of Kings](https://www.goodreads.com/book/show/7235533)
 - [<!--2012-->The Emperor's Soul](https://www.goodreads.com/book/show/13578175)
 - [<!--2015-->Uprooted](https://www.goodreads.com/book/show/22544764)
 <!--
@@ -2297,12 +2297,14 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 -->
 
 # Science Fiction
+- [<!--1951-->**Foundation**](https://www.goodreads.com/book/show/29579)
+- [<!--1965-->**Dune](https://www.goodreads.com/book/show/5022352)
 - [<!--1985-->**Ender's Game**](https://www.goodreads.com/book/show/20337943)
 - [<!--1995-->The Diamond Age](https://www.goodreads.com/book/show/1056946)
 - [<!--2002-->Stories of Your Life and Others](https://www.goodreads.com/book/show/729760)
 - [<!--2006-->**The Three-Body Problem**](https://www.goodreads.com/book/show/20518872)
 - [<!--2008-->Anathem](https://www.goodreads.com/book/show/2845024)
-- [<!--2011-->**Ready Player One**](https://www.goodreads.com/book/show/20603758)
+- [<!--2011-->Ready Player One](https://www.goodreads.com/book/show/20603758)
 - [<!--2014-->Red Rising](https://www.goodreads.com/book/show/15839976)
 - [<!--2015-->Children of Time](https://www.goodreads.com/book/show/25499718)
 - [<!--2016-->Dark Matter](https://www.goodreads.com/book/show/27833670)
@@ -2313,11 +2315,9 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 - [<!--2021-->Elder Race](https://www.goodreads.com/book/show/50663055)
 <!--
 - [<!--1950->I, Robot](https://www.goodreads.com/book/show/41804)
-- [<!--1951->Foundation](https://www.goodreads.com/book/show/29579)
 - [<!--1953->More Than Human](https://www.goodreads.com/book/show/541024)
 - [<!--1956->The Stars My Destination](https://www.goodreads.com/book/show/333867)
 - [<!--1961->Stranger in a Strange Land]()
-- [<!--1965->Dune](https://www.goodreads.com/book/show/5022352)
 - [<!--1966->Flowers for Algernon](https://www.goodreads.com/book/show/199249547)
 - [<!--1974->The Dispossessed]()
 - [<!--1984->Neuromancer](https://www.goodreads.com/book/show/22328)
