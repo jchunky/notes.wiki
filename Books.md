@@ -13,7 +13,7 @@ History is the story of humans accidentally inventing things they don’t unders
 [**Sapiens**<!--2011-->](https://www.goodreads.com/book/show/23692271)<br>
 Humanity invents gods, nations, money, and corporations — then believes in them so hard they become real. Colonialism, religion, finance: all shared hallucinations that scaled.
 
-[**Zealot**<!--2013-->](https://www.goodreads.com/book/show/17568801)<br>
+[Zealot<!--2013-->](https://www.goodreads.com/book/show/17568801)<br>
 Jesus: radical Jewish preacher in an occupied land. Christianity: the strange machine built afterward.
 
 [Origin Story<!--2018-->](https://www.goodreads.com/book/show/36204285)<br>
@@ -30,7 +30,7 @@ History has an arrow. It points toward systems so complicated nobody understands
 [Tao Te Ching<!--600-->](https://www.goodreads.com/book/show/41150280)<br>
 Stop thrashing. Stop judging. Stop grasping. Harmony shows up when the ego shuts up.
 
-[Meditations<!--180-->](https://www.goodreads.com/book/show/10429637)<br>
+[**Meditations**<!--180-->](https://www.goodreads.com/book/show/10429637)<br>
 Audit your habits like a ruthless accountant.<br>
 Align behavior with values.<br>
 Freedom = escape from stupidity and emotional chaos.
@@ -49,7 +49,7 @@ Instead: “experience pain without suffering.”
 [The Socratic Method<!---2021-->](https://www.goodreads.com/book/show/57185177)<br>
 A toolkit for dismantling your own bullshit thinking.
 
-[**How to Be Perfect**<!--2022-->](https://www.goodreads.com/book/show/58484901)<br>
+[How to Be Perfect<!--2022-->](https://www.goodreads.com/book/show/58484901)<br>
 Three big moral engines:
 - Virtue ethics
 - Deontology
@@ -89,7 +89,7 @@ Love becomes a psychological shelter.
 [Pimp<!--1967-->](https://www.goodreads.com/book/show/108713)<br>
 Iceberg Slim documenting the machinery of exploitation.
 
-[Surely You're Joking, Mr. Feynman<!--1985-->](https://www.goodreads.com/book/show/35167685)<br>
+[**Surely You're Joking, Mr. Feynman**<!--1985-->](https://www.goodreads.com/book/show/35167685)<br>
 Scientific curiosity as recreational chaos.
 
 [Moneyball<!--2003-->](https://www.goodreads.com/book/show/1301)<br>
@@ -146,7 +146,7 @@ Markets as competitive theater.
 [The Certainty Illusion<!--2025-->](https://www.goodreads.com/book/show/213045545)<br>
 Fake science. Fake certainty. Fake reviews. Fake authority.
 
-[**The Coddling of the American Mind**<!--2018-->](https://www.goodreads.com/book/show/36556202)<br>
+[The Coddling of the American Mind<!--2018-->](https://www.goodreads.com/book/show/36556202)<br>
 Three catastrophic lies:
 1. What doesn’t kill you makes you weaker
 2. Always trust your feelings
@@ -164,7 +164,7 @@ The internet dissolves deep thinking.
 [Irresistible <!--2017-->](https://www.goodreads.com/book/show/30962055)<br>
 Addiction hijacks ancient reward circuits meant for survival.
 
-[**Stolen Focus**<!--2022-->](https://www.goodreads.com/book/show/57933306)<br>
+[Stolen Focus<!--2022-->](https://www.goodreads.com/book/show/57933306)<br>
 Attention collapse caused by:
 - information overload
 - surveillance capitalism
@@ -175,7 +175,7 @@ Possible fixes:
 - four-day work week
 - right to disconnect
 
-[**The Anxious Generation**<!--2024-->](https://www.goodreads.com/book/show/171681821)<br>
+[The Anxious Generation<!--2024-->](https://www.goodreads.com/book/show/171681821)<br>
 Rules for childhood survival:
 - No smartphones before high school
 - No social media before 16
@@ -210,7 +210,7 @@ Design rule:
 2. Cyclists second
 3. Drivers last
 
-[The Design of Everyday Things<!--1988-->](https://www.goodreads.com/book/show/126691839)<br>
+[**The Design of Everyday Things**<!--1988-->](https://www.goodreads.com/book/show/126691839)<br>
 Great design aligns the user’s mental model with the designer’s.
 
 [Don't Make Me Think<!--2000-->](https://www.goodreads.com/book/show/18197267)<br>
@@ -244,7 +244,7 @@ Nature never evolved a defense against sleep deprivation.
 Plants: good.<br>
 Animal products: less good.
 
-[**In Defense of Food**<!--2008-->](https://www.goodreads.com/book/show/315425)<br>
+[In Defense of Food<!--2008-->](https://www.goodreads.com/book/show/315425)<br>
 Eat food.<br>
 Not too much.<br>
 Mostly plants.
@@ -291,7 +291,7 @@ Movement does.
 
 ## Psychology  <!-- — The Operating System -->
 
-[**The Road Less Traveled**<!--1978-->](https://www.goodreads.com/book/show/347852)<br>
+[The Road Less Traveled<!--1978-->](https://www.goodreads.com/book/show/347852)<br>
 Love requires strong ego boundaries.
 
 [The Developing Mind<!--1999-->](https://www.goodreads.com/book/show/403028)<br>
@@ -305,7 +305,7 @@ If you refuse boundaries, illness will enforce them.
 [In the Realm of Hungry Ghosts<!--2007-->](https://www.goodreads.com/book/show/617702)<br>
 Addiction often begins with childhood misattunement.
 
-[**Far From the Tree**<!--2012-->](https://www.goodreads.com/book/show/13547504)<br>
+[Far From the Tree<!--2012-->](https://www.goodreads.com/book/show/13547504)<br>
 Humans can transform adversity into meaning.
 
 [The Tools<!--2012-->](https://www.goodreads.com/book/show/13152847)<br>
@@ -371,7 +371,7 @@ Accuracy over ego.
 
 ## Meaning  <!-- — The Long Game -->
 
-[**Stumbling on Happiness**<!--2006-->](https://www.goodreads.com/book/show/56627)<br>
+[Stumbling on Happiness<!--2006-->](https://www.goodreads.com/book/show/56627)<br>
 Humans are terrible at predicting what will make them happy.
 
 [The Happiness Hypothesis<!--2006-->](https://www.goodreads.com/book/show/96884)<br>
@@ -381,7 +381,7 @@ Adversity builds meaning — but only at the right time in life.
 
 ## Relationships
 
-[**Give and Take**<!--2013-->](https://www.goodreads.com/book/show/16158498)<br>
+[Give and Take<!--2013-->](https://www.goodreads.com/book/show/16158498)<br>
 Happy givers:
 - generous
 - but ruthless about cutting off takers
@@ -402,7 +402,7 @@ Renunciation can create freedom.
 
 But only if you know what you’re optimizing for.
 
-[**Dopamine Nation**<!--2021-->](https://www.goodreads.com/book/show/55723020)<br>
+[Dopamine Nation<!--2021-->](https://www.goodreads.com/book/show/55723020)<br>
 Pleasure addiction leads to numbness.
 
 [Four Thousand Weeks<!--2021-->](https://www.goodreads.com/book/show/55717229)<br>
@@ -430,7 +430,7 @@ Short lists. Concrete language. Track habits.
 
 ## Reading
 
-[**How to Read a Book**<!--1940-->](https://www.goodreads.com/book/show/567610)<br>
+[How to Read a Book<!--1940-->](https://www.goodreads.com/book/show/567610)<br>
 Active reading beats passive reading.
 
 [The Pleasures of Reading<!--2011-->](https://www.goodreads.com/book/show/9859899)<br>
@@ -458,10 +458,10 @@ Identity and behavior reinforce each other.
 [Affluenza<!--2007-->](https://www.goodreads.com/book/show/48830)<br>
 Replace status motives with intrinsic ones.
 
-[12 Rules for Life<!--2018-->](https://www.goodreads.com/book/show/30257963)<br>
+[**12 Rules for Life**<!--2018-->](https://www.goodreads.com/book/show/30257963)<br>
 Carry as much responsibility as you can.
 
-[**From Strength to Strength**<!--2022-->](https://www.goodreads.com/book/show/58100575)<br>
+[From Strength to Strength<!--2022-->](https://www.goodreads.com/book/show/58100575)<br>
 Trade youthful intelligence for wisdom.
 
 [Let Them<!--2024-->](https://www.goodreads.com/book/show/216351768)<br>
@@ -491,7 +491,7 @@ Strategy requires:
 - [Words That Work In Business<!--2010-->](https://www.goodreads.com/book/show/8720445)
 - [Illuminate<!--2016-->](https://www.goodreads.com/book/show/25733618)
 - [Made to Stick<!--2006-->](https://www.goodreads.com/book/show/69242)
-- [**A Swim in a Pond in the Rain**<!--2021-->](https://www.goodreads.com/book/show/53487237)
+- [A Swim in a Pond in the Rain<!--2021-->](https://www.goodreads.com/book/show/53487237)
 
 Language is slippery.
 
@@ -511,12 +511,12 @@ Speaking should be:
 
 - [Extreme Programming Explained<!--1999-->](https://www.goodreads.com/book/show/67833)
 - [The Five Dysfunctions of a Team<!--2002-->](https://www.goodreads.com/book/show/21343)
-- [**Extreme Ownership**<!--2015-->](https://www.goodreads.com/book/show/23848190)
+- [Extreme Ownership<!--2015-->](https://www.goodreads.com/book/show/23848190)
 - [Nine Lies About Work<!--2019-->](https://www.goodreads.com/book/show/40086702)
 - [A World Without Email<!--2021-->](https://www.goodreads.com/book/show/54326146)
-- [**The One Minute Manager**<!--1981-->](https://www.goodreads.com/book/show/763362)
+- [The One Minute Manager<!--1981-->](https://www.goodreads.com/book/show/763362)
 - [The Responsibility Virus<!--1990-->](https://www.goodreads.com/book/show/255656)
-- [**Lean Startup**<!--2011-->](https://www.goodreads.com/book/show/10127019)
+- [Lean Startup<!--2011-->](https://www.goodreads.com/book/show/10127019)
 - [Rework<!--2010-->](https://www.goodreads.com/book/show/6732019)
 - [Remote<!--2013-->](https://www.goodreads.com/book/show/17316682)
 - [It Doesn't Have to Be Crazy at Work<!--2018-->](https://www.goodreads.com/book/show/38900866)
@@ -538,7 +538,7 @@ Respect attention as a scarce resource.
 - [Igniting a Passion for Reading<!--2009-->](https://www.goodreads.com/book/show/6798354)
 - [The Read-Aloud Family<!--2018-->](https://www.goodreads.com/book/show/36575805)
 - [Mindset<!--2006-->](https://www.goodreads.com/book/show/40745)
-- [**Grit**<!--2016-->](https://www.goodreads.com/book/show/27213329)
+- [Grit<!--2016-->](https://www.goodreads.com/book/show/27213329)
 - [How to Raise a Wild Child<!--2015-->](https://www.goodreads.com/book/show/22749747)
 - [Let Them Eat Dirt<!--2016-->](https://www.goodreads.com/book/show/29467161)
 - [Good Inside<!--2022-->](https://www.goodreads.com/book/show/59627738)
@@ -729,7 +729,7 @@ curious, adaptable, willing to revise the map.
 
 Now comes the real enemy: the modern environment.
 
-- [**The Body Keeps the Score**<!--2014->](https://www.goodreads.com/book/show/18693771)
+- [The Body Keeps the Score<!--2014->](https://www.goodreads.com/book/show/18693771)
 - [Digital Minimalism<!--2019->](https://www.goodreads.com/book/show/40672036)
 - [Dopamine Nation<!--2021->](https://www.goodreads.com/book/show/55723020)
 
@@ -1531,7 +1531,7 @@ Timing is often the biggest component of success; try different things until you
 
 <!--
 ### History
-- [**Sapiens<!--2011->**](https://www.goodreads.com/book/show/23692271): The history of humanity. The arrow of history. Impacted how I think about colonialism, religion, and money.
+- [Sapiens<!--2011->](https://www.goodreads.com/book/show/23692271): The history of humanity. The arrow of history. Impacted how I think about colonialism, religion, and money.
 - [Zealot<!--2013->](https://www.goodreads.com/book/show/17568801): The history of Jesus Christ and the creation of Christianity.
 - [Origin Story<!--2018->](https://www.goodreads.com/book/show/36204285): <details><summary>
 The drive toward systems of increasing complexity in history. </summary> 
@@ -1642,7 +1642,7 @@ Trees depend on fungal network for water and nutrients. Trees sleep: they die if
 <!--
 ### Design
 - Architecture
-  - [**A Pattern Language<!--1977->**](https://www.goodreads.com/book/show/79766): How to resolve design forces to create habitable spaces.
+  - [A Pattern Language<!--1977->](https://www.goodreads.com/book/show/79766): How to resolve design forces to create habitable spaces.
 - Visual Design
   - [The Visual Display of Quantitative Information<!--1983->](https://www.goodreads.com/book/show/17744)
   - [Envisioning Information<!--1990->](https://www.goodreads.com/book/show/17745)
@@ -1651,8 +1651,8 @@ Trees depend on fungal network for water and nutrients. Trees sleep: they die if
 - Urban Design
   - [Building the Cycling City<!--2018->](https://www.goodreads.com/book/show/39858764): First, maximize pedestrian safety; next, cyclist safety; last, driver safety.
 - Application Design
-  - [**The Design of Everyday Things<!--1988->**](https://www.goodreads.com/book/show/126691839): Design to maximize ease of user acquiring the same mental model as the designer.
-  - [**Don't Make Me Think<!--2000->**](https://www.goodreads.com/book/show/18197267)
+  - [The Design of Everyday Things<!--1988->](https://www.goodreads.com/book/show/126691839): Design to maximize ease of user acquiring the same mental model as the designer.
+  - [Don't Make Me Think<!--2000->](https://www.goodreads.com/book/show/18197267)
 - [Thinking with Type<!--2004->](https://www.goodreads.com/book/show/69736)
 - [The Non-Designer's Design Book<!--2011->](https://www.goodreads.com/book/show/41597)
 - [Hello Web Design<!--2021->](https://www.goodreads.com/book/show/36555814)
@@ -1668,8 +1668,8 @@ Trees depend on fungal network for water and nutrients. Trees sleep: they die if
 ### Health
 - Eat well
   - [The China Study<!--2004->](https://www.goodreads.com/book/show/178788): Eat fruits and vegetables. Minimize refined carbohydrates, vegetable oils, fish. Avoid meat, poultry, dairy, eggs.
-  - [**In Defense of Food<!--2008->**](https://www.goodreads.com/book/show/315425): Eat food. Not too much. Mostly plants.
-  - [**How Not to Die<!--2015->**](https://www.goodreads.com/book/show/25663961): <details><summary>
+  - [In Defense of Food<!--2008->](https://www.goodreads.com/book/show/315425): Eat food. Not too much. Mostly plants.
+  - [How Not to Die<!--2015->](https://www.goodreads.com/book/show/25663961): <details><summary>
 **Eat whole, plant-based foods.** Minimize meats, dairy products, eggs, and refined and processed foods.</summary> 
 Unprocessed food: nothing bad added, nothing good removed. Don't add salt (during cooking or after). Five-to-One Rule: only eat "whole grain" products with carbohydrate-to-dietary-fiber ratio of 5 or less. <!-- Avoid eating out (fast-food or non-fast-food). Avoid eating processed food. Avoid aspartame. Avoid alcohol. Sweet potato > white potato > french fries. Avoid sugary drinks. Avoid processed meat: bacon, ham, hot dogs, sausage, lunch meats. Tomato juice (without salt) is good. Brown rice > white rice. Cocoa power > chocolate (sugar). Almonds are good. Almond butter (without salt) is good. Almond milk is not good. Oatmeal (without salt or sugar) is good. Whole-grain pasta > white pasta. Nine meal rotation. Hummus dips are good. Miso soup is good. Kimchi is bad. Vegetables > veggie-based meat substitutes (e.g. Beyond Chicken). Canned beans (unsalted) are good. Black bean brownies. Greens are the healthiest vegetable. Berries are the healthiest fruit. Red onion > white onion. Red cabbage > green cabbage. Never peel apples. Seek the darkest fruits and vegetables. Frozen berries are good. Frozen greens are good. Blending > juicing. Avoid olives (too much salt). Avoid olive oil. Dried fruit (no sugar, no sulfur) is good. Grapefruit suppresses enzymes that clear drugs from the body. Frozen broccoli and kale is not good. Alfalfa sprouts are bad. Eat sweet potatoes with the skin. Purple potatoes > white/yellow potatoes. Flaxseeds are good. Oatmeal > brown rice > cereal. Dutched (alkali-processed) cocoa tastes better. One-quarter teaspoon of turmeric per day. One tablespoon of flaxseeds per day. Ice cream: bananas, berries, cocoa powder, milk, vanilla, dates, almond butter. Oatmeal, canned cherries, cocoa powder, pumpkin seeds. Smoothie: water, frozen banana, frozen berries, spinach. Greens must be paired with a source of fat for proper absorption. Pumpkin pie smoothie: pumpkin puree, frozen cranberries, dates, pumpkin pie spice, turmeric, unsweetened soy milk. Smoothie: flaxseeds, frozen berries, banana or mango, dates, unsweetened soy milk, cocoa powder. ->
   </details> 
@@ -1837,7 +1837,7 @@ The modern world is hyper-novel: we have created an environment where the pace o
 Long-standing cultural traits is adaptive evolution in service to the genes. The appendix is maladaptive in the modern world. Instincts can be overridden by culture and experience (e.g. smell of cheese). Pace of technological change means evolution cannot keep up (e.g. no detection of carbon monoxide). The modern world makes medical diagnosis difficult; consequently, doctors use drugs to treat symptoms. Reductionism, scientism, fake numeracy. Temper boom and bust with ritual feast and long periods of frugality. Do not optimize for a single value. Cannot optimize for both freedom and justice. Trade-offs in society: diminishing returns, unintended consequences, negative externalities, finite nature of resources. Obsession with growth. Regulation: hard to do well, costly, necessary, needs to be designed so it can't be gamed, a good example is safety in the air travel industry.
   </details> 
 - Eliminate clutter
-  - [Getting Things Done<!--2001->](https://www.goodreads.com/book/show/1633): The brain is a poor tool for holding to do lists.
+  - [**Getting Things Done**<!--2001->](https://www.goodreads.com/book/show/1633): The brain is a poor tool for holding to do lists.
   - [The Life-Changing Magic of Tidying Up<!--2011->](https://www.goodreads.com/book/show/22318578): Minimalism plus optimizing for joy.
   - [Spark Joy<!--2016->](https://www.goodreads.com/book/show/25899679): Optimize for joy. Most people have three categories: things you love, things you don't love, and things you have to keep. Marie Kondo refuses to accept the third category. This uncompromising attitude allows her to optimize for joy in creative and surprisingly effective ways.
   - [The Bullet Journal Method<!--2018->](https://www.goodreads.com/book/show/39071691): <details><summary>
@@ -1856,7 +1856,7 @@ Fact questions vs theme questions. Pre-read. Summarize each paragraph in the mar
 - Be intentional about your habits
   - [The Miracle Morning<!--2012->](https://www.goodreads.com/book/show/17166225): Keep a **metrics journal**. Develop self-awareness. Change your relationship with yourself to intentionally become the person you want to be.
   - [Better Than Before<!--2015->](https://www.goodreads.com/book/show/22889767): **Know thyself.** Do only once or every day.
-  - [**Atomic Habits<!--2018->**](https://www.goodreads.com/book/show/40121378): Identity and habits form a feedback loop. Point and call: make all habits conscious. Inventory and evaluate all habits. Habit stacking. One space, one use. Social norms. Fall in love with boredom.
+  - [Atomic Habits<!--2018->](https://www.goodreads.com/book/show/40121378): Identity and habits form a feedback loop. Point and call: make all habits conscious. Inventory and evaluate all habits. Habit stacking. One space, one use. Social norms. Fall in love with boredom.
   - [Eat That Frog<!--2001->](https://www.goodreads.com/book/show/95887): <details><summary>
 Success is a daily habit. Use technology to eliminate distraction. Always work on your most important challenge as the first thing every day.</summary> 
 Once you start a task, **don't stop** until it's complete. Cost of task switching is extremely costly. Apply **self-discipline** to establish habits. **Character** and confidence are a byproduct of the daily application of intention and will.
@@ -2015,9 +2015,9 @@ Solitary work: writers, software developers. Shared physical space is essential 
   - [The One Minute Manager<!--1981->](https://www.goodreads.com/book/show/763362): A recipe for how to do explicit contracting.
   - [The Responsibility Virus<!--1990->](https://www.goodreads.com/book/show/255656): On the costs of avoiding uncomfortable conversations, and how to hold such conversations well.
 - Use data and short feedback cycles to drive innovation
-  - [**Lean Startup<!--2011->**](https://www.goodreads.com/book/show/10127019): Developing software is the most costly way to validate a business model. Be explicit about business model validation. Create short learning cycles for customer discovery. Use customer interviews, prototypes, concierge method, innovation accounting, MVP.
+  - [Lean Startup<!--2011->](https://www.goodreads.com/book/show/10127019): Developing software is the most costly way to validate a business model. Be explicit about business model validation. Create short learning cycles for customer discovery. Use customer interviews, prototypes, concierge method, innovation accounting, MVP.
 - Exploit the power of simplicity
-  - [**Rework<!--2010->**](https://www.goodreads.com/book/show/6732019): Principles for business success from the founders of Basecamp. Say no by default. Let your customers outgrow you. Be at-home good. Marketing is not a department. Hire managers of one. Hire great writers. Test-drive employees. Don't scar on the first cut.
+  - [Rework<!--2010->](https://www.goodreads.com/book/show/6732019): Principles for business success from the founders of Basecamp. Say no by default. Let your customers outgrow you. Be at-home good. Marketing is not a department. Hire managers of one. Hire great writers. Test-drive employees. Don't scar on the first cut.
   - [Remote<!--2013->](https://www.goodreads.com/book/show/17316682): <details><summary>
 Hire candidates for trial runs to determine skill. Equal pay for equal work. Everyone has access by default to everything they need. You can't control people's motivations with punishment or rewards. Instead, encourage people to work on stuff they like and care about, with people they like and care about.</summary> 
 No broken windows on personal communication patterns (sarcasm, passive aggressiveness). Meet with team to determine fit. Meet twice a year in-person for 5 days (industry conference, arts festival). Use colocation to start or finish project. Use routine to separate work from personal life. Use engagement and enthusiasm as a barometer to gauge if work and work environment are healthy. Everyone gets a company credit card (no expense reports).
@@ -2231,8 +2231,8 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 ---
 
 # Literature
-- [<!--1813-->Pride and Prejudice](https://www.goodreads.com/book/show/84979)
-- [<!--1871-->Middlemarch](https://www.goodreads.com/book/show/11451284)
+- [<!--1813-->**Pride and Prejudice**](https://www.goodreads.com/book/show/84979)
+- [<!--1871-->**Middlemarch**](https://www.goodreads.com/book/show/11451284)
 - [<!--1994-->The Wind-Up Bird Chronicle](https://www.goodreads.com/book/show/40099883)
 - [<!--2010-->Foster](https://www.goodreads.com/book/show/61022861)
 - [<!--2021-->Small Things Like These](https://www.goodreads.com/book/show/58662236)
@@ -2280,8 +2280,8 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 
 # Fantasy
 - [<!--2002-->Mistborn](https://www.goodreads.com/book/show/68428)
-- [<!--2007-->The Name of the Wind](https://www.goodreads.com/book/show/186074)
-- [<!--2010-->The Way of Kings](https://www.goodreads.com/book/show/7235533)
+- [<!--2007-->**The Name of the Wind**](https://www.goodreads.com/book/show/186074)
+- [<!--2010-->**The Way of Kings**](https://www.goodreads.com/book/show/7235533)
 - [<!--2012-->The Emperor's Soul](https://www.goodreads.com/book/show/13578175)
 - [<!--2015-->Uprooted](https://www.goodreads.com/book/show/22544764)
 <!--
@@ -2297,19 +2297,19 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 -->
 
 # Science Fiction
-- [<!--1985-->Ender's Game](https://www.goodreads.com/book/show/20337943)
+- [<!--1985-->**Ender's Game**](https://www.goodreads.com/book/show/20337943)
 - [<!--1995-->The Diamond Age](https://www.goodreads.com/book/show/1056946)
 - [<!--2002-->Stories of Your Life and Others](https://www.goodreads.com/book/show/729760)
-- [<!--2006-->The Three-Body Problem](https://www.goodreads.com/book/show/20518872)
+- [<!--2006-->**The Three-Body Problem**](https://www.goodreads.com/book/show/20518872)
 - [<!--2008-->Anathem](https://www.goodreads.com/book/show/2845024)
-- [<!--2011-->Ready Player One](https://www.goodreads.com/book/show/20603758)
+- [<!--2011-->**Ready Player One**](https://www.goodreads.com/book/show/20603758)
 - [<!--2014-->Red Rising](https://www.goodreads.com/book/show/15839976)
 - [<!--2015-->Children of Time](https://www.goodreads.com/book/show/25499718)
 - [<!--2016-->Dark Matter](https://www.goodreads.com/book/show/27833670)
 - [<!--2017-->All Systems Red](https://www.goodreads.com/book/show/32758901)
 - [<!--2019-->Exhalation](https://www.goodreads.com/book/show/41160292)
 - [<!--2020-->To Sleep in a Sea of Stars](https://www.goodreads.com/book/show/48829708)
-- [<!--2021-->Project Hail Mary](https://www.goodreads.com/book/show/54493401)
+- [<!--2021-->**Project Hail Mary**](https://www.goodreads.com/book/show/54493401)
 - [<!--2021-->Elder Race](https://www.goodreads.com/book/show/50663055)
 <!--
 - [<!--1950->I, Robot](https://www.goodreads.com/book/show/41804)
