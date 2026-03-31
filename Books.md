@@ -2298,7 +2298,7 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 
 # Science Fiction
 - [<!--1951-->**Foundation**](https://www.goodreads.com/book/show/29579)
-- [<!--1965-->**Dune](https://www.goodreads.com/book/show/5022352)
+- [<!--1965-->**Dune**](https://www.goodreads.com/book/show/5022352)
 - [<!--1985-->**Ender's Game**](https://www.goodreads.com/book/show/20337943)
 - [<!--1995-->The Diamond Age](https://www.goodreads.com/book/show/1056946)
 - [<!--2002-->Stories of Your Life and Others](https://www.goodreads.com/book/show/729760)
