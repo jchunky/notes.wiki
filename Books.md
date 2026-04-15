@@ -2231,9 +2231,9 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 ---
 
 # Literature
-- [<!--1813-->**Pride and Prejudice**](https://www.goodreads.com/book/show/84979)
+- [<!--1813-->Pride and Prejudice](https://www.goodreads.com/book/show/84979)
 - [<!--1871-->Middlemarch](https://www.goodreads.com/book/show/11451284)
-- [<!--1943-->**The Little Prince**](https://www.goodreads.com/book/show/157993)
+- [<!--1943-->The Little Prince](https://www.goodreads.com/book/show/157993)
 - [<!--1994-->The Wind-Up Bird Chronicle](https://www.goodreads.com/book/show/40099883)
 - [<!--2010-->Foster](https://www.goodreads.com/book/show/61022861)
 - [<!--2021-->Small Things Like These](https://www.goodreads.com/book/show/58662236)
@@ -2297,12 +2297,12 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 -->
 
 # Science Fiction
-- [<!--1951-->**Foundation**](https://www.goodreads.com/book/show/29579)
-- [<!--1965-->**Dune**](https://www.goodreads.com/book/show/5022352)
-- [<!--1985-->**Ender's Game**](https://www.goodreads.com/book/show/20337943)
+- [<!--1951-->Foundation](https://www.goodreads.com/book/show/29579)
+- [<!--1965-->Dune](https://www.goodreads.com/book/show/5022352)
+- [<!--1985-->Ender's Game](https://www.goodreads.com/book/show/20337943)
 - [<!--1995-->The Diamond Age](https://www.goodreads.com/book/show/1056946)
 - [<!--2002-->Stories of Your Life and Others](https://www.goodreads.com/book/show/729760)
-- [<!--2006-->**The Three-Body Problem**](https://www.goodreads.com/book/show/20518872)
+- [<!--2006-->The Three-Body Problem](https://www.goodreads.com/book/show/20518872)
 - [<!--2008-->Anathem](https://www.goodreads.com/book/show/2845024)
 - [<!--2011-->Ready Player One](https://www.goodreads.com/book/show/20603758)
 - [<!--2014-->Red Rising](https://www.goodreads.com/book/show/15839976)
@@ -2311,7 +2311,7 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 - [<!--2017-->All Systems Red](https://www.goodreads.com/book/show/32758901)
 - [<!--2019-->Exhalation](https://www.goodreads.com/book/show/41160292)
 - [<!--2020-->To Sleep in a Sea of Stars](https://www.goodreads.com/book/show/48829708)
-- [<!--2021-->**Project Hail Mary**](https://www.goodreads.com/book/show/54493401)
+- [<!--2021-->Project Hail Mary](https://www.goodreads.com/book/show/54493401)
 - [<!--2021-->Elder Race](https://www.goodreads.com/book/show/50663055)
 <!--
 - [<!--1950->I, Robot](https://www.goodreads.com/book/show/41804)
