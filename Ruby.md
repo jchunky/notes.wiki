@@ -210,16 +210,16 @@
   - [Smells to Refactorings](https://www.industriallogic.com/img/blog/2005/09/smellstorefactorings.pdf)
 -->
 
+### Books
+- [Programming Ruby 3.3<!--2024-->](https://www.goodreads.com/book/show/212065055)
+- [99 Bottles of OOP<!--2016-->](https://www.sandimetz.com/99bottles) ([Code](https://exercism.org/tracks/ruby/exercises/beer-song))
+- [Practical Object-Oriented Design in Ruby<!--2012-->](https://www.goodreads.com/book/show/30461123) ([Code](https://github.com/skmetz/poodr2)): The goal of design is to reduce the cost of change. Interrogate. Cohesion. Depend on things that change less often. Hook methods. Shallow hierarchies. Let objects speak for themselves. No Services. Inheritance is evil; prefer composition. Use 'instance_double', not 'double'.
 <!--
-### Ruby Books
-- [Programming Ruby 3.3<!--2024->](https://www.goodreads.com/book/show/212065055)
-- [99 Bottles of OOP<!--2016->](https://www.sandimetz.com/99bottles) ([Code](https://exercism.org/tracks/ruby/exercises/beer-song))
 - [Metaprogramming Ruby 2<!--2014->](https://pragprog.com/titles/ppmetr2/metaprogramming-ruby-2/)
 - [Effective Testing with RSpec 3<!--2017->](https://www.goodreads.com/book/show/31338775) ([Cheat Sheet](https://kapeli.com/cheat_sheets/RSpec_Expectations.docset/Contents/Resources/Documents/index))
 - [Refactoring: Ruby Edition<!--2009->](https://www.goodreads.com/book/show/11560939) ([Code](https://github.com/chap/Refactoring-Ruby-Edition/blob/88a5e906e58477b89ec5fdd41c45e9300c73beed/chapter_1.rb))
 - [Refactoring in Ruby<!--2009->](https://www.informit.com/store/refactoring-in-ruby-9780132651400) ([Code](https://github.com/jchunky/rrwb-code))
   - [Reference](https://docs.google.com/spreadsheets/d/1LaZZSj-O5Pq94RWJP_26BQaaHoVeaxLoAsGpQNcC9kU/edit?usp=sharing)
-- [Practical Object-Oriented Design in Ruby<!--2012->](https://www.goodreads.com/book/show/30461123) ([Code](https://github.com/skmetz/poodr2)): The goal of design is to reduce the cost of change. Interrogate. Cohesion. Depend on things that change less often. Hook methods. Shallow hierarchies. Let objects speak for themselves. No Services. Inheritance is evil; prefer composition. Use 'instance_double', not 'double'.
 -->
 <!--
 - [Head First Ruby<!--2015->](https://www.goodreads.com/book/show/23466394)
