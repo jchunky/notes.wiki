@@ -211,9 +211,21 @@
 -->
 
 ### Books
-- [Programming Ruby 3.3<!--2024-->](https://www.goodreads.com/book/show/212065055)
-- [99 Bottles of OOP<!--2016-->](https://www.sandimetz.com/99bottles) <!--([Code](https://exercism.org/tracks/ruby/exercises/beer-song))-->
-- [Practical Object-Oriented Design in Ruby<!--2012-->](https://www.goodreads.com/book/show/30461123) <!--([Code](https://github.com/skmetz/poodr2)): The goal of design is to reduce the cost of change. Interrogate. Cohesion. Depend on things that change less often. Hook methods. Shallow hierarchies. Let objects speak for themselves. No Services. Inheritance is evil; prefer composition. Use 'instance_double', not 'double'.-->
+- Ruby
+  - [Programming Ruby 3.3<!--2024-->](https://www.goodreads.com/book/show/212065055)
+  - [99 Bottles of OOP<!--2016-->](https://www.sandimetz.com/99bottles) <!--([Code](https://exercism.org/tracks/ruby/exercises/beer-song))-->
+  - [Practical Object-Oriented Design in Ruby<!--2012-->](https://www.goodreads.com/book/show/30461123) <!--([Code](https://github.com/skmetz/poodr2)): The goal of design is to reduce the cost of change. Interrogate. Cohesion. Depend on things that change less often. Hook methods. Shallow hierarchies. Let objects speak for themselves. No Services. Inheritance is evil; prefer composition. Use 'instance_double', not 'double'.-->
+- Refactoring
+  - [Working Effectively with Legacy Code<!--2004-->](https://www.goodreads.com/book/show/44919)
+  - [Refactoring<!--2018-->](https://www.goodreads.com/book/show/35135772) <!--([Code](https://github.com/jchunky/Theatrical-Players-Refactoring-Kata))-->
+  - [Five Lines of Code<!--2021-->](https://www.goodreads.com/book/show/55892270) <!--([Code](https://github.com/jchunky/five-lines))-->
+- Algorithms
+  - [A Common-Sense Guide to Data Structures and Algorithms<!--2020-->](https://www.goodreads.com/book/show/55669070)
+  - [Introduction to Algorithms<!--2022-->](https://www.goodreads.com/book/show/58064696)
+- SQL
+  - [SQL Antipatterns<!--2022-->](https://www.goodreads.com/book/show/7959038)
+- Modeling
+  - [Domain-Driven Design<!--2003-->](https://www.goodreads.com/book/show/179133)
 <!--
 - [Metaprogramming Ruby 2<!--2014->](https://pragprog.com/titles/ppmetr2/metaprogramming-ruby-2/)
 - [Effective Testing with RSpec 3<!--2017->](https://www.goodreads.com/book/show/31338775) ([Cheat Sheet](https://kapeli.com/cheat_sheets/RSpec_Expectations.docset/Contents/Resources/Documents/index))
@@ -232,18 +244,6 @@
 - [**Rails 5 Test Prescriptions<!--2017->**](https://www.amazon.com/dp/1680502506)
 - [Modern Front-End Development for Rails<!--2021->](https://www.amazon.com/dp/1680507214)
 -->
-### Design Books
-- Refactoring
-  - [Working Effectively with Legacy Code<!--2004-->](https://www.goodreads.com/book/show/44919)
-  - [Refactoring<!--2018-->](https://www.goodreads.com/book/show/35135772) <!--([Code](https://github.com/jchunky/Theatrical-Players-Refactoring-Kata))-->
-  - [Five Lines of Code<!--2021-->](https://www.goodreads.com/book/show/55892270) <!--([Code](https://github.com/jchunky/five-lines))-->
-- Algorithms
-  - [A Common-Sense Guide to Data Structures and Algorithms<!--2020-->](https://www.goodreads.com/book/show/55669070)
-  - [Introduction to Algorithms<!--2022-->](https://www.goodreads.com/book/show/58064696)
-- SQL
-  - [SQL Antipatterns<!--2022-->](https://www.goodreads.com/book/show/7959038)
-- Modeling
-  - [Domain-Driven Design<!--2003-->](https://www.goodreads.com/book/show/179133)
 <!--
 ### Design Books
 - Refactoring
