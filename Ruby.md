@@ -235,8 +235,8 @@
 ### Design Books
 - Refactoring
   - [Working Effectively with Legacy Code<!--2004-->](https://www.goodreads.com/book/show/44919)
-  - [Refactoring<!--2018-->](https://www.goodreads.com/book/show/35135772) ([Code](https://github.com/jchunky/Theatrical-Players-Refactoring-Kata))
-  - [Five Lines of Code<!--2021-->](https://www.goodreads.com/book/show/55892270) ([Code](https://github.com/jchunky/five-lines))
+  - [Refactoring<!--2018-->](https://www.goodreads.com/book/show/35135772) <!--([Code](https://github.com/jchunky/Theatrical-Players-Refactoring-Kata))-->
+  - [Five Lines of Code<!--2021-->](https://www.goodreads.com/book/show/55892270) <!--([Code](https://github.com/jchunky/five-lines))-->
 - Algorithms
   - [A Common-Sense Guide to Data Structures and Algorithms<!--2020-->](https://www.goodreads.com/book/show/55669070)
   - [Introduction to Algorithms<!--2022-->](https://www.goodreads.com/book/show/58064696)
