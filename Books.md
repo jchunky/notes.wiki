@@ -2239,6 +2239,7 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 - [<!--2021-->Small Things Like These](https://www.goodreads.com/book/show/58662236)
 - [<!--2023-->Whalefall](https://www.goodreads.com/book/show/62919162)
 <!--
+- [<!--1814->Mansfield Park](https://www.goodreads.com/book/show/45032)
 - [<!--1872->Carmilla](https://www.goodreads.com/book/show/48037)
 - [<!--1919->Demian](https://www.goodreads.com/book/show/61501159)
 - [<!--1923->Lady Chatterley's Lover](https://www.goodreads.com/book/show/32049)
@@ -2294,6 +2295,7 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 - [<!--2018->Spinning Silver]()
 - [<!--2018->The Poppy War](https://www.goodreads.com/book/show/35068705)
 - [<!--2022->Fairy Tale](https://www.goodreads.com/book/show/60177373)
+- [<!--2025->The Summer War](https://www.goodreads.com/book/show/222683998)
 -->
 
 # Science Fiction
