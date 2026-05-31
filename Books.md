@@ -2317,7 +2317,7 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 - [<!--2016-->Dark Matter](https://www.goodreads.com/book/show/27833670)
 - [<!--2018-->Bobiverse](https://www.goodreads.com/book/show/41429774)
 - [<!--2019-->Exhalation](https://www.goodreads.com/book/show/41160292)
-- [<!--2020-->The Murderbot Diaries](https://www.goodreads.com/book/show/141148770)
+- [<!--2019-->The Murderbot Diaries](https://www.goodreads.com/book/show/53427947)
 - [<!--2020-->To Sleep in a Sea of Stars](https://www.goodreads.com/book/show/48829708)
 - [<!--2021-->Project Hail Mary](https://www.goodreads.com/book/show/54493401)
 - [<!--2021-->Elder Race](https://www.goodreads.com/book/show/50663055)
