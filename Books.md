@@ -2310,7 +2310,7 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 - [<!--2002-->Stories of Your Life and Others](https://www.goodreads.com/book/show/729760)
 - [<!--2008-->Anathem](https://www.goodreads.com/book/show/2845024)
 - [<!--2011-->Ready Player One](https://www.goodreads.com/book/show/9969571)
-- [<!--2012-->The Three-Body Trilogy](https://www.goodreads.com/book/show/34569357)
+- [<!--2012-->The Three-Body Trilogy](https://www.goodreads.com/book/show/48838110)
 - [<!--2012-->Wool](https://www.goodreads.com/book/show/51852482)
 - [<!--2014-->Red Rising Trilogy](https://www.goodreads.com/book/show/40238675)
 - [<!--2015-->Children of Time](https://www.goodreads.com/book/show/25499718)
