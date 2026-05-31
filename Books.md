@@ -2312,7 +2312,7 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 - [<!--2011-->Ready Player One](https://www.goodreads.com/book/show/20603758)
 - [<!--2012-->The Three-Body Trilogy](https://www.goodreads.com/book/show/34569357)
 - [<!--2012-->Wool](https://www.goodreads.com/book/show/18626815)
-- [<!--2014-->Red Rising](https://www.goodreads.com/book/show/40238675)
+- [<!--2014-->Red Rising Trilogy](https://www.goodreads.com/book/show/40238675)
 - [<!--2015-->Children of Time](https://www.goodreads.com/book/show/25499718)
 - [<!--2016-->Dark Matter](https://www.goodreads.com/book/show/27833670)
 - [<!--2018-->Bobiverse](https://www.goodreads.com/book/show/41429774)
