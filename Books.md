@@ -2235,6 +2235,7 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 - [<!--1814-->Mansfield Park](https://www.goodreads.com/book/show/45032)
 - [<!--1847-->Jane Eyre](https://www.goodreads.com/book/show/24493738)
 - [<!--1871-->Middlemarch](https://www.goodreads.com/book/show/11451284)
+- [<!--1923-->Lady Chatterley's Lover](https://www.goodreads.com/book/show/32049)
 - [<!--1943-->The Little Prince](https://www.goodreads.com/book/show/157993)
 - [<!--1994-->The Wind-Up Bird Chronicle](https://www.goodreads.com/book/show/40099883)
 - [<!--2010-->Foster](https://www.goodreads.com/book/show/61022861)
@@ -2243,7 +2244,6 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 <!--
 - [<!--1872->Carmilla](https://www.goodreads.com/book/show/48037)
 - [<!--1919->Demian](https://www.goodreads.com/book/show/61501159)
-- [<!--1923->Lady Chatterley's Lover](https://www.goodreads.com/book/show/32049)
 - [<!--1958->Nip the Bud, Shoot the Kids](https://www.goodreads.com/book/show/501635)
 - [<!--1959->The Gormenghast Novels](https://www.goodreads.com/book/show/39058)
 - [<!--1962->A Clockwork Orange](https://www.goodreads.com/book/show/41817486)
