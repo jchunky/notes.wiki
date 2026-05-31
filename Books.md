@@ -2281,14 +2281,14 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 
 # Fantasy
 - [<!--1959-->The Gormenghast Novels](https://www.goodreads.com/book/show/39058)
-- [<!--1968-->A Wizard of Earthsea](https://www.goodreads.com/book/show/13356675)
-- [<!--1993-->The Last Wish](https://www.goodreads.com/book/show/40603587)
-- [<!--2002-->Mistborn](https://www.goodreads.com/book/show/68428)
+- [<!--1968-->The Earthsea Trilogy](https://www.goodreads.com/book/show/1170158)
+- [<!--1990-->The Witcher](https://www.goodreads.com/book/show/52583690)
+- [<!--2009-->Mistborn Trilogy](https://www.goodreads.com/book/show/6604209)
 - [<!--2007-->The Name of the Wind](https://www.goodreads.com/book/show/186074)
 - [<!--2010-->The Way of Kings](https://www.goodreads.com/book/show/7235533)
 - [<!--2012-->The Emperor's Soul](https://www.goodreads.com/book/show/13578175)
-- [<!--2014-->The Emperor's Blades](https://www.goodreads.com/book/show/17910124)
 - [<!--2015-->Uprooted](https://www.goodreads.com/book/show/22544764)
+- [<!--2016-->Chronicle of the Unhewn Throne](https://www.goodreads.com/book/show/33286244)
 <!--
 - [<!--2006->The Lies of Locke Lamora]()
 - [<!--2013->Vicious]()
@@ -2302,8 +2302,8 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 
 # Science Fiction
 - [<!--1950-->I, Robot](https://www.goodreads.com/book/show/41804)
-- [<!--1951-->Foundation](https://www.goodreads.com/book/show/29579)
 - [<!--1953-->More Than Human](https://www.goodreads.com/book/show/541024)
+- [<!--1953-->The Foundation Trilogy](https://www.goodreads.com/book/show/46654)
 - [<!--1965-->Dune](https://www.goodreads.com/book/show/5022352)
 - [<!--1985-->Ender's Game](https://www.goodreads.com/book/show/20337943)
 - [<!--1995-->The Diamond Age](https://www.goodreads.com/book/show/1056946)
