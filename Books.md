@@ -2280,7 +2280,7 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 -->
 
 # Fantasy
-- [<!--1959->The Gormenghast Novels](https://www.goodreads.com/book/show/39058)
+- [<!--1959-->The Gormenghast Novels](https://www.goodreads.com/book/show/39058)
 - [<!--1968-->A Wizard of Earthsea](https://www.goodreads.com/book/show/13356675)
 - [<!--1993-->The Last Wish](https://www.goodreads.com/book/show/40603587)
 - [<!--2002-->Mistborn](https://www.goodreads.com/book/show/68428)
