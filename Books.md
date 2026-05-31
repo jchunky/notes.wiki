@@ -2301,7 +2301,9 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 -->
 
 # Science Fiction
+- [<!--1950-->I, Robot](https://www.goodreads.com/book/show/41804)
 - [<!--1951-->Foundation](https://www.goodreads.com/book/show/29579)
+- [<!--1953-->More Than Human](https://www.goodreads.com/book/show/541024)
 - [<!--1965-->Dune](https://www.goodreads.com/book/show/5022352)
 - [<!--1985-->Ender's Game](https://www.goodreads.com/book/show/20337943)
 - [<!--1995-->The Diamond Age](https://www.goodreads.com/book/show/1056946)
@@ -2309,6 +2311,7 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 - [<!--2006-->The Three-Body Problem](https://www.goodreads.com/book/show/20518872)
 - [<!--2008-->Anathem](https://www.goodreads.com/book/show/2845024)
 - [<!--2011-->Ready Player One](https://www.goodreads.com/book/show/20603758)
+- [<!--2012-->Wool](https://www.goodreads.com/book/show/18626815)
 - [<!--2014-->Red Rising](https://www.goodreads.com/book/show/15839976)
 - [<!--2015-->Children of Time](https://www.goodreads.com/book/show/25499718)
 - [<!--2016-->Dark Matter](https://www.goodreads.com/book/show/27833670)
@@ -2319,8 +2322,6 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 - [<!--2021-->Project Hail Mary](https://www.goodreads.com/book/show/54493401)
 - [<!--2021-->Elder Race](https://www.goodreads.com/book/show/50663055)
 <!--
-- [<!--1950->I, Robot](https://www.goodreads.com/book/show/41804)
-- [<!--1953->More Than Human](https://www.goodreads.com/book/show/541024)
 - [<!--1956->The Stars My Destination](https://www.goodreads.com/book/show/333867)
 - [<!--1961->Stranger in a Strange Land]()
 - [<!--1966->Flowers for Algernon](https://www.goodreads.com/book/show/199249547)
@@ -2329,7 +2330,6 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 - [<!--1988->The Player of Games](https://www.goodreads.com/book/show/11316767)
 - [<!--2005->Old Man's War](https://www.goodreads.com/book/show/36510196)
 - [<!--2011->Leviathan Wakes](https://www.goodreads.com/book/show/8855321)
-- [<!--2012->Wool](https://www.goodreads.com/book/show/18626815)
 - [<!--2019->One Word Kill]()
 - [<!--2025->Shroud](https://www.goodreads.com/book/show/210384823)
 -->
