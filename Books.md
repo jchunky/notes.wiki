@@ -2246,7 +2246,6 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 - [<!--1872->Carmilla](https://www.goodreads.com/book/show/48037)
 - [<!--1919->Demian](https://www.goodreads.com/book/show/61501159)
 - [<!--1958->Nip the Bud, Shoot the Kids](https://www.goodreads.com/book/show/501635)
-- [<!--1959->The Gormenghast Novels](https://www.goodreads.com/book/show/39058)
 - [<!--1962->A Clockwork Orange](https://www.goodreads.com/book/show/41817486)
 - [<!--1967->One Hundred Years of Solitude]()
 - [<!--1979->Kindred](https://www.goodreads.com/book/show/60931)
@@ -2281,6 +2280,7 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 -->
 
 # Fantasy
+- [<!--1959->The Gormenghast Novels](https://www.goodreads.com/book/show/39058)
 - [<!--1968-->A Wizard of Earthsea](https://www.goodreads.com/book/show/13356675)
 - [<!--1993-->The Last Wish](https://www.goodreads.com/book/show/40603587)
 - [<!--2002-->Mistborn](https://www.goodreads.com/book/show/68428)
