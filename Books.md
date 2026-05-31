@@ -2237,7 +2237,7 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 - [<!--1871-->Middlemarch](https://www.goodreads.com/book/show/11451284)
 - [<!--1923-->Lady Chatterley's Lover](https://www.goodreads.com/book/show/32049)
 - [<!--1943-->The Little Prince](https://www.goodreads.com/book/show/157993)
-- [<!--1970-->Jonathan Livingston Seagull](https://www.goodreads.com/book/show/71728)
+- [<!--1970-->Jonathan Livingston Seagull](https://www.goodreads.com/book/show/414888)
 - [<!--1994-->The Wind-Up Bird Chronicle](https://www.goodreads.com/book/show/40099883)
 - [<!--2010-->Foster](https://www.goodreads.com/book/show/61022861)
 - [<!--2021-->Small Things Like These](https://www.goodreads.com/book/show/58662236)
