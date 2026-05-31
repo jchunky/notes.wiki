@@ -2280,10 +2280,10 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 -->
 
 # Fantasy
-- [<!--1959-->The Gormenghast Novels](https://www.goodreads.com/book/show/39058)
-- [<!--1968-->The Earthsea Trilogy](https://www.goodreads.com/book/show/1170158)
+- [<!--1959-->Gormenghast](https://www.goodreads.com/book/show/39058)
+- [<!--1968-->Earthsea Cycle](https://www.goodreads.com/book/show/1170158)
 - [<!--1990-->The Witcher](https://www.goodreads.com/book/show/52583690)
-- [<!--2009-->Mistborn Trilogy](https://www.goodreads.com/book/show/6604209)
+- [<!--2009-->The Mistborn Saga](https://www.goodreads.com/book/show/6604209)
 - [<!--2007-->The Name of the Wind](https://www.goodreads.com/book/show/186074)
 - [<!--2010-->The Way of Kings](https://www.goodreads.com/book/show/7235533)
 - [<!--2012-->The Emperor's Soul](https://www.goodreads.com/book/show/13578175)
