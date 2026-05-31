@@ -2232,6 +2232,8 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 
 # Literature
 - [<!--1813-->Pride and Prejudice](https://www.goodreads.com/book/show/84979)
+- [<!--1814-->Mansfield Park](https://www.goodreads.com/book/show/45032)
+- [<!--1847-->Jane Eyre](https://www.goodreads.com/book/show/24493738)
 - [<!--1871-->Middlemarch](https://www.goodreads.com/book/show/11451284)
 - [<!--1943-->The Little Prince](https://www.goodreads.com/book/show/157993)
 - [<!--1994-->The Wind-Up Bird Chronicle](https://www.goodreads.com/book/show/40099883)
