@@ -2231,7 +2231,7 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 ---
 
 # Literature
-- [<!--1813-->Pride and Prejudice](https://www.goodreads.com/book/show/84979)
+- [<!--1813-->Pride and Prejudice](https://www.goodreads.com/book/show/56969366)
 - [<!--1814-->Mansfield Park](https://www.goodreads.com/book/show/45032)
 - [<!--1847-->Jane Eyre](https://www.goodreads.com/book/show/24493738)
 - [<!--1871-->Middlemarch](https://www.goodreads.com/book/show/11451284)
