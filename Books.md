@@ -2281,7 +2281,7 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 
 # Fantasy
 - [<!--1959-->The Gormenghast Novels](https://www.goodreads.com/book/show/39058)
-- [<!--1968-->The Earthsea Trilogy](https://www.goodreads.com/book/show/1170158)
+- [<!--1968-->The Earthsea Trilogy](https://www.goodreads.com/book/show/22093479)
 - [<!--1990-->The Witcher](https://www.goodreads.com/book/show/52583690)
 - [<!--2009-->The Mistborn Trilogy](https://www.goodreads.com/book/show/6604209)
 - [<!--2007-->The Name of the Wind](https://www.goodreads.com/book/show/186074)
