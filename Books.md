@@ -2237,6 +2237,7 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 - [<!--1871-->Middlemarch](https://www.goodreads.com/book/show/11451284)
 - [<!--1923-->Lady Chatterley's Lover](https://www.goodreads.com/book/show/32049)
 - [<!--1943-->The Little Prince](https://www.goodreads.com/book/show/157993)
+- [<!--1970-->Jonathan Livingston Seagull](https://www.goodreads.com/book/show/71728)
 - [<!--1994-->The Wind-Up Bird Chronicle](https://www.goodreads.com/book/show/40099883)
 - [<!--2010-->Foster](https://www.goodreads.com/book/show/61022861)
 - [<!--2021-->Small Things Like These](https://www.goodreads.com/book/show/58662236)
@@ -2248,7 +2249,6 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 - [<!--1959->The Gormenghast Novels](https://www.goodreads.com/book/show/39058)
 - [<!--1962->A Clockwork Orange](https://www.goodreads.com/book/show/41817486)
 - [<!--1967->One Hundred Years of Solitude]()
-- [<!--1970->Jonathan Livingston Seagull](https://www.goodreads.com/book/show/71728)
 - [<!--1979->Kindred](https://www.goodreads.com/book/show/60931)
 - [<!--1981->Midnight's Children]()
 - [<!--1985->Hard-Boiled Wonderland and the End of the World](https://www.goodreads.com/book/show/27216148)
@@ -2281,16 +2281,16 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 -->
 
 # Fantasy
+- [<!--1993-->The Last Wish](https://www.goodreads.com/book/show/40603587)
 - [<!--2002-->Mistborn](https://www.goodreads.com/book/show/68428)
 - [<!--2007-->The Name of the Wind](https://www.goodreads.com/book/show/186074)
 - [<!--2010-->The Way of Kings](https://www.goodreads.com/book/show/7235533)
 - [<!--2012-->The Emperor's Soul](https://www.goodreads.com/book/show/13578175)
+- [<!--2014-->The Emperor's Blades](https://www.goodreads.com/book/show/17910124)
 - [<!--2015-->Uprooted](https://www.goodreads.com/book/show/22544764)
 <!--
-- [<!--1993->The Last Wish](https://www.goodreads.com/book/show/40603587)
 - [<!--2006->The Lies of Locke Lamora]()
 - [<!--2013->Vicious]()
-- [<!--2014->The Emperor's Blades](https://www.goodreads.com/book/show/17910124)
 - [<!--2015->A Darker Shade of Magic]()
 - [<!--2015->Six of Crows]()
 - [<!--2018->Spinning Silver]()
@@ -2311,6 +2311,7 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 - [<!--2014-->Red Rising](https://www.goodreads.com/book/show/15839976)
 - [<!--2015-->Children of Time](https://www.goodreads.com/book/show/25499718)
 - [<!--2016-->Dark Matter](https://www.goodreads.com/book/show/27833670)
+- [<!--2016-->We Are Legion (We Are Bob)](https://www.goodreads.com/book/show/35014337)
 - [<!--2017-->All Systems Red](https://www.goodreads.com/book/show/32758901)
 - [<!--2019-->Exhalation](https://www.goodreads.com/book/show/41160292)
 - [<!--2020-->To Sleep in a Sea of Stars](https://www.goodreads.com/book/show/48829708)
@@ -2328,7 +2329,6 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 - [<!--2005->Old Man's War](https://www.goodreads.com/book/show/36510196)
 - [<!--2011->Leviathan Wakes](https://www.goodreads.com/book/show/8855321)
 - [<!--2012->Wool](https://www.goodreads.com/book/show/18626815)
-- [<!--2016->We Are Legion (We Are Bob)](https://www.goodreads.com/book/show/35014337)
 - [<!--2019->One Word Kill]()
 - [<!--2025->Shroud](https://www.goodreads.com/book/show/210384823)
 -->
