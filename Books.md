@@ -2241,7 +2241,6 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 - [<!--2021-->Small Things Like These](https://www.goodreads.com/book/show/58662236)
 - [<!--2023-->Whalefall](https://www.goodreads.com/book/show/62919162)
 <!--
-- [<!--1814->Mansfield Park](https://www.goodreads.com/book/show/45032)
 - [<!--1872->Carmilla](https://www.goodreads.com/book/show/48037)
 - [<!--1919->Demian](https://www.goodreads.com/book/show/61501159)
 - [<!--1923->Lady Chatterley's Lover](https://www.goodreads.com/book/show/32049)
