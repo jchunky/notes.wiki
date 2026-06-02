@@ -2241,7 +2241,7 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 - [<!--1990-->Possession](https://www.goodreads.com/book/show/130614263)
 - [<!--1994-->The Wind-Up Bird Chronicle](https://www.goodreads.com/book/show/40099883)
 - [<!--2010-->Foster](https://www.goodreads.com/book/show/61022861)
-- [<!--2018-->The 7½ Deaths of Evelyn Hardcastle](https://www.goodreads.com/book/show/36337550)
+- [<!--2018-->The Seven Deaths of Evelyn Hardcastle](https://www.goodreads.com/book/show/35967101)
 - [<!--2020-->The House in the Cerulean Sea](https://www.goodreads.com/book/show/45047384)
 - [<!--2021-->Small Things Like These](https://www.goodreads.com/book/show/58662236)
 - [<!--2023-->Whalefall](https://www.goodreads.com/book/show/62919162)
