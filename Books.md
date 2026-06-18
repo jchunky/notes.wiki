@@ -2315,7 +2315,7 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 - [<!--2014-->Red Rising Trilogy](https://www.goodreads.com/book/show/40238675)
 - [<!--2015-->Children of Time](https://www.goodreads.com/book/show/25499718)
 - [<!--2016-->Dark Matter](https://www.goodreads.com/book/show/27833670)
-- [<!--2018-->Bobiverse](https://www.goodreads.com/book/show/41429774)
+- [<!--2018-->Bobiverse Trilogy](https://www.goodreads.com/book/show/41429774)
 - [<!--2019-->Exhalation](https://www.goodreads.com/book/show/52222275)
 - [<!--2019-->The Murderbot Diaries](https://www.goodreads.com/book/show/53427947)
 - [<!--2020-->To Sleep in a Sea of Stars](https://www.goodreads.com/book/show/48829708)
