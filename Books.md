@@ -2304,7 +2304,7 @@ I no longer wanted to get to the other side of the jungle to reach the rewards. 
 - [<!--1950-->I, Robot](https://www.goodreads.com/book/show/41804)
 - [<!--1953-->More Than Human](https://www.goodreads.com/book/show/541024)
 - [<!--1953-->The Foundation Trilogy](https://www.goodreads.com/book/show/46654)
-- [<!--1965-->Dune](https://www.goodreads.com/book/show/39776179)
+- [<!--1965-->The Dune Trilogy](https://www.goodreads.com/book/show/53764)
 - [<!--1985-->Ender's Game](https://www.goodreads.com/book/show/20337943)
 - [<!--1995-->The Diamond Age](https://www.goodreads.com/book/show/1056946)
 - [<!--2002-->Stories of Your Life and Others](https://www.goodreads.com/book/show/729760)
