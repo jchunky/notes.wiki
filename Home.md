@@ -9,6 +9,7 @@
 ### Miscellaneous
 * [[Applications]]
 * [[Books]]
+* [[History of Humanity]]
 * [[Home Schooling Books]]
 * [[Security]]
 * [[Videos]]
