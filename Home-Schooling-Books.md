@@ -52,6 +52,10 @@
 - [What's the Point of Math?](https://www.amazon.com/dp/1465481737) (age 9)
 -->
 
+### Chess
+- [Chess Steps](https://www.chess-steps.eu/books)
+- [1001 Chess Exercises for Beginners: 2nd Ed](https://www.amazon.com/dp/9083553329)
+
 <!--
 ### Pedagogy
 - [Dumbing Us Down<!--1991->](https://www.amazon.com/dp/0865718547): Homeschooled kids in New York state are 5 to 10 years ahead of kids who go to public school.
