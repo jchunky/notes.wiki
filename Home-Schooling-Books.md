@@ -27,13 +27,14 @@
 -->
 
 ### Language 
-- [Phonics Pathways](https://www.amazon.com/dp/1118022432) (age 5)
+- [Explode the Code](https://www.amazon.com/dp/B079NRDB28) (age 5)
 - [Teach Your Child to Read in 100 Easy Lessons](https://www.amazon.com/dp/0671631985) (age 5)
 - [First Language Lessons](https://www.amazon.com/dp/B09GK1BQF3) (grades 1-4)
 <!--
 - [Merriam-Webster Children's Dictionary](https://www.amazon.com/dp/1465488820) (age 6)
 - [Merriam-Webster Collegiate Dictionary](https://www.amazon.com/dp/0877798095)
 ----
+- [Phonics Pathways](https://www.amazon.com/dp/1118022432) (age 5)
 - [First Illustrated Grammar And Punctuation](https://www.amazon.com/dp/1474924514) (age 8)
 - [Scholastic Pocket Dictionary of Synonyms, Antonyms, Homonyms](https://www.amazon.com/dp/0545426677) (age 8)
 - [Grammar for the Well-Trained Mind](https://www.amazon.com/s?k=%22grammar+well+trained%22+susan&i=stripbooks-intl-ship) (grades 5-8) 
