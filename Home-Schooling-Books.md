@@ -1,3 +1,7 @@
+### Chess
+- [Chess Steps](https://www.chess-steps.eu/books)
+- [1001 Chess Exercises for Beginners: 2nd Ed](https://www.amazon.com/dp/9083553329)
+
 ### Drawing
 - [Step-by-step Drawing Book](https://www.amazon.com/dp/140956519X) (age 5)
 
@@ -51,10 +55,6 @@
 - [How to Be Good at Science](https://www.amazon.com/dp/1465473599) (age 9)
 - [What's the Point of Math?](https://www.amazon.com/dp/1465481737) (age 9)
 -->
-
-### Chess
-- [Chess Steps](https://www.chess-steps.eu/books)
-- [1001 Chess Exercises for Beginners: 2nd Ed](https://www.amazon.com/dp/9083553329)
 
 <!--
 ### Pedagogy
