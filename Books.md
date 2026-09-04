@@ -18,8 +18,6 @@
 | [**How to Be Perfect**](https://www.goodreads.com/book/show/58484901) | 2022 | **Michael Schur** |
 | [**How to Survive the Modern World**](https://www.goodreads.com/book/show/59228581) | 2022 | **Alain de Botton** |
 
----
-
 ## 2. Extraordinary Lives & Memoir
 
 | Book | Year | Author |
@@ -35,8 +33,6 @@
 | [**Educated**](https://www.goodreads.com/book/show/35133922) | 2018 | **Tara Westover** |
 | [**Between Two Kingdoms**](https://www.goodreads.com/book/show/50743767) | 2021 | **Suleika Jaouad** |
 | [**The Message**](https://www.goodreads.com/book/show/210943364) | 2023 | **Ta-Nehisi Coates** |
-
----
 
 ## 3. Psychology, Happiness & Human Behaviour
 
@@ -56,8 +52,6 @@
 | [**Stolen Focus**](https://www.goodreads.com/book/show/57933306) | 2022 | **Johann Hari** |
 | [**The Anxious Generation**](https://www.goodreads.com/book/show/171681821) | 2024 | **Jonathan Haidt** |
 
----
-
 ## 4. Attention, Productivity & Personal Systems
 
 | Book | Year | Author |
@@ -73,8 +67,6 @@
 | [**From Strength to Strength**](https://www.goodreads.com/book/show/58100575) | 2022 | **Arthur Brooks** |
 | [**Slow Productivity**](https://www.goodreads.com/book/show/197773418) | 2024 | **Cal Newport** |
 
----
-
 ## 5. Money, Capitalism & Society
 
 | Book | Year | Author |
@@ -86,8 +78,6 @@
 | [**Democracy Needs Religion**](https://www.goodreads.com/book/show/62235380) | 2022 | **Yoram Hazony** |
 | [**The Trading Game**](https://www.goodreads.com/book/show/188543465) | 2024 | **Gary Stevenson** |
 | [**The Certainty Illusion**](https://www.goodreads.com/book/show/213045545) | 2025 | **Timothy Caulfield** |
-
----
 
 ## 6. Design, Mathematics & Visual Thinking
 
@@ -102,8 +92,6 @@
 | [**Beautiful Evidence**](https://www.goodreads.com/book/show/17743) | 2006 | **Edward Tufte** |
 | [**Arithmetic**](https://www.goodreads.com/book/show/34758216) | 2017 | **Paul Lockhart** |
 | [**Building the Cycling City**](https://www.goodreads.com/book/show/39858764) | 2018 | **Chris Bruntlett & Melissa Bruntlett** |
-
----
 
 ## 7. Health, Body & Medicine
 
@@ -122,8 +110,6 @@
 | [**The Time-Saver's Workout**](https://www.goodreads.com/book/show/40036630) | 2019 | **John Little** |
 | [**The Ageless Brain**](https://www.goodreads.com/book/show/212070084) | 2025 | **Dale Bredesen** |
 
----
-
 ## 8. Evolution & Human Nature
 
 | Book | Year | Author |
@@ -133,8 +119,6 @@
 | [**Sperm Wars**](https://www.goodreads.com/book/show/197073) | 1996 | **Robin Baker** |
 | [**The Handicap Principle**](https://www.goodreads.com/book/show/885547) | 1997 | **Amotz Zahavi & Avishag Zahavi** |
 | [**The Robot's Rebellion**](https://www.goodreads.com/book/show/700096) | 2004 | **Keith Stanovich** |
-
----
 
 ## 9. Writing, Communication & Leadership
 
@@ -163,8 +147,6 @@
 | [**A Swim in a Pond in the Rain**](https://www.goodreads.com/book/show/53487237) | 2021 | **George Saunders** |
 | [**A World Without Email**](https://www.goodreads.com/book/show/54326146) | 2021 | **Cal Newport** |
 
----
-
 ## 10. Reading & Education
 
 | Book | Year | Author |
@@ -178,8 +160,6 @@
 | [**Grit**](https://www.goodreads.com/book/show/27213329) | 2016 | **Angela Duckworth** |
 | [**The Read-Aloud Family**](https://www.goodreads.com/book/show/36575805) | 2018 | **Sarah Mackenzie** |
 | [**Good Inside**](https://www.goodreads.com/book/show/59627738) | 2022 | **Becky Kennedy** |
-
----
 
 ## 11. Literature
 
@@ -200,8 +180,6 @@
 | [**Small Things Like These**](https://www.goodreads.com/book/show/58662236) | 2021 | **Claire Keegan** |
 | [**Whalefall**](https://www.goodreads.com/book/show/62919162) | 2023 | **Daniel Kraus** |
 
----
-
 ## 12. Fantasy
 
 | Book | Year | Author |
@@ -215,8 +193,6 @@
 | [**The Emperor's Soul**](https://www.goodreads.com/book/show/13578175) | 2012 | **Brandon Sanderson** |
 | [**Uprooted**](https://www.goodreads.com/book/show/22544764) | 2015 | **Naomi Novik** |
 | [**Chronicle of the Unhewn Throne Trilogy**](https://www.goodreads.com/book/show/33286244) | 2016 | **Brian Staveley** |
-
----
 
 ## 13. Science Fiction
 
