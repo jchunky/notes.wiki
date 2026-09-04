@@ -35,7 +35,6 @@
 | [**Educated**](https://www.goodreads.com/book/show/35133922) | 2018 | **Tara Westover** | One of the most extraordinary biographies here. Westover grew up in an isolated Idaho survivalist family and had essentially no conventional schooling. She eventually entered university, studied at Cambridge and earned a PhD. *Educated* is partly the story of acquiring an education and partly the painful process of developing an identity independent of her family. |
 | [**Between Two Kingdoms**](https://www.goodreads.com/book/show/50743767) | 2021 | **Suleika Jaouad** | Jaouad was a young journalist living an adventurous life when she was diagnosed with leukemia. Her illness destroyed the trajectory she expected, and her recovery became an exploration of the strange psychological territory between being sick and being "well." |
 | [**The Message**](https://www.goodreads.com/book/show/210943364) | 2023 | **Ta-Nehisi Coates** | Coates initially conceived the project differently. His research and travels changed the book dramatically. It became an exploration of writing, history, race, power and the stories societies tell themselves. |
-| [**The Certainty Illusion**](https://www.goodreads.com/book/show/213045545) | 2025 | **Timothy Caulfield** | Caulfield is a Canadian health-law/science-policy academic who became fascinated by the way people form beliefs despite scientific uncertainty. His career sits at the intersection of science, law, celebrity culture, misinformation and public policy. |
 
 ---
 
@@ -86,6 +85,7 @@
 | [**Pound Foolish**](https://www.goodreads.com/book/show/13542612) | 2012 | **Helaine Olen** | Olen came into the personal-finance world as a journalist rather than as a financial guru, and became skeptical of the industry's promise that virtually anyone can become wealthy through enough discipline, sacrifice and clever investing. She argues that individual financial advice can distract from structural economic problems. |
 | [**Democracy Needs Religion**](https://www.goodreads.com/book/show/62235380) | 2022 | **Yoram Hazony** | Hazony is an Israeli philosopher and political thinker who became a prominent defender of nationalism and traditional political institutions. His work combines biblical ideas, political philosophy and criticism of liberal universalism. |
 | [**The Trading Game**](https://www.goodreads.com/book/show/188543465) | 2024 | **Gary Stevenson** | The unusual transition is successful trader → critic of finance. Stevenson went from East London and LSE to Citibank trading and later left finance to become an outspoken critic of inequality. |
+| [**The Certainty Illusion**](https://www.goodreads.com/book/show/213045545) | 2025 | **Timothy Caulfield** | Caulfield is a Canadian health-law/science-policy academic who became fascinated by the way people form beliefs despite scientific uncertainty. His career sits at the intersection of science, law, celebrity culture, misinformation and public policy. |
 
 ---
 
@@ -181,107 +181,64 @@
 
 ---
 
-# Literature
-- [<!--1813-->Pride and Prejudice](https://www.goodreads.com/book/show/56969366)
-- [<!--1814-->Mansfield Park](https://www.goodreads.com/book/show/45032)
-- [<!--1847-->Jane Eyre](https://www.goodreads.com/book/show/24493738)
-- [<!--1871-->Middlemarch](https://www.goodreads.com/book/show/11451284)
-- [<!--1923-->Lady Chatterley's Lover](https://www.goodreads.com/book/show/32049)
-- [<!--1943-->The Little Prince](https://www.goodreads.com/book/show/157993)
-- [<!--1970-->Jonathan Livingston Seagull](https://www.goodreads.com/book/show/414888)
-- [<!--1990-->Possession](https://www.goodreads.com/book/show/51971564)
-- [<!--1994-->The Wind-Up Bird Chronicle](https://www.goodreads.com/book/show/40099883)
-- [<!--2010-->Foster](https://www.goodreads.com/book/show/61022861)
-- [<!--2018-->The Seven Deaths of Evelyn Hardcastle](https://www.goodreads.com/book/show/35967101)
-- [<!--2020-->The House in the Cerulean Sea](https://www.goodreads.com/book/show/45047384)
-- [<!--2021-->Small Things Like These](https://www.goodreads.com/book/show/58662236)
-- [<!--2023-->Whalefall](https://www.goodreads.com/book/show/62919162)
-<!--
-- [<!--1847->Wuthering Heights](https://www.goodreads.com/book/show/1476117)
-- [<!--1872->Carmilla](https://www.goodreads.com/book/show/48037)
-- [<!--1919->Demian](https://www.goodreads.com/book/show/61501159)
-- [<!--1958->Nip the Bud, Shoot the Kids](https://www.goodreads.com/book/show/501635)
-- [<!--1962->A Clockwork Orange](https://www.goodreads.com/book/show/41817486)
-- [<!--1967->One Hundred Years of Solitude]()
-- [<!--1979->Kindred](https://www.goodreads.com/book/show/60931)
-- [<!--1981->Midnight's Children]()
-- [<!--1985->Hard-Boiled Wonderland and the End of the World](https://www.goodreads.com/book/show/27216148)
-- [<!--1985->In the Skin of a Lion](https://www.goodreads.com/book/show/5946)
-- [<!--1988->The Alchemist]()
-- [<!--1993->A Suitable Boy](https://www.goodreads.com/book/show/50365)
-- [<!--1993->The Giver](https://www.goodreads.com/book/show/3636)
-- [<!--1996->Alias Grace](https://www.goodreads.com/book/show/72579)
-- [<!--1997->Memoirs of a Geisha]()
-- [<!--2001->Life of Pi](https://www.goodreads.com/book/show/832381)
-- [<!--2001->The Shadow of the Wind]()
-- [<!--2003->The Curious Incident of the Dog in the Night-Time](https://www.goodreads.com/book/show/1618)
-- [<!--2003->The Kite Runner]()
-- [<!--2003->The Time Traveler's Wife]()
-- [<!--2010->Days at the Morisaki Bookshop](https://www.goodreads.com/book/show/62047992)
-- [<!--2011->The Night Circus](https://www.goodreads.com/book/show/9361589)
-- [<!--2014->Station Eleven](https://www.goodreads.com/book/show/20170404)
-- [<!--2017->Borne](https://www.goodreads.com/book/show/31451186)
-- [<!--2020->Piranesi](https://www.goodreads.com/book/show/50202953)
-- [<!--2020->Instant Karma]()
-- [<!--2021->Klara and the Sun](https://www.goodreads.com/book/show/54120408)
-- [<!--2022->Sea of Tranquility](https://www.goodreads.com/book/show/58446227)
-- [<!--2022->The School for Good Mothers](https://www.goodreads.com/book/show/57846320)
-- [<!--2023->Audition](https://www.goodreads.com/book/show/168410451)
-- [<!--2023->Camp Zero](https://www.goodreads.com/book/show/61273342)
-- [<!--2023->Rose/House](https://www.goodreads.com/book/show/52263339)
--->
+## 11. Literature
 
-# Fantasy
-- [<!--1959-->The Gormenghast Novels](https://www.goodreads.com/book/show/39058)
-- [<!--1968-->The Earthsea Trilogy](https://www.goodreads.com/book/show/22093479)
-- [<!--1990-->The Witcher](https://www.goodreads.com/book/show/52583690)
-- [<!--2009-->The Mistborn Trilogy](https://www.goodreads.com/book/show/6604209)
-- [<!--2007-->The Name of the Wind](https://www.goodreads.com/book/show/186074)
-- [<!--2010-->The Way of Kings](https://www.goodreads.com/book/show/7235533)
-- [<!--2012-->The Emperor's Soul](https://www.goodreads.com/book/show/13578175)
-- [<!--2015-->Uprooted](https://www.goodreads.com/book/show/22544764)
-- [<!--2016-->Chronicle of the Unhewn Throne Trilogy](https://www.goodreads.com/book/show/33286244)
-<!--
-- [<!--2006->The Lies of Locke Lamora]()
-- [<!--2013->Vicious]()
-- [<!--2015->A Darker Shade of Magic]()
-- [<!--2015->Six of Crows]()
-- [<!--2018->Spinning Silver]()
-- [<!--2018->The Poppy War](https://www.goodreads.com/book/show/35068705)
-- [<!--2022->Fairy Tale](https://www.goodreads.com/book/show/60177373)
-- [<!--2025->The Summer War](https://www.goodreads.com/book/show/222683998)
--->
+| Book | Year | Author | The story behind it |
+|---|---|---|---|
+| [**Pride and Prejudice**](https://www.goodreads.com/book/show/56969366) | 1813 | **Jane Austen** | Austen drafted it in her early twenties as *First Impressions*; a publisher rejected it by return of post, sight unseen. She rewrote it years later and published anonymously, "By a Lady." None of her novels carried her name in her lifetime. |
+| [**Mansfield Park**](https://www.goodreads.com/book/show/45032) | 1814 | **Jane Austen** | Written immediately after *Pride and Prejudice* and deliberately unlike it: a shy, morally rigid heroine instead of a witty one. It remains her most argued-over novel, not least because the estate's money comes from an Antigua slave plantation. |
+| [**Jane Eyre**](https://www.goodreads.com/book/show/24493738) | 1847 | **Charlotte Brontë** | Published as "Currer Bell" — Charlotte and her sisters adopted deliberately ambiguous male pen names to be read on their merits. The Lowood School chapters draw on the boarding school where two of her sisters contracted the illness that killed them. |
+| [**Middlemarch**](https://www.goodreads.com/book/show/11451284) | 1871 | **George Eliot** | Mary Ann Evans took a man's name to escape being read as a lady novelist, and lived openly with a married man for two decades — a scandal that shut her out of respectable society. *Middlemarch* was assembled by fusing two separate stalled manuscripts into one. |
+| [**Lady Chatterley's Lover**](https://www.goodreads.com/book/show/32049) | 1923 | **D.H. Lawrence** | A coal miner's son writing about a gamekeeper and an aristocrat's wife. Lawrence had it printed privately in Florence because no British publisher would touch it; it stayed effectively banned until Penguin won the 1960 obscenity trial, decades after his death. |
+| [**The Little Prince**](https://www.goodreads.com/book/show/157993) | 1943 | **Antoine de Saint-Exupéry** | Saint-Exupéry was a working airmail pilot who crashed in the Libyan desert in 1935 and nearly died of thirst before a Bedouin found him — which is literally how the book opens. He wrote it in exile in New York and vanished on a reconnaissance flight the year after publication. |
+| [**Jonathan Livingston Seagull**](https://www.goodreads.com/book/show/414888) | 1970 | **Richard Bach** | Bach was a pilot and Air Force veteran who said the story arrived as a vision — then stalled halfway for eight years until the ending came the same way. It was turned down repeatedly before becoming one of the best-selling books of the decade. |
+| [**Possession**](https://www.goodreads.com/book/show/51971564) | 1990 | **A.S. Byatt** | Byatt was an academic and critic, and the novel's most remarkable feat is invisible: she wrote the entire body of Victorian poetry her fictional poets are famous for, in two distinct invented voices, as pastiche convincing enough to carry the plot. |
+| [**The Wind-Up Bird Chronicle**](https://www.goodreads.com/book/show/40099883) | 1994 | **Haruki Murakami** | The jazz-bar owner turned novelist wrote this largely while living abroad, and used it to fold the 1939 Nomonhan campaign and Japanese wartime atrocity into a domestic surrealist novel. That turn toward history changed how he was regarded at home. |
+| [**Foster**](https://www.goodreads.com/book/show/61022861) | 2010 | **Claire Keegan** | Keegan grew up the youngest of a large family on a Wexford farm and left for New Orleans at seventeen. *Foster* first reached most readers as a heavily cut *New Yorker* story; the full text was only restored to print later. |
+| [**The Seven Deaths of Evelyn Hardcastle**](https://www.goodreads.com/book/show/35967101) | 2018 | **Stuart Turton** | Turton was a travel journalist, and his debut is a country-house murder in which the detective wakes each day inside a different guest. Keeping eight overlapping days consistent required plotting the whole thing out as a chart before writing it. |
+| [**The House in the Cerulean Sea**](https://www.goodreads.com/book/show/45047384) | 2020 | **TJ Klune** | Klune said the novel was partly inspired by Canada's residential schools — a framing that drew substantial criticism for turning that history into a whimsical fantasy, and which he later addressed publicly. |
+| [**Small Things Like These**](https://www.goodreads.com/book/show/58662236) | 2021 | **Claire Keegan** | Keegan publishes rarely and compresses ruthlessly: this one runs barely over a hundred pages and takes on the Magdalene laundries through a single coal merchant deciding what he is willing to notice. |
+| [**Whalefall**](https://www.goodreads.com/book/show/62919162) | 2023 | **Daniel Kraus** | Kraus co-wrote *The Shape of Water* with Guillermo del Toro and was chosen to complete an unfinished Bradbury novel. *Whalefall* came out of researching sperm-whale anatomy hard enough to make an absurd premise — a diver swallowed alive — physiologically defensible minute by minute. |
 
-# Science Fiction
-- [<!--1950-->I, Robot](https://www.goodreads.com/book/show/41804)
-- [<!--1953-->More Than Human](https://www.goodreads.com/book/show/541024)
-- [<!--1953-->The Foundation Trilogy](https://www.goodreads.com/book/show/46654)
-- [<!--1965-->The Dune Trilogy](https://www.goodreads.com/book/show/53764)
-- [<!--1985-->Ender's Game](https://www.goodreads.com/book/show/20337943)
-- [<!--1995-->The Diamond Age](https://www.goodreads.com/book/show/1056946)
-- [<!--2002-->Stories of Your Life and Others](https://www.goodreads.com/book/show/729760)
-- [<!--2008-->Anathem](https://www.goodreads.com/book/show/2845024)
-- [<!--2011-->Ready Player One](https://www.goodreads.com/book/show/9969571)
-- [<!--2012-->The Three-Body Trilogy](https://www.goodreads.com/book/show/48838110)
-- [<!--2012-->Wool](https://www.goodreads.com/book/show/51852482)
-- [<!--2014-->Red Rising Trilogy](https://www.goodreads.com/book/show/40238675)
-- [<!--2015-->Children of Time](https://www.goodreads.com/book/show/25499718)
-- [<!--2016-->Dark Matter](https://www.goodreads.com/book/show/27833670)
-- [<!--2018-->Bobiverse Trilogy](https://www.goodreads.com/book/show/41429774)
-- [<!--2019-->Exhalation](https://www.goodreads.com/book/show/52222275)
-- [<!--2019-->The Murderbot Diaries](https://www.goodreads.com/book/show/53427947)
-- [<!--2020-->To Sleep in a Sea of Stars](https://www.goodreads.com/book/show/48829708)
-- [<!--2021-->Project Hail Mary](https://www.goodreads.com/book/show/54493401)
-- [<!--2021-->Elder Race](https://www.goodreads.com/book/show/50663055)
-<!--
-- [<!--1956->The Stars My Destination](https://www.goodreads.com/book/show/333867)
-- [<!--1961->Stranger in a Strange Land]()
-- [<!--1966->Flowers for Algernon](https://www.goodreads.com/book/show/199249547)
-- [<!--1974->The Dispossessed]()
-- [<!--1984->Neuromancer](https://www.goodreads.com/book/show/22328)
-- [<!--1988->The Player of Games](https://www.goodreads.com/book/show/11316767)
-- [<!--2005->Old Man's War](https://www.goodreads.com/book/show/36510196)
-- [<!--2011->Leviathan Wakes](https://www.goodreads.com/book/show/8855321)
-- [<!--2019->One Word Kill]()
-- [<!--2025->Shroud](https://www.goodreads.com/book/show/210384823)
--->
+---
+
+## 12. Fantasy
+
+| Book | Year | Author | Story |
+|---|---|---|---|
+| [**The Gormenghast Novels**](https://www.goodreads.com/book/show/39058) | 1959 | **Mervyn Peake** | Peake was a painter and illustrator first, born in China to missionary parents, and went into Belsen as a war artist shortly after its liberation — an experience that marked everything after. A degenerative illness took his faculties while the fourth book was still unwritten. |
+| [**The Earthsea Trilogy**](https://www.goodreads.com/book/show/22093479) | 1968 | **Ursula K. Le Guin** | Le Guin grew up in the household of the anthropologist Alfred Kroeber, surrounded by ethnography and the study of cultures on their own terms. In a genre that assumed white heroes, she made her wizard brown-skinned deliberately — and spent decades objecting to cover art that whitewashed him. |
+| [**The Witcher**](https://www.goodreads.com/book/show/52583690) | 1990 | **Andrzej Sapkowski** | Sapkowski was a travelling fur salesman who entered a magazine short-story contest in his late thirties. He later sold the game rights to a then-unknown Polish studio for a flat fee, having declined a share of royalties — a decision that became famous once the games sold tens of millions. |
+| [**The Name of the Wind**](https://www.goodreads.com/book/show/186074) | 2007 | **Patrick Rothfuss** | Rothfuss spent about nine years as an undergraduate changing majors, and roughly seven writing one enormous unpublishable manuscript. It won a contest, and was then cut into a trilogy — which is why the second volume's long-delayed sequel has its own notoriety. |
+| [**The Mistborn Trilogy**](https://www.goodreads.com/book/show/6604209) | 2009 | **Brandon Sanderson** | Sanderson didn't enjoy reading until a teacher handed him a fantasy novel at fourteen. He wrote thirteen unpublished novels before selling one, built a reputation on magic systems that work like engineering specifications, and was chosen to finish Robert Jordan's *Wheel of Time* after Jordan's death. |
+| [**The Way of Kings**](https://www.goodreads.com/book/show/7235533) | 2010 | **Brandon Sanderson** | Sanderson wrote a version of this in 2002 and then shelved it for years on the judgement that he was not yet a good enough writer to do it. He returned to it only after several other books had established him. |
+| [**The Emperor's Soul**](https://www.goodreads.com/book/show/13578175) | 2012 | **Brandon Sanderson** | Written in a burst while he was teaching in Taiwan, after seeing carved stone name seals in a museum and wondering what it would mean to forge a soul the way a stamp is carved. It won a Hugo — for a novella he described as almost incidental. |
+| [**Uprooted**](https://www.goodreads.com/book/show/22544764) | 2015 | **Naomi Novik** | Novik grew up on Polish folk tales told by her mother, and came to fiction from computer science — she worked on the game *Neverwinter Nights* and co-founded the Archive of Our Own, the fanfiction archive that later won a Hugo of its own. |
+| [**Chronicle of the Unhewn Throne Trilogy**](https://www.goodreads.com/book/show/33286244) | 2016 | **Brian Staveley** | Staveley taught history, religion and literature before publishing, and the trilogy's monastic and military training sequences read like someone who has spent years thinking about how institutions form people rather than how battles are won. |
+
+---
+
+## 13. Science Fiction
+
+| Book | Year | Author | Story |
+|---|---|---|---|
+| [**I, Robot**](https://www.goodreads.com/book/show/41804) | 1950 | **Isaac Asimov** | Asimov grew up reading the pulps off the rack in his family's Brooklyn candy store, and kept a biochemistry professorship for years while writing. The Three Laws were worked out with editor John W. Campbell specifically to kill the "creation turns on its creator" cliché. The title was the publisher's choice, over Asimov's objection. |
+| [**More Than Human**](https://www.goodreads.com/book/show/541024) | 1953 | **Theodore Sturgeon** | Sturgeon worked as a merchant seaman, a bulldozer operator and a hotel manager, and suffered writing blocks that lasted years. He is remembered almost as much for Sturgeon's Law — ninety percent of everything is crap — which he coined defending science fiction from critics who judged it by its worst. |
+| [**The Foundation Trilogy**](https://www.goodreads.com/book/show/46654) | 1953 | **Isaac Asimov** | Asimov worked the premise out at twenty-one on the subway ride to pitch Campbell, having just been reading Gibbon: apply the decline and fall of Rome to a galactic empire. It ran as magazine stories across eight years before anyone thought to collect it as books. |
+| [**The Dune Trilogy**](https://www.goodreads.com/book/show/53764) | 1965 | **Frank Herbert** | Herbert was a newspaperman who went to Oregon to write a magazine article about shifting sand dunes and the grasses being planted to stop them. He never filed the article; it turned into six years of research. Around twenty publishers passed before it was taken by Chilton — a house known for auto repair manuals. |
+| [**Ender's Game**](https://www.goodreads.com/book/show/20337943) | 1985 | **Orson Scott Card** | The novel exists for an odd reason: Card had a different book he wanted to write, *Speaker for the Dead*, and needed its protagonist to have a past. So he went back and expanded a short story from 1977 to supply one. Both books won the Hugo and Nebula in consecutive years. |
+| [**The Diamond Age**](https://www.goodreads.com/book/show/1056946) | 1995 | **Neal Stephenson** | Stephenson came from a family of scientists and engineers and wrote about nanotechnology as it was entering public argument. Its central object is an interactive book that raises and educates a child — a thing he was imagining years before anyone was building one. |
+| [**Stories of Your Life and Others**](https://www.goodreads.com/book/show/729760) | 2002 | **Ted Chiang** | Chiang has never been a full-time novelist — he worked as a technical writer in the software industry — and publishes perhaps one story every year or two. The strike rate is the story: a very small body of work, most of it award-winning. The title story became the film *Arrival*. |
+| [**Anathem**](https://www.goodreads.com/book/show/2845024) | 2008 | **Neal Stephenson** | This grew out of Stephenson's involvement with the Clock of the Long Now, a project designing a clock meant to run for ten thousand years. The novel asks what people who thought on that timescale would be like, and commits hard enough to arrive with its own vocabulary and appended mathematical dialogues. |
+| [**Ready Player One**](https://www.goodreads.com/book/show/9969571) | 2011 | **Ernest Cline** | Cline was a performance poet and screenwriter whose eighties obsession is entirely autobiographical — he wrote a *Buckaroo Banzai* fan screenplay and drove a DeLorean. The film rights sold before the book was published. |
+| [**The Three-Body Trilogy**](https://www.goodreads.com/book/show/48838110) | 2012 | **Liu Cixin** | Liu spent years as a computer engineer at a power plant in Shanxi, writing fiction on the side. The book opens on the Cultural Revolution — politically risky enough that the Chinese serialization buried the scene mid-book; Ken Liu's English translation moved it back to the front with the author's blessing. |
+| [**Wool**](https://www.goodreads.com/book/show/51852482) | 2012 | **Hugh Howey** | Howey self-published a single novelette to Kindle while working in a bookstore, and readers demanded sequels until it became a series. He then did something almost unheard of: negotiated a print-only deal with a major publisher and kept his own ebook rights. |
+| [**Red Rising Trilogy**](https://www.goodreads.com/book/show/40238675) | 2014 | **Pierce Brown** | Brown wrote six novels that went nowhere and collected rejections in the hundreds, working odd jobs through it, before this one sold. The persistence is the biography. |
+| [**Children of Time**](https://www.goodreads.com/book/show/25499718) | 2015 | **Adrian Tchaikovsky** | Tchaikovsky trained in zoology and psychology and then spent years working as a legal executive. The spider civilization is not a metaphor with legs: it is built out of real arachnid behaviour, extrapolated by someone who studied the animals. |
+| [**Dark Matter**](https://www.goodreads.com/book/show/27833670) | 2016 | **Blake Crouch** | Crouch had already built a career in thrillers, including *Wayward Pines*, before turning to speculative premises. *Dark Matter*'s question — what the other versions of your life would have looked like — was one he was asking about his own at the time. |
+| [**Bobiverse Trilogy**](https://www.goodreads.com/book/show/41429774) | 2018 | **Dennis E. Taylor** | Taylor spent a full career as a computer programmer and started self-publishing in his fifties. It shows in the best way: the protagonist is a software engineer who wakes up as a von Neumann probe and approaches interstellar civilization as an engineering backlog. |
+| [**Exhalation**](https://www.goodreads.com/book/show/52222275) | 2019 | **Ted Chiang** | Seventeen years after the first collection, and still written alongside other work. Chiang has said he abandons stories rather than publish ones that don't work, which is why two collections can constitute most of a career. |
+| [**The Murderbot Diaries**](https://www.goodreads.com/book/show/53427947) | 2019 | **Martha Wells** | Wells had published fantasy for roughly three decades to respectable but modest sales. Then came a security android that has hacked its own governor module and mostly wants to be left alone to watch serials — and brought her Hugos and Nebulas well into an established career. |
+| [**To Sleep in a Sea of Stars**](https://www.goodreads.com/book/show/48829708) | 2020 | **Christopher Paolini** | Paolini was homeschooled in Montana, wrote *Eragon* at fifteen, and toured in period costume selling copies his family had self-published before a publisher picked it up. This was his first adult novel and first science fiction, about twenty years later. |
+| [**Project Hail Mary**](https://www.goodreads.com/book/show/54493401) | 2021 | **Andy Weir** | Weir was a programmer, son of a particle physicist, who serialized *The Martian* free on his own website chapter by chapter for an audience of a few thousand. His method hasn't changed: work the physics out first and let the plot be whatever the physics permits. |
+| [**Elder Race**](https://www.goodreads.com/book/show/50663055) | 2021 | **Adrian Tchaikovsky** | A direct engagement with Clarke's Third Law, structured as a trick: the same events narrated twice, once as fantasy by someone who sees a demon and a wizard, once as field notes by a stranded anthropologist who knows exactly what his equipment does. |
