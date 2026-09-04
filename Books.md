@@ -1,4 +1,4 @@
-## Philosophy, Religion & Meaning
+## 1. Philosophy, Religion & Meaning
 
 | Book | Year | Author |
 |---|---|---|
@@ -18,7 +18,7 @@
 | [**How to Be Perfect**](https://www.goodreads.com/book/show/58484901) | 2022 | **Michael Schur** |
 | [**How to Survive the Modern World**](https://www.goodreads.com/book/show/59228581) | 2022 | **Alain de Botton** |
 
-## Extraordinary Lives & Memoir
+## 2. Extraordinary Lives & Memoir
 
 | Book | Year | Author |
 |---|---|---|
@@ -34,7 +34,7 @@
 | [**Between Two Kingdoms**](https://www.goodreads.com/book/show/50743767) | 2021 | **Suleika Jaouad** |
 | [**The Message**](https://www.goodreads.com/book/show/210943364) | 2023 | **Ta-Nehisi Coates** |
 
-## Psychology, Happiness & Human Behaviour
+## 3. Psychology, Happiness & Human Behaviour
 
 | Book | Year | Author(s) |
 |---|---|---|
@@ -52,7 +52,7 @@
 | [**Stolen Focus**](https://www.goodreads.com/book/show/57933306) | 2022 | **Johann Hari** |
 | [**The Anxious Generation**](https://www.goodreads.com/book/show/171681821) | 2024 | **Jonathan Haidt** |
 
-## Attention, Productivity & Personal Systems
+## 4. Attention, Productivity & Personal Systems
 
 | Book | Year | Author |
 |---|---|---|
@@ -67,7 +67,7 @@
 | [**From Strength to Strength**](https://www.goodreads.com/book/show/58100575) | 2022 | **Arthur Brooks** |
 | [**Slow Productivity**](https://www.goodreads.com/book/show/197773418) | 2024 | **Cal Newport** |
 
-## Money, Capitalism & Society
+## 5. Money, Capitalism & Society
 
 | Book | Year | Author |
 |---|---|---|
@@ -79,7 +79,7 @@
 | [**The Trading Game**](https://www.goodreads.com/book/show/188543465) | 2024 | **Gary Stevenson** |
 | [**The Certainty Illusion**](https://www.goodreads.com/book/show/213045545) | 2025 | **Timothy Caulfield** |
 
-## Design, Mathematics & Visual Thinking
+## 6. Design, Mathematics & Visual Thinking
 
 | Book | Year | Author |
 |---|---|---|
@@ -93,7 +93,7 @@
 | [**Arithmetic**](https://www.goodreads.com/book/show/34758216) | 2017 | **Paul Lockhart** |
 | [**Building the Cycling City**](https://www.goodreads.com/book/show/39858764) | 2018 | **Chris Bruntlett & Melissa Bruntlett** |
 
-## Health, Body & Medicine
+## 7. Health, Body & Medicine
 
 | Book | Year | Author |
 |---|---|---|
@@ -110,7 +110,7 @@
 | [**The Time-Saver's Workout**](https://www.goodreads.com/book/show/40036630) | 2019 | **John Little** |
 | [**The Ageless Brain**](https://www.goodreads.com/book/show/212070084) | 2025 | **Dale Bredesen** |
 
-## Evolution & Human Nature
+## 8. Evolution & Human Nature
 
 | Book | Year | Author |
 |---|---|---|
@@ -120,7 +120,7 @@
 | [**The Handicap Principle**](https://www.goodreads.com/book/show/885547) | 1997 | **Amotz Zahavi & Avishag Zahavi** |
 | [**The Robot's Rebellion**](https://www.goodreads.com/book/show/700096) | 2004 | **Keith Stanovich** |
 
-## Writing, Communication & Leadership
+## 9. Writing, Communication & Leadership
 
 | Book | Year | Author |
 |---|---|---|
@@ -147,7 +147,7 @@
 | [**A Swim in a Pond in the Rain**](https://www.goodreads.com/book/show/53487237) | 2021 | **George Saunders** |
 | [**A World Without Email**](https://www.goodreads.com/book/show/54326146) | 2021 | **Cal Newport** |
 
-## Reading & Education
+## 10. Reading & Education
 
 | Book | Year | Author |
 |---|---|---|
@@ -161,7 +161,7 @@
 | [**The Read-Aloud Family**](https://www.goodreads.com/book/show/36575805) | 2018 | **Sarah Mackenzie** |
 | [**Good Inside**](https://www.goodreads.com/book/show/59627738) | 2022 | **Becky Kennedy** |
 
-## Literature
+## 11. Literature
 
 | Book | Year | Author |
 |---|---|---|
@@ -180,7 +180,7 @@
 | [**Small Things Like These**](https://www.goodreads.com/book/show/58662236) | 2021 | **Claire Keegan** |
 | [**Whalefall**](https://www.goodreads.com/book/show/62919162) | 2023 | **Daniel Kraus** |
 
-## Fantasy
+## 12. Fantasy
 
 | Book | Year | Author |
 |---|---|---|
@@ -194,7 +194,7 @@
 | [**Uprooted**](https://www.goodreads.com/book/show/22544764) | 2015 | **Naomi Novik** |
 | [**Chronicle of the Unhewn Throne Trilogy**](https://www.goodreads.com/book/show/33286244) | 2016 | **Brian Staveley** |
 
-## Science Fiction
+## 13. Science Fiction
 
 | Book | Year | Author |
 |---|---|---|
