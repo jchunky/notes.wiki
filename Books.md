@@ -2,219 +2,219 @@
 
 | Book | Year | Author |
 |---|---|---|
-| [**Tao Te Ching**](https://www.goodreads.com/book/show/41150280) | c. 600 BC | **Laozi / Lao Tzu (traditionally)** |
-| [**Meditations**](https://www.goodreads.com/book/show/10429637) | 180 | **Marcus Aurelius** |
-| [**Benjamin Franklin: Autobiography**](https://www.goodreads.com/book/show/52309) | 1791 | **Benjamin Franklin** |
-| [**The Story of a Soul**](https://www.goodreads.com/book/show/439945) | 1898 | **Thérèse of Lisieux** |
-| [**The Story of My Life**](https://www.goodreads.com/book/show/51918) | 1902 | **Helen Keller** |
-| [**Man's Search for Meaning**](https://www.goodreads.com/book/show/59929594) | 1946 | **Viktor Frankl** |
-| [**Finite and Infinite Games**](https://www.goodreads.com/book/show/16117440) | 1986 | **James P. Carse** |
-| [**A Guide to the Good Life**](https://www.goodreads.com/book/show/5617966) | 2008 | **William B. Irvine** |
-| [**Sapiens**](https://www.goodreads.com/book/show/23692271) | 2011 | **Yuval Noah Harari** |
-| [**Zealot**](https://www.goodreads.com/book/show/17568801) | 2013 | **Reza Aslan** |
-| [**Origin Story**](https://www.goodreads.com/book/show/36204285) | 2018 | **David Christian** |
-| [**The Stoic Challenge**](https://www.goodreads.com/book/show/43726564) | 2019 | **William B. Irvine** |
-| [**The Socratic Method**](https://www.goodreads.com/book/show/57185177) | 2021 | **Ward Farnsworth** |
-| [**How to Be Perfect**](https://www.goodreads.com/book/show/58484901) | 2022 | **Michael Schur** |
-| [**How to Survive the Modern World**](https://www.goodreads.com/book/show/59228581) | 2022 | **Alain de Botton** |
+| [Tao Te Ching](https://www.goodreads.com/book/show/41150280) | c. 600 BC | Laozi / Lao Tzu (traditionally) |
+| [Meditations](https://www.goodreads.com/book/show/10429637) | 180 | Marcus Aurelius |
+| [Benjamin Franklin: Autobiography](https://www.goodreads.com/book/show/52309) | 1791 | Benjamin Franklin |
+| [The Story of a Soul](https://www.goodreads.com/book/show/439945) | 1898 | Thérèse of Lisieux |
+| [The Story of My Life](https://www.goodreads.com/book/show/51918) | 1902 | Helen Keller |
+| [Man's Search for Meaning](https://www.goodreads.com/book/show/59929594) | 1946 | Viktor Frankl |
+| [Finite and Infinite Games](https://www.goodreads.com/book/show/16117440) | 1986 | James P. Carse |
+| [A Guide to the Good Life](https://www.goodreads.com/book/show/5617966) | 2008 | William B. Irvine |
+| [Sapiens](https://www.goodreads.com/book/show/23692271) | 2011 | Yuval Noah Harari |
+| [Zealot](https://www.goodreads.com/book/show/17568801) | 2013 | Reza Aslan |
+| [Origin Story](https://www.goodreads.com/book/show/36204285) | 2018 | David Christian |
+| [The Stoic Challenge](https://www.goodreads.com/book/show/43726564) | 2019 | William B. Irvine |
+| [The Socratic Method](https://www.goodreads.com/book/show/57185177) | 2021 | Ward Farnsworth |
+| [How to Be Perfect](https://www.goodreads.com/book/show/58484901) | 2022 | Michael Schur |
+| [How to Survive the Modern World](https://www.goodreads.com/book/show/59228581) | 2022 | Alain de Botton |
 
 ## 2. Extraordinary Lives & Memoir
 
 | Book | Year | Author |
 |---|---|---|
-| [**Pimp**](https://www.goodreads.com/book/show/108713) | 1967 | **Iceberg Slim** |
-| [**Surely You're Joking, Mr. Feynman!**](https://www.goodreads.com/book/show/35167685) | 1985 | **Richard Feynman** |
-| [**The Year of Magical Thinking**](https://www.goodreads.com/book/show/7815) | 2005 | **Joan Didion** |
-| [**What I Talk About When I Talk About Running**](https://www.goodreads.com/book/show/2195464) | 2008 | **Haruki Murakami** |
-| [**Far From the Tree**](https://www.goodreads.com/book/show/13547504) | 2012 | **Andrew Solomon** |
-| [**How to Fail at Almost Everything and Still Win Big**](https://www.goodreads.com/book/show/17859574) | 2013 | **Scott Adams** |
-| [**Hillbilly Elegy**](https://www.goodreads.com/book/show/27161156) | 2016 | **J.D. Vance** |
-| [**Can't Hurt Me**](https://www.goodreads.com/book/show/41721428) | 2018 | **David Goggins** |
-| [**Educated**](https://www.goodreads.com/book/show/35133922) | 2018 | **Tara Westover** |
-| [**Between Two Kingdoms**](https://www.goodreads.com/book/show/50743767) | 2021 | **Suleika Jaouad** |
-| [**The Message**](https://www.goodreads.com/book/show/210943364) | 2023 | **Ta-Nehisi Coates** |
+| [Pimp](https://www.goodreads.com/book/show/108713) | 1967 | Iceberg Slim |
+| [Surely You're Joking, Mr. Feynman!](https://www.goodreads.com/book/show/35167685) | 1985 | Richard Feynman |
+| [The Year of Magical Thinking](https://www.goodreads.com/book/show/7815) | 2005 | Joan Didion |
+| [What I Talk About When I Talk About Running](https://www.goodreads.com/book/show/2195464) | 2008 | Haruki Murakami |
+| [Far From the Tree](https://www.goodreads.com/book/show/13547504) | 2012 | Andrew Solomon |
+| [How to Fail at Almost Everything and Still Win Big](https://www.goodreads.com/book/show/17859574) | 2013 | Scott Adams |
+| [Hillbilly Elegy](https://www.goodreads.com/book/show/27161156) | 2016 | J.D. Vance |
+| [Can't Hurt Me](https://www.goodreads.com/book/show/41721428) | 2018 | David Goggins |
+| [Educated](https://www.goodreads.com/book/show/35133922) | 2018 | Tara Westover |
+| [Between Two Kingdoms](https://www.goodreads.com/book/show/50743767) | 2021 | Suleika Jaouad |
+| [The Message](https://www.goodreads.com/book/show/210943364) | 2023 | Ta-Nehisi Coates |
 
 ## 3. Psychology, Happiness & Human Behaviour
 
 | Book | Year | Author(s) |
 |---|---|---|
-| [**Stumbling on Happiness**](https://www.goodreads.com/book/show/56627) | 2006 | **Daniel Gilbert** |
-| [**The Happiness Hypothesis**](https://www.goodreads.com/book/show/96884) | 2006 | **Jonathan Haidt** |
-| [**The Shallows**](https://www.goodreads.com/book/show/45894067) | 2010 | **Nicholas Carr** |
-| [**Give and Take**](https://www.goodreads.com/book/show/16158498) | 2013 | **Adam Grant** |
-| [**Achieve Your Potential with Positive Psychology**](https://www.goodreads.com/book/show/21329621) | 2014 | **Tim LeBon** |
-| [**The Body Keeps the Score**](https://www.goodreads.com/book/show/18693771) | 2014 | **Bessel van der Kolk** |
-| [**Stop the Fight!**](https://www.goodreads.com/book/show/24944966) | 2015 | **Michelle Brody** |
-| [**Irresistible**](https://www.goodreads.com/book/show/30962055) | 2017 | **Adam Alter** |
-| [**The Coddling of the American Mind**](https://www.goodreads.com/book/show/36556202) | 2018 | **Greg Lukianoff & Jonathan Haidt** |
-| [**The Scout Mindset**](https://www.goodreads.com/book/show/42041926) | 2021 | **Julia Galef** |
-| [**Dopamine Nation**](https://www.goodreads.com/book/show/55723020) | 2021 | **Anna Lembke** |
-| [**Stolen Focus**](https://www.goodreads.com/book/show/57933306) | 2022 | **Johann Hari** |
-| [**The Anxious Generation**](https://www.goodreads.com/book/show/171681821) | 2024 | **Jonathan Haidt** |
+| [Stumbling on Happiness](https://www.goodreads.com/book/show/56627) | 2006 | Daniel Gilbert |
+| [The Happiness Hypothesis](https://www.goodreads.com/book/show/96884) | 2006 | Jonathan Haidt |
+| [The Shallows](https://www.goodreads.com/book/show/45894067) | 2010 | Nicholas Carr |
+| [Give and Take](https://www.goodreads.com/book/show/16158498) | 2013 | Adam Grant |
+| [Achieve Your Potential with Positive Psychology](https://www.goodreads.com/book/show/21329621) | 2014 | Tim LeBon |
+| [The Body Keeps the Score](https://www.goodreads.com/book/show/18693771) | 2014 | Bessel van der Kolk |
+| [Stop the Fight!](https://www.goodreads.com/book/show/24944966) | 2015 | Michelle Brody |
+| [Irresistible](https://www.goodreads.com/book/show/30962055) | 2017 | Adam Alter |
+| [The Coddling of the American Mind](https://www.goodreads.com/book/show/36556202) | 2018 | Greg Lukianoff & Jonathan Haidt |
+| [The Scout Mindset](https://www.goodreads.com/book/show/42041926) | 2021 | Julia Galef |
+| [Dopamine Nation](https://www.goodreads.com/book/show/55723020) | 2021 | Anna Lembke |
+| [Stolen Focus](https://www.goodreads.com/book/show/57933306) | 2022 | Johann Hari |
+| [The Anxious Generation](https://www.goodreads.com/book/show/171681821) | 2024 | Jonathan Haidt |
 
 ## 4. Attention, Productivity & Personal Systems
 
 | Book | Year | Author |
 |---|---|---|
-| [**Getting Things Done**](https://www.goodreads.com/book/show/1633) | 2001 | **David Allen** |
-| [**Tidying Up**](https://www.goodreads.com/book/show/22318578) | 2011 | **Marie Kondo** |
-| [**The Miracle Morning**](https://www.goodreads.com/book/show/17166225) | 2012 | **Hal Elrod** |
-| [**Better Than Before**](https://www.goodreads.com/book/show/22889767) | 2015 | **Gretchen Rubin** |
-| [**The Bullet Journal Method**](https://www.goodreads.com/book/show/39071691) | 2018 | **Ryder Carroll** |
-| [**Atomic Habits**](https://www.goodreads.com/book/show/40121378) | 2018 | **James Clear** |
-| [**Digital Minimalism**](https://www.goodreads.com/book/show/40672036) | 2019 | **Cal Newport** |
-| [**Four Thousand Weeks**](https://www.goodreads.com/book/show/55717229) | 2021 | **Oliver Burkeman** |
-| [**From Strength to Strength**](https://www.goodreads.com/book/show/58100575) | 2022 | **Arthur Brooks** |
-| [**Slow Productivity**](https://www.goodreads.com/book/show/197773418) | 2024 | **Cal Newport** |
+| [Getting Things Done](https://www.goodreads.com/book/show/1633) | 2001 | David Allen |
+| [Tidying Up](https://www.goodreads.com/book/show/22318578) | 2011 | Marie Kondo |
+| [The Miracle Morning](https://www.goodreads.com/book/show/17166225) | 2012 | Hal Elrod |
+| [Better Than Before](https://www.goodreads.com/book/show/22889767) | 2015 | Gretchen Rubin |
+| [The Bullet Journal Method](https://www.goodreads.com/book/show/39071691) | 2018 | Ryder Carroll |
+| [Atomic Habits](https://www.goodreads.com/book/show/40121378) | 2018 | James Clear |
+| [Digital Minimalism](https://www.goodreads.com/book/show/40672036) | 2019 | Cal Newport |
+| [Four Thousand Weeks](https://www.goodreads.com/book/show/55717229) | 2021 | Oliver Burkeman |
+| [From Strength to Strength](https://www.goodreads.com/book/show/58100575) | 2022 | Arthur Brooks |
+| [Slow Productivity](https://www.goodreads.com/book/show/197773418) | 2024 | Cal Newport |
 
 ## 5. Money, Capitalism & Society
 
 | Book | Year | Author |
 |---|---|---|
-| [**Moneyball**](https://www.goodreads.com/book/show/1301) | 2003 | **Michael Lewis** |
-| [**Affluenza**](https://www.goodreads.com/book/show/48830) | 2007 | **Oliver James** |
-| [**The Selfish Capitalist**](https://www.goodreads.com/book/show/2485371) | 2008 | **Oliver James** |
-| [**Pound Foolish**](https://www.goodreads.com/book/show/13542612) | 2012 | **Helaine Olen** |
-| [**Democracy Needs Religion**](https://www.goodreads.com/book/show/62235380) | 2022 | **Yoram Hazony** |
-| [**The Trading Game**](https://www.goodreads.com/book/show/188543465) | 2024 | **Gary Stevenson** |
-| [**The Certainty Illusion**](https://www.goodreads.com/book/show/213045545) | 2025 | **Timothy Caulfield** |
+| [Moneyball](https://www.goodreads.com/book/show/1301) | 2003 | Michael Lewis |
+| [Affluenza](https://www.goodreads.com/book/show/48830) | 2007 | Oliver James |
+| [The Selfish Capitalist](https://www.goodreads.com/book/show/2485371) | 2008 | Oliver James |
+| [Pound Foolish](https://www.goodreads.com/book/show/13542612) | 2012 | Helaine Olen |
+| [Democracy Needs Religion](https://www.goodreads.com/book/show/62235380) | 2022 | Yoram Hazony |
+| [The Trading Game](https://www.goodreads.com/book/show/188543465) | 2024 | Gary Stevenson |
+| [The Certainty Illusion](https://www.goodreads.com/book/show/213045545) | 2025 | Timothy Caulfield |
 
 ## 6. Design, Mathematics & Visual Thinking
 
 | Book | Year | Author |
 |---|---|---|
-| [**A Pattern Language**](https://www.goodreads.com/book/show/79766) | 1977 | **Christopher Alexander et al.** |
-| [**The Visual Display of Quantitative Information**](https://www.goodreads.com/book/show/17744) | 1983 | **Edward Tufte** |
-| [**The Design of Everyday Things**](https://www.goodreads.com/book/show/126691839) | 1988 | **Don Norman** |
-| [**Envisioning Information**](https://www.goodreads.com/book/show/17745) | 1990 | **Edward Tufte** |
-| [**Visual Explanations**](https://www.goodreads.com/book/show/17746) | 1997 | **Edward Tufte** |
-| [**Don't Make Me Think**](https://www.goodreads.com/book/show/18197267) | 2000 | **Steve Krug** |
-| [**Beautiful Evidence**](https://www.goodreads.com/book/show/17743) | 2006 | **Edward Tufte** |
-| [**Arithmetic**](https://www.goodreads.com/book/show/34758216) | 2017 | **Paul Lockhart** |
-| [**Building the Cycling City**](https://www.goodreads.com/book/show/39858764) | 2018 | **Chris Bruntlett & Melissa Bruntlett** |
+| [A Pattern Language](https://www.goodreads.com/book/show/79766) | 1977 | Christopher Alexander et al. |
+| [The Visual Display of Quantitative Information](https://www.goodreads.com/book/show/17744) | 1983 | Edward Tufte |
+| [The Design of Everyday Things](https://www.goodreads.com/book/show/126691839) | 1988 | Don Norman |
+| [Envisioning Information](https://www.goodreads.com/book/show/17745) | 1990 | Edward Tufte |
+| [Visual Explanations](https://www.goodreads.com/book/show/17746) | 1997 | Edward Tufte |
+| [Don't Make Me Think](https://www.goodreads.com/book/show/18197267) | 2000 | Steve Krug |
+| [Beautiful Evidence](https://www.goodreads.com/book/show/17743) | 2006 | Edward Tufte |
+| [Arithmetic](https://www.goodreads.com/book/show/34758216) | 2017 | Paul Lockhart |
+| [Building the Cycling City](https://www.goodreads.com/book/show/39858764) | 2018 | Chris Bruntlett & Melissa Bruntlett |
 
 ## 7. Health, Body & Medicine
 
 | Book | Year | Author |
 |---|---|---|
-| [**The Road Less Traveled**](https://www.goodreads.com/book/show/347852) | 1978 | **M. Scott Peck** |
-| [**The Developing Mind**](https://www.goodreads.com/book/show/403028) | 1999 | **Daniel J. Siegel** |
-| [**When the Body Says No**](https://www.goodreads.com/book/show/3157845) | 2003 | **Gabor Maté** |
-| [**The China Study**](https://www.goodreads.com/book/show/178788) | 2004 | **T. Colin Campbell & Thomas M. Campbell II** |
-| [**In the Realm of Hungry Ghosts**](https://www.goodreads.com/book/show/617702) | 2007 | **Gabor Maté** |
-| [**In Defense of Food**](https://www.goodreads.com/book/show/315425) | 2008 | **Michael Pollan** |
-| [**Becoming a Supple Leopard**](https://www.goodreads.com/book/show/13594266) | 2013 | **Kelly Starrett** |
-| [**How Not to Die**](https://www.goodreads.com/book/show/25663961) | 2015 | **Michael Greger** |
-| [**Deskbound**](https://www.goodreads.com/book/show/22557522) | 2015 | **Kelly Starrett** |
-| [**Why We Sleep**](https://www.goodreads.com/book/show/34466963) | 2017 | **Matthew Walker** |
-| [**The Time-Saver's Workout**](https://www.goodreads.com/book/show/40036630) | 2019 | **John Little** |
-| [**The Ageless Brain**](https://www.goodreads.com/book/show/212070084) | 2025 | **Dale Bredesen** |
+| [The Road Less Traveled](https://www.goodreads.com/book/show/347852) | 1978 | M. Scott Peck |
+| [The Developing Mind](https://www.goodreads.com/book/show/403028) | 1999 | Daniel J. Siegel |
+| [When the Body Says No](https://www.goodreads.com/book/show/3157845) | 2003 | Gabor Maté |
+| [The China Study](https://www.goodreads.com/book/show/178788) | 2004 | T. Colin Campbell & Thomas M. Campbell II |
+| [In the Realm of Hungry Ghosts](https://www.goodreads.com/book/show/617702) | 2007 | Gabor Maté |
+| [In Defense of Food](https://www.goodreads.com/book/show/315425) | 2008 | Michael Pollan |
+| [Becoming a Supple Leopard](https://www.goodreads.com/book/show/13594266) | 2013 | Kelly Starrett |
+| [How Not to Die](https://www.goodreads.com/book/show/25663961) | 2015 | Michael Greger |
+| [Deskbound](https://www.goodreads.com/book/show/22557522) | 2015 | Kelly Starrett |
+| [Why We Sleep](https://www.goodreads.com/book/show/34466963) | 2017 | Matthew Walker |
+| [The Time-Saver's Workout](https://www.goodreads.com/book/show/40036630) | 2019 | John Little |
+| [The Ageless Brain](https://www.goodreads.com/book/show/212070084) | 2025 | Dale Bredesen |
 
 ## 8. Evolution & Human Nature
 
 | Book | Year | Author |
 |---|---|---|
-| [**The Red Queen**](https://www.goodreads.com/book/show/16176) | 1993 | **Matt Ridley** |
-| [**The Moral Animal**](https://www.goodreads.com/book/show/681941) | 1994 | **Robert Wright** |
-| [**Sperm Wars**](https://www.goodreads.com/book/show/197073) | 1996 | **Robin Baker** |
-| [**The Handicap Principle**](https://www.goodreads.com/book/show/885547) | 1997 | **Amotz Zahavi & Avishag Zahavi** |
-| [**The Robot's Rebellion**](https://www.goodreads.com/book/show/700096) | 2004 | **Keith Stanovich** |
+| [The Red Queen](https://www.goodreads.com/book/show/16176) | 1993 | Matt Ridley |
+| [The Moral Animal](https://www.goodreads.com/book/show/681941) | 1994 | Robert Wright |
+| [Sperm Wars](https://www.goodreads.com/book/show/197073) | 1996 | Robin Baker |
+| [The Handicap Principle](https://www.goodreads.com/book/show/885547) | 1997 | Amotz Zahavi & Avishag Zahavi |
+| [The Robot's Rebellion](https://www.goodreads.com/book/show/700096) | 2004 | Keith Stanovich |
 
 ## 9. Writing, Communication & Leadership
 
 | Book | Year | Author |
 |---|---|---|
-| [**The Elements of Style**](https://www.goodreads.com/book/show/33514) | 1918 | **William Strunk Jr. & E.B. White** |
-| [**Words in Context**](https://www.goodreads.com/book/show/277978) | 1973 | **Takao Suzuki**, trans. **Akira Miura** |
-| [**On Writing Well**](https://www.goodreads.com/book/show/53343) | 1976 | **William Zinsser** |
-| [**The One Minute Manager**](https://www.goodreads.com/book/show/763362) | 1981 | **Ken Blanchard & Spencer Johnson** |
-| [**The Responsibility Virus**](https://www.goodreads.com/book/show/255656) | 1990 | **Roger L. Martin** |
-| [**Manager's Guide to Business Writing**](https://www.goodreads.com/book/show/13029664) | 1998 | **Suzanne D. Sparks FitzGerald** |
-| [**Extreme Programming Explained**](https://www.goodreads.com/book/show/67833) | 1999 | **Kent Beck** |
-| [**The Five Dysfunctions of a Team**](https://www.goodreads.com/book/show/21343) | 2002 | **Patrick Lencioni** |
-| [**Made to Stick**](https://www.goodreads.com/book/show/69242) | 2006 | **Chip Heath & Dan Heath** |
-| [**10 Steps to Successful Business Writing**](https://www.goodreads.com/book/show/36667397) | 2008 | **Jack E. Appleman** |
-| [**Words That Work in Business**](https://www.goodreads.com/book/show/8720445) | 2010 | **Ike Lasater & Julie Stiles** |
-| [**Rework**](https://www.goodreads.com/book/show/6732019) | 2010 | **Jason Fried & David Heinemeier Hansson** |
-| [**Good Strategy / Bad Strategy**](https://www.goodreads.com/book/show/11721966) | 2011 | **Richard Rumelt** |
-| [**The Lean Startup**](https://www.goodreads.com/book/show/10127019) | 2011 | **Eric Ries** |
-| [**Remote**](https://www.goodreads.com/book/show/17316682) | 2013 | **Jason Fried & David Heinemeier Hansson** |
-| [**Extreme Ownership**](https://www.goodreads.com/book/show/23848190) | 2015 | **Jocko Willink & Leif Babin** |
-| [**Illuminate**](https://www.goodreads.com/book/show/25733618) | 2016 | **Nancy Duarte & Patti Sanchez** |
-| [**It Doesn't Have to Be Crazy at Work**](https://www.goodreads.com/book/show/38900866) | 2018 | **Jason Fried & David Heinemeier Hansson** |
-| [**Writing to Persuade**](https://www.goodreads.com/book/show/41817516) | 2019 | **Trish Hall** |
-| [**Nine Lies About Work**](https://www.goodreads.com/book/show/40086702) | 2019 | **Marcus Buckingham & Ashley Goodall** |
-| [**A Swim in a Pond in the Rain**](https://www.goodreads.com/book/show/53487237) | 2021 | **George Saunders** |
-| [**A World Without Email**](https://www.goodreads.com/book/show/54326146) | 2021 | **Cal Newport** |
+| [The Elements of Style](https://www.goodreads.com/book/show/33514) | 1918 | William Strunk Jr. & E.B. White |
+| [Words in Context](https://www.goodreads.com/book/show/277978) | 1973 | Takao Suzuki, trans. Akira Miura |
+| [On Writing Well](https://www.goodreads.com/book/show/53343) | 1976 | William Zinsser |
+| [The One Minute Manager](https://www.goodreads.com/book/show/763362) | 1981 | Ken Blanchard & Spencer Johnson |
+| [The Responsibility Virus](https://www.goodreads.com/book/show/255656) | 1990 | Roger L. Martin |
+| [Manager's Guide to Business Writing](https://www.goodreads.com/book/show/13029664) | 1998 | Suzanne D. Sparks FitzGerald |
+| [Extreme Programming Explained](https://www.goodreads.com/book/show/67833) | 1999 | Kent Beck |
+| [The Five Dysfunctions of a Team](https://www.goodreads.com/book/show/21343) | 2002 | Patrick Lencioni |
+| [Made to Stick](https://www.goodreads.com/book/show/69242) | 2006 | Chip Heath & Dan Heath |
+| [10 Steps to Successful Business Writing](https://www.goodreads.com/book/show/36667397) | 2008 | Jack E. Appleman |
+| [Words That Work in Business](https://www.goodreads.com/book/show/8720445) | 2010 | Ike Lasater & Julie Stiles |
+| [Rework](https://www.goodreads.com/book/show/6732019) | 2010 | Jason Fried & David Heinemeier Hansson |
+| [Good Strategy / Bad Strategy](https://www.goodreads.com/book/show/11721966) | 2011 | Richard Rumelt |
+| [The Lean Startup](https://www.goodreads.com/book/show/10127019) | 2011 | Eric Ries |
+| [Remote](https://www.goodreads.com/book/show/17316682) | 2013 | Jason Fried & David Heinemeier Hansson |
+| [Extreme Ownership](https://www.goodreads.com/book/show/23848190) | 2015 | Jocko Willink & Leif Babin |
+| [Illuminate](https://www.goodreads.com/book/show/25733618) | 2016 | Nancy Duarte & Patti Sanchez |
+| [It Doesn't Have to Be Crazy at Work](https://www.goodreads.com/book/show/38900866) | 2018 | Jason Fried & David Heinemeier Hansson |
+| [Writing to Persuade](https://www.goodreads.com/book/show/41817516) | 2019 | Trish Hall |
+| [Nine Lies About Work](https://www.goodreads.com/book/show/40086702) | 2019 | Marcus Buckingham & Ashley Goodall |
+| [A Swim in a Pond in the Rain](https://www.goodreads.com/book/show/53487237) | 2021 | George Saunders |
+| [A World Without Email](https://www.goodreads.com/book/show/54326146) | 2021 | Cal Newport |
 
 ## 10. Reading & Education
 
 | Book | Year | Author |
 |---|---|---|
-| [**The Continuum Concept**](https://www.goodreads.com/book/show/331046) | 1975 | **Jean Liedloff** |
-| [**The Read-Aloud Handbook**](https://www.goodreads.com/book/show/11089) | 1982 | **Jim Trelease** |
-| [**Mindset**](https://www.goodreads.com/book/show/40745) | 2006 | **Carol Dweck** |
-| [**Igniting a Passion for Reading**](https://www.goodreads.com/book/show/6798354) | 2009 | **Steven Layne** |
-| [**How to Raise a Wild Child**](https://www.goodreads.com/book/show/22749747) | 2015 | **Scott D. Sampson** |
-| [**Let Them Eat Dirt**](https://www.goodreads.com/book/show/29467161) | 2016 | **Brett Finlay & Marie-Claire Arrieta** |
-| [**Grit**](https://www.goodreads.com/book/show/27213329) | 2016 | **Angela Duckworth** |
-| [**The Read-Aloud Family**](https://www.goodreads.com/book/show/36575805) | 2018 | **Sarah Mackenzie** |
-| [**Good Inside**](https://www.goodreads.com/book/show/59627738) | 2022 | **Becky Kennedy** |
+| [The Continuum Concept](https://www.goodreads.com/book/show/331046) | 1975 | Jean Liedloff |
+| [The Read-Aloud Handbook](https://www.goodreads.com/book/show/11089) | 1982 | Jim Trelease |
+| [Mindset](https://www.goodreads.com/book/show/40745) | 2006 | Carol Dweck |
+| [Igniting a Passion for Reading](https://www.goodreads.com/book/show/6798354) | 2009 | Steven Layne |
+| [How to Raise a Wild Child](https://www.goodreads.com/book/show/22749747) | 2015 | Scott D. Sampson |
+| [Let Them Eat Dirt](https://www.goodreads.com/book/show/29467161) | 2016 | Brett Finlay & Marie-Claire Arrieta |
+| [Grit](https://www.goodreads.com/book/show/27213329) | 2016 | Angela Duckworth |
+| [The Read-Aloud Family](https://www.goodreads.com/book/show/36575805) | 2018 | Sarah Mackenzie |
+| [Good Inside](https://www.goodreads.com/book/show/59627738) | 2022 | Becky Kennedy |
 
 ## 11. Literature
 
 | Book | Year | Author |
 |---|---|---|
-| [**Pride and Prejudice**](https://www.goodreads.com/book/show/56969366) | 1813 | **Jane Austen** |
-| [**Mansfield Park**](https://www.goodreads.com/book/show/45032) | 1814 | **Jane Austen** |
-| [**Jane Eyre**](https://www.goodreads.com/book/show/24493738) | 1847 | **Charlotte Brontë** |
-| [**Middlemarch**](https://www.goodreads.com/book/show/11451284) | 1871 | **George Eliot** |
-| [**Lady Chatterley's Lover**](https://www.goodreads.com/book/show/32049) | 1928 | **D.H. Lawrence** |
-| [**The Little Prince**](https://www.goodreads.com/book/show/157993) | 1943 | **Antoine de Saint-Exupéry** |
-| [**Jonathan Livingston Seagull**](https://www.goodreads.com/book/show/414888) | 1970 | **Richard Bach** |
-| [**Possession**](https://www.goodreads.com/book/show/51971564) | 1990 | **A.S. Byatt** |
-| [**The Wind-Up Bird Chronicle**](https://www.goodreads.com/book/show/40099883) | 1994 | **Haruki Murakami** |
-| [**Foster**](https://www.goodreads.com/book/show/61022861) | 2010 | **Claire Keegan** |
-| [**The Seven Deaths of Evelyn Hardcastle**](https://www.goodreads.com/book/show/35967101) | 2018 | **Stuart Turton** |
-| [**The House in the Cerulean Sea**](https://www.goodreads.com/book/show/45047384) | 2020 | **TJ Klune** |
-| [**Small Things Like These**](https://www.goodreads.com/book/show/58662236) | 2021 | **Claire Keegan** |
-| [**Whalefall**](https://www.goodreads.com/book/show/62919162) | 2023 | **Daniel Kraus** |
+| [Pride and Prejudice](https://www.goodreads.com/book/show/56969366) | 1813 | Jane Austen |
+| [Mansfield Park](https://www.goodreads.com/book/show/45032) | 1814 | Jane Austen |
+| [Jane Eyre](https://www.goodreads.com/book/show/24493738) | 1847 | Charlotte Brontë |
+| [Middlemarch](https://www.goodreads.com/book/show/11451284) | 1871 | George Eliot |
+| [Lady Chatterley's Lover](https://www.goodreads.com/book/show/32049) | 1928 | D.H. Lawrence |
+| [The Little Prince](https://www.goodreads.com/book/show/157993) | 1943 | Antoine de Saint-Exupéry |
+| [Jonathan Livingston Seagull](https://www.goodreads.com/book/show/414888) | 1970 | Richard Bach |
+| [Possession](https://www.goodreads.com/book/show/51971564) | 1990 | A.S. Byatt |
+| [The Wind-Up Bird Chronicle](https://www.goodreads.com/book/show/40099883) | 1994 | Haruki Murakami |
+| [Foster](https://www.goodreads.com/book/show/61022861) | 2010 | Claire Keegan |
+| [The Seven Deaths of Evelyn Hardcastle](https://www.goodreads.com/book/show/35967101) | 2018 | Stuart Turton |
+| [The House in the Cerulean Sea](https://www.goodreads.com/book/show/45047384) | 2020 | TJ Klune |
+| [Small Things Like These](https://www.goodreads.com/book/show/58662236) | 2021 | Claire Keegan |
+| [Whalefall](https://www.goodreads.com/book/show/62919162) | 2023 | Daniel Kraus |
 
 ## 12. Fantasy
 
 | Book | Year | Author |
 |---|---|---|
-| [**The Gormenghast Novels**](https://www.goodreads.com/book/show/39058) | 1959 | **Mervyn Peake** |
-| [**The Earthsea Trilogy**](https://www.goodreads.com/book/show/22093479) | 1968 | **Ursula K. Le Guin** |
-| [**The Witcher**](https://www.goodreads.com/book/show/52583690) | 1990 | **Andrzej Sapkowski** |
-| [**The Name of the Wind**](https://www.goodreads.com/book/show/186074) | 2007 | **Patrick Rothfuss** |
-| [**The Mistborn Trilogy**](https://www.goodreads.com/book/show/6604209) | 2009 | **Brandon Sanderson** |
-| [**The Way of Kings**](https://www.goodreads.com/book/show/7235533) | 2010 | **Brandon Sanderson** |
-| [**The Emperor's Soul**](https://www.goodreads.com/book/show/13578175) | 2012 | **Brandon Sanderson** |
-| [**Uprooted**](https://www.goodreads.com/book/show/22544764) | 2015 | **Naomi Novik** |
-| [**Chronicle of the Unhewn Throne Trilogy**](https://www.goodreads.com/book/show/33286244) | 2016 | **Brian Staveley** |
+| [The Gormenghast Novels](https://www.goodreads.com/book/show/39058) | 1959 | Mervyn Peake |
+| [The Earthsea Trilogy](https://www.goodreads.com/book/show/22093479) | 1968 | Ursula K. Le Guin |
+| [The Witcher](https://www.goodreads.com/book/show/52583690) | 1990 | Andrzej Sapkowski |
+| [The Name of the Wind](https://www.goodreads.com/book/show/186074) | 2007 | Patrick Rothfuss |
+| [The Mistborn Trilogy](https://www.goodreads.com/book/show/6604209) | 2009 | Brandon Sanderson |
+| [The Way of Kings](https://www.goodreads.com/book/show/7235533) | 2010 | Brandon Sanderson |
+| [The Emperor's Soul](https://www.goodreads.com/book/show/13578175) | 2012 | Brandon Sanderson |
+| [Uprooted](https://www.goodreads.com/book/show/22544764) | 2015 | Naomi Novik |
+| [Chronicle of the Unhewn Throne Trilogy](https://www.goodreads.com/book/show/33286244) | 2016 | Brian Staveley |
 
 ## 13. Science Fiction
 
 | Book | Year | Author |
 |---|---|---|
-| [**I, Robot**](https://www.goodreads.com/book/show/41804) | 1950 | **Isaac Asimov** |
-| [**More Than Human**](https://www.goodreads.com/book/show/541024) | 1953 | **Theodore Sturgeon** |
-| [**The Foundation Trilogy**](https://www.goodreads.com/book/show/46654) | 1953 | **Isaac Asimov** |
-| [**The Dune Trilogy**](https://www.goodreads.com/book/show/53764) | 1965 | **Frank Herbert** |
-| [**Ender's Game**](https://www.goodreads.com/book/show/20337943) | 1985 | **Orson Scott Card** |
-| [**The Diamond Age**](https://www.goodreads.com/book/show/1056946) | 1995 | **Neal Stephenson** |
-| [**Stories of Your Life and Others**](https://www.goodreads.com/book/show/729760) | 2002 | **Ted Chiang** |
-| [**Anathem**](https://www.goodreads.com/book/show/2845024) | 2008 | **Neal Stephenson** |
-| [**Ready Player One**](https://www.goodreads.com/book/show/9969571) | 2011 | **Ernest Cline** |
-| [**The Three-Body Trilogy**](https://www.goodreads.com/book/show/48838110) | 2012 | **Liu Cixin** |
-| [**Wool**](https://www.goodreads.com/book/show/51852482) | 2012 | **Hugh Howey** |
-| [**Red Rising Trilogy**](https://www.goodreads.com/book/show/40238675) | 2014 | **Pierce Brown** |
-| [**Children of Time**](https://www.goodreads.com/book/show/25499718) | 2015 | **Adrian Tchaikovsky** |
-| [**Dark Matter**](https://www.goodreads.com/book/show/27833670) | 2016 | **Blake Crouch** |
-| [**Bobiverse Trilogy**](https://www.goodreads.com/book/show/41429774) | 2018 | **Dennis E. Taylor** |
-| [**Exhalation**](https://www.goodreads.com/book/show/52222275) | 2019 | **Ted Chiang** |
-| [**The Murderbot Diaries**](https://www.goodreads.com/book/show/53427947) | 2019 | **Martha Wells** |
-| [**To Sleep in a Sea of Stars**](https://www.goodreads.com/book/show/48829708) | 2020 | **Christopher Paolini** |
-| [**Project Hail Mary**](https://www.goodreads.com/book/show/54493401) | 2021 | **Andy Weir** |
-| [**Elder Race**](https://www.goodreads.com/book/show/50663055) | 2021 | **Adrian Tchaikovsky** |
+| [I, Robot](https://www.goodreads.com/book/show/41804) | 1950 | Isaac Asimov |
+| [More Than Human](https://www.goodreads.com/book/show/541024) | 1953 | Theodore Sturgeon |
+| [The Foundation Trilogy](https://www.goodreads.com/book/show/46654) | 1953 | Isaac Asimov |
+| [The Dune Trilogy](https://www.goodreads.com/book/show/53764) | 1965 | Frank Herbert |
+| [Ender's Game](https://www.goodreads.com/book/show/20337943) | 1985 | Orson Scott Card |
+| [The Diamond Age](https://www.goodreads.com/book/show/1056946) | 1995 | Neal Stephenson |
+| [Stories of Your Life and Others](https://www.goodreads.com/book/show/729760) | 2002 | Ted Chiang |
+| [Anathem](https://www.goodreads.com/book/show/2845024) | 2008 | Neal Stephenson |
+| [Ready Player One](https://www.goodreads.com/book/show/9969571) | 2011 | Ernest Cline |
+| [The Three-Body Trilogy](https://www.goodreads.com/book/show/48838110) | 2012 | Liu Cixin |
+| [Wool](https://www.goodreads.com/book/show/51852482) | 2012 | Hugh Howey |
+| [Red Rising Trilogy](https://www.goodreads.com/book/show/40238675) | 2014 | Pierce Brown |
+| [Children of Time](https://www.goodreads.com/book/show/25499718) | 2015 | Adrian Tchaikovsky |
+| [Dark Matter](https://www.goodreads.com/book/show/27833670) | 2016 | Blake Crouch |
+| [Bobiverse Trilogy](https://www.goodreads.com/book/show/41429774) | 2018 | Dennis E. Taylor |
+| [Exhalation](https://www.goodreads.com/book/show/52222275) | 2019 | Ted Chiang |
+| [The Murderbot Diaries](https://www.goodreads.com/book/show/53427947) | 2019 | Martha Wells |
+| [To Sleep in a Sea of Stars](https://www.goodreads.com/book/show/48829708) | 2020 | Christopher Paolini |
+| [Project Hail Mary](https://www.goodreads.com/book/show/54493401) | 2021 | Andy Weir |
+| [Elder Race](https://www.goodreads.com/book/show/50663055) | 2021 | Adrian Tchaikovsky |
