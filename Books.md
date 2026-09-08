@@ -1,43 +1,31 @@
-## 1. Philosophy / meaning
-
+## 1. Cosmos & Civilization
 | Book | Year | Author |
 |---|---|---|
-| [Tao Te Ching](https://www.goodreads.com/book/show/41150280) | c. 600 BC | Lao Tzu |
-| [Meditations](https://www.goodreads.com/book/show/10429637) | 180 | Marcus Aurelius |
-| [Man's Search for Meaning](https://www.goodreads.com/book/show/59929594) | 1946 | Viktor Frankl |
-| [Finite and Infinite Games](https://www.goodreads.com/book/show/16117440) | 1986 | James P. Carse |
-| [A Guide to the Good Life](https://www.goodreads.com/book/show/5617966) | 2008 | William B. Irvine |
-| [Sapiens](https://www.goodreads.com/book/show/23692271) | 2011 | Yuval Noah Harari |
-| [Zealot](https://www.goodreads.com/book/show/17568801) | 2013 | Reza Aslan |
 | [Origin Story](https://www.goodreads.com/book/show/36204285) | 2018 | David Christian |
-| [The Socratic Method](https://www.goodreads.com/book/show/57185177) | 2021 | Ward Farnsworth |
-| [How to Be Perfect](https://www.goodreads.com/book/show/58484901) | 2022 | Michael Schur |
-<!--
-| [Benjamin Franklin: Autobiography](https://www.goodreads.com/book/show/52309) | 1791 | Benjamin Franklin |
-| [The Story of a Soul](https://www.goodreads.com/book/show/439945) | 1898 | Thérèse of Lisieux |
-| [The Story of My Life](https://www.goodreads.com/book/show/51918) | 1902 | Helen Keller |
-| [The Stoic Challenge](https://www.goodreads.com/book/show/43726564) | 2019 | William B. Irvine |
-| [How to Survive the Modern World](https://www.goodreads.com/book/show/59228581) | 2022 | Alain de Botton |
--->
+| [Sapiens](https://www.goodreads.com/book/show/23692271) | 2011 | Yuval Noah Harari |
+| [The Structure of Scientific Revolutions](https://www.goodreads.com/book/show/61539) | 1962 | Thomas S. Kuhn |
 
-## 2. Human beings
+## 2. Human Nature
 
 | Book | Year | Author |
 |---|---|---|
-| [Influence](https://www.goodreads.com/book/show/28815) | 1984 | Robert B. Cialdini |
 | [The Red Queen](https://www.goodreads.com/book/show/16176) | 1993 | Matt Ridley |
 | [The Moral Animal](https://www.goodreads.com/book/show/681941) | 1994 | Robert Wright |
+| [Behave](https://www.goodreads.com/book/show/31170723) | 2017 | Robert S. Sapolsky |
+| [Influence](https://www.goodreads.com/book/show/28815) | 1984 | Robert B. Cialdini |
+| [Thinking, Fast and Slow](https://www.goodreads.com/book/show/11468377) | 2011 | Daniel Kahneman |
+| [The Happiness Hypothesis](https://www.goodreads.com/book/show/96884) | 2006 | Jonathan Haidt |
+| [The Righteous Mind](https://www.goodreads.com/book/show/11324722) | 2012 | Jonathan Haidt |
+| [The Scout Mindset](https://www.goodreads.com/book/show/42041926) | 2021 | Julia Galef |
+| [Dopamine Nation](https://www.goodreads.com/book/show/55723020) | 2021 | Anna Lembke |
+<!--
 | [When the Body Says No](https://www.goodreads.com/book/show/3157845) | 2003 | Gabor Maté |
 | [Stumbling on Happiness](https://www.goodreads.com/book/show/56627) | 2006 | Daniel Gilbert |
-| [The Happiness Hypothesis](https://www.goodreads.com/book/show/96884) | 2006 | Jonathan Haidt |
 | [In the Realm of Hungry Ghosts](https://www.goodreads.com/book/show/617702) | 2007 | Gabor Maté |
 | [Give and Take](https://www.goodreads.com/book/show/16158498) | 2013 | Adam Grant |
 | [The Body Keeps the Score](https://www.goodreads.com/book/show/18693771) | 2014 | Bessel van der Kolk |
-| [The Scout Mindset](https://www.goodreads.com/book/show/42041926) | 2021 | Julia Galef |
-| [Dopamine Nation](https://www.goodreads.com/book/show/55723020) | 2021 | Anna Lembke |
 | [Outlive](https://www.goodreads.com/book/show/61153739) | 2023 | Peter Attia & Bill Gifford |
 | [The Anxious Generation](https://www.goodreads.com/book/show/171681821) | 2024 | Jonathan Haidt |
-<!--
 | [Games Criminals Play](https://www.goodreads.com/book/show/156800) | 1981 | Bud Allen & Diana Bosta |
 | [The Shallows](https://www.goodreads.com/book/show/45894067) | 2010 | Nicholas Carr |
 | [Achieve Your Potential with Positive Psychology](https://www.goodreads.com/book/show/21329621) | 2014 | Tim LeBon |
@@ -47,21 +35,47 @@
 | [Stolen Focus](https://www.goodreads.com/book/show/57933306) | 2022 | Johann Hari |
 -->
 
-## 3. Systems / work / thinking
+## 3. The Good Life
+
+| Book | Year | Author |
+|---|---|---|
+| [Tao Te Ching](https://www.goodreads.com/book/show/41150280) | c. 600 BC | Lao Tzu |
+| [The Nicomachean Ethics](https://www.goodreads.com/book/show/19068) | 351 | Aristotle |
+| [Meditations](https://www.goodreads.com/book/show/10429637) | 180 | Marcus Aurelius |
+| [A Guide to the Good Life](https://www.goodreads.com/book/show/5617966) | 2008 | William B. Irvine |
+| [Man's Search for Meaning](https://www.goodreads.com/book/show/59929594) | 1946 | Viktor Frankl |
+| [Finite and Infinite Games](https://www.goodreads.com/book/show/16117440) | 1986 | James P. Carse |
+| [The Myth of Sisyphus](https://www.goodreads.com/book/show/91950) | 1942 | Albert Camus |
+| [How to Be Perfect](https://www.goodreads.com/book/show/58484901) | 2022 | Michael Schur |
+<!--
+| [Zealot](https://www.goodreads.com/book/show/17568801) | 2013 | Reza Aslan |
+| [Benjamin Franklin: Autobiography](https://www.goodreads.com/book/show/52309) | 1791 | Benjamin Franklin |
+| [The Story of a Soul](https://www.goodreads.com/book/show/439945) | 1898 | Thérèse of Lisieux |
+| [The Story of My Life](https://www.goodreads.com/book/show/51918) | 1902 | Helen Keller |
+| [The Stoic Challenge](https://www.goodreads.com/book/show/43726564) | 2019 | William B. Irvine |
+| [How to Survive the Modern World](https://www.goodreads.com/book/show/59228581) | 2022 | Alain de Botton |
+-->
+
+## 4. Thinking & Decision-Making
+
+| Book | Year | Author |
+|---|---|---|
+| [The Socratic Method](https://www.goodreads.com/book/show/57185177) | 2021 | Ward Farnsworth |
+| [Thinking in Bets](https://www.goodreads.com/book/show/35957157) | 2018 | Annie Duke |
+| [Good Strategy / Bad Strategy](https://www.goodreads.com/book/show/11721966) | 2011 | Richard Rumelt |
+| [Arithmetic](https://www.goodreads.com/book/show/34758216) | 2017 | Paul Lockhart |
+
+## 5. Work & Time
 
 | Book | Year | Author |
 |---|---|---|
 | [Extreme Programming Explained](https://www.goodreads.com/book/show/67833) | 1999 | Kent Beck |
 | [Getting Things Done](https://www.goodreads.com/book/show/1633) | 2001 | David Allen |
-| [Moneyball](https://www.goodreads.com/book/show/1301) | 2003 | Michael Lewis |
-| [Good Strategy / Bad Strategy](https://www.goodreads.com/book/show/11721966) | 2011 | Richard Rumelt |
-| [Thinking, Fast and Slow](https://www.goodreads.com/book/show/11468377) | 2011 | Daniel Kahneman |
-| [Arithmetic](https://www.goodreads.com/book/show/34758216) | 2017 | Paul Lockhart |
 | [Atomic Habits](https://www.goodreads.com/book/show/40121378) | 2018 | James Clear |
-| [Thinking in Bets](https://www.goodreads.com/book/show/35957157) | 2018 | Annie Duke |
 | [Digital Minimalism](https://www.goodreads.com/book/show/40672036) | 2019 | Cal Newport |
 | [Four Thousand Weeks](https://www.goodreads.com/book/show/55717229) | 2021 | Oliver Burkeman |
 <!--
+| [Moneyball](https://www.goodreads.com/book/show/1301) | 2003 | Michael Lewis |
 | [The Elements of Style](https://www.goodreads.com/book/show/33514) | 1918 | William Strunk Jr. & E.B. White |
 | [Words in Context](https://www.goodreads.com/book/show/277978) | 1973 | Takao Suzuki, trans. Akira Miura |
 | [The One Minute Manager](https://www.goodreads.com/book/show/763362) | 1981 | Ken Blanchard & Spencer Johnson |
@@ -82,11 +96,10 @@
 | [A World Without Email](https://www.goodreads.com/book/show/54326146) | 2021 | Cal Newport |
 -->
 
-## 4. Visual / intellectual craft
+## 6. Making & Communicating
 
 | Book | Year | Author |
 |---|---|---|
-| [In Praise of Shadows](https://www.goodreads.com/book/show/34473) | 1933 | Jun'ichirō Tanizaki |
 | [How to Read a Book](https://www.goodreads.com/book/show/567610) | 1940 | Mortimer J. Adler & Charles van Doren |
 | [On Writing Well](https://www.goodreads.com/book/show/53343) | 1976 | William Zinsser |
 | [A Pattern Language](https://www.goodreads.com/book/show/79766) | 1977 | Christopher Alexander et al. |
@@ -94,6 +107,7 @@
 | [The Visual Display of Quantitative Information](https://www.goodreads.com/book/show/17744) | 1983 | Edward Tufte |
 | [Envisioning Information](https://www.goodreads.com/book/show/17745) | 1990 | Edward Tufte |
 | [Visual Explanations](https://www.goodreads.com/book/show/17746) | 1997 | Edward Tufte |
+| [In Praise of Shadows](https://www.goodreads.com/book/show/34473) | 1933 | Jun'ichirō Tanizaki |
 | [A Swim in a Pond in the Rain](https://www.goodreads.com/book/show/53487237) | 2021 | George Saunders |
 <!--
 | [Don't Make Me Think](https://www.goodreads.com/book/show/18197267) | 2000 | Steve Krug |
