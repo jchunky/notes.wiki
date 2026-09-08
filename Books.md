@@ -9,6 +9,7 @@
 | [A Guide to the Good Life](https://www.goodreads.com/book/show/5617966) | 2008 | William B. Irvine |
 | [Origin Story](https://www.goodreads.com/book/show/36204285) | 2018 | David Christian |
 | [The Socratic Method](https://www.goodreads.com/book/show/57185177) | 2021 | Ward Farnsworth |
+
 <--
 | [Benjamin Franklin: Autobiography](https://www.goodreads.com/book/show/52309) | 1791 | Benjamin Franklin |
 | [The Story of a Soul](https://www.goodreads.com/book/show/439945) | 1898 | Thérèse of Lisieux |
