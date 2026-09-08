@@ -9,8 +9,7 @@
 | [A Guide to the Good Life](https://www.goodreads.com/book/show/5617966) | 2008 | William B. Irvine |
 | [Origin Story](https://www.goodreads.com/book/show/36204285) | 2018 | David Christian |
 | [The Socratic Method](https://www.goodreads.com/book/show/57185177) | 2021 | Ward Farnsworth |
-
-<--
+<!--
 | [Benjamin Franklin: Autobiography](https://www.goodreads.com/book/show/52309) | 1791 | Benjamin Franklin |
 | [The Story of a Soul](https://www.goodreads.com/book/show/439945) | 1898 | Thérèse of Lisieux |
 | [The Story of My Life](https://www.goodreads.com/book/show/51918) | 1902 | Helen Keller |
@@ -33,7 +32,7 @@
 | [The Scout Mindset](https://www.goodreads.com/book/show/42041926) | 2021 | Julia Galef |
 | [Dopamine Nation](https://www.goodreads.com/book/show/55723020) | 2021 | Anna Lembke |
 | [The Anxious Generation](https://www.goodreads.com/book/show/171681821) | 2024 | Jonathan Haidt |
-<--
+<!--
 | [Games Criminals Play](https://www.goodreads.com/book/show/156800) | 1981 | Bud Allen & Diana Bosta |
 | [The Shallows](https://www.goodreads.com/book/show/45894067) | 2010 | Nicholas Carr |
 | [Give and Take](https://www.goodreads.com/book/show/16158498) | 2013 | Adam Grant |
@@ -58,7 +57,7 @@
 | [Atomic Habits](https://www.goodreads.com/book/show/40121378) | 2018 | James Clear |
 | [Digital Minimalism](https://www.goodreads.com/book/show/40672036) | 2019 | Cal Newport |
 | [Four Thousand Weeks](https://www.goodreads.com/book/show/55717229) | 2021 | Oliver Burkeman |
-<--
+<!--
 | [The Elements of Style](https://www.goodreads.com/book/show/33514) | 1918 | William Strunk Jr. & E.B. White |
 | [Words in Context](https://www.goodreads.com/book/show/277978) | 1973 | Takao Suzuki, trans. Akira Miura |
 | [The One Minute Manager](https://www.goodreads.com/book/show/763362) | 1981 | Ken Blanchard & Spencer Johnson |
@@ -90,7 +89,7 @@
 | [Envisioning Information](https://www.goodreads.com/book/show/17745) | 1990 | Edward Tufte |
 | [Visual Explanations](https://www.goodreads.com/book/show/17746) | 1997 | Edward Tufte |
 | [Arithmetic](https://www.goodreads.com/book/show/34758216) | 2017 | Paul Lockhart |
-<--
+<!--
 | [Don't Make Me Think](https://www.goodreads.com/book/show/18197267) | 2000 | Steve Krug |
 | [Beautiful Evidence](https://www.goodreads.com/book/show/17743) | 2006 | Edward Tufte |
 | [Building the Cycling City](https://www.goodreads.com/book/show/39858764) | 2018 | Chris Bruntlett & Melissa Bruntlett |
@@ -105,7 +104,7 @@
 | [Far From the Tree](https://www.goodreads.com/book/show/13547504) | 2012 | Andrew Solomon |
 | [Educated](https://www.goodreads.com/book/show/35133922) | 2018 | Tara Westover |
 | [The Message](https://www.goodreads.com/book/show/210943364) | 2023 | Ta-Nehisi Coates |
-<--
+<!--
 | [Pimp](https://www.goodreads.com/book/show/108713) | 1967 | Iceberg Slim |
 | [What I Talk About When I Talk About Running](https://www.goodreads.com/book/show/2195464) | 2008 | Haruki Murakami |
 | [How to Fail at Almost Everything and Still Win Big](https://www.goodreads.com/book/show/17859574) | 2013 | Scott Adams |
@@ -114,7 +113,7 @@
 | [Between Two Kingdoms](https://www.goodreads.com/book/show/50743767) | 2021 | Suleika Jaouad |
 -->
 
-<--
+<!--
 ## Attention, Productivity & Personal Systems
 
 | Book | Year | Author |
@@ -125,9 +124,7 @@
 | [The Bullet Journal Method](https://www.goodreads.com/book/show/39071691) | 2018 | Ryder Carroll |
 | [From Strength to Strength](https://www.goodreads.com/book/show/58100575) | 2022 | Arthur Brooks |
 | [Slow Productivity](https://www.goodreads.com/book/show/197773418) | 2024 | Cal Newport |
--->
 
-<--
 ## Money, Capitalism & Society
 
 | Book | Year | Author |
@@ -139,9 +136,7 @@
 | [Democracy Needs Religion](https://www.goodreads.com/book/show/62235380) | 2022 | Yoram Hazony |
 | [The Trading Game](https://www.goodreads.com/book/show/188543465) | 2024 | Gary Stevenson |
 | [The Certainty Illusion](https://www.goodreads.com/book/show/213045545) | 2025 | Timothy Caulfield |
--->
 
-<--
 ## Health, Body & Medicine
 
 | Book | Year | Author |
@@ -158,9 +153,7 @@
 | [Why We Sleep](https://www.goodreads.com/book/show/34466963) | 2017 | Matthew Walker |
 | [The Time-Saver's Workout](https://www.goodreads.com/book/show/40036630) | 2019 | John Little |
 | [The Ageless Brain](https://www.goodreads.com/book/show/212070084) | 2025 | Dale Bredesen |
--->
 
-<--
 ## Evolution & Human Nature
 
 | Book | Year | Author |
@@ -168,9 +161,7 @@
 | [Sperm Wars](https://www.goodreads.com/book/show/197073) | 1996 | Robin Baker |
 | [The Handicap Principle](https://www.goodreads.com/book/show/885547) | 1997 | Amotz Zahavi & Avishag Zahavi |
 | [The Robot's Rebellion](https://www.goodreads.com/book/show/700096) | 2004 | Keith Stanovich |
--->
 
-<--
 ## Reading & Education
 
 | Book | Year | Author |
@@ -198,7 +189,7 @@
 | [Foster](https://www.goodreads.com/book/show/61022861) | 2010 | Claire Keegan |
 | [Klara and the Sun](https://www.goodreads.com/book/show/54120408) | 2021 | Kazuo Ishiguro |
 | [Small Things Like These](https://www.goodreads.com/book/show/58662236) | 2021 | Claire Keegan |
-<--
+<!--
 | [Mansfield Park](https://www.goodreads.com/book/show/45032) | 1814 | Jane Austen |
 | [Lady Chatterley's Lover](https://www.goodreads.com/book/show/32049) | 1928 | D.H. Lawrence |
 | [Nip the Buds, Shoot the Kids](https://www.goodreads.com/book/show/501635) | 1958 | Kenzaburō Ōe |
@@ -221,7 +212,7 @@
 | [The Earthsea Trilogy](https://www.goodreads.com/book/show/22093479) | 1968 | Ursula K. Le Guin |
 | [The Emperor's Soul](https://www.goodreads.com/book/show/13578175) | 2012 | Brandon Sanderson |
 | [Uprooted](https://www.goodreads.com/book/show/22544764) | 2015 | Naomi Novik |
-<--
+<!--
 | [The Witcher](https://www.goodreads.com/book/show/52583690) | 1990 | Andrzej Sapkowski |
 | [The Name of the Wind](https://www.goodreads.com/book/show/186074) | 2007 | Patrick Rothfuss |
 | [The Mistborn Trilogy](https://www.goodreads.com/book/show/6604209) | 2009 | Brandon Sanderson |
@@ -242,7 +233,7 @@
 | [Exhalation](https://www.goodreads.com/book/show/52222275) | 2019 | Ted Chiang |
 | [The Murderbot Diaries](https://www.goodreads.com/book/show/53427947) | 2019 | Martha Wells |
 | [Elder Race](https://www.goodreads.com/book/show/50663055) | 2021 | Adrian Tchaikovsky |
-<--
+<!--
 | [More Than Human](https://www.goodreads.com/book/show/541024) | 1953 | Theodore Sturgeon |
 | [Ender's Game](https://www.goodreads.com/book/show/20337943) | 1985 | Orson Scott Card |
 | [The Diamond Age](https://www.goodreads.com/book/show/1056946) | 1995 | Neal Stephenson |
