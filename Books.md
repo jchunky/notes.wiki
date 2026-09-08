@@ -152,6 +152,8 @@
 
 | Book | Year | Author |
 |---|---|---|
+| [How to Read a Book](https://www.goodreads.com/book/show/567610) | 1940 | Mortimer J. Adler & Charles van Doren |
+
 | [The Continuum Concept](https://www.goodreads.com/book/show/331046) | 1975 | Jean Liedloff |
 | [The Read-Aloud Handbook](https://www.goodreads.com/book/show/11089) | 1982 | Jim Trelease |
 | [Mindset](https://www.goodreads.com/book/show/40745) | 2006 | Carol Dweck |
