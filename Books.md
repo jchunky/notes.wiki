@@ -37,7 +37,7 @@
 - [A Guide to the Good Life](https://www.goodreads.com/book/show/5617966)
 - [Man's Search for Meaning](https://www.goodreads.com/book/show/59929594)
 - [Finite and Infinite Games](https://www.goodreads.com/book/show/16117440)
-- [The Myth of Sisyphus](https://www.goodreads.com/book/show/91950)
+- [The Myth of Sisyphus](https://www.goodreads.com/book/show/39947376)
 - [How to Be Perfect](https://www.goodreads.com/book/show/58484901)
 <!--
 - [Zealot](https://www.goodreads.com/book/show/17568801)
