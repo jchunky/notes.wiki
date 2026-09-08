@@ -1,7 +1,7 @@
 ## 1. Cosmos & Civilization
 - [Origin Story](https://www.goodreads.com/book/show/36204285)
 - [Sapiens](https://www.goodreads.com/book/show/23692271)
-- [The Structure of Scientific Revolutions](https://www.goodreads.com/book/show/61539)
+- [The Structure of Scientific Revolutions](https://www.goodreads.com/book/show/12864174)
 
 ## 2. Human Nature
 - [The Red Queen](https://www.goodreads.com/book/show/16176)
