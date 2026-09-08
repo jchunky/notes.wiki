@@ -182,7 +182,11 @@
 | [Foster](https://www.goodreads.com/book/show/61022861) | 2010 | Claire Keegan |
 | [The Seven Deaths of Evelyn Hardcastle](https://www.goodreads.com/book/show/35967101) | 2018 | Stuart Turton |
 | [The House in the Cerulean Sea](https://www.goodreads.com/book/show/45047384) | 2020 | TJ Klune |
+| [Klara and the Sun](https://www.goodreads.com/book/show/54120408) | 2021 | Kazuo Ishiguro |
 | [Small Things Like These](https://www.goodreads.com/book/show/58662236) | 2021 | Claire Keegan |
+| [The School for Good Mothers](https://www.goodreads.com/book/show/57846320) | 2022 | Jessamine Chan |
+| [Audition](https://www.goodreads.com/book/show/168410451) | 2023 | Pip Adam |
+| [Camp Zero](https://www.goodreads.com/book/show/61273342) | 2023 | Michelle Min Sterling |
 | [Whalefall](https://www.goodreads.com/book/show/62919162) | 2023 | Daniel Kraus |
 
 ## 12. Fantasy
