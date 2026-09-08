@@ -35,6 +35,7 @@
 | [The Body Keeps the Score](https://www.goodreads.com/book/show/18693771) | 2014 | Bessel van der Kolk |
 | [The Scout Mindset](https://www.goodreads.com/book/show/42041926) | 2021 | Julia Galef |
 | [Dopamine Nation](https://www.goodreads.com/book/show/55723020) | 2021 | Anna Lembke |
+| [Outlive](https://www.goodreads.com/book/show/61153739) | 2023 | Peter Attia & Bill Gifford |
 | [The Anxious Generation](https://www.goodreads.com/book/show/171681821) | 2024 | Jonathan Haidt |
 <!--
 | [Games Criminals Play](https://www.goodreads.com/book/show/156800) | 1981 | Bud Allen & Diana Bosta |
@@ -56,6 +57,8 @@
 | [Good Strategy / Bad Strategy](https://www.goodreads.com/book/show/11721966) | 2011 | Richard Rumelt |
 | [Arithmetic](https://www.goodreads.com/book/show/34758216) | 2017 | Paul Lockhart |
 | [Atomic Habits](https://www.goodreads.com/book/show/40121378) | 2018 | James Clear |
+| [Thinking in Bets](https://www.goodreads.com/book/show/35957157) | 2018 | Annie Duke |
+| [Thinking, Fast and Slow](https://www.goodreads.com/book/show/11468377) | 2011 | Daniel Kahneman |
 | [Digital Minimalism](https://www.goodreads.com/book/show/40672036) | 2019 | Cal Newport |
 | [Four Thousand Weeks](https://www.goodreads.com/book/show/55717229) | 2021 | Oliver Burkeman |
 <!--
