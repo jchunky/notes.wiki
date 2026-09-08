@@ -1,4 +1,4 @@
-## 1. Philosophy, Religion & Meaning
+## 1. Philosophy / meaning
 
 | Book | Year | Author |
 |---|---|---|
