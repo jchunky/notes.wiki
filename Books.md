@@ -95,6 +95,7 @@
 | [Building the Cycling City](https://www.goodreads.com/book/show/39858764) | 2018 | Chris Bruntlett & Melissa Bruntlett |
 -->
 
+<!--
 ## 5. Memoir
 
 | Book | Year | Author |
@@ -104,7 +105,6 @@
 | [Far From the Tree](https://www.goodreads.com/book/show/13547504) | 2012 | Andrew Solomon |
 | [Educated](https://www.goodreads.com/book/show/35133922) | 2018 | Tara Westover |
 | [The Message](https://www.goodreads.com/book/show/210943364) | 2023 | Ta-Nehisi Coates |
-<!--
 | [Pimp](https://www.goodreads.com/book/show/108713) | 1967 | Iceberg Slim |
 | [What I Talk About When I Talk About Running](https://www.goodreads.com/book/show/2195464) | 2008 | Haruki Murakami |
 | [How to Fail at Almost Everything and Still Win Big](https://www.goodreads.com/book/show/17859574) | 2013 | Scott Adams |
@@ -177,6 +177,7 @@
 | [Good Inside](https://www.goodreads.com/book/show/59627738) | 2022 | Becky Kennedy |
 -->
 
+<!--
 ## 6. Literature
 
 | Book | Year | Author |
@@ -191,7 +192,6 @@
 | [Foster](https://www.goodreads.com/book/show/61022861) | 2010 | Claire Keegan |
 | [Klara and the Sun](https://www.goodreads.com/book/show/54120408) | 2021 | Kazuo Ishiguro |
 | [Small Things Like These](https://www.goodreads.com/book/show/58662236) | 2021 | Claire Keegan |
-<!--
 | [Mansfield Park](https://www.goodreads.com/book/show/45032) | 1814 | Jane Austen |
 | [Lady Chatterley's Lover](https://www.goodreads.com/book/show/32049) | 1928 | D.H. Lawrence |
 | [Nip the Buds, Shoot the Kids](https://www.goodreads.com/book/show/501635) | 1958 | Kenzaburō Ōe |
@@ -206,6 +206,7 @@
 | [Whalefall](https://www.goodreads.com/book/show/62919162) | 2023 | Daniel Kraus |
 -->
 
+<!--
 ## 7. Fantasy
 
 | Book | Year | Author |
@@ -214,7 +215,6 @@
 | [The Earthsea Trilogy](https://www.goodreads.com/book/show/22093479) | 1968 | Ursula K. Le Guin |
 | [The Emperor's Soul](https://www.goodreads.com/book/show/13578175) | 2012 | Brandon Sanderson |
 | [Uprooted](https://www.goodreads.com/book/show/22544764) | 2015 | Naomi Novik |
-<!--
 | [The Witcher](https://www.goodreads.com/book/show/52583690) | 1990 | Andrzej Sapkowski |
 | [The Name of the Wind](https://www.goodreads.com/book/show/186074) | 2007 | Patrick Rothfuss |
 | [The Mistborn Trilogy](https://www.goodreads.com/book/show/6604209) | 2009 | Brandon Sanderson |
@@ -222,6 +222,7 @@
 | [Chronicle of the Unhewn Throne Trilogy](https://www.goodreads.com/book/show/33286244) | 2016 | Brian Staveley |
 -->
 
+<!--
 ## 8. Science Fiction
 
 | Book | Year | Author |
@@ -236,7 +237,6 @@
 | [Exhalation](https://www.goodreads.com/book/show/52222275) | 2019 | Ted Chiang |
 | [The Murderbot Diaries](https://www.goodreads.com/book/show/53427947) | 2019 | Martha Wells |
 | [Elder Race](https://www.goodreads.com/book/show/50663055) | 2021 | Adrian Tchaikovsky |
-<!--
 | [More Than Human](https://www.goodreads.com/book/show/541024) | 1953 | Theodore Sturgeon |
 | [The Stars My Destination](https://www.goodreads.com/book/show/333867) | 1956 | Alfred Bester |
 | [Ender's Game](https://www.goodreads.com/book/show/20337943) | 1985 | Orson Scott Card |
