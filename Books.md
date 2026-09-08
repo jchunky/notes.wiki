@@ -32,6 +32,7 @@
 | [The Happiness Hypothesis](https://www.goodreads.com/book/show/96884) | 2006 | Jonathan Haidt |
 | [In the Realm of Hungry Ghosts](https://www.goodreads.com/book/show/617702) | 2007 | Gabor Maté |
 | [Give and Take](https://www.goodreads.com/book/show/16158498) | 2013 | Adam Grant |
+| [The Body Keeps the Score](https://www.goodreads.com/book/show/18693771) | 2014 | Bessel van der Kolk |
 | [The Scout Mindset](https://www.goodreads.com/book/show/42041926) | 2021 | Julia Galef |
 | [Dopamine Nation](https://www.goodreads.com/book/show/55723020) | 2021 | Anna Lembke |
 | [The Anxious Generation](https://www.goodreads.com/book/show/171681821) | 2024 | Jonathan Haidt |
@@ -39,7 +40,6 @@
 | [Games Criminals Play](https://www.goodreads.com/book/show/156800) | 1981 | Bud Allen & Diana Bosta |
 | [The Shallows](https://www.goodreads.com/book/show/45894067) | 2010 | Nicholas Carr |
 | [Achieve Your Potential with Positive Psychology](https://www.goodreads.com/book/show/21329621) | 2014 | Tim LeBon |
-| [The Body Keeps the Score](https://www.goodreads.com/book/show/18693771) | 2014 | Bessel van der Kolk |
 | [Stop the Fight!](https://www.goodreads.com/book/show/24944966) | 2015 | Michelle Brody |
 | [Irresistible](https://www.goodreads.com/book/show/30962055) | 2017 | Adam Alter |
 | [The Coddling of the American Mind](https://www.goodreads.com/book/show/36556202) | 2018 | Greg Lukianoff & Jonathan Haidt |
