@@ -77,6 +77,7 @@
 | [Affluenza](https://www.goodreads.com/book/show/48830) | 2007 | Oliver James |
 | [The Selfish Capitalist](https://www.goodreads.com/book/show/2485371) | 2008 | Oliver James |
 | [Pound Foolish](https://www.goodreads.com/book/show/13542612) | 2012 | Helaine Olen |
+| [Drug Dealer, MD](https://www.goodreads.com/book/show/33116317) | 2016 | Anna Lembke |
 | [Democracy Needs Religion](https://www.goodreads.com/book/show/62235380) | 2022 | Yoram Hazony |
 | [The Trading Game](https://www.goodreads.com/book/show/188543465) | 2024 | Gary Stevenson |
 | [The Certainty Illusion](https://www.goodreads.com/book/show/213045545) | 2025 | Timothy Caulfield |
