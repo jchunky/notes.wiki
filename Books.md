@@ -101,7 +101,7 @@
 | [The Road Less Traveled](https://www.goodreads.com/book/show/347852) | 1978 | M. Scott Peck |
 | [The Developing Mind](https://www.goodreads.com/book/show/403028) | 1999 | Daniel J. Siegel |
 | [When the Body Says No](https://www.goodreads.com/book/show/3157845) | 2003 | Gabor Maté |
-| [The China Study](https://www.goodreads.com/book/show/178788) | 2004 | T. Colin Campbell & Thomas M. Campbell II |
+| [The China Study](https://www.goodreads.com/book/show/178788) | 2004 | T. Colin Campbell |
 | [In the Realm of Hungry Ghosts](https://www.goodreads.com/book/show/617702) | 2007 | Gabor Maté |
 | [In Defense of Food](https://www.goodreads.com/book/show/315425) | 2008 | Michael Pollan |
 | [Becoming a Supple Leopard](https://www.goodreads.com/book/show/13594266) | 2013 | Kelly Starrett |
