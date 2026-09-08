@@ -228,3 +228,32 @@
 | [To Sleep in a Sea of Stars](https://www.goodreads.com/book/show/48829708) | 2020 | Christopher Paolini |
 | [Project Hail Mary](https://www.goodreads.com/book/show/54493401) | 2021 | Andy Weir |
 | [Elder Race](https://www.goodreads.com/book/show/50663055) | 2021 | Adrian Tchaikovsky |
+
+# the timeless way of building
+# possum living
+# contented dementia
+# the weirdness of the world
+# elevate
+# in praise of shadows
+# let them
+
+# carmilla
+# instant karma
+# the player of games
+# flowers for algernon
+# the stars my destination
+# kindred
+# borne
+# dogs of war
+# days at the morisaki bookshop
+# thorn hedge
+# what moves the dead
+# maria chap delaine
+# red shirts
+# old man's war
+# mickey 7
+# before the coffee gets cold
+# shroud
+# summer war
+# dungeon crawler carl
+# wuthering heights
