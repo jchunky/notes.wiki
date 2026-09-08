@@ -176,6 +176,7 @@
 | [Jonathan Livingston Seagull](https://www.goodreads.com/book/show/414888) | 1970 | Richard Bach |
 | [Possession](https://www.goodreads.com/book/show/51971564) | 1990 | A.S. Byatt |
 | [The Wind-Up Bird Chronicle](https://www.goodreads.com/book/show/40099883) | 1994 | Haruki Murakami |
+| [The City & the City](https://www.goodreads.com/book/show/4703581) | 2009 | China Miéville |
 | [Foster](https://www.goodreads.com/book/show/61022861) | 2010 | Claire Keegan |
 | [The Seven Deaths of Evelyn Hardcastle](https://www.goodreads.com/book/show/35967101) | 2018 | Stuart Turton |
 | [The House in the Cerulean Sea](https://www.goodreads.com/book/show/45047384) | 2020 | TJ Klune |
