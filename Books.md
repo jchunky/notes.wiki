@@ -55,10 +55,10 @@
 | [Getting Things Done](https://www.goodreads.com/book/show/1633) | 2001 | David Allen |
 | [Moneyball](https://www.goodreads.com/book/show/1301) | 2003 | Michael Lewis |
 | [Good Strategy / Bad Strategy](https://www.goodreads.com/book/show/11721966) | 2011 | Richard Rumelt |
+| [Thinking, Fast and Slow](https://www.goodreads.com/book/show/11468377) | 2011 | Daniel Kahneman |
 | [Arithmetic](https://www.goodreads.com/book/show/34758216) | 2017 | Paul Lockhart |
 | [Atomic Habits](https://www.goodreads.com/book/show/40121378) | 2018 | James Clear |
 | [Thinking in Bets](https://www.goodreads.com/book/show/35957157) | 2018 | Annie Duke |
-| [Thinking, Fast and Slow](https://www.goodreads.com/book/show/11468377) | 2011 | Daniel Kahneman |
 | [Digital Minimalism](https://www.goodreads.com/book/show/40672036) | 2019 | Cal Newport |
 | [Four Thousand Weeks](https://www.goodreads.com/book/show/55717229) | 2021 | Oliver Burkeman |
 <!--
