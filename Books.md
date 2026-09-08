@@ -38,7 +38,7 @@
 
 | Book | Year | Author(s) |
 |---|---|---|
-| [Games Criminals Play](https://www.goodreads.com/book/show/156800) | 1981 | Bud Allen, Diana Bosta |
+| [Games Criminals Play](https://www.goodreads.com/book/show/156800) | 1981 | Bud Allen & Diana Bosta |
 | [Stumbling on Happiness](https://www.goodreads.com/book/show/56627) | 2006 | Daniel Gilbert |
 | [The Happiness Hypothesis](https://www.goodreads.com/book/show/96884) | 2006 | Jonathan Haidt |
 | [The Shallows](https://www.goodreads.com/book/show/45894067) | 2010 | Nicholas Carr |
