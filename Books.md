@@ -7,16 +7,16 @@
 | [Man's Search for Meaning](https://www.goodreads.com/book/show/59929594) | 1946 | Viktor Frankl |
 | [Finite and Infinite Games](https://www.goodreads.com/book/show/16117440) | 1986 | James P. Carse |
 | [A Guide to the Good Life](https://www.goodreads.com/book/show/5617966) | 2008 | William B. Irvine |
+| [Sapiens](https://www.goodreads.com/book/show/23692271) | 2011 | Yuval Noah Harari |
+| [Zealot](https://www.goodreads.com/book/show/17568801) | 2013 | Reza Aslan |
 | [Origin Story](https://www.goodreads.com/book/show/36204285) | 2018 | David Christian |
 | [The Socratic Method](https://www.goodreads.com/book/show/57185177) | 2021 | Ward Farnsworth |
+| [How to Be Perfect](https://www.goodreads.com/book/show/58484901) | 2022 | Michael Schur |
 <!--
 | [Benjamin Franklin: Autobiography](https://www.goodreads.com/book/show/52309) | 1791 | Benjamin Franklin |
 | [The Story of a Soul](https://www.goodreads.com/book/show/439945) | 1898 | Thérèse of Lisieux |
 | [The Story of My Life](https://www.goodreads.com/book/show/51918) | 1902 | Helen Keller |
-| [Sapiens](https://www.goodreads.com/book/show/23692271) | 2011 | Yuval Noah Harari |
-| [Zealot](https://www.goodreads.com/book/show/17568801) | 2013 | Reza Aslan |
 | [The Stoic Challenge](https://www.goodreads.com/book/show/43726564) | 2019 | William B. Irvine |
-| [How to Be Perfect](https://www.goodreads.com/book/show/58484901) | 2022 | Michael Schur |
 | [How to Survive the Modern World](https://www.goodreads.com/book/show/59228581) | 2022 | Alain de Botton |
 -->
 
