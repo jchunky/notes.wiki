@@ -235,7 +235,7 @@ possum living
 contented dementia
 the weirdness of the world
 elevate
-in praise of shadows
+in praise of shadows *
 the let them theory
 
 the widow of rose house
@@ -244,10 +244,10 @@ instant karma
 
 carmilla
 maria chap delaine
-kindred
+kindred *
 days at the morisaki bookshop
 before the coffee gets cold
-wuthering heights
+wuthering heights *
 rose/house
 station eleven
 sea of tranquility
@@ -257,9 +257,9 @@ what moves the dead
 summer war
 dungeon crawler carl
 
-the player of games
-flowers for algernon
-the stars my destination
+the player of games *
+flowers for algernon *
+the stars my destination *
 borne
 dogs of war
 old man's war
