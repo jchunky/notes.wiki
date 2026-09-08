@@ -50,14 +50,16 @@
 
 | Book | Year | Author |
 |---|---|---|
-| [A Pattern Language](https://www.goodreads.com/book/show/79766) | 1977 | Christopher Alexander et al. |
-| [The Design of Everyday Things](https://www.goodreads.com/book/show/126691839) | 1988 | Don Norman |
+| [How to Read a Book](https://www.goodreads.com/book/show/567610) | 1940 | Mortimer J. Adler & Charles van Doren |
+| [On Writing Well](https://www.goodreads.com/book/show/53343) | 1976 | William Zinsser |
 | [Extreme Programming Explained](https://www.goodreads.com/book/show/67833) | 1999 | Kent Beck |
 | [Getting Things Done](https://www.goodreads.com/book/show/1633) | 2001 | David Allen |
 | [Moneyball](https://www.goodreads.com/book/show/1301) | 2003 | Michael Lewis |
 | [Good Strategy / Bad Strategy](https://www.goodreads.com/book/show/11721966) | 2011 | Richard Rumelt |
+| [Arithmetic](https://www.goodreads.com/book/show/34758216) | 2017 | Paul Lockhart |
 | [Atomic Habits](https://www.goodreads.com/book/show/40121378) | 2018 | James Clear |
 | [Digital Minimalism](https://www.goodreads.com/book/show/40672036) | 2019 | Cal Newport |
+| [A Swim in a Pond in the Rain](https://www.goodreads.com/book/show/53487237) | 2021 | George Saunders |
 | [Four Thousand Weeks](https://www.goodreads.com/book/show/55717229) | 2021 | Oliver Burkeman |
 <!--
 | [The Elements of Style](https://www.goodreads.com/book/show/33514) | 1918 | William Strunk Jr. & E.B. White |
@@ -80,18 +82,16 @@
 | [A World Without Email](https://www.goodreads.com/book/show/54326146) | 2021 | Cal Newport |
 -->
 
-## 4. Visual / intellectual craft
+## 4. Design
 
 | Book | Year | Author |
 |---|---|---|
 | [In Praise of Shadows](https://www.goodreads.com/book/show/34473) | 1933 | Jun'ichirō Tanizaki |
-| [How to Read a Book](https://www.goodreads.com/book/show/567610) | 1940 | Mortimer J. Adler & Charles van Doren |
-| [On Writing Well](https://www.goodreads.com/book/show/53343) | 1976 | William Zinsser |
+| [A Pattern Language](https://www.goodreads.com/book/show/79766) | 1977 | Christopher Alexander et al. |
+| [The Design of Everyday Things](https://www.goodreads.com/book/show/126691839) | 1988 | Don Norman |
 | [The Visual Display of Quantitative Information](https://www.goodreads.com/book/show/17744) | 1983 | Edward Tufte |
 | [Envisioning Information](https://www.goodreads.com/book/show/17745) | 1990 | Edward Tufte |
 | [Visual Explanations](https://www.goodreads.com/book/show/17746) | 1997 | Edward Tufte |
-| [Arithmetic](https://www.goodreads.com/book/show/34758216) | 2017 | Paul Lockhart |
-| [A Swim in a Pond in the Rain](https://www.goodreads.com/book/show/53487237) | 2021 | George Saunders |
 <!--
 | [Don't Make Me Think](https://www.goodreads.com/book/show/18197267) | 2000 | Steve Krug |
 | [Beautiful Evidence](https://www.goodreads.com/book/show/17743) | 2006 | Edward Tufte |
