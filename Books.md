@@ -27,15 +27,17 @@
 | [Influence](https://www.goodreads.com/book/show/28815) | 1984 | Robert B. Cialdini |
 | [The Red Queen](https://www.goodreads.com/book/show/16176) | 1993 | Matt Ridley |
 | [The Moral Animal](https://www.goodreads.com/book/show/681941) | 1994 | Robert Wright |
+| [When the Body Says No](https://www.goodreads.com/book/show/3157845) | 2003 | Gabor Maté |
 | [Stumbling on Happiness](https://www.goodreads.com/book/show/56627) | 2006 | Daniel Gilbert |
 | [The Happiness Hypothesis](https://www.goodreads.com/book/show/96884) | 2006 | Jonathan Haidt |
+| [In the Realm of Hungry Ghosts](https://www.goodreads.com/book/show/617702) | 2007 | Gabor Maté |
+| [Give and Take](https://www.goodreads.com/book/show/16158498) | 2013 | Adam Grant |
 | [The Scout Mindset](https://www.goodreads.com/book/show/42041926) | 2021 | Julia Galef |
 | [Dopamine Nation](https://www.goodreads.com/book/show/55723020) | 2021 | Anna Lembke |
 | [The Anxious Generation](https://www.goodreads.com/book/show/171681821) | 2024 | Jonathan Haidt |
 <!--
 | [Games Criminals Play](https://www.goodreads.com/book/show/156800) | 1981 | Bud Allen & Diana Bosta |
 | [The Shallows](https://www.goodreads.com/book/show/45894067) | 2010 | Nicholas Carr |
-| [Give and Take](https://www.goodreads.com/book/show/16158498) | 2013 | Adam Grant |
 | [Achieve Your Potential with Positive Psychology](https://www.goodreads.com/book/show/21329621) | 2014 | Tim LeBon |
 | [The Body Keeps the Score](https://www.goodreads.com/book/show/18693771) | 2014 | Bessel van der Kolk |
 | [Stop the Fight!](https://www.goodreads.com/book/show/24944966) | 2015 | Michelle Brody |
@@ -142,9 +144,7 @@
 |---|---|---|
 | [The Road Less Traveled](https://www.goodreads.com/book/show/347852) | 1978 | M. Scott Peck |
 | [The Developing Mind](https://www.goodreads.com/book/show/403028) | 1999 | Daniel J. Siegel |
-| [When the Body Says No](https://www.goodreads.com/book/show/3157845) | 2003 | Gabor Maté |
 | [The China Study](https://www.goodreads.com/book/show/178788) | 2004 | T. Colin Campbell |
-| [In the Realm of Hungry Ghosts](https://www.goodreads.com/book/show/617702) | 2007 | Gabor Maté |
 | [In Defense of Food](https://www.goodreads.com/book/show/315425) | 2008 | Michael Pollan |
 | [Becoming a Supple Leopard](https://www.goodreads.com/book/show/13594266) | 2013 | Kelly Starrett |
 | [How Not to Die](https://www.goodreads.com/book/show/25663961) | 2015 | Michael Greger |
