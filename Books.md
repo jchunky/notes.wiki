@@ -184,7 +184,9 @@
 | [Pride and Prejudice](https://www.goodreads.com/book/show/56969366) | 1813 | Jane Austen |
 | [Jane Eyre](https://www.goodreads.com/book/show/24493738) | 1847 | Charlotte Brontë |
 | [Middlemarch](https://www.goodreads.com/book/show/11451284) | 1871 | George Eliot |
+| [In Praise of Shadows](https://www.goodreads.com/book/show/34473) | 1933 | Jun'ichirō Tanizaki |
 | [The Little Prince](https://www.goodreads.com/book/show/157993) | 1943 | Antoine de Saint-Exupéry |
+| [Kindred](https://www.goodreads.com/book/show/60931) | 1979 | Octavia E. Butler |
 | [Possession](https://www.goodreads.com/book/show/51971564) | 1990 | A.S. Byatt |
 | [Foster](https://www.goodreads.com/book/show/61022861) | 2010 | Claire Keegan |
 | [Klara and the Sun](https://www.goodreads.com/book/show/54120408) | 2021 | Kazuo Ishiguro |
@@ -226,7 +228,10 @@
 |---|---|---|
 | [I, Robot](https://www.goodreads.com/book/show/41804) | 1950 | Isaac Asimov |
 | [The Foundation Trilogy](https://www.goodreads.com/book/show/46654) | 1953 | Isaac Asimov |
+| [The Stars My Destination](https://www.goodreads.com/book/show/333867) | 1956 | Alfred Bester |
 | [The Dune Trilogy](https://www.goodreads.com/book/show/53764) | 1965 | Frank Herbert |
+| [Flowers for Algernon](https://www.goodreads.com/book/show/75568983) | 1966 | Daniel Keyes |
+| [The Player of Games](https://www.goodreads.com/book/show/1260578) | 1988 | Iain M. Banks |
 | [Stories of Your Life and Others](https://www.goodreads.com/book/show/729760) | 2002 | Ted Chiang |
 | [Anathem](https://www.goodreads.com/book/show/2845024) | 2008 | Neal Stephenson |
 | [Children of Time](https://www.goodreads.com/book/show/25499718) | 2015 | Adrian Tchaikovsky |
@@ -253,7 +258,6 @@ possum living
 contented dementia
 the weirdness of the world
 elevate
-in praise of shadows *
 the let them theory
 
 the widow of rose house
@@ -262,10 +266,9 @@ instant karma
 
 carmilla
 maria chap delaine
-kindred *
 days at the morisaki bookshop
 before the coffee gets cold
-wuthering heights *
+wuthering heights
 rose/house
 station eleven
 sea of tranquility
@@ -275,9 +278,6 @@ what moves the dead
 summer war
 dungeon crawler carl
 
-the player of games *
-flowers for algernon *
-the stars my destination *
 borne
 dogs of war
 old man's war
