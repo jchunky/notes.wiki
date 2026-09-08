@@ -50,10 +50,10 @@
 |---|---|---|
 | [A Pattern Language](https://www.goodreads.com/book/show/79766) | 1977 | Christopher Alexander et al. |
 | [The Design of Everyday Things](https://www.goodreads.com/book/show/126691839) | 1988 | Don Norman |
+| [Extreme Programming Explained](https://www.goodreads.com/book/show/67833) | 1999 | Kent Beck |
 | [Getting Things Done](https://www.goodreads.com/book/show/1633) | 2001 | David Allen |
 | [Moneyball](https://www.goodreads.com/book/show/1301) | 2003 | Michael Lewis |
 | [Good Strategy / Bad Strategy](https://www.goodreads.com/book/show/11721966) | 2011 | Richard Rumelt |
-| [Extreme Ownership](https://www.goodreads.com/book/show/23848190) | 2015 | Jocko Willink & Leif Babin |
 | [Atomic Habits](https://www.goodreads.com/book/show/40121378) | 2018 | James Clear |
 | [Digital Minimalism](https://www.goodreads.com/book/show/40672036) | 2019 | Cal Newport |
 | [Four Thousand Weeks](https://www.goodreads.com/book/show/55717229) | 2021 | Oliver Burkeman |
@@ -63,7 +63,6 @@
 | [The One Minute Manager](https://www.goodreads.com/book/show/763362) | 1981 | Ken Blanchard & Spencer Johnson |
 | [The Responsibility Virus](https://www.goodreads.com/book/show/255656) | 1990 | Roger L. Martin |
 | [Manager's Guide to Business Writing](https://www.goodreads.com/book/show/13029664) | 1998 | Suzanne D. Sparks FitzGerald |
-| [Extreme Programming Explained](https://www.goodreads.com/book/show/67833) | 1999 | Kent Beck |
 | [The Five Dysfunctions of a Team](https://www.goodreads.com/book/show/21343) | 2002 | Patrick Lencioni |
 | [Made to Stick](https://www.goodreads.com/book/show/69242) | 2006 | Chip Heath & Dan Heath |
 | [10 Steps to Successful Business Writing](https://www.goodreads.com/book/show/36667397) | 2008 | Jack E. Appleman |
@@ -71,6 +70,7 @@
 | [Rework](https://www.goodreads.com/book/show/6732019) | 2010 | Jason Fried & David Heinemeier Hansson |
 | [The Lean Startup](https://www.goodreads.com/book/show/10127019) | 2011 | Eric Ries |
 | [Remote](https://www.goodreads.com/book/show/17316682) | 2013 | Jason Fried & David Heinemeier Hansson |
+| [Extreme Ownership](https://www.goodreads.com/book/show/23848190) | 2015 | Jocko Willink & Leif Babin |
 | [Illuminate](https://www.goodreads.com/book/show/25733618) | 2016 | Nancy Duarte & Patti Sanchez |
 | [It Doesn't Have to Be Crazy at Work](https://www.goodreads.com/book/show/38900866) | 2018 | Jason Fried & David Heinemeier Hansson |
 | [Writing to Persuade](https://www.goodreads.com/book/show/41817516) | 2019 | Trish Hall |
