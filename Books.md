@@ -228,10 +228,8 @@
 |---|---|---|
 | [I, Robot](https://www.goodreads.com/book/show/41804) | 1950 | Isaac Asimov |
 | [The Foundation Trilogy](https://www.goodreads.com/book/show/46654) | 1953 | Isaac Asimov |
-| [The Stars My Destination](https://www.goodreads.com/book/show/333867) | 1956 | Alfred Bester |
 | [The Dune Trilogy](https://www.goodreads.com/book/show/53764) | 1965 | Frank Herbert |
 | [Flowers for Algernon](https://www.goodreads.com/book/show/75568983) | 1966 | Daniel Keyes |
-| [The Player of Games](https://www.goodreads.com/book/show/1260578) | 1988 | Iain M. Banks |
 | [Stories of Your Life and Others](https://www.goodreads.com/book/show/729760) | 2002 | Ted Chiang |
 | [Anathem](https://www.goodreads.com/book/show/2845024) | 2008 | Neal Stephenson |
 | [Children of Time](https://www.goodreads.com/book/show/25499718) | 2015 | Adrian Tchaikovsky |
@@ -240,7 +238,9 @@
 | [Elder Race](https://www.goodreads.com/book/show/50663055) | 2021 | Adrian Tchaikovsky |
 <!--
 | [More Than Human](https://www.goodreads.com/book/show/541024) | 1953 | Theodore Sturgeon |
+| [The Stars My Destination](https://www.goodreads.com/book/show/333867) | 1956 | Alfred Bester |
 | [Ender's Game](https://www.goodreads.com/book/show/20337943) | 1985 | Orson Scott Card |
+| [The Player of Games](https://www.goodreads.com/book/show/1260578) | 1988 | Iain M. Banks |
 | [The Diamond Age](https://www.goodreads.com/book/show/1056946) | 1995 | Neal Stephenson |
 | [Ready Player One](https://www.goodreads.com/book/show/9969571) | 2011 | Ernest Cline |
 | [The Three-Body Trilogy](https://www.goodreads.com/book/show/48838110) | 2012 | Liu Cixin |
