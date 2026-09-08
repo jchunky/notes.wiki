@@ -229,31 +229,37 @@
 | [Project Hail Mary](https://www.goodreads.com/book/show/54493401) | 2021 | Andy Weir |
 | [Elder Race](https://www.goodreads.com/book/show/50663055) | 2021 | Adrian Tchaikovsky |
 
-# the timeless way of building
-# possum living
-# contented dementia
-# the weirdness of the world
-# elevate
-# in praise of shadows
-# let them
+<!--
+the timeless way of building
+possum living
+contented dementia
+the weirdness of the world
+elevate
+in praise of shadows
+the let them theory
 
-# carmilla
-# instant karma
-# the player of games
-# flowers for algernon
-# the stars my destination
-# kindred
-# borne
-# dogs of war
-# days at the morisaki bookshop
-# thorn hedge
-# what moves the dead
-# maria chap delaine
-# red shirts
-# old man's war
-# mickey 7
-# before the coffee gets cold
-# shroud
-# summer war
-# dungeon crawler carl
-# wuthering heights
+the widow of rose house
+the fourth wing
+instant karma
+
+carmilla
+thorn hedge
+what moves the dead
+maria chap delaine
+kindred
+days at the morisaki bookshop
+before the coffee gets cold
+summer war
+dungeon crawler carl
+wuthering heights
+
+the player of games
+flowers for algernon
+the stars my destination
+borne
+dogs of war
+red shirts
+old man's war
+mickey 7
+shroud
+-->
