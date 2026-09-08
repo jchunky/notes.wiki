@@ -36,7 +36,7 @@
 
 ## 3. Psychology, Happiness & Human Behaviour
 
-| Book | Year | Author(s) |
+| Book | Year | Author |
 |---|---|---|
 | [Games Criminals Play](https://www.goodreads.com/book/show/156800) | 1981 | Bud Allen & Diana Bosta |
 | [Stumbling on Happiness](https://www.goodreads.com/book/show/56627) | 2006 | Daniel Gilbert |
