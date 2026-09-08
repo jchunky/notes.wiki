@@ -75,7 +75,6 @@
 | [It Doesn't Have to Be Crazy at Work](https://www.goodreads.com/book/show/38900866) | 2018 | Jason Fried & David Heinemeier Hansson |
 | [Writing to Persuade](https://www.goodreads.com/book/show/41817516) | 2019 | Trish Hall |
 | [Nine Lies About Work](https://www.goodreads.com/book/show/40086702) | 2019 | Marcus Buckingham & Ashley Goodall |
-| [A Swim in a Pond in the Rain](https://www.goodreads.com/book/show/53487237) | 2021 | George Saunders |
 | [A World Without Email](https://www.goodreads.com/book/show/54326146) | 2021 | Cal Newport |
 -->
 
@@ -83,12 +82,14 @@
 
 | Book | Year | Author |
 |---|---|---|
+| [In Praise of Shadows](https://www.goodreads.com/book/show/34473) | 1933 | Jun'ichirō Tanizaki |
 | [How to Read a Book](https://www.goodreads.com/book/show/567610) | 1940 | Mortimer J. Adler & Charles van Doren |
 | [On Writing Well](https://www.goodreads.com/book/show/53343) | 1976 | William Zinsser |
 | [The Visual Display of Quantitative Information](https://www.goodreads.com/book/show/17744) | 1983 | Edward Tufte |
 | [Envisioning Information](https://www.goodreads.com/book/show/17745) | 1990 | Edward Tufte |
 | [Visual Explanations](https://www.goodreads.com/book/show/17746) | 1997 | Edward Tufte |
 | [Arithmetic](https://www.goodreads.com/book/show/34758216) | 2017 | Paul Lockhart |
+| [A Swim in a Pond in the Rain](https://www.goodreads.com/book/show/53487237) | 2021 | George Saunders |
 <!--
 | [Don't Make Me Think](https://www.goodreads.com/book/show/18197267) | 2000 | Steve Krug |
 | [Beautiful Evidence](https://www.goodreads.com/book/show/17743) | 2006 | Edward Tufte |
@@ -96,7 +97,7 @@
 -->
 
 <!--
-## 5. Memoir
+## Memoir
 
 | Book | Year | Author |
 |---|---|---|
@@ -111,9 +112,7 @@
 | [Hillbilly Elegy](https://www.goodreads.com/book/show/27161156) | 2016 | J.D. Vance |
 | [Can't Hurt Me](https://www.goodreads.com/book/show/41721428) | 2018 | David Goggins |
 | [Between Two Kingdoms](https://www.goodreads.com/book/show/50743767) | 2021 | Suleika Jaouad |
--->
 
-<!--
 ## Attention, Productivity & Personal Systems
 
 | Book | Year | Author |
@@ -175,17 +174,14 @@
 | [Grit](https://www.goodreads.com/book/show/27213329) | 2016 | Angela Duckworth |
 | [The Read-Aloud Family](https://www.goodreads.com/book/show/36575805) | 2018 | Sarah Mackenzie |
 | [Good Inside](https://www.goodreads.com/book/show/59627738) | 2022 | Becky Kennedy |
--->
 
-<!--
-## 6. Literature
+## Literature
 
 | Book | Year | Author |
 |---|---|---|
 | [Pride and Prejudice](https://www.goodreads.com/book/show/56969366) | 1813 | Jane Austen |
 | [Jane Eyre](https://www.goodreads.com/book/show/24493738) | 1847 | Charlotte Brontë |
 | [Middlemarch](https://www.goodreads.com/book/show/11451284) | 1871 | George Eliot |
-| [In Praise of Shadows](https://www.goodreads.com/book/show/34473) | 1933 | Jun'ichirō Tanizaki |
 | [The Little Prince](https://www.goodreads.com/book/show/157993) | 1943 | Antoine de Saint-Exupéry |
 | [Kindred](https://www.goodreads.com/book/show/60931) | 1979 | Octavia E. Butler |
 | [Possession](https://www.goodreads.com/book/show/51971564) | 1990 | A.S. Byatt |
@@ -204,10 +200,8 @@
 | [Audition](https://www.goodreads.com/book/show/168410451) | 2023 | Pip Adam |
 | [Camp Zero](https://www.goodreads.com/book/show/61273342) | 2023 | Michelle Min Sterling |
 | [Whalefall](https://www.goodreads.com/book/show/62919162) | 2023 | Daniel Kraus |
--->
 
-<!--
-## 7. Fantasy
+## Fantasy
 
 | Book | Year | Author |
 |---|---|---|
@@ -220,10 +214,8 @@
 | [The Mistborn Trilogy](https://www.goodreads.com/book/show/6604209) | 2009 | Brandon Sanderson |
 | [The Way of Kings](https://www.goodreads.com/book/show/7235533) | 2010 | Brandon Sanderson |
 | [Chronicle of the Unhewn Throne Trilogy](https://www.goodreads.com/book/show/33286244) | 2016 | Brian Staveley |
--->
 
-<!--
-## 8. Science Fiction
+## Science Fiction
 
 | Book | Year | Author |
 |---|---|---|
