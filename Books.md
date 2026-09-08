@@ -1,11 +1,15 @@
 ## 1. Cosmos & Civilization
 
+| Book | Year | Author |
+|---|---|---|
 | [Origin Story](https://www.goodreads.com/book/show/36204285) | 2018 | David Christian |
 | [Sapiens](https://www.goodreads.com/book/show/23692271) | 2011 | Yuval Noah Harari |
 | [The Structure of Scientific Revolutions](https://www.goodreads.com/book/show/61539) | 1962 | Thomas S. Kuhn |
 
 ## 2. Human Nature
 
+| Book | Year | Author |
+|---|---|---|
 | [The Red Queen](https://www.goodreads.com/book/show/16176) | 1993 | Matt Ridley |
 | [The Moral Animal](https://www.goodreads.com/book/show/681941) | 1994 | Robert Wright |
 | [Behave](https://www.goodreads.com/book/show/31170723) | 2017 | Robert S. Sapolsky |
@@ -34,6 +38,8 @@
 
 ## 3. The Good Life
 
+| Book | Year | Author |
+|---|---|---|
 | [Tao Te Ching](https://www.goodreads.com/book/show/41150280) | c. 600 BC | Lao Tzu |
 | [The Nicomachean Ethics](https://www.goodreads.com/book/show/19068) | 351 | Aristotle |
 | [Meditations](https://www.goodreads.com/book/show/10429637) | 180 | Marcus Aurelius |
@@ -53,6 +59,8 @@
 
 ## 4. Thinking & Decision-Making
 
+| Book | Year | Author |
+|---|---|---|
 | [The Socratic Method](https://www.goodreads.com/book/show/57185177) | 2021 | Ward Farnsworth |
 | [Thinking in Bets](https://www.goodreads.com/book/show/35957157) | 2018 | Annie Duke |
 | [Good Strategy / Bad Strategy](https://www.goodreads.com/book/show/11721966) | 2011 | Richard Rumelt |
@@ -60,6 +68,8 @@
 
 ## 5. Work & Time
 
+| Book | Year | Author |
+|---|---|---|
 | [Extreme Programming Explained](https://www.goodreads.com/book/show/67833) | 1999 | Kent Beck |
 | [Getting Things Done](https://www.goodreads.com/book/show/1633) | 2001 | David Allen |
 | [Atomic Habits](https://www.goodreads.com/book/show/40121378) | 2018 | James Clear |
@@ -89,6 +99,8 @@
 
 ## 6. Making & Communicating
 
+| Book | Year | Author |
+|---|---|---|
 | [How to Read a Book](https://www.goodreads.com/book/show/567610) | 1940 | Mortimer J. Adler & Charles van Doren |
 | [On Writing Well](https://www.goodreads.com/book/show/53343) | 1976 | William Zinsser |
 | [A Pattern Language](https://www.goodreads.com/book/show/79766) | 1977 | Christopher Alexander et al. |
@@ -107,6 +119,8 @@
 <!--
 ## Memoir
 
+| Book | Year | Author |
+|---|---|---|
 | [Surely You're Joking, Mr. Feynman!](https://www.goodreads.com/book/show/35167685) | 1985 | Richard Feynman |
 | [The Year of Magical Thinking](https://www.goodreads.com/book/show/7815) | 2005 | Joan Didion |
 | [Far From the Tree](https://www.goodreads.com/book/show/13547504) | 2012 | Andrew Solomon |
@@ -121,6 +135,8 @@
 
 ## Attention, Productivity & Personal Systems
 
+| Book | Year | Author |
+|---|---|---|
 | [Tidying Up](https://www.goodreads.com/book/show/22318578) | 2011 | Marie Kondo |
 | [The Miracle Morning](https://www.goodreads.com/book/show/17166225) | 2012 | Hal Elrod |
 | [Better Than Before](https://www.goodreads.com/book/show/22889767) | 2015 | Gretchen Rubin |
@@ -130,6 +146,8 @@
 
 ## Money, Capitalism & Society
 
+| Book | Year | Author |
+|---|---|---|
 | [Affluenza](https://www.goodreads.com/book/show/48830) | 2007 | Oliver James |
 | [The Selfish Capitalist](https://www.goodreads.com/book/show/2485371) | 2008 | Oliver James |
 | [Pound Foolish](https://www.goodreads.com/book/show/13542612) | 2012 | Helaine Olen |
@@ -140,6 +158,8 @@
 
 ## Health, Body & Medicine
 
+| Book | Year | Author |
+|---|---|---|
 | [The Road Less Traveled](https://www.goodreads.com/book/show/347852) | 1978 | M. Scott Peck |
 | [The Developing Mind](https://www.goodreads.com/book/show/403028) | 1999 | Daniel J. Siegel |
 | [The China Study](https://www.goodreads.com/book/show/178788) | 2004 | T. Colin Campbell |
@@ -153,12 +173,16 @@
 
 ## Evolution & Human Nature
 
+| Book | Year | Author |
+|---|---|---|
 | [Sperm Wars](https://www.goodreads.com/book/show/197073) | 1996 | Robin Baker |
 | [The Handicap Principle](https://www.goodreads.com/book/show/885547) | 1997 | Amotz Zahavi & Avishag Zahavi |
 | [The Robot's Rebellion](https://www.goodreads.com/book/show/700096) | 2004 | Keith Stanovich |
 
 ## Reading & Education
 
+| Book | Year | Author |
+|---|---|---|
 | [The Continuum Concept](https://www.goodreads.com/book/show/331046) | 1975 | Jean Liedloff |
 | [The Read-Aloud Handbook](https://www.goodreads.com/book/show/11089) | 1982 | Jim Trelease |
 | [Mindset](https://www.goodreads.com/book/show/40745) | 2006 | Carol Dweck |
@@ -171,6 +195,8 @@
 
 ## Literature
 
+| Book | Year | Author |
+|---|---|---|
 | [Pride and Prejudice](https://www.goodreads.com/book/show/56969366) | 1813 | Jane Austen |
 | [Jane Eyre](https://www.goodreads.com/book/show/24493738) | 1847 | Charlotte Brontë |
 | [Middlemarch](https://www.goodreads.com/book/show/11451284) | 1871 | George Eliot |
@@ -195,6 +221,8 @@
 
 ## Fantasy
 
+| Book | Year | Author |
+|---|---|---|
 | [The Gormenghast Novels](https://www.goodreads.com/book/show/39058) | 1959 | Mervyn Peake |
 | [The Earthsea Trilogy](https://www.goodreads.com/book/show/22093479) | 1968 | Ursula K. Le Guin |
 | [The Emperor's Soul](https://www.goodreads.com/book/show/13578175) | 2012 | Brandon Sanderson |
@@ -207,6 +235,8 @@
 
 ## Science Fiction
 
+| Book | Year | Author |
+|---|---|---|
 | [I, Robot](https://www.goodreads.com/book/show/41804) | 1950 | Isaac Asimov |
 | [The Foundation Trilogy](https://www.goodreads.com/book/show/46654) | 1953 | Isaac Asimov |
 | [The Dune Trilogy](https://www.goodreads.com/book/show/53764) | 1965 | Frank Herbert |
