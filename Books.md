@@ -172,6 +172,7 @@
 | [Middlemarch](https://www.goodreads.com/book/show/11451284) | 1871 | George Eliot |
 | [Lady Chatterley's Lover](https://www.goodreads.com/book/show/32049) | 1928 | D.H. Lawrence |
 | [The Little Prince](https://www.goodreads.com/book/show/157993) | 1943 | Antoine de Saint-Exupéry |
+| [Nip the Buds, Shoot the Kids](https://www.goodreads.com/book/show/501635) | 1958 | Kenzaburō Ōe |
 | [Jonathan Livingston Seagull](https://www.goodreads.com/book/show/414888) | 1970 | Richard Bach |
 | [Possession](https://www.goodreads.com/book/show/51971564) | 1990 | A.S. Byatt |
 | [The Wind-Up Bird Chronicle](https://www.goodreads.com/book/show/40099883) | 1994 | Haruki Murakami |
