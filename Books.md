@@ -10,7 +10,7 @@
 - [Influence](https://www.goodreads.com/book/show/28815)
 - [Thinking, Fast and Slow](https://www.goodreads.com/book/show/11468377)
 - [The Happiness Hypothesis](https://www.goodreads.com/book/show/96884)
-- [The Righteous Mind](https://www.goodreads.com/book/show/11324722)
+- [The Righteous Mind](https://www.goodreads.com/book/show/55628601)
 - [The Scout Mindset](https://www.goodreads.com/book/show/42041926)
 - [Dopamine Nation](https://www.goodreads.com/book/show/55723020)
 <!--
