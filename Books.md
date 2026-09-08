@@ -2,7 +2,7 @@
 
 | Book | Year | Author |
 |---|---|---|
-| [Tao Te Ching](https://www.goodreads.com/book/show/41150280) | c. 600 BC | Laozi / Lao Tzu (traditionally) |
+| [Tao Te Ching](https://www.goodreads.com/book/show/41150280) | c. 600 BC | Lao Tzu |
 | [Meditations](https://www.goodreads.com/book/show/10429637) | 180 | Marcus Aurelius |
 | [Benjamin Franklin: Autobiography](https://www.goodreads.com/book/show/52309) | 1791 | Benjamin Franklin |
 | [The Story of a Soul](https://www.goodreads.com/book/show/439945) | 1898 | Thérèse of Lisieux |
