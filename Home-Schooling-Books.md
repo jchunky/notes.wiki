@@ -49,6 +49,7 @@
 
 ### Math
 - [Singapore Math](https://www.amazon.com/dp/B07JYLG9LC) (grades 1-6)
+- [Art of Problem Solving](https://artofproblemsolving.com/store/list/aops-curriculum) (grades 6-12)
 <!--
 - [Jump at Home](https://www.amazon.com/s?k=jump+at+home+john+mighton&i=stripbooks) (grades 1-8)
 - [How to Be Good at Math](https://www.amazon.com/dp/1465435751) (age 7)
