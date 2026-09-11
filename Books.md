@@ -32,7 +32,7 @@
 
 ## 3. The Good Life
 - [Tao Te Ching](https://www.goodreads.com/book/show/41150280)
-- [The Nicomachean Ethics](https://www.goodreads.com/book/show/229349)
+- [The Nicomachean Ethics](https://www.goodreads.com/book/show/244671700)
 - [Meditations](https://www.goodreads.com/book/show/10429637)
 - [A Guide to the Good Life](https://www.goodreads.com/book/show/5617966)
 - [Man's Search for Meaning](https://www.goodreads.com/book/show/59929594)
