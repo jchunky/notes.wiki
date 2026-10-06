@@ -23,9 +23,9 @@
 - [Alfred](http://www.alfredapp.com/): A better Spotlight.
 - Gmail
   - [Gmail Search Operators](https://support.google.com/mail/answer/7190?hl=en): In particular, `{}` braces for "OR", and `has:nouserlabels` are very useful for custom filters.
+- [Hidden Bar](https://github.com/dwarvesf/hidden): Menu bar item control.
 - [Hub](https://hub.github.com/)
   - [[Create alias for making pull requests]]
-- [Ice](https://github.com/jordanbaird/Ice): Menu bar item control.
 - [iTerm2](http://iterm2.com/): Replaces Terminal on my Mac.
   - How to see invisible text in iTerm2: iTerm2 -> Preferences -> Profiles -> Colors -> Minimum contrast -> Move slider about a third of the way.
   - Open new tabs in iTerm in the current directory: iTerm2 -> Preferences -> Profiles -> General -> Working Directory -> Reuse previous session's directory.
@@ -69,6 +69,7 @@
 - [Focus T25](https://www.beachbodyondemand.com/programs/focus-t25): Exercise 25 minutes a day.
 - [Gimp](http://www.gimp.org/): Image editor.
 - [GitX](https://github.com/gitx/gitx/releases)
+- [Ice](https://github.com/jordanbaird/Ice): Menu bar item control.
 - [iFixit](http://www.ifixit.com/Info/ID-your-Mac/608): Mac parts and repair manuals.
 - [jsFiddle](http://jsfiddle.net/): Quickly publish and test snippets of JavaScript.
 - [Karabiner-Elements](https://karabiner-elements.pqrs.org/): Keyboard customizer for Mac.
