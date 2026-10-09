@@ -95,7 +95,7 @@
 - [Disable the beep when I perform an invalid action](https://superuser.com/questions/98868)
 - Exclude home directory from Spotlight (eliminate needless indexing).
 - Show Battery percentage
-- [Three Finger Drag](https://support.apple.com/en-ca/HT204609): System Settings -> Accessibility -> Pointer Control -> Trackpad Options -> Dragging style
+- [Three Finger Drag](https://support.apple.com/en-ca/HT204609): System Settings -> Accessibility -> Pointer Control -> Trackpad Options -> Dragging style -> Three Finger Drag
 - Turn off sound on startup
 - Turn off Transparency in Accessibility options
 <!--
