@@ -30,7 +30,9 @@
   - Turn off command highlighting: iTerm2 -> Settings -> General -> Selection -> Clicking on a command selects it to restrict Find and Filter -> off.
   - Turn off mark indicators: iTerm2 -> Settings -> Profiles -> Terminal -> Shell Integration -> Show mark indicators -> off.
   - [[Configure RubyMine Keyboard Shortcuts in iTerm2]]
+<!--
   - [Supercharge your workflow with profiles and arrangements](https://medium.com/free-code-camp/supercharge-your-workflow-with-profiles-and-arrangements-99099da313b5)
+-->
 - [KeepingYouAwake](https://github.com/newmarcel/KeepingYouAwake): Keep Mac awake.
 - [Rectangle](https://github.com/rxhanson/Rectangle): Move and resize windows with keyboard shortcuts.
 - [RubyMine](https://www.jetbrains.com/ruby/): Ruby IDE.
