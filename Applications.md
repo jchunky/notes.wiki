@@ -1,37 +1,37 @@
 ### Chrome Extensions
-- [Animation Policy](https://chrome.google.com/webstore/detail/animation-policy/ncigbofjfbodhkaffojakplpmnleeoee?hl=en): Disable animated GIFs.
-- [Open Slack in Browser, not App](https://chrome.google.com/webstore/detail/open-slack-in-browser-not/jkgehijlkoolgcjifalbiicaomkngakb?hl=en)
-- [Stylus](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne): Apply custom CSS to any website.<!--Use this [instead of Stylish.](https://news.ycombinator.com/item?id=17447816)-->
-- [Tampermonkey](https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?pli=1): Apply custom Javascript to any website.
-- [uBlock Origin Lite](https://chromewebstore.google.com/detail/ublock-origin-lite/ddkjiahejlhfcafbddmgiahcphecmpfh?hl=en): Ad blocker.
+- [Animation Policy](https://chromewebstore.google.com/detail/animation-policy/ncigbofjfbodhkaffojakplpmnleeoee): Disable animated GIFs.
+- [Open Slack in Browser, not App](https://chromewebstore.google.com/detail/open-slack-in-browser-not/jkgehijlkoolgcjifalbiicaomkngakb)
+- [Stylus](https://chromewebstore.google.com/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne): Apply custom CSS to any website.<!--Use this [instead of Stylish.](https://news.ycombinator.com/item?id=17447816)-->
+- [Tampermonkey](https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo): Apply custom Javascript to any website.
+- [uBlock Origin Lite](https://chromewebstore.google.com/detail/ublock-origin-lite/ddkjiahejlhfcafbddmgiahcphecmpfh): Ad blocker.
 - [Unhook](https://chromewebstore.google.com/detail/unhook-remove-youtube-rec/khncfooichmfjbepaaaebmommgaepoid): Remove distractions from YouTube.
-- [Video Speed Controller](https://chrome.google.com/webstore/detail/video-speed-controller/nffaoalbilbmmfgbnbgppjihopabppdk): Change default playback speed on YouTube.
+- [Video Speed Controller](https://chromewebstore.google.com/detail/video-speed-controller/nffaoalbilbmmfgbnbgppjihopabppdk): Change default playback speed on YouTube.
 <!--
-- [Bookmark Favicon Changer](https://chrome.google.com/webstore/detail/bookmark-favicon-changer/acmfnomgphggonodopogfbmkneepfgnh/)
+- [Bookmark Favicon Changer](https://chromewebstore.google.com/detail/bookmark-favicon-changer/acmfnomgphggonodopogfbmkneepfgnh/)
 - [Chrome Theme Creator](https://www.themebeta.com/chrome-theme-creator-online.html)
-- [Disable HTML5 Autoplay](https://chrome.google.com/webstore/detail/disable-html5-autoplay/efdhoaajjjgckpbkoglidkeendpkolai?hl=en)
-- [Ghostery](https://chrome.google.com/webstore/detail/ghostery-%E2%80%93-privacy-ad-blo/mlomiejdfkolichcflejclcbmpeaniij?hl=en): Ad blocker.
+- [Disable HTML5 Autoplay](https://chromewebstore.google.com/detail/disable-html5-autoplay/efdhoaajjjgckpbkoglidkeendpkolai)
+- [Ghostery](https://chromewebstore.google.com/detail/ghostery-%E2%80%93-privacy-ad-blo/mlomiejdfkolichcflejclcbmpeaniij): Ad blocker.
 - [Iridium for YouTube](https://chromewebstore.google.com/detail/iridium-for-youtube/gbjmgndncjkjfcnpfhgidhbgokofegbl): Block ads and disable autoplay.
 - [LeechBlock NG](https://chromewebstore.google.com/detail/leechblock-ng/blaaajhemilngeeffpbfkdjjoefldkok): Block time-wasting sites.
 - [Mediumship](https://github.com/swapagarwal/mediumship): Disable Medium paywall.
 - [ProdYouTivity](https://chromewebstore.google.com/detail/enhance-youtube-remove-sh/hghkdlpffihcggpbdkjlbaknjnclkiae): Remove distractions from YouTube.
-- [uBlock Origin Extra](https://chrome.google.com/webstore/detail/ublock-origin-extra/pgdnlhfefecpicbbihgmbmffkjpaplco)
-- [YouTube No Buffer](https://chromewebstore.google.com/detail/youtube-no-buffer-stop-au/afgfpcfjdgakemlmlgadojdfnejkpegd/reviews?hl=en): Disable autoplay on YouTube.
+- [uBlock Origin Extra](https://chromewebstore.google.com/detail/ublock-origin-extra/pgdnlhfefecpicbbihgmbmffkjpaplco)
+- [YouTube No Buffer](https://chromewebstore.google.com/detail/youtube-no-buffer-stop-au/afgfpcfjdgakemlmlgadojdfnejkpegd/reviews): Disable autoplay on YouTube.
 -->
 
 ### Apps
-- [Alfred](http://www.alfredapp.com/): A better Spotlight.
+- [Alfred](https://www.alfredapp.com/): A better Spotlight.
 - Gmail
-  - [Gmail Search Operators](https://support.google.com/mail/answer/7190?hl=en): In particular, `{}` braces for "OR", and `has:nouserlabels` are very useful for custom filters.
+  - [Gmail Search Operators](https://support.google.com/mail/answer/7190): In particular, `{}` braces for "OR", and `has:nouserlabels` are very useful for custom filters.
 - [Hidden Bar](https://github.com/dwarvesf/hidden): Menu bar item control.
-- [iTerm2](http://iterm2.com/): Replaces Terminal on my Mac.
+- [iTerm2](https://iterm2.com/): Replaces Terminal on my Mac.
   - How to see invisible text in iTerm2: iTerm2 -> Settings -> Profiles -> Colors -> Minimum contrast -> Move slider about a third of the way.
   - Open new tabs in iTerm in the current directory: iTerm2 -> Settings -> Profiles -> General -> Working Directory -> Reuse previous session's directory.
-  - Turn off command highlighting: iTerm2 -> Settings -> General -> Selection -> Clicking on a command selects it to restrict Find and Filter -> off. 
-  - Turn off mark indicators: iTerm2 -> Settings -> Profiles -> Terminal -> Shell Integration -> Show mark indicators -> off. 
+  - Turn off command highlighting: iTerm2 -> Settings -> General -> Selection -> Clicking on a command selects it to restrict Find and Filter -> off.
+  - Turn off mark indicators: iTerm2 -> Settings -> Profiles -> Terminal -> Shell Integration -> Show mark indicators -> off.
   - [[Configure RubyMine Keyboard Shortcuts in iTerm2]]
   - [Supercharge your workflow with profiles and arrangements](https://medium.com/free-code-camp/supercharge-your-workflow-with-profiles-and-arrangements-99099da313b5)
-- [KeepingYouAwake](https://github.com/newmarcel/KeepingYouAwake#keepingyouawake): Keep Mac awake.
+- [KeepingYouAwake](https://github.com/newmarcel/KeepingYouAwake): Keep Mac awake.
 - [Rectangle](https://github.com/rxhanson/Rectangle): Move and resize windows with keyboard shortcuts.
 - [RubyMine](https://www.jetbrains.com/ruby/): Ruby IDE.
   - [AltN8](https://plugins.jetbrains.com/plugin/1475-altn8): Jump from source to test file.
@@ -95,7 +95,7 @@
 - [Disable the beep when I perform an invalid action](https://superuser.com/questions/98868)
 - Exclude home directory from Spotlight (eliminate needless indexing).
 - Show Battery percentage
-- [Three Finger Drag](https://support.apple.com/en-ca/HT204609): System Settings -> Accessibility -> Pointer Control -> Trackpad Options -> Dragging style -> Three Finger Drag
+- [Three Finger Drag](https://support.apple.com/en-ca/102341): System Settings -> Accessibility -> Pointer Control -> Trackpad Options -> Dragging style -> Three Finger Drag
 - Turn off sound on startup
 - Turn off Transparency in Accessibility options
 <!--
@@ -135,8 +135,8 @@
   - [brew rmtree](https://github.com/beeftornado/homebrew-rmtree): Remove a formula and its unused dependencies.
 -->
 - [stow](https://www.gnu.org/software/stow/)
-  - [Using GNU stow to manage your dotfiles](http://brandon.invergo.net/news/2012-05-26-using-gnu-stow-to-manage-your-dotfiles.html)
-  - [Managing dotfiles with GNU stow](https://alexpearce.me/2016/02/managing-dotfiles-with-stow/)
+  - [Using GNU stow to manage your dotfiles](https://brandon.invergo.net/news/2012-05-26-using-gnu-stow-to-manage-your-dotfiles.html)
+  - [Managing dotfiles with GNU stow](https://alex.pearwin.com/2016/02/managing-dotfiles-with-stow/)
 <!--
   - [Using stow to manage .gitignore](https://github.com/daviesjamie/dotfiles/blob/main/git/.stow-local-ignore)
 -->
@@ -203,6 +203,6 @@
 - [Good Inside](https://www.goodinside.com/workshops/): Parenting workshops.
 - [Massager](https://www.amazon.com/dp/B0B9FBD31Z): Relieve tight muscles.
 - [PowerBlocks](https://www.ontariofitnessstores.com/ofit-adjustable-dumbbells.html): Strengthen your muscles.
-- [T25](https://www.beachbodyondemand.com/programs/focus-t25): Strengthen your heart.
+- [T25](https://www.bodi.com/programs/focus-t25): Strengthen your heart.
 - [Wealthsimple](https://www.wealthsimple.com): Max out your RRSPs and RESPs with automated monthly deposits.
 - [Wealthsimple Tax](https://www.wealthsimple.com/en-ca/tax): Do taxes with ease.
