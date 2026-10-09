@@ -25,10 +25,10 @@
   - [Gmail Search Operators](https://support.google.com/mail/answer/7190?hl=en): In particular, `{}` braces for "OR", and `has:nouserlabels` are very useful for custom filters.
 - [Hidden Bar](https://github.com/dwarvesf/hidden): Menu bar item control.
 - [iTerm2](http://iterm2.com/): Replaces Terminal on my Mac.
-  - How to see invisible text in iTerm2: iTerm2 -> Preferences -> Profiles -> Colors -> Minimum contrast -> Move slider about a third of the way.
-  - Open new tabs in iTerm in the current directory: iTerm2 -> Preferences -> Profiles -> General -> Working Directory -> Reuse previous session's directory.
-  - Turn off command highlighting: iTerm2 -> Preferences -> General -> Selection -> Clicking on a command selects it to restrict Find and Filter -> off. 
-  - Turn off mark indicators: iTerm2 -> Preferences -> Profiles -> Terminal -> Shell Integration -> Show mark indicators -> off. 
+  - How to see invisible text in iTerm2: iTerm2 -> Settings -> Profiles -> Colors -> Minimum contrast -> Move slider about a third of the way.
+  - Open new tabs in iTerm in the current directory: iTerm2 -> Settings -> Profiles -> General -> Working Directory -> Reuse previous session's directory.
+  - Turn off command highlighting: iTerm2 -> Settings -> General -> Selection -> Clicking on a command selects it to restrict Find and Filter -> off. 
+  - Turn off mark indicators: iTerm2 -> Settings -> Profiles -> Terminal -> Shell Integration -> Show mark indicators -> off. 
   - [[Configure RubyMine Keyboard Shortcuts in iTerm2]]
   - [Supercharge your workflow with profiles and arrangements](https://medium.com/free-code-camp/supercharge-your-workflow-with-profiles-and-arrangements-99099da313b5)
 - [KeepingYouAwake](https://github.com/newmarcel/KeepingYouAwake#keepingyouawake): Keep Mac awake.
