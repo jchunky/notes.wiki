@@ -6,13 +6,13 @@
 - [Step-by-step Drawing Book](https://www.amazon.com/dp/140956519X) (age 5)
 
 ### Language 
-- [Explode the Code](https://www.amazon.com/dp/B079NRDB28) (age 5)
-- [Phonics Pathways](https://www.amazon.com/dp/1118022432) (age 5)
 - [Teach Your Child to Read in 100 Easy Lessons](https://www.amazon.com/dp/0671631985) (age 5)
 - [First Language Lessons](https://www.amazon.com/dp/B09GK1BQF3) (grades 1-4)
 - [The Six-Minute Solution](https://www.amazon.com/dp/1593186789)
 - [Logic of English](https://logicofenglish.com/)
 <!--
+- [Explode the Code](https://www.amazon.com/dp/B079NRDB28) (age 5)
+- [Phonics Pathways](https://www.amazon.com/dp/1118022432) (age 5)
 - [Merriam-Webster Children's Dictionary](https://www.amazon.com/dp/1465488820) (age 6)
 - [Merriam-Webster Collegiate Dictionary](https://www.amazon.com/dp/0877798095)
 ----
