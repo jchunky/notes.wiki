@@ -94,12 +94,12 @@
 
 ### Mac Configuration
 - Disable extraneous macOS keyboard shortcuts (eliminate conflicts with RubyMine).
-- [Disable the beep when I perform an invalid action](https://superuser.com/questions/98868)
-- Exclude home directory from Spotlight (eliminate needless indexing).
-- Show Battery percentage
-- [Three Finger Drag](https://support.apple.com/en-ca/102341): System Settings -> Accessibility -> Pointer Control -> Trackpad Options -> Dragging style -> Three Finger Drag
-- Turn off sound on startup
-- Turn off Transparency in Accessibility options
+- Disable the alert beep: System Settings -> Sound -> Alert volume -> minimum; Play user interface sound effects -> off
+- Exclude home directory from Spotlight (eliminate needless indexing): System Settings -> Spotlight -> Spotlight Privacy… -> + -> home directory
+- Show battery percentage: System Settings -> Control Center -> Battery -> Show Percentage
+- Three Finger Drag: System Settings -> Accessibility -> Pointer Control -> Trackpad Options -> Dragging style -> Three Finger Drag
+- Turn off sound on startup: System Settings -> Sound -> Play sound on startup -> off
+- Turn off transparency: System Settings -> Accessibility -> Display -> Reduce transparency
 <!--
 - [.macos](https://github.com/mathiasbynens/dotfiles/blob/master/.macos): Script to configure macOS.
 - [Disable tailspind and spindump to Speed Up your Mac](https://www.macobserver.com/tips/how-to/disable-tailspind-spindump-macos-cpu-speed/)
