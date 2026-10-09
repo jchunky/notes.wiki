@@ -2,15 +2,12 @@
 - [Chess Steps](https://www.chess-steps.eu/books)
 - [1001 Chess Exercises for Beginners (2nd ed)](https://www.amazon.com/dp/9083553329)
 
-### Drawing
-- [Step-by-step Drawing Book](https://www.amazon.com/dp/140956519X) (age 5)
-
 ### Language 
 - [Teach Your Child to Read in 100 Easy Lessons](https://www.amazon.com/dp/0671631985) (age 5)
-- [First Language Lessons](https://www.amazon.com/dp/B09GK1BQF3) (grades 1-4)
 - [The Six-Minute Solution](https://www.amazon.com/dp/1593186789)
 - [Logic of English](https://logicofenglish.com/)
 <!--
+- [First Language Lessons](https://www.amazon.com/dp/B09GK1BQF3) (grades 1-4)
 - [Explode the Code](https://www.amazon.com/dp/B079NRDB28) (age 5)
 - [Phonics Pathways](https://www.amazon.com/dp/1118022432) (age 5)
 - [Merriam-Webster Children's Dictionary](https://www.amazon.com/dp/1465488820) (age 6)
@@ -38,6 +35,9 @@
 - [TypingClub](https://www.edclub.com/sportal/program-3.game)
 
 <!--
+### Drawing
+- [Step-by-step Drawing Book](https://www.amazon.com/dp/140956519X) (age 5)
+
 ### Encyclopedia
 - [Natural History](https://www.amazon.com/dp/0756667526) (age 5)
 - [Visual Encyclopedia](https://www.amazon.com/dp/1465499946) (age 9)
