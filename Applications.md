@@ -135,7 +135,9 @@
 - [stow](https://www.gnu.org/software/stow/)
   - [Using GNU stow to manage your dotfiles](http://brandon.invergo.net/news/2012-05-26-using-gnu-stow-to-manage-your-dotfiles.html)
   - [Managing dotfiles with GNU stow](https://alexpearce.me/2016/02/managing-dotfiles-with-stow/)
+<!--
   - [Using stow to manage .gitignore](https://github.com/daviesjamie/dotfiles/blob/main/git/.stow-local-ignore)
+-->
 - [tldr](https://tldr.sh/): Simplified man pages.
 - zsh
   - [zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions)
