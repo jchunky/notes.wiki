@@ -125,7 +125,6 @@
 -->
 
 ### Developer Setup
-
 - [entr](https://github.com/eradman/entr): A utility for running arbitrary commands when files change.
 <!--
   - [Run JavaScript tests](https://github.com/jchunky/dotfiles/blob/main/.bin/.seed_js/run)
