@@ -24,8 +24,6 @@
 - Gmail
   - [Gmail Search Operators](https://support.google.com/mail/answer/7190?hl=en): In particular, `{}` braces for "OR", and `has:nouserlabels` are very useful for custom filters.
 - [Hidden Bar](https://github.com/dwarvesf/hidden): Menu bar item control.
-- [Hub](https://hub.github.com/)
-  - [[Create alias for making pull requests]]
 - [iTerm2](http://iterm2.com/): Replaces Terminal on my Mac.
   - How to see invisible text in iTerm2: iTerm2 -> Preferences -> Profiles -> Colors -> Minimum contrast -> Move slider about a third of the way.
   - Open new tabs in iTerm in the current directory: iTerm2 -> Preferences -> Profiles -> General -> Working Directory -> Reuse previous session's directory.
@@ -69,6 +67,8 @@
 - [Focus T25](https://www.beachbodyondemand.com/programs/focus-t25): Exercise 25 minutes a day.
 - [Gimp](http://www.gimp.org/): Image editor.
 - [GitX](https://github.com/gitx/gitx/releases)
+- [Hub](https://hub.github.com/)
+  - [[Create alias for making pull requests]]
 - [Ice](https://github.com/jordanbaird/Ice): Menu bar item control.
 - [iFixit](http://www.ifixit.com/Info/ID-your-Mac/608): Mac parts and repair manuals.
 - [jsFiddle](http://jsfiddle.net/): Quickly publish and test snippets of JavaScript.
@@ -130,8 +130,10 @@
   - [Run Ruby tests](https://github.com/jchunky/dotfiles/blob/main/.bin/.seed_ruby/run)
 -->
 - [Homebrew](https://brew.sh/): Package Manager for macOS.
+<!--
   - [brew bundle](https://github.com/Homebrew/homebrew-bundle): Bundler for Homebrew.
   - [brew rmtree](https://github.com/beeftornado/homebrew-rmtree): Remove a formula and its unused dependencies.
+-->
 - [stow](https://www.gnu.org/software/stow/)
   - [Using GNU stow to manage your dotfiles](http://brandon.invergo.net/news/2012-05-26-using-gnu-stow-to-manage-your-dotfiles.html)
   - [Managing dotfiles with GNU stow](https://alexpearce.me/2016/02/managing-dotfiles-with-stow/)
