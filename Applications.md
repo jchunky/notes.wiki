@@ -37,6 +37,7 @@
 - [Rectangle](https://github.com/rxhanson/Rectangle): Move and resize windows with keyboard shortcuts.
 - [RubyMine](https://www.jetbrains.com/ruby/): Ruby IDE.
   - [AltN8](https://plugins.jetbrains.com/plugin/1475-altn8): Jump from source to test file.
+<!--
   - [CamelCase](https://plugins.jetbrains.com/plugin/7160-camelcase): Switch easily between SNAKE_CASE, PascalCase, camelCase, snake_case. 
     - Configure plugin: Preferences -> Editor -> Camel Case
     - You'll need to unbind the default key mapping for <Shift+Option+U> for the CamelCase key binding to be active.
@@ -47,7 +48,6 @@
   - [File Watcher](https://www.jetbrains.com/help/ruby/using-file-watchers.html): Create [a File Watcher to format Ruby on save](https://drive.google.com/file/d/1lUMMNu5V4F9Vy81TdK7Lu3pkDs9vVZaY/view?usp=drive_link) using [a script which calls RuboCop](https://github.com/jchunky/dotfiles/blob/main/.bin/format_ruby). A script is necessary to ensure that 'bundle exec' is used to call RuboCop. You can make the File Watcher global across projects.
   - [Markdown plugin for IntelliJ not showing preview](https://stackoverflow.com/a/74535497)
   - [Prettier RubyMine plugin](https://www.jetbrains.com/help/ruby/prettier.html): Format JavaScript on save.
-<!--
   - [Using chruby with RubyMine](https://youtrack.jetbrains.com/issue/RUBY-29419/chruby-doesnt-integrate-with-RubyMine-2021.3.2-on-Monterey-12.1-with-Apple-M1-and-Homebrew-3.3.x#focus=Comments-27-6256395.0-0)
 -->
 - [Sourcetree](https://www.sourcetreeapp.com/): Git client.
