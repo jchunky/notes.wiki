@@ -285,6 +285,7 @@ the vision by tom king (2015)
 aster of pan
 
 slaying the dragon
+of dice and men
 blood, sweat, and pixels
 empire of imagination
 rise of the dungeon master
