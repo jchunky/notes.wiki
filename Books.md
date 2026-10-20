@@ -233,7 +233,7 @@ the fourth wing
 instant karma
 
 carmilla
-maria chap delaine
+maria chapdelaine
 days at the morisaki bookshop
 before the coffee gets cold
 wuthering heights
@@ -241,9 +241,10 @@ rose/house
 station eleven
 sea of tranquility
 
-thorn hedge
+nettle & bone
+thornhedge
 what moves the dead
-summer war
+the summer war
 dungeon crawler carl
 
 borne
