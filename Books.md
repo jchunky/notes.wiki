@@ -221,6 +221,7 @@
 -->
 
 <!--
+a theory of fun for game design
 the timeless way of building
 possum living
 contented dementia
@@ -232,6 +233,7 @@ the widow of rose house
 the fourth wing
 instant karma
 
+the silent patient
 carmilla
 maria chapdelaine
 days at the morisaki bookshop
@@ -241,16 +243,55 @@ rose/house
 station eleven
 sea of tranquility
 
+vicious
+the knight with the lion
+sir gawain and the green knight
+fairy tale
+dawnshard
 nettle & bone
 thornhedge
 what moves the dead
 the summer war
 dungeon crawler carl
 
+remote control
 borne
+the strange bird
 dogs of war
 old man's war
 shroud
 red shirts
 mickey 7
+
+alabaster
+sapiens
+verissimus
+battling boy
+thieves & kings
+teenage mutant ninja turtles
+snowpiercer
+sabrina
+sweet tooth
+flight
+ducks
+locke & key
+hikaru no go
+demon
+why don't you love me
+acting class
+the secret to superhuman strength
+hole
+the vision by tom king (2015)
+aster of pan
+
+slaying the dragon
+blood, sweat, and pixels
+empire of imagination
+rise of the dungeon master
+how to draw fantasy art and rpg maps
+dungeons & dragons endless quest by matt forbeck
+dungeons & dragons art & arcana by michael witwer
+a middle-earth traveller by john howe
+the paper time machine
+monsters, aliens, and holes in the ground
 -->
