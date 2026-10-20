@@ -215,6 +215,7 @@
 - [Bobiverse Trilogy](https://www.goodreads.com/book/show/41429774)
 - [To Sleep in a Sea of Stars](https://www.goodreads.com/book/show/48829708)
 - [Project Hail Mary](https://www.goodreads.com/book/show/54493401)
+- [There Is No Antimemetics Division](https://www.goodreads.com/book/show/54870256)
 -->
 
 <!--
