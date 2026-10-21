@@ -218,6 +218,7 @@
 - [The Ministry of Time](https://www.goodreads.com/en/book/show/199798179)
 - [A Memory Called Empire](https://www.goodreads.com/book/show/37794149)
 - [There Is No Antimemetics Division](https://www.goodreads.com/book/show/54870256)
+- [The Sixth Nik](https://www.goodreads.com/book/show/242986069)
 -->
 
 <!--
