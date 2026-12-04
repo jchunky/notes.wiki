@@ -305,4 +305,5 @@ ancillary justice
 the will of the many
 engines of reason
 the lathe of heaven
+between two fires
 -->
