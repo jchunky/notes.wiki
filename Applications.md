@@ -37,6 +37,7 @@
 - [Rectangle](https://github.com/rxhanson/Rectangle): Move and resize windows with keyboard shortcuts.
 - [RubyMine](https://www.jetbrains.com/ruby/): Ruby IDE.
   - [AltN8](https://plugins.jetbrains.com/plugin/1475-altn8): Jump from source to test file.
+  - [LivePlugin](https://plugins.jetbrains.com/plugin/7282-liveplugin/): Allow AI to tailor RubyMine via scripting.
 <!--
   - [CamelCase](https://plugins.jetbrains.com/plugin/7160-camelcase): Switch easily between SNAKE_CASE, PascalCase, camelCase, snake_case. 
     - Configure plugin: Preferences -> Editor -> Camel Case
